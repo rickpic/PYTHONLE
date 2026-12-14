@@ -1,0 +1,3158 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.303
+a working weather app that fetches real-time
+
+00:00:02.303 --> 00:00:04.539
+weather data from an API. This is
+
+00:00:04.539 --> 00:00:06.943
+a massive project, so feel free to
+
+00:00:06.943 --> 00:00:09.023
+take your time. take several days or
+
+00:00:09.023 --> 00:00:10.379
+even weeks if you need to complete
+
+00:00:10.379 --> 00:00:11.823
+this. Heck, you can even add this
+
+00:00:11.823 --> 00:00:14.303
+project to your portfolio. Well, let's get
+
+00:00:14.303 --> 00:00:18.423
+started,
+
+00:00:18.423 --> 00:00:21.183
+everybody. All right, let's get started, everybody.
+
+00:00:21.183 --> 00:00:23.103
+This is a fairly useful API to
+
+00:00:23.103 --> 00:00:27.463
+get real-time weather data. The website is
+
+00:00:27.463 --> 00:00:29.899
+openweathermap.org. You will need your own API
+
+00:00:29.899 --> 00:00:31.663
+key, but signing up for an account
+
+00:00:31.663 --> 00:00:33.423
+is free. To create an account, we'll
+
+00:00:33.423 --> 00:00:36.583
+go to sign in, create an
+
+00:00:36.583 --> 00:00:40.343
+account, enter your information, and then sign
+
+00:00:40.343 --> 00:00:42.863
+in. Once you're signed in, to find
+
+00:00:42.863 --> 00:00:44.863
+your API key, go to this drop-own
+
+00:00:44.863 --> 00:00:48.059
+menu, go to my API keys, and
+
+00:00:48.059 --> 00:00:49.583
+you would just need to copy this
+
+00:00:49.583 --> 00:00:53.023
+API key. If the status is inactive,
+
+00:00:53.023 --> 00:00:55.983
+you'll need to toggle it to active,
+
+00:00:55.983 --> 00:00:59.183
+like so. Now, it may take several
+
+00:00:59.183 --> 00:01:01.023
+minutes for your API key to become
+
+00:01:01.023 --> 00:01:02.943
+active. Hopefully by the time of this
+
+00:01:02.943 --> 00:01:04.699
+project where we will need it, it'll
+
+00:01:04.699 --> 00:01:06.863
+be active. I would either leave up
+
+00:01:06.863 --> 00:01:08.783
+this window or copy this key and
+
+00:01:08.783 --> 00:01:11.583
+paste it somewhere. We will need the
+
+00:01:11.583 --> 00:01:15.503
+following imports. We will import CIS.
+
+00:01:15.503 --> 00:01:18.463
+CIS means system. It handles system variables
+
+00:01:18.463 --> 00:01:21.343
+for your Python interpreter. We will import
+
+00:01:21.343 --> 00:01:23.823
+the request module to make a request
+
+00:01:23.823 --> 00:01:27.103
+to an API. Then we'll need widgets.
+
+00:01:27.103 --> 00:01:28.783
+Widgets are the building blocks of a
+
+00:01:28.783 --> 00:01:31.983
+PIQT5 application. From the package
+
+00:01:31.983 --> 00:01:35.263
+of PIQT5, access the module
+
+00:01:35.263 --> 00:01:38.463
+of QT widgets. Import
+
+00:01:38.463 --> 00:01:42.899
+the following widgets. Q
+
+00:01:42.899 --> 00:01:46.783
+application, Q widget,
+
+00:01:46.783 --> 00:01:51.943
+Q label, Q
+
+00:01:51.943 --> 00:01:55.583
+lineedit, Q push button.
+
+00:01:55.583 --> 00:01:56.623
+Let me put some of these on
+
+00:01:56.623 --> 00:02:00.983
+a new line for readability.
+
+00:02:00.983 --> 00:02:04.503
+QV box
+
+00:02:04.503 --> 00:02:08.219
+layout. This is a vertical layout manager.
+
+00:02:08.219 --> 00:02:09.983
+To work with alignment, we'll need the
+
+00:02:09.983 --> 00:02:13.663
+following. From the package of piqt5,
+
+00:02:13.663 --> 00:02:16.943
+from the module of QT core, import
+
+00:02:16.943 --> 00:02:20.059
+the following class QT, which is used
+
+00:02:20.059 --> 00:02:22.943
+for alignment. So, these are the imports
+
+00:02:22.943 --> 00:02:25.103
+that you'll need. Just to be sure
+
+00:02:25.103 --> 00:02:27.743
+that I didn't misspell anything or get
+
+00:02:27.743 --> 00:02:29.663
+the capitalization wrong, I'm just going to
+
+00:02:29.663 --> 00:02:32.863
+do a test run. No problems.
+
+00:02:32.863 --> 00:02:36.303
+Processed finished with exit code zero.
+
+00:02:36.303 --> 00:02:37.983
+Sometimes I make one of these characters
+
+00:02:37.983 --> 00:02:41.743
+lowercase and then it doesn't work.
+
+00:02:41.743 --> 00:02:44.143
+Okay, we have our imports. We will
+
+00:02:44.143 --> 00:02:47.623
+need to create a class of weather
+
+00:02:47.623 --> 00:02:50.219
+app. Weather app is going to inherit
+
+00:02:50.219 --> 00:02:55.103
+from the parent of Q widget.
+
+00:02:55.103 --> 00:02:56.783
+We will need a constructor. So we'll
+
+00:02:56.783 --> 00:03:00.143
+define that under init
+
+00:03:00.143 --> 00:03:03.183
+arguments besides self. In case we
+
+00:03:03.183 --> 00:03:05.503
+have arguments to send to the parent,
+
+00:03:05.503 --> 00:03:07.899
+we will call the parent with super
+
+00:03:07.899 --> 00:03:11.743
+meaning the superass then call the constructor.
+
+00:03:11.743 --> 00:03:15.023
+But currently we don't have any arguments.
+
+00:03:15.023 --> 00:03:16.783
+If we are running our main Python
+
+00:03:16.783 --> 00:03:19.583
+file directly, we can verify that with
+
+00:03:19.583 --> 00:03:22.743
+an if statement. If dunder
+
+00:03:22.743 --> 00:03:25.823
+name is equal to a string of
+
+00:03:25.823 --> 00:03:29.503
+dunder main.
+
+00:03:29.503 --> 00:03:31.823
+If we are running this file directly
+
+00:03:31.823 --> 00:03:33.183
+then we will create a weather app
+
+00:03:33.183 --> 00:03:36.219
+object. Otherwise we won't.
+
+00:03:36.219 --> 00:03:38.143
+If this statement is true we will
+
+00:03:38.143 --> 00:03:40.783
+do the following. We will create an
+
+00:03:40.783 --> 00:03:43.983
+app object app equals call the
+
+00:03:43.983 --> 00:03:47.023
+constructor within our Q application class.
+
+00:03:47.023 --> 00:03:49.103
+But we will pass in the following.
+
+00:03:49.103 --> 00:03:52.219
+Access the module of CIS then access
+
+00:03:52.219 --> 00:03:55.663
+a argv which means arguments.
+
+00:03:55.663 --> 00:03:57.423
+If we have command line arguments to
+
+00:03:57.423 --> 00:03:59.423
+send to our application, this is how
+
+00:03:59.423 --> 00:04:01.263
+we would take care of that. But
+
+00:04:01.263 --> 00:04:02.463
+we're not going to be using command
+
+00:04:02.463 --> 00:04:04.623
+line arguments in this video, but it's
+
+00:04:04.623 --> 00:04:06.379
+nice to futureroof our code just in
+
+00:04:06.379 --> 00:04:09.023
+case we do. We will construct a
+
+00:04:09.023 --> 00:04:12.699
+weather app object. Weather app equals
+
+00:04:12.699 --> 00:04:14.699
+call the constructor of our weather app
+
+00:04:14.699 --> 00:04:17.303
+class. Now this window isn't going to
+
+00:04:17.303 --> 00:04:19.263
+show. We have to call the show
+
+00:04:19.263 --> 00:04:23.219
+method of our weather app. Weather app
+
+00:04:23.219 --> 00:04:25.263
+show. And now it's going to show
+
+00:04:25.263 --> 00:04:28.303
+for a brief second. We need
+
+00:04:28.303 --> 00:04:31.379
+to ensure a clean exit. Access
+
+00:04:31.379 --> 00:04:34.463
+cis. Call the exit method. Within
+
+00:04:34.463 --> 00:04:35.943
+this method, we will pass in the
+
+00:04:35.943 --> 00:04:39.103
+following. Take our app. Call the
+
+00:04:39.103 --> 00:04:42.983
+execute method which is
+
+00:04:42.983 --> 00:04:45.183
+execore. It is a method. So we
+
+00:04:45.183 --> 00:04:47.823
+have to call it. This method handles
+
+00:04:47.823 --> 00:04:51.103
+events within our application such as closing
+
+00:04:51.103 --> 00:04:54.219
+the window. So now our window should
+
+00:04:54.219 --> 00:04:57.219
+stay in place until we close
+
+00:04:57.219 --> 00:04:59.183
+it. If you're one of the people
+
+00:04:59.183 --> 00:05:01.263
+that have jumped ahead, we have created
+
+00:05:01.263 --> 00:05:03.583
+a class of weather app which inherits
+
+00:05:03.583 --> 00:05:06.379
+from the parent of Q widget. We've
+
+00:05:06.379 --> 00:05:08.943
+constructed a weather app object and we're
+
+00:05:08.943 --> 00:05:11.983
+showing it. If you've made some PIQT5
+
+00:05:11.983 --> 00:05:13.823
+projects in the past, you would just
+
+00:05:13.823 --> 00:05:16.699
+have to change some of these around.
+
+00:05:16.699 --> 00:05:18.623
+Within the constructor of our class weather
+
+00:05:18.623 --> 00:05:20.863
+app, we will declare the different widgets
+
+00:05:20.863 --> 00:05:23.343
+that belong to our weather app object.
+
+00:05:23.343 --> 00:05:24.943
+We will create a label that prompts
+
+00:05:24.943 --> 00:05:26.943
+the user to enter in a city.
+
+00:05:26.943 --> 00:05:30.463
+We will name this city label equals
+
+00:05:30.463 --> 00:05:33.823
+this is a Q label widget.
+
+00:05:33.823 --> 00:05:35.423
+We can set the initial text of
+
+00:05:35.423 --> 00:05:38.863
+the label. Let's say enter
+
+00:05:38.863 --> 00:05:41.983
+city name. Then the
+
+00:05:41.983 --> 00:05:44.463
+second argument is going to be self.
+
+00:05:44.463 --> 00:05:46.539
+We are adding this label to our
+
+00:05:46.539 --> 00:05:50.263
+weather app object. Here's what we have
+
+00:05:50.263 --> 00:05:52.463
+currently. We still have to do some
+
+00:05:52.463 --> 00:05:54.623
+CSS formatting, but we'll take care of
+
+00:05:54.623 --> 00:05:57.823
+that soon. We will need a
+
+00:05:57.823 --> 00:06:01.103
+line edit widget, basically a text box.
+
+00:06:01.103 --> 00:06:04.303
+We will name it city
+
+00:06:04.303 --> 00:06:07.503
+input. The
+
+00:06:07.503 --> 00:06:11.183
+widget is line edit.
+
+00:06:11.183 --> 00:06:14.823
+No parameters besides
+
+00:06:14.823 --> 00:06:18.059
+self. Here is our line edit widget.
+
+00:06:18.059 --> 00:06:20.303
+We're not currently using a layout manager.
+
+00:06:20.303 --> 00:06:23.899
+These widgets are going to overlap.
+
+00:06:23.899 --> 00:06:26.983
+We need a button
+
+00:06:26.983 --> 00:06:31.423
+self.get weather button.
+
+00:06:31.423 --> 00:06:35.023
+This is a Q push button.
+
+00:06:35.023 --> 00:06:36.983
+The text on this button will be
+
+00:06:36.983 --> 00:06:40.059
+get weather. We are adding this
+
+00:06:40.059 --> 00:06:43.823
+to self, our weather app object.
+
+00:06:43.823 --> 00:06:46.863
+Here's our button. When we click on
+
+00:06:46.863 --> 00:06:48.943
+this button, we'll make a request to
+
+00:06:48.943 --> 00:06:51.583
+an API. For the next following widgets,
+
+00:06:51.583 --> 00:06:53.503
+we're going to add some placeholders just
+
+00:06:53.503 --> 00:06:54.623
+so that we can see what we're
+
+00:06:54.623 --> 00:06:57.663
+doing when we apply CSS styling.
+
+00:06:57.663 --> 00:06:59.663
+We need a temperature label to display
+
+00:06:59.663 --> 00:07:04.263
+the temperature. temperature
+
+00:07:04.263 --> 00:07:07.943
+label equals a Q
+
+00:07:07.943 --> 00:07:10.943
+label temporarily for the label. Let's
+
+00:07:10.943 --> 00:07:14.699
+say that the temperature is 70° F
+
+00:07:14.699 --> 00:07:16.863
+or pick something else in Celsius. So
+
+00:07:16.863 --> 00:07:18.539
+to add a degree symbol, if you're
+
+00:07:18.539 --> 00:07:20.699
+using Windows, make sure num lock is
+
+00:07:20.699 --> 00:07:23.103
+on, hold alt, then on the numpad,
+
+00:07:23.103 --> 00:07:26.539
+type 0176. I will pick 70°
+
+00:07:26.539 --> 00:07:29.663
+F. And then we will add this
+
+00:07:29.663 --> 00:07:32.623
+to self. Again, we're just using this
+
+00:07:32.623 --> 00:07:34.943
+temperature as a placeholder. We'll delete it
+
+00:07:34.943 --> 00:07:37.663
+when we do a test run. If
+
+00:07:37.663 --> 00:07:39.183
+you would like to include an emoji
+
+00:07:39.183 --> 00:07:41.663
+or some other image, we can create
+
+00:07:41.663 --> 00:07:43.983
+a label for that. I will name
+
+00:07:43.983 --> 00:07:47.183
+this emoji label
+
+00:07:47.183 --> 00:07:50.463
+equals a Q label.
+
+00:07:50.463 --> 00:07:53.023
+I will add an emoji of a
+
+00:07:53.023 --> 00:07:55.583
+sun as a placeholder. Again, we're going
+
+00:07:55.583 --> 00:07:57.103
+to delete this when we do a
+
+00:07:57.103 --> 00:08:02.343
+test run. We are adding this to
+
+00:08:02.343 --> 00:08:06.583
+self again. Everything is overlapping. That is
+
+00:08:06.583 --> 00:08:08.863
+fine. And we need a description of
+
+00:08:08.863 --> 00:08:12.103
+the weather.
+
+00:08:12.103 --> 00:08:15.503
+Description label equals
+
+00:08:15.503 --> 00:08:18.699
+a Q label as
+
+00:08:18.699 --> 00:08:21.743
+a placeholder. Let's say that it's sunny
+
+00:08:21.743 --> 00:08:24.583
+and we are adding this label to
+
+00:08:24.583 --> 00:08:27.423
+self. Okay. Here are all the widgets.
+
+00:08:27.423 --> 00:08:30.143
+They're all overlapping. So, we need to
+
+00:08:30.143 --> 00:08:33.263
+fix that.
+
+00:08:33.263 --> 00:08:35.343
+All right, moving on everybody. So, now
+
+00:08:35.343 --> 00:08:37.583
+we have to design the layout of
+
+00:08:37.583 --> 00:08:39.899
+our web app. Right now, all of
+
+00:08:39.899 --> 00:08:41.899
+our widgets are gravitating to the top
+
+00:08:41.899 --> 00:08:45.463
+left corner. So, I will define a
+
+00:08:45.463 --> 00:08:51.943
+method to initialize our user
+
+00:08:51.943 --> 00:08:54.303
+interface. At the end of this constructor,
+
+00:08:54.303 --> 00:08:57.583
+we will call this method self.initialize initialize
+
+00:08:57.583 --> 00:09:00.863
+UI, then call it. Once we've
+
+00:09:00.863 --> 00:09:03.983
+constructed our widgets, we'll format them
+
+00:09:03.983 --> 00:09:07.023
+and design the layout. So,
+
+00:09:07.023 --> 00:09:09.023
+we are now within our initialize user
+
+00:09:09.023 --> 00:09:12.143
+interface method. First, let's
+
+00:09:12.143 --> 00:09:15.539
+set the title of our window. Self
+
+00:09:15.539 --> 00:09:19.343
+set window title.
+
+00:09:19.343 --> 00:09:21.983
+Let's say that the title is weather
+
+00:09:21.983 --> 00:09:25.503
+app. So that should change,
+
+00:09:25.503 --> 00:09:28.699
+which it does. We're going to use
+
+00:09:28.699 --> 00:09:31.343
+a vertical layout manager to handle all
+
+00:09:31.343 --> 00:09:34.899
+the widgets. Let's name the layout manager
+
+00:09:34.899 --> 00:09:38.059
+VBox equals call the constructor
+
+00:09:38.059 --> 00:09:41.583
+of the class QVox layout.
+
+00:09:41.583 --> 00:09:43.663
+We're going to take our layout manager
+
+00:09:43.663 --> 00:09:47.583
+of VBox. Then add a widget.
+
+00:09:47.583 --> 00:09:49.983
+We will start with the city label.
+
+00:09:49.983 --> 00:09:53.023
+That's first. We will
+
+00:09:53.023 --> 00:09:56.059
+pass in self.c city label. And
+
+00:09:56.059 --> 00:09:59.059
+we'll do this with the other widgets
+
+00:09:59.059 --> 00:10:04.103
+too. We have city
+
+00:10:04.103 --> 00:10:09.219
+input, get weather
+
+00:10:09.219 --> 00:10:15.303
+button, temperature
+
+00:10:15.303 --> 00:10:18.823
+label, emoji
+
+00:10:18.823 --> 00:10:27.263
+label, and then a description label.
+
+00:10:27.263 --> 00:10:30.463
+take self our weather app set
+
+00:10:30.463 --> 00:10:33.023
+the layout. We will pass in the
+
+00:10:33.023 --> 00:10:36.143
+layout manager of VBox. And
+
+00:10:36.143 --> 00:10:39.783
+here's what we have
+
+00:10:39.783 --> 00:10:42.303
+currently. All the widgets are arranged in
+
+00:10:42.303 --> 00:10:44.463
+a column. Now we just have to
+
+00:10:44.463 --> 00:10:49.059
+center align them horizontally. Here's
+
+00:10:49.059 --> 00:10:53.463
+how. We will take self.c city
+
+00:10:53.463 --> 00:10:58.583
+label. Call the set alignment
+
+00:10:58.583 --> 00:11:02.303
+method. Access the class of QT.
+
+00:11:02.303 --> 00:11:05.623
+Access the flag of align
+
+00:11:05.623 --> 00:11:07.899
+center. We're going to align all of
+
+00:11:07.899 --> 00:11:10.219
+our widgets in the center except for
+
+00:11:10.219 --> 00:11:12.863
+our weather button. Currently, our button expands
+
+00:11:12.863 --> 00:11:14.899
+to take up the width of the
+
+00:11:14.899 --> 00:11:17.423
+window. So, we don't need to horizontally
+
+00:11:17.423 --> 00:11:20.379
+align that. So we have five widgets
+
+00:11:20.379 --> 00:11:23.583
+to align. We have city
+
+00:11:23.583 --> 00:11:26.823
+label, city input, temperature
+
+00:11:26.823 --> 00:11:30.743
+label, emoji label, and description
+
+00:11:30.743 --> 00:11:33.103
+label. All of the widgets are going
+
+00:11:33.103 --> 00:11:36.539
+to be arranged in a column horizontally.
+
+00:11:36.539 --> 00:11:37.899
+Now we just have to apply some
+
+00:11:37.899 --> 00:11:41.023
+CSS styling because right now it's kind
+
+00:11:41.023 --> 00:11:44.143
+of ugly. We will apply styles
+
+00:11:44.143 --> 00:11:46.463
+based on an object name, but we
+
+00:11:46.463 --> 00:11:48.463
+have to set that object name. So
+
+00:11:48.463 --> 00:11:50.863
+let's start with our city label self.
+
+00:11:50.863 --> 00:11:54.463
+city label.
+
+00:11:54.463 --> 00:11:59.463
+Call the set object name
+
+00:11:59.463 --> 00:12:01.983
+method. Pass in a unique ID for
+
+00:12:01.983 --> 00:12:04.539
+this widget. I will name it city
+
+00:12:04.539 --> 00:12:07.423
+label. I'll keep it the same. Okay.
+
+00:12:07.423 --> 00:12:08.539
+We have to do this with the
+
+00:12:08.539 --> 00:12:11.503
+other widgets too. We have a total
+
+00:12:11.503 --> 00:12:15.023
+of six. We have city label,
+
+00:12:15.023 --> 00:12:18.103
+city
+
+00:12:18.103 --> 00:12:24.423
+input. We have the get weather
+
+00:12:24.423 --> 00:12:28.219
+button, temperature label,
+
+00:12:28.219 --> 00:12:34.423
+emoji label, and description
+
+00:12:34.423 --> 00:12:36.823
+label. Then we're going to set a
+
+00:12:36.823 --> 00:12:39.983
+stylesheet. Take self, our weather app. Apply
+
+00:12:39.983 --> 00:12:43.463
+a stylesheet with set style
+
+00:12:43.463 --> 00:12:45.583
+sheet. We have a lot of properties
+
+00:12:45.583 --> 00:12:47.663
+to write. I will do so within
+
+00:12:47.663 --> 00:12:49.663
+a set of triple quotes just to
+
+00:12:49.663 --> 00:12:52.699
+keep everything more organized. We can
+
+00:12:52.699 --> 00:12:56.303
+apply CSS styles based on a class.
+
+00:12:56.303 --> 00:12:57.983
+So the class is going to be
+
+00:12:57.983 --> 00:13:00.219
+Q label. Within a set of curly
+
+00:13:00.219 --> 00:13:03.503
+braces, we can list multiple CSS properties.
+
+00:13:03.503 --> 00:13:05.263
+I will set the font family to
+
+00:13:05.263 --> 00:13:09.263
+be Calibri.
+
+00:13:09.263 --> 00:13:12.303
+as well as all push buttons. Q
+
+00:13:12.303 --> 00:13:15.663
+push button.
+
+00:13:15.663 --> 00:13:17.743
+So here's the font, although it's still
+
+00:13:17.743 --> 00:13:20.303
+kind of small. Let's select our ID
+
+00:13:20.303 --> 00:13:23.263
+of city label. It's good practice to
+
+00:13:23.263 --> 00:13:24.783
+preede this ID with the name of
+
+00:13:24.783 --> 00:13:28.143
+the class. So Q label
+
+00:13:28.143 --> 00:13:31.263
+pound sign the ID.
+
+00:13:31.263 --> 00:13:33.183
+We preede the ID with the name
+
+00:13:33.183 --> 00:13:35.183
+of the class. Just so we're only
+
+00:13:35.183 --> 00:13:37.983
+applying these CSS properties to any ID
+
+00:13:37.983 --> 00:13:40.303
+that's a city label that falls within
+
+00:13:40.303 --> 00:13:43.343
+the class of Q label.
+
+00:13:43.343 --> 00:13:45.503
+Let's set the font size to be
+
+00:13:45.503 --> 00:13:48.623
+40 pixels. Let's set the font size
+
+00:13:48.623 --> 00:13:52.423
+to be 40 pixels. That's
+
+00:13:52.423 --> 00:13:54.783
+better. I'll set the font style to
+
+00:13:54.783 --> 00:14:00.343
+be itallic. Font style
+
+00:14:00.343 --> 00:14:04.783
+itallic. That's pretty good.
+
+00:14:04.783 --> 00:14:08.379
+Let's select the ID of city input.
+
+00:14:08.379 --> 00:14:12.583
+This is a line edit widget. Q
+
+00:14:12.583 --> 00:14:15.583
+lineedit pound the ID of
+
+00:14:15.583 --> 00:14:18.503
+city input within a set of curly
+
+00:14:18.503 --> 00:14:22.143
+braces. Let's set the font size
+
+00:14:22.143 --> 00:14:30.379
+to be 40 pixels.
+
+00:14:30.379 --> 00:14:32.379
+We will select our push button which
+
+00:14:32.379 --> 00:14:35.423
+is named get weather button. The class
+
+00:14:35.423 --> 00:14:39.263
+is Q push button pound.
+
+00:14:39.263 --> 00:14:42.143
+The ID of get weather button within
+
+00:14:42.143 --> 00:14:43.663
+a set of curly braces. We will
+
+00:14:43.663 --> 00:14:46.379
+apply the following. Let's set the font
+
+00:14:46.379 --> 00:14:51.303
+size to be 30
+
+00:14:51.303 --> 00:14:54.379
+pixels. And let's make it bold.
+
+00:14:54.379 --> 00:15:02.023
+font weight
+
+00:15:02.023 --> 00:15:05.219
+bold. Let's select our temperature
+
+00:15:05.219 --> 00:15:08.379
+label. The ID is temperature label
+
+00:15:08.379 --> 00:15:11.983
+and this is a Q label pound
+
+00:15:11.983 --> 00:15:15.023
+temperature label. We will
+
+00:15:15.023 --> 00:15:18.059
+increase the font size. Font
+
+00:15:18.059 --> 00:15:24.863
+size 75 pixels.
+
+00:15:24.863 --> 00:15:29.863
+better. Let's work on our emoji.
+
+00:15:29.863 --> 00:15:33.103
+Next, we will select the ID
+
+00:15:33.103 --> 00:15:36.303
+of emoji label. The class is
+
+00:15:36.303 --> 00:15:40.743
+Q label. The ID is emoji
+
+00:15:40.743 --> 00:15:43.899
+label. We'll set the font size first.
+
+00:15:43.899 --> 00:15:47.023
+Font size 100 pixels. I would like
+
+00:15:47.023 --> 00:15:50.219
+a large image.
+
+00:15:50.219 --> 00:15:52.943
+To display emojis properly, we're going to
+
+00:15:52.943 --> 00:15:55.743
+use a very specific font. We're going
+
+00:15:55.743 --> 00:15:58.699
+to set the font family to be,
+
+00:15:58.699 --> 00:15:59.823
+now I don't know if I'm saying
+
+00:15:59.823 --> 00:16:03.463
+this right,
+
+00:16:03.463 --> 00:16:06.699
+segi emoji. I probably
+
+00:16:06.699 --> 00:16:10.983
+pronounced this word wrong, but I don't
+
+00:16:10.983 --> 00:16:13.583
+care. So then our emoji should display
+
+00:16:13.583 --> 00:16:18.183
+correctly using this font. It's
+
+00:16:18.183 --> 00:16:20.783
+colorful. Then we have the description label
+
+00:16:20.783 --> 00:16:23.103
+of the weather. That is the last
+
+00:16:23.103 --> 00:16:26.219
+widget description label. The class is
+
+00:16:26.219 --> 00:16:30.183
+Q label. The ID is description
+
+00:16:30.183 --> 00:16:33.503
+label. Let's take the font size
+
+00:16:33.503 --> 00:16:37.303
+and set it to be 50
+
+00:16:37.303 --> 00:16:39.583
+pixels. All right. So this is what
+
+00:16:39.583 --> 00:16:40.943
+our weather app is going to look
+
+00:16:40.943 --> 00:16:44.143
+like. We have the city label, a
+
+00:16:44.143 --> 00:16:46.059
+text box to enter in a city,
+
+00:16:46.059 --> 00:16:49.263
+the get weather button, the temperature label,
+
+00:16:49.263 --> 00:16:51.899
+an emoji label, and a description of
+
+00:16:51.899 --> 00:16:54.379
+the weather currently. Now, we just have
+
+00:16:54.379 --> 00:16:56.863
+to add some functionality because currently this
+
+00:16:56.863 --> 00:16:59.899
+doesn't do anything.
+
+00:16:59.899 --> 00:17:01.263
+All right, so now we just have
+
+00:17:01.263 --> 00:17:03.023
+to add some functionality to our weather
+
+00:17:03.023 --> 00:17:06.143
+app. Temporarily, I'm going to collapse our
+
+00:17:06.143 --> 00:17:09.423
+initialize user interface method. We will define
+
+00:17:09.423 --> 00:17:12.143
+a few extra methods. Let's declare a
+
+00:17:12.143 --> 00:17:15.743
+method of get weather.
+
+00:17:15.743 --> 00:17:18.783
+No parameters besides self. I'll write pass
+
+00:17:18.783 --> 00:17:21.823
+for now as a placeholder. We will
+
+00:17:21.823 --> 00:17:24.899
+need a method to display any
+
+00:17:24.899 --> 00:17:28.143
+errors. Display error.
+
+00:17:28.143 --> 00:17:29.823
+There's going to be one argument besides
+
+00:17:29.823 --> 00:17:32.699
+self, a message. We will pass in
+
+00:17:32.699 --> 00:17:36.463
+an error message if there is one.
+
+00:17:36.463 --> 00:17:39.463
+and a method to display
+
+00:17:39.463 --> 00:17:42.783
+weather. That's if there's no errors.
+
+00:17:42.783 --> 00:17:46.583
+We will need some data, our weather
+
+00:17:46.583 --> 00:17:48.623
+data. So, be sure that you write
+
+00:17:48.623 --> 00:17:51.899
+these three methods. Back within
+
+00:17:51.899 --> 00:17:57.379
+our initialize user interface method at the
+
+00:17:57.379 --> 00:17:59.983
+bottom, we have to connect a signal
+
+00:17:59.983 --> 00:18:02.463
+to a slot. When we click on
+
+00:18:02.463 --> 00:18:05.103
+the button with the signal of clicked,
+
+00:18:05.103 --> 00:18:07.863
+we will connect a slot of get
+
+00:18:07.863 --> 00:18:11.023
+weather. We will access self.
+
+00:18:11.023 --> 00:18:14.263
+Take our get weather
+
+00:18:14.263 --> 00:18:17.983
+button with a signal of clicked.
+
+00:18:17.983 --> 00:18:21.423
+We will connect a slot
+
+00:18:21.423 --> 00:18:24.623
+of self.get weather. And
+
+00:18:24.623 --> 00:18:27.103
+I will print a test message just
+
+00:18:27.103 --> 00:18:30.143
+to be sure that it's working. You
+
+00:18:30.143 --> 00:18:33.743
+get the weather.
+
+00:18:33.743 --> 00:18:35.423
+So I press the button and we
+
+00:18:35.423 --> 00:18:38.983
+will display you get the
+
+00:18:38.983 --> 00:18:40.863
+weather. We can get rid of our
+
+00:18:40.863 --> 00:18:43.983
+placeholder text for the temperature, our emoji,
+
+00:18:43.983 --> 00:18:47.103
+and the weather description.
+
+00:18:47.103 --> 00:18:50.059
+So we can delete these strings, but
+
+00:18:50.059 --> 00:18:56.823
+be sure to keep
+
+00:18:56.823 --> 00:18:59.623
+self. Scrolling down to our get weather
+
+00:18:59.623 --> 00:19:02.699
+method. When we click the button,
+
+00:19:02.699 --> 00:19:04.263
+we're going to create a few local
+
+00:19:04.263 --> 00:19:07.183
+variables. The first is going to be
+
+00:19:07.183 --> 00:19:10.343
+our API key
+
+00:19:10.343 --> 00:19:13.583
+equals. This will be a string.
+
+00:19:13.583 --> 00:19:16.303
+Back to the open weather API, you
+
+00:19:16.303 --> 00:19:18.783
+will copy your API key and make
+
+00:19:18.783 --> 00:19:20.539
+sure that it's active. You can use
+
+00:19:20.539 --> 00:19:22.539
+the toggle button to make it inactive
+
+00:19:22.539 --> 00:19:25.343
+and active. So, make sure that it's
+
+00:19:25.343 --> 00:19:28.379
+active.
+
+00:19:28.379 --> 00:19:31.183
+Paste your API key within a string.
+
+00:19:31.183 --> 00:19:33.503
+Please use your own. It still may
+
+00:19:33.503 --> 00:19:35.023
+take several minutes for your key to
+
+00:19:35.023 --> 00:19:38.539
+be active. Just keep that in mind.
+
+00:19:38.539 --> 00:19:39.743
+We will need to get the city
+
+00:19:39.743 --> 00:19:42.943
+that we're looking up.
+
+00:19:42.943 --> 00:19:45.663
+So let's say we type in Miami.
+
+00:19:45.663 --> 00:19:47.503
+I have to get the text from
+
+00:19:47.503 --> 00:19:50.699
+this widget. This line ededit widget. We
+
+00:19:50.699 --> 00:19:53.503
+will create a local variable of city.
+
+00:19:53.503 --> 00:19:56.623
+city equals access our line
+
+00:19:56.623 --> 00:19:59.103
+edit widget. It had a name of
+
+00:19:59.103 --> 00:20:02.103
+city
+
+00:20:02.103 --> 00:20:05.343
+input. So self.c city input
+
+00:20:05.343 --> 00:20:06.863
+to get the text we will call
+
+00:20:06.863 --> 00:20:10.059
+the text method. We have the API
+
+00:20:10.059 --> 00:20:12.783
+key and the city. Now we will
+
+00:20:12.783 --> 00:20:16.423
+create a URL. This will be an
+
+00:20:16.423 --> 00:20:19.423
+fstring using the request module. we
+
+00:20:19.423 --> 00:20:21.183
+will pass in a URL to make
+
+00:20:21.183 --> 00:20:24.219
+a request to. So,
+
+00:20:24.219 --> 00:20:26.699
+back to our open weather API. To
+
+00:20:26.699 --> 00:20:28.783
+get the URL for a city, we
+
+00:20:28.783 --> 00:20:30.899
+have to go to the tab of
+
+00:20:30.899 --> 00:20:34.863
+API, scroll down to current weather data,
+
+00:20:34.863 --> 00:20:37.699
+and there's going to be some API
+
+00:20:37.699 --> 00:20:39.743
+documentation. To the right, we have a
+
+00:20:39.743 --> 00:20:42.379
+link for built-in API request by city
+
+00:20:42.379 --> 00:20:46.663
+name. We will copy this
+
+00:20:46.663 --> 00:20:49.379
+URL and paste it within our F
+
+00:20:49.379 --> 00:20:51.823
+string. There's two changes we're going to
+
+00:20:51.823 --> 00:20:54.699
+make. We will replace city name with
+
+00:20:54.699 --> 00:20:57.743
+city, the name of that variable, and
+
+00:20:57.743 --> 00:21:02.343
+API space key with
+
+00:21:02.343 --> 00:21:04.463
+API_key. It doesn't matter what you name
+
+00:21:04.463 --> 00:21:06.463
+these. Just make sure they're consistent with
+
+00:21:06.463 --> 00:21:09.503
+your variables. When we make an API
+
+00:21:09.503 --> 00:21:11.503
+request, we will be returned with a
+
+00:21:11.503 --> 00:21:14.503
+response object. response
+
+00:21:14.503 --> 00:21:17.623
+equals access our module of
+
+00:21:17.623 --> 00:21:20.783
+requests call the get method then
+
+00:21:20.783 --> 00:21:24.219
+pass in our URL
+
+00:21:24.219 --> 00:21:26.539
+with our response object we have to
+
+00:21:26.539 --> 00:21:29.663
+convert it to a JSON format we
+
+00:21:29.663 --> 00:21:31.823
+will be returned with an object we
+
+00:21:31.823 --> 00:21:33.823
+will name this object data it's going
+
+00:21:33.823 --> 00:21:37.263
+to be readable to us data equals
+
+00:21:37.263 --> 00:21:39.983
+take our response object and use the
+
+00:21:39.983 --> 00:21:42.059
+JSON method to convert it to a
+
+00:21:42.059 --> 00:21:45.183
+JSON format at. So, let's print our
+
+00:21:45.183 --> 00:21:48.663
+data to see what we're working
+
+00:21:48.663 --> 00:21:50.943
+with. Let's say I look up the
+
+00:21:50.943 --> 00:21:54.823
+city of
+
+00:21:54.823 --> 00:21:59.059
+Miami. So, we have one gigantic
+
+00:21:59.059 --> 00:22:02.059
+object. This is our weather data.
+
+00:22:02.059 --> 00:22:05.783
+We have coordinates such as longitude and
+
+00:22:05.783 --> 00:22:09.023
+latitude, a weather description.
+
+00:22:09.023 --> 00:22:12.783
+Currently in Miami, there's broken clouds.
+
+00:22:12.783 --> 00:22:15.503
+There's an ID of the weather. This
+
+00:22:15.503 --> 00:22:18.623
+is the temperature, but it's in Kelvin.
+
+00:22:18.623 --> 00:22:20.059
+If we scroll all the way to
+
+00:22:20.059 --> 00:22:22.539
+the end, we are looking for an
+
+00:22:22.539 --> 00:22:25.823
+HTTP status code, which is named
+
+00:22:25.823 --> 00:22:29.103
+Cood, short for code. 200 means
+
+00:22:29.103 --> 00:22:32.059
+that the response was successful. Depending on
+
+00:22:32.059 --> 00:22:34.143
+what this number is, we will display
+
+00:22:34.143 --> 00:22:36.379
+one of the few error messages. If
+
+00:22:36.379 --> 00:22:38.463
+our status code is 404, that means
+
+00:22:38.463 --> 00:22:40.899
+the city wasn't found. And there's many
+
+00:22:40.899 --> 00:22:43.983
+others. So 200 means that the request
+
+00:22:43.983 --> 00:22:47.103
+was successful. So let's
+
+00:22:47.103 --> 00:22:50.143
+write the following. If
+
+00:22:50.143 --> 00:22:54.103
+our data object at key of
+
+00:22:54.103 --> 00:22:57.743
+COD, if this is equal to 200,
+
+00:22:57.743 --> 00:23:00.863
+if the request was successful, then we
+
+00:23:00.863 --> 00:23:04.303
+will call the display weather method self.
+
+00:23:04.303 --> 00:23:07.263
+display weather, but we do have to
+
+00:23:07.263 --> 00:23:11.023
+pass in our data.
+
+00:23:11.023 --> 00:23:13.823
+Now, temporarily, I'm just going to print
+
+00:23:13.823 --> 00:23:16.463
+our weather data. We'll do some more
+
+00:23:16.463 --> 00:23:18.699
+complex stuff later, but I just want
+
+00:23:18.699 --> 00:23:21.343
+to be sure that everything is working.
+
+00:23:21.343 --> 00:23:25.303
+So, let's look up Los
+
+00:23:25.303 --> 00:23:27.663
+Angeles. So, here's the weather in Los
+
+00:23:27.663 --> 00:23:30.699
+Angeles.
+
+00:23:30.699 --> 00:23:33.823
+There is currently broken clouds.
+
+00:23:33.823 --> 00:23:36.539
+And again, the status code is 200.
+
+00:23:36.539 --> 00:23:40.059
+The request was successful.
+
+00:23:40.059 --> 00:23:42.303
+I'll write an else statement for now.
+
+00:23:42.303 --> 00:23:45.183
+We will print our data. What if
+
+00:23:45.183 --> 00:23:47.743
+we can't find a city? For example,
+
+00:23:47.743 --> 00:23:50.303
+I will look up the city blah
+
+00:23:50.303 --> 00:23:53.863
+blah blah and get the
+
+00:23:53.863 --> 00:23:57.103
+weather. So, here's our weather data.
+
+00:23:57.103 --> 00:23:59.899
+We have an error code of 404
+
+00:23:59.899 --> 00:24:02.539
+and a message of city not found.
+
+00:24:02.539 --> 00:24:04.539
+Let's do some exception handling in case
+
+00:24:04.539 --> 00:24:05.899
+we run into one of these status
+
+00:24:05.899 --> 00:24:09.103
+codes that's not 200.
+
+00:24:09.103 --> 00:24:11.143
+We can get rid of our else
+
+00:24:11.143 --> 00:24:13.983
+statement. What we'll do is enclose all
+
+00:24:13.983 --> 00:24:16.303
+of our dangerous code. That means any
+
+00:24:16.303 --> 00:24:18.699
+code that might cause an exception within
+
+00:24:18.699 --> 00:24:21.983
+a try block. We will try
+
+00:24:21.983 --> 00:24:24.943
+all of this code and handle any
+
+00:24:24.943 --> 00:24:28.219
+exceptions with an accept block. There's
+
+00:24:28.219 --> 00:24:30.699
+two types of exceptions we're looking for.
+
+00:24:30.699 --> 00:24:36.183
+The first is an HTTP
+
+00:24:36.183 --> 00:24:39.263
+error. HTTP error is an
+
+00:24:39.263 --> 00:24:42.463
+exception raised by the request module when
+
+00:24:42.463 --> 00:24:45.503
+an HTTP request returns a status
+
+00:24:45.503 --> 00:24:48.623
+code that's 400 or 500.
+
+00:24:48.623 --> 00:24:50.943
+However, this exception is found within the
+
+00:24:50.943 --> 00:24:54.263
+request module that we've
+
+00:24:54.263 --> 00:24:57.183
+imported. So, we can't simply just say
+
+00:24:57.183 --> 00:25:00.303
+accept HTTP error. We first
+
+00:25:00.303 --> 00:25:03.343
+have to access the request module then
+
+00:25:03.343 --> 00:25:06.379
+access exceptions.
+
+00:25:06.379 --> 00:25:08.863
+Then we can list the specific exception
+
+00:25:08.863 --> 00:25:12.219
+of HTTP error. will encounter
+
+00:25:12.219 --> 00:25:15.743
+this exception if the status code
+
+00:25:15.743 --> 00:25:19.379
+is between 400 and
+
+00:25:19.379 --> 00:25:23.103
+500. And for now, I'll write pass.
+
+00:25:23.103 --> 00:25:24.863
+So there's one more step within our
+
+00:25:24.863 --> 00:25:27.103
+try block. If we're going to handle
+
+00:25:27.103 --> 00:25:29.899
+any HTTP errors, we have to raise
+
+00:25:29.899 --> 00:25:33.183
+an exception within our try block
+
+00:25:33.183 --> 00:25:35.343
+because our try block by itself normally
+
+00:25:35.343 --> 00:25:38.143
+doesn't catch these. We will take our
+
+00:25:38.143 --> 00:25:41.343
+response object and call the
+
+00:25:41.343 --> 00:25:45.463
+raise for status
+
+00:25:45.463 --> 00:25:49.343
+method. This method will raise an exception
+
+00:25:49.343 --> 00:25:52.379
+if there's any HTTP errors. Normally
+
+00:25:52.379 --> 00:25:54.379
+our try block doesn't do that. So
+
+00:25:54.379 --> 00:25:57.423
+we have to manually type this.
+
+00:25:57.423 --> 00:25:59.583
+There's another type of exception we'll catch
+
+00:25:59.583 --> 00:26:02.539
+and that's the request exception. We'll add
+
+00:26:02.539 --> 00:26:07.143
+another block for accept
+
+00:26:07.143 --> 00:26:10.423
+request
+
+00:26:10.423 --> 00:26:13.303
+exception. This is found within the request
+
+00:26:13.303 --> 00:26:17.463
+module. Requests
+
+00:26:17.463 --> 00:26:20.699
+exceptions. Request exception.
+
+00:26:20.699 --> 00:26:23.103
+With a request exception, this can be
+
+00:26:23.103 --> 00:26:26.303
+due to network problems, invalid URLs,
+
+00:26:26.303 --> 00:26:29.263
+exceptions of that nature. In case we
+
+00:26:29.263 --> 00:26:30.663
+run into one of those types of
+
+00:26:30.663 --> 00:26:33.103
+exceptions, we will execute this block of
+
+00:26:33.103 --> 00:26:35.183
+code. But for now, I'll write pass.
+
+00:26:35.183 --> 00:26:38.219
+We'll get back to it later. Going
+
+00:26:38.219 --> 00:26:39.743
+back to our accept block where we
+
+00:26:39.743 --> 00:26:42.863
+handle any HTTP errors. Let's use
+
+00:26:42.863 --> 00:26:45.023
+a match case statement, we need to
+
+00:26:45.023 --> 00:26:47.503
+get the status code of our response.
+
+00:26:47.503 --> 00:26:50.539
+I'll print that temporarily. Let's print
+
+00:26:50.539 --> 00:26:53.583
+our response objects status code
+
+00:26:53.583 --> 00:26:56.899
+and see what it
+
+00:26:56.899 --> 00:27:00.059
+is. Again, let's make up a city.
+
+00:27:00.059 --> 00:27:02.539
+Get the weather. We have a status
+
+00:27:02.539 --> 00:27:04.539
+code of 404. That means the city
+
+00:27:04.539 --> 00:27:06.943
+wasn't found. Depending on what this number
+
+00:27:06.943 --> 00:27:08.783
+is, the status code, we'll use a
+
+00:27:08.783 --> 00:27:12.103
+match case
+
+00:27:12.103 --> 00:27:15.103
+statement. So we will match our
+
+00:27:15.103 --> 00:27:20.823
+response objects status
+
+00:27:20.823 --> 00:27:25.783
+code. The first case will be
+
+00:27:25.783 --> 00:27:29.143
+400. That means there's a bad
+
+00:27:29.143 --> 00:27:33.303
+request. So let's print the
+
+00:27:33.303 --> 00:27:36.539
+following. Bad request.
+
+00:27:36.539 --> 00:27:39.823
+I'll add a new line character.
+
+00:27:39.823 --> 00:27:43.463
+Please check your
+
+00:27:43.463 --> 00:27:45.983
+input. We'll create a total of I
+
+00:27:45.983 --> 00:27:51.943
+believe eight cases. We'll copy what we
+
+00:27:51.943 --> 00:27:55.539
+have. So we have 400
+
+00:27:55.539 --> 00:27:59.183
+401 403 404.
+
+00:27:59.183 --> 00:28:03.303
+That one we're familiar with.
+
+00:28:03.303 --> 00:28:06.823
+500
+
+00:28:06.823 --> 00:28:10.343
+502
+
+00:28:10.343 --> 00:28:13.823
+503 504.
+
+00:28:13.823 --> 00:28:17.219
+So for case 401, that means we're
+
+00:28:17.219 --> 00:28:21.143
+unauthorized. Maybe our API key isn't active
+
+00:28:21.143 --> 00:28:26.899
+yet. So let's say
+
+00:28:26.899 --> 00:28:34.699
+unauthorized. Invalid API key.
+
+00:28:34.699 --> 00:28:37.823
+for 403 that means access is
+
+00:28:37.823 --> 00:28:44.023
+denied. It's forbidden. So let's print
+
+00:28:44.023 --> 00:28:48.983
+forbidden. Access is
+
+00:28:48.983 --> 00:28:52.583
+denied. 404 is for something that's not
+
+00:28:52.583 --> 00:28:56.583
+found. Not
+
+00:28:56.583 --> 00:29:01.103
+found. City not found.
+
+00:29:01.103 --> 00:29:04.263
+500 is for an internal server
+
+00:29:04.263 --> 00:29:07.783
+error. Internal server
+
+00:29:07.783 --> 00:29:13.219
+error. Please try again
+
+00:29:13.219 --> 00:29:16.263
+later. 502 is for a bad
+
+00:29:16.263 --> 00:29:20.219
+gateway. Bad gateway.
+
+00:29:20.219 --> 00:29:29.263
+Invalid response from the server.
+
+00:29:29.263 --> 00:29:33.379
+503 is for service unavailable.
+
+00:29:33.379 --> 00:29:36.379
+Service unavailable.
+
+00:29:36.379 --> 00:29:40.023
+Server is
+
+00:29:40.023 --> 00:29:43.103
+down. Then 504 is for
+
+00:29:43.103 --> 00:29:47.863
+a gateway timeout.
+
+00:29:47.863 --> 00:29:50.863
+Gateway time out. No
+
+00:29:50.863 --> 00:29:58.863
+response from the server.
+
+00:29:58.863 --> 00:30:00.783
+In case there's any unexpected error, we
+
+00:30:00.783 --> 00:30:05.379
+can add a wild card of an
+
+00:30:05.379 --> 00:30:08.699
+underscore with our HTTP error.
+
+00:30:08.699 --> 00:30:13.379
+Let's give it a name as HTTP
+
+00:30:13.379 --> 00:30:16.059
+error. And then we'll just print it.
+
+00:30:16.059 --> 00:30:18.303
+In case there are no matching cases,
+
+00:30:18.303 --> 00:30:23.663
+let's print the following. HTTP
+
+00:30:23.663 --> 00:30:27.219
+error occurred. I'll add a new
+
+00:30:27.219 --> 00:30:30.943
+line. Let's convert this to an string.
+
+00:30:30.943 --> 00:30:33.823
+Add a placeholder. And then I will
+
+00:30:33.823 --> 00:30:37.263
+print our HTTP error.
+
+00:30:37.263 --> 00:30:40.143
+All right, let's do a test run.
+
+00:30:40.143 --> 00:30:41.943
+So, in case we can't find our
+
+00:30:41.943 --> 00:30:45.143
+city, we should encounter a 404
+
+00:30:45.143 --> 00:30:48.463
+error. Not found. City not found.
+
+00:30:48.463 --> 00:30:50.539
+Eventually, we will display this message within
+
+00:30:50.539 --> 00:30:53.303
+our app, but we know that it
+
+00:30:53.303 --> 00:30:57.059
+works. What if my API key is
+
+00:30:57.059 --> 00:30:59.699
+invalid? So, I will take my API
+
+00:30:59.699 --> 00:31:02.943
+key, set it to be inactive,
+
+00:31:02.943 --> 00:31:04.219
+but it might take a few minutes
+
+00:31:04.219 --> 00:31:07.263
+to take effect. The status code
+
+00:31:07.263 --> 00:31:10.943
+of our response object should be 401.
+
+00:31:10.943 --> 00:31:12.539
+So, this time I'm going to look
+
+00:31:12.539 --> 00:31:14.699
+up a city. I have an invalid
+
+00:31:14.699 --> 00:31:17.899
+API key and I get that error
+
+00:31:17.899 --> 00:31:22.183
+message of unauthorized invalid API
+
+00:31:22.183 --> 00:31:24.379
+key. All right, everybody. So, I am
+
+00:31:24.379 --> 00:31:26.303
+on day three of working on and
+
+00:31:26.303 --> 00:31:28.463
+recording this topic. Over the course of
+
+00:31:28.463 --> 00:31:29.743
+the day, I thought of one change
+
+00:31:29.743 --> 00:31:31.503
+that I can make. We're going to
+
+00:31:31.503 --> 00:31:34.219
+add a few extra accept blocks. So,
+
+00:31:34.219 --> 00:31:37.423
+we will accept access requests
+
+00:31:37.423 --> 00:31:40.943
+access exceptions. We will handle any connection
+
+00:31:40.943 --> 00:31:47.663
+error exceptions.
+
+00:31:47.663 --> 00:31:54.343
+as well as any timeout
+
+00:31:54.343 --> 00:31:57.783
+exceptions and any
+
+00:31:57.783 --> 00:32:06.023
+redirects. Too many
+
+00:32:06.023 --> 00:32:08.463
+redirects. So if we run into a
+
+00:32:08.463 --> 00:32:10.623
+connection error, let's say that our internet
+
+00:32:10.623 --> 00:32:13.583
+gets disconnected. Well, we can print something.
+
+00:32:13.583 --> 00:32:16.663
+So let's print the following. Let's
+
+00:32:16.663 --> 00:32:20.623
+print connection error.
+
+00:32:20.623 --> 00:32:24.219
+I'll add a new line character. Check
+
+00:32:24.219 --> 00:32:27.539
+your internet
+
+00:32:27.539 --> 00:32:30.783
+connection. If we encounter a timeout,
+
+00:32:30.783 --> 00:32:33.983
+then we will print the following. We
+
+00:32:33.983 --> 00:32:39.023
+have a timeout error.
+
+00:32:39.023 --> 00:32:42.423
+the request timed
+
+00:32:42.423 --> 00:32:44.699
+out. If we have a too many
+
+00:32:44.699 --> 00:32:47.663
+redirects error, that M should be capital,
+
+00:32:47.663 --> 00:32:50.823
+by the
+
+00:32:50.823 --> 00:32:54.219
+way. Let's state
+
+00:32:54.219 --> 00:32:59.059
+too many
+
+00:32:59.059 --> 00:33:03.699
+redirects. Check the
+
+00:33:03.699 --> 00:33:05.983
+URL. And if there's anything else we
+
+00:33:05.983 --> 00:33:09.023
+don't anticipate, I'll give this exception a
+
+00:33:09.023 --> 00:33:12.743
+name of as wreck
+
+00:33:12.743 --> 00:33:15.899
+error. And then we'll just print it.
+
+00:33:15.899 --> 00:33:18.143
+This is a last resort. I'll use
+
+00:33:18.143 --> 00:33:22.303
+an f string request
+
+00:33:22.303 --> 00:33:25.263
+error. I'll add a new line. I'll
+
+00:33:25.263 --> 00:33:28.983
+add a placeholder. Then display our request
+
+00:33:28.983 --> 00:33:31.583
+error. So I'm actually going to turn
+
+00:33:31.583 --> 00:33:33.343
+off my internet. I'll see if I
+
+00:33:33.343 --> 00:33:36.463
+can get a connection error intentionally. So,
+
+00:33:36.463 --> 00:33:39.423
+my internet is currently off. I will
+
+00:33:39.423 --> 00:33:41.583
+attempt to look up a city, get
+
+00:33:41.583 --> 00:33:44.143
+the weather, and we get a connection
+
+00:33:44.143 --> 00:33:47.823
+error. Check your internet connection.
+
+00:33:47.823 --> 00:33:51.183
+All right, my internet is connected again.
+
+00:33:51.183 --> 00:33:54.343
+Let's perform a test
+
+00:33:54.343 --> 00:33:56.379
+run. And we get the weather in
+
+00:33:56.379 --> 00:33:59.503
+Miami. Now
+
+00:33:59.503 --> 00:34:01.023
+what we're going to do is if
+
+00:34:01.023 --> 00:34:04.059
+we have an error, we'll display
+
+00:34:04.059 --> 00:34:06.623
+the error message within the app and
+
+00:34:06.623 --> 00:34:10.303
+not within our console.
+
+00:34:10.303 --> 00:34:12.783
+So we're going to replace print with
+
+00:34:12.783 --> 00:34:15.503
+a call to our display error method.
+
+00:34:15.503 --> 00:34:17.743
+Let me zoom out a little bit.
+
+00:34:17.743 --> 00:34:21.023
+So replace print with self dot
+
+00:34:21.023 --> 00:34:23.899
+display error. And we're passing in a
+
+00:34:23.899 --> 00:34:34.503
+message. So, let's replace
+
+00:34:34.503 --> 00:34:37.183
+those. One thing I forgot to add,
+
+00:34:37.183 --> 00:34:39.343
+although it's not necessary, I'm going to
+
+00:34:39.343 --> 00:34:42.863
+add a colon after each initial message.
+
+00:34:42.863 --> 00:34:46.059
+I think it'll look better.
+
+00:34:46.059 --> 00:34:47.263
+You don't have to do this, but
+
+00:34:47.263 --> 00:34:50.863
+I'm OCD about the appearance.
+
+00:34:50.863 --> 00:34:53.263
+If we encounter one of these exceptions,
+
+00:34:53.263 --> 00:34:55.423
+we'll pass along a message to our
+
+00:34:55.423 --> 00:34:57.823
+display error method and display it within
+
+00:34:57.823 --> 00:35:01.343
+the app. Let's take our temperature label
+
+00:35:01.343 --> 00:35:05.539
+self. Temperature
+
+00:35:05.539 --> 00:35:09.263
+label and set the text
+
+00:35:09.263 --> 00:35:14.183
+to be our message that we pass
+
+00:35:14.183 --> 00:35:17.343
+in. Let's do a test run.
+
+00:35:17.343 --> 00:35:18.943
+Let's look up a city that doesn't
+
+00:35:18.943 --> 00:35:22.059
+exist. Get the weather. So, we get
+
+00:35:22.059 --> 00:35:24.743
+that error message. Not found. City not
+
+00:35:24.743 --> 00:35:27.583
+found. While we're within this method, I'm
+
+00:35:27.583 --> 00:35:29.183
+going to change the font size just
+
+00:35:29.183 --> 00:35:34.023
+so that it's a little bit
+
+00:35:34.023 --> 00:35:37.183
+smaller. So, let's take our temperature label.
+
+00:35:37.183 --> 00:35:40.143
+Self dot temperature label. I'm just going
+
+00:35:40.143 --> 00:35:43.343
+to copy this because I'm lazy. I
+
+00:35:43.343 --> 00:35:47.263
+will call the set stylesheet method.
+
+00:35:47.263 --> 00:35:50.059
+and pass along a new property. Let's
+
+00:35:50.059 --> 00:35:54.263
+set the font size to 30
+
+00:35:54.263 --> 00:35:58.183
+pixels. Let's look up North
+
+00:35:58.183 --> 00:36:01.743
+Pole. I don't think that's a city.
+
+00:36:01.743 --> 00:36:06.103
+Oh, I guess it is.
+
+00:36:06.103 --> 00:36:08.379
+Interesting. The North Pole is a city,
+
+00:36:08.379 --> 00:36:12.663
+I guess. Let's look up blah blah
+
+00:36:12.663 --> 00:36:16.539
+blah. Not found. City not found.
+
+00:36:16.539 --> 00:36:19.023
+Let's do another test. What if our
+
+00:36:19.023 --> 00:36:21.423
+API key is invalid? I'll just delete
+
+00:36:21.423 --> 00:36:24.463
+one of the digits.
+
+00:36:24.463 --> 00:36:28.303
+Let's look up Los Angeles.
+
+00:36:28.303 --> 00:36:31.983
+Unauthorized. Invalid API key.
+
+00:36:31.983 --> 00:36:34.863
+Let's change that back again. I will
+
+00:36:34.863 --> 00:36:39.463
+turn off my internet. Then look up
+
+00:36:39.463 --> 00:36:42.663
+Miami. Connection error. Check your internet
+
+00:36:42.663 --> 00:36:44.623
+connection. All right. So we know that
+
+00:36:44.623 --> 00:36:47.899
+our exception handling works. Okay.
+
+00:36:47.899 --> 00:36:51.023
+Now we're within the display weather method.
+
+00:36:51.023 --> 00:36:53.863
+We'll receive an object to represent our
+
+00:36:53.863 --> 00:36:56.943
+data. We have to get the temperature.
+
+00:36:56.943 --> 00:36:58.783
+But first I'm going to print our
+
+00:36:58.783 --> 00:37:00.699
+data. So let me zoom in a
+
+00:37:00.699 --> 00:37:04.143
+little bit. Let's look up
+
+00:37:04.143 --> 00:37:07.699
+Houston. Houston,
+
+00:37:07.699 --> 00:37:10.783
+Texas. I need the temperature. Within
+
+00:37:10.783 --> 00:37:12.863
+our data object, we are looking for
+
+00:37:12.863 --> 00:37:15.503
+a key of main and that is
+
+00:37:15.503 --> 00:37:18.539
+right here. Main contains a dictionary with
+
+00:37:18.539 --> 00:37:22.303
+key value pairs. Once we've accessed main,
+
+00:37:22.303 --> 00:37:23.899
+we have to access temp to get
+
+00:37:23.899 --> 00:37:25.899
+the temperature. And this temperature is in
+
+00:37:25.899 --> 00:37:27.899
+Kelvin. We'll have to convert it to
+
+00:37:27.899 --> 00:37:31.503
+Celsius or Fahrenheit. It's your choice.
+
+00:37:31.503 --> 00:37:34.623
+So, we need to extract this value.
+
+00:37:34.623 --> 00:37:36.379
+I will store it as a local
+
+00:37:36.379 --> 00:37:40.023
+variable.
+
+00:37:40.023 --> 00:37:43.103
+temperature let's say temperature K
+
+00:37:43.103 --> 00:37:46.663
+for Kelvin equals take our data
+
+00:37:46.663 --> 00:37:49.743
+object access the key of
+
+00:37:49.743 --> 00:37:52.539
+main that's right here then we have
+
+00:37:52.539 --> 00:37:54.623
+to go one level deeper and get
+
+00:37:54.623 --> 00:37:58.219
+the temperature the key is temp
+
+00:37:58.219 --> 00:38:00.143
+then give me the value at the
+
+00:38:00.143 --> 00:38:02.623
+key of temp and that should return
+
+00:38:02.623 --> 00:38:05.503
+the current temperature so to test it
+
+00:38:05.503 --> 00:38:08.303
+let's print it Let's print the temperature
+
+00:38:08.303 --> 00:38:11.503
+in Kelvin. So
+
+00:38:11.503 --> 00:38:14.059
+what is the weather in Houston, Texas?
+
+00:38:14.059 --> 00:38:17.263
+The temperature that is
+
+00:38:17.263 --> 00:38:20.303
+309 Kelvin. Let's
+
+00:38:20.303 --> 00:38:23.539
+convert it to Celsius and
+
+00:38:23.539 --> 00:38:26.623
+Fahrenheit. Let's create temperature C if
+
+00:38:26.623 --> 00:38:28.783
+you want to use Celsius. If you
+
+00:38:28.783 --> 00:38:30.303
+would rather use Fahrenheit, you can skip
+
+00:38:30.303 --> 00:38:33.343
+this step. To convert from Kelvin to
+
+00:38:33.343 --> 00:38:35.699
+Celsius, we will take our temperature in
+
+00:38:35.699 --> 00:38:40.423
+Kelvin, subtract
+
+00:38:40.423 --> 00:38:43.899
+273.15. Then for Fahrenheit,
+
+00:38:43.899 --> 00:38:47.503
+let's take temperature F for Fahrenheit
+
+00:38:47.503 --> 00:38:50.863
+equals, this is a little more complicated.
+
+00:38:50.863 --> 00:38:54.143
+Take our temperature in Kelvin
+
+00:38:54.143 --> 00:38:57.783
+times 9 / 5
+
+00:38:57.783 --> 00:39:01.539
+subtract 459.67.
+
+00:39:01.539 --> 00:39:04.623
+67. Okay. So, let's print the temperature
+
+00:39:04.623 --> 00:39:08.583
+in
+
+00:39:08.583 --> 00:39:12.583
+Celsius. Let's look up
+
+00:39:12.583 --> 00:39:15.943
+Houston. 36.46°
+
+00:39:15.943 --> 00:39:22.743
+C. Then in Fahrenheit, that would
+
+00:39:22.743 --> 00:39:26.623
+be 97.6° F.
+
+00:39:26.623 --> 00:39:29.823
+That's pretty hot. All right. So once
+
+00:39:29.823 --> 00:39:32.379
+we have our temperature, let's change the
+
+00:39:32.379 --> 00:39:35.423
+temperature label. self. Temperature
+
+00:39:35.423 --> 00:39:38.463
+label. I'll just copy this. Then we
+
+00:39:38.463 --> 00:39:41.263
+will set the text. I'll use an
+
+00:39:41.263 --> 00:39:44.943
+F string. Add a placeholder.
+
+00:39:44.943 --> 00:39:46.943
+I'll use Fahrenheit, but feel free to
+
+00:39:46.943 --> 00:39:49.823
+use Celsius. Then I will add a
+
+00:39:49.823 --> 00:39:52.539
+degree symbol. With Windows, make sure num
+
+00:39:52.539 --> 00:39:54.623
+lock is on. Hold alt. Then on
+
+00:39:54.623 --> 00:39:57.343
+your numpad, type 0176 for a degree
+
+00:39:57.343 --> 00:40:01.463
+symbol. Then F for
+
+00:40:01.463 --> 00:40:05.263
+Fahrenheit. Let's look up Miami.
+
+00:40:05.263 --> 00:40:09.539
+Get the weather. And here's the temperature.
+
+00:40:09.539 --> 00:40:11.899
+94.964. Now, let's say I would like
+
+00:40:11.899 --> 00:40:14.303
+no digits after the decimal. I can
+
+00:40:14.303 --> 00:40:16.943
+add a format specifier after our temperature.
+
+00:40:16.943 --> 00:40:20.143
+I'll add a colon 0F to
+
+00:40:20.143 --> 00:40:23.183
+display no decimals. Let's try
+
+00:40:23.183 --> 00:40:26.379
+that again. I will look up Miami.
+
+00:40:26.379 --> 00:40:29.103
+Get the weather. The current temperature in
+
+00:40:29.103 --> 00:40:32.663
+Fahrenheit is 95°
+
+00:40:32.663 --> 00:40:35.663
+F. Now, here's one issue. Let's say
+
+00:40:35.663 --> 00:40:37.663
+we display an air, then display the
+
+00:40:37.663 --> 00:40:39.823
+weather. If we display an error, we're
+
+00:40:39.823 --> 00:40:42.699
+going to be changing the font size.
+
+00:40:42.699 --> 00:40:45.583
+So, let's look up blah blah blah.
+
+00:40:45.583 --> 00:40:48.943
+Got the weather, city not found.
+
+00:40:48.943 --> 00:40:51.263
+Then, let's look up Miami again. Got
+
+00:40:51.263 --> 00:40:53.899
+the weather. And the font size is
+
+00:40:53.899 --> 00:40:56.463
+a lot smaller. So, if we display
+
+00:40:56.463 --> 00:41:00.059
+the weather, let's reset the font size,
+
+00:41:00.059 --> 00:41:02.943
+we can really just copy this line.
+
+00:41:02.943 --> 00:41:05.823
+So, within the display weather method, let's
+
+00:41:05.823 --> 00:41:09.103
+set the font size back to 75,
+
+00:41:09.103 --> 00:41:12.539
+what it was originally.
+
+00:41:12.539 --> 00:41:15.663
+Let's try that again. Let's look
+
+00:41:15.663 --> 00:41:17.423
+up a city that doesn't exist. Get
+
+00:41:17.423 --> 00:41:20.143
+the weather. City not found. Then, we'll
+
+00:41:20.143 --> 00:41:21.823
+look up a city that does exist,
+
+00:41:21.823 --> 00:41:25.183
+like Miami, and get the weather.
+
+00:41:25.183 --> 00:41:28.303
+95° F. Now, let's get
+
+00:41:28.303 --> 00:41:30.059
+a description of the weather. We'll display
+
+00:41:30.059 --> 00:41:32.143
+that at the bottom. In the center,
+
+00:41:32.143 --> 00:41:33.983
+we'll display a picture or an emoji,
+
+00:41:33.983 --> 00:41:36.943
+but we'll handle that last. Now, we
+
+00:41:36.943 --> 00:41:38.943
+need a description of the weather, like,
+
+00:41:38.943 --> 00:41:40.539
+is it sunny? Is it cloudy? Is
+
+00:41:40.539 --> 00:41:43.863
+it raining? So, after we calculate the
+
+00:41:43.863 --> 00:41:46.943
+temperature, so I'm going to print our
+
+00:41:46.943 --> 00:41:50.219
+data again. Let's
+
+00:41:50.219 --> 00:41:54.943
+look up Los Angeles.
+
+00:41:54.943 --> 00:41:57.743
+So currently it's 85° F. So for
+
+00:41:57.743 --> 00:42:01.343
+the weather description that is found
+
+00:42:01.343 --> 00:42:03.823
+at the key of weather. We're now
+
+00:42:03.823 --> 00:42:06.943
+within a list at index zero within
+
+00:42:06.943 --> 00:42:09.823
+our list. We'll look up the key
+
+00:42:09.823 --> 00:42:14.539
+of description which states clear sky.
+
+00:42:14.539 --> 00:42:16.699
+So we will create a local variable
+
+00:42:16.699 --> 00:42:21.059
+of weather
+
+00:42:21.059 --> 00:42:25.783
+description equals access our
+
+00:42:25.783 --> 00:42:30.983
+data at the key of
+
+00:42:30.983 --> 00:42:33.983
+weather. There's layers to this. We're
+
+00:42:33.983 --> 00:42:37.183
+then within a list and
+
+00:42:37.183 --> 00:42:39.103
+actually it's a list with only one
+
+00:42:39.103 --> 00:42:42.379
+item in it. So at the index
+
+00:42:42.379 --> 00:42:45.663
+of zero then at the key
+
+00:42:45.663 --> 00:42:48.943
+of description
+
+00:42:48.943 --> 00:42:51.343
+that's going to return this description of
+
+00:42:51.343 --> 00:42:54.943
+clear sky.
+
+00:42:54.943 --> 00:42:58.423
+So we will take our description label
+
+00:42:58.423 --> 00:43:02.423
+self.escription label. Let me just copy
+
+00:43:02.423 --> 00:43:07.823
+it. This one right here.
+
+00:43:07.823 --> 00:43:11.743
+Then we will set the text
+
+00:43:11.743 --> 00:43:15.663
+and then pass in our weather description.
+
+00:43:15.663 --> 00:43:20.103
+What is the weather description of Los
+
+00:43:20.103 --> 00:43:23.263
+Angeles? 86° F and there's
+
+00:43:23.263 --> 00:43:26.303
+a clear sky. Okay. Now,
+
+00:43:26.303 --> 00:43:27.583
+the last thing we're going to do
+
+00:43:27.583 --> 00:43:29.823
+is add an emoji. We'll add it
+
+00:43:29.823 --> 00:43:31.423
+right to the center between the temperature
+
+00:43:31.423 --> 00:43:33.899
+and the weather description. You don't necessarily
+
+00:43:33.899 --> 00:43:35.823
+have to, but I think it'll look
+
+00:43:35.823 --> 00:43:39.423
+cool and that's a good enough reason.
+
+00:43:39.423 --> 00:43:42.503
+So, let's create another method to handle
+
+00:43:42.503 --> 00:43:45.183
+that. We will define a method of
+
+00:43:45.183 --> 00:43:49.023
+get weather emoji
+
+00:43:49.023 --> 00:43:50.463
+or a picture if you would rather
+
+00:43:50.463 --> 00:43:53.219
+use a picture. We don't need self
+
+00:43:53.219 --> 00:43:56.303
+necessarily. We're going to need a weather
+
+00:43:56.303 --> 00:43:59.583
+ID. This method isn't
+
+00:43:59.583 --> 00:44:01.343
+going to rely on any class data
+
+00:44:01.343 --> 00:44:03.983
+or instance data. We could make it
+
+00:44:03.983 --> 00:44:06.303
+a static method. I'll add a decorator
+
+00:44:06.303 --> 00:44:09.663
+of static method.
+
+00:44:09.663 --> 00:44:11.983
+In summary, a static method, we haven't
+
+00:44:11.983 --> 00:44:13.743
+covered these for a little bit. They
+
+00:44:13.743 --> 00:44:15.899
+belong to a class but don't require
+
+00:44:15.899 --> 00:44:18.823
+any instance specific data or any other
+
+00:44:18.823 --> 00:44:21.103
+methods. They're used as more of a
+
+00:44:21.103 --> 00:44:23.743
+utility tool. We're going to be passing
+
+00:44:23.743 --> 00:44:25.823
+in a weather ID and returning an
+
+00:44:25.823 --> 00:44:29.263
+emoji.
+
+00:44:29.263 --> 00:44:30.303
+I'm going to show you where we
+
+00:44:30.303 --> 00:44:32.303
+can find that weather ID. I'll use
+
+00:44:32.303 --> 00:44:35.343
+a print statement. I will
+
+00:44:35.343 --> 00:44:39.023
+print our data.
+
+00:44:39.023 --> 00:44:41.423
+Let's look up Miami again. That's the
+
+00:44:41.423 --> 00:44:44.899
+first thing that came to
+
+00:44:44.899 --> 00:44:48.059
+mind. Now, at the key of weather,
+
+00:44:48.059 --> 00:44:50.463
+there's a key of ID, and the
+
+00:44:50.463 --> 00:44:52.863
+value is a three-digit number. I'll show
+
+00:44:52.863 --> 00:44:55.503
+you this chart. Depending on what this
+
+00:44:55.503 --> 00:44:58.379
+three-digit number is, that corresponds to a
+
+00:44:58.379 --> 00:45:00.863
+certain group of weather. So the 200
+
+00:45:00.863 --> 00:45:03.899
+range is a thunderstorm. 300
+
+00:45:03.899 --> 00:45:07.183
+is a drizzle. 500 is rain.
+
+00:45:07.183 --> 00:45:10.219
+600 is snow. 700 is
+
+00:45:10.219 --> 00:45:13.423
+atmosphere, like if there's a tornado or
+
+00:45:13.423 --> 00:45:17.023
+there's a volcanic eruption.
+
+00:45:17.023 --> 00:45:20.143
+800 exactly is a clear sky. Anything
+
+00:45:20.143 --> 00:45:23.423
+that's 801 or above refers to clouds.
+
+00:45:23.423 --> 00:45:25.983
+So this ID is 803. We have
+
+00:45:25.983 --> 00:45:29.183
+broken clouds. Depending on what this
+
+00:45:29.183 --> 00:45:31.103
+ID is, I would like to return
+
+00:45:31.103 --> 00:45:34.623
+a certain emoji based on the weather.
+
+00:45:34.623 --> 00:45:37.343
+So we need this ID. I'll delete
+
+00:45:37.343 --> 00:45:38.943
+our print statement. We no longer need
+
+00:45:38.943 --> 00:45:42.143
+it. Let's say before our weather description,
+
+00:45:42.143 --> 00:45:44.303
+we will create a local variable of
+
+00:45:44.303 --> 00:45:48.143
+weather ID equals
+
+00:45:48.143 --> 00:45:51.343
+access our data object. then
+
+00:45:51.343 --> 00:45:54.983
+access the key of
+
+00:45:54.983 --> 00:45:58.023
+weather. The value at weather is a
+
+00:45:58.023 --> 00:46:01.183
+list but this list only has
+
+00:46:01.183 --> 00:46:03.023
+one item in it. So we need
+
+00:46:03.023 --> 00:46:06.219
+the index of operator at zero and
+
+00:46:06.219 --> 00:46:09.943
+then we will access the key of
+
+00:46:09.943 --> 00:46:13.183
+ID. The key is ID.
+
+00:46:13.183 --> 00:46:14.783
+So our weather ID is going to
+
+00:46:14.783 --> 00:46:18.059
+be a number, a three-digit number. Okay
+
+00:46:18.059 --> 00:46:20.379
+everybody, we're near the end. So after
+
+00:46:20.379 --> 00:46:22.539
+setting the temperature, we're going to set
+
+00:46:22.539 --> 00:46:26.263
+the emoji label
+
+00:46:26.263 --> 00:46:29.423
+self.oji label and
+
+00:46:29.423 --> 00:46:32.539
+call the set text method.
+
+00:46:32.539 --> 00:46:35.023
+Within the set text method, we will
+
+00:46:35.023 --> 00:46:39.059
+call self.get weather emoji
+
+00:46:39.059 --> 00:46:42.219
+method. This will return a string, an
+
+00:46:42.219 --> 00:46:44.783
+emoji within a string. But we have
+
+00:46:44.783 --> 00:46:47.743
+to pass in our weather ID. It's
+
+00:46:47.743 --> 00:46:50.783
+that three-digit number. So now
+
+00:46:50.783 --> 00:46:53.539
+we are within our get weather emoji
+
+00:46:53.539 --> 00:46:55.823
+method. Depending on the range of that
+
+00:46:55.823 --> 00:46:58.303
+three-digit number, we will return one of
+
+00:46:58.303 --> 00:47:00.463
+a few emojis. We could use a
+
+00:47:00.463 --> 00:47:02.539
+match case statement. I think it's more
+
+00:47:02.539 --> 00:47:05.023
+complicated with the match case statement. We'll
+
+00:47:05.023 --> 00:47:08.463
+use else if statements for simplicity.
+
+00:47:08.463 --> 00:47:12.379
+So if our weather ID
+
+00:47:12.379 --> 00:47:15.583
+is greater than or equal to 200
+
+00:47:15.583 --> 00:47:18.623
+and our weather ID is less
+
+00:47:18.623 --> 00:47:22.463
+than or equal to 232.
+
+00:47:22.463 --> 00:47:24.699
+Now we have two conditions here linked
+
+00:47:24.699 --> 00:47:27.663
+with the and logical operator. There is
+
+00:47:27.663 --> 00:47:30.463
+a shortcut to this and actually PyCharm
+
+00:47:30.463 --> 00:47:32.699
+is telling me that there is. We
+
+00:47:32.699 --> 00:47:35.743
+can simplify these expressions. Instead of two
+
+00:47:35.743 --> 00:47:38.463
+separate conditions, we can combine them into
+
+00:47:38.463 --> 00:47:41.503
+one. If 200 is less than
+
+00:47:41.503 --> 00:47:43.899
+or equal to our weather ID and
+
+00:47:43.899 --> 00:47:45.983
+our weather ID is less than or
+
+00:47:45.983 --> 00:47:49.103
+equal to 232, if this one combined
+
+00:47:49.103 --> 00:47:51.743
+condition is true, then we will return
+
+00:47:51.743 --> 00:47:55.023
+an emoji. So to add an emoji
+
+00:47:55.023 --> 00:47:56.943
+on Windows, you can hold down the
+
+00:47:56.943 --> 00:48:01.423
+window key and press semicolon.
+
+00:48:01.423 --> 00:48:04.823
+So 200 to 232, that's for a
+
+00:48:04.823 --> 00:48:07.263
+thunderstorm. Depending on the font style of
+
+00:48:07.263 --> 00:48:09.743
+your IDE, some of these emojis might
+
+00:48:09.743 --> 00:48:12.303
+not display properly. You can always just
+
+00:48:12.303 --> 00:48:15.503
+copy them from someplace else.
+
+00:48:15.503 --> 00:48:18.863
+I think that's better. It's more colorful.
+
+00:48:18.863 --> 00:48:22.623
+Then else if 300
+
+00:48:22.623 --> 00:48:24.863
+is less than or equal to our
+
+00:48:24.863 --> 00:48:27.899
+weather ID and our
+
+00:48:27.899 --> 00:48:30.143
+weather ID is less than or equal
+
+00:48:30.143 --> 00:48:33.183
+to 321. This
+
+00:48:33.183 --> 00:48:36.303
+is for a partially cloudy sky.
+
+00:48:36.303 --> 00:48:40.059
+We will return
+
+00:48:40.059 --> 00:48:43.823
+some clouds. A partially cloudy sky.
+
+00:48:43.823 --> 00:48:45.503
+And again I don't like that one.
+
+00:48:45.503 --> 00:48:50.303
+So let's use this one instead.
+
+00:48:50.303 --> 00:48:53.503
+Else if 500 is less than
+
+00:48:53.503 --> 00:48:57.103
+or equal to our weather ID
+
+00:48:57.103 --> 00:49:01.143
+which is less than or equal to
+
+00:49:01.143 --> 00:49:07.219
+531 we will return
+
+00:49:07.219 --> 00:49:11.103
+rain eh
+
+00:49:11.103 --> 00:49:14.379
+that's better
+
+00:49:14.379 --> 00:49:17.583
+600 to 622 Else
+
+00:49:17.583 --> 00:49:20.303
+if 600 is less than or equal
+
+00:49:20.303 --> 00:49:23.743
+to our weather ID
+
+00:49:23.743 --> 00:49:28.423
+which is less than or equal to
+
+00:49:28.423 --> 00:49:36.743
+622 we will return
+
+00:49:36.743 --> 00:49:40.143
+snow. So 701 to 741
+
+00:49:40.143 --> 00:49:43.943
+is mist or fog. Else if
+
+00:49:43.943 --> 00:49:47.423
+701 is less than or equal to
+
+00:49:47.423 --> 00:49:50.463
+our weather ID
+
+00:49:50.463 --> 00:49:54.023
+which is less than or equal to
+
+00:49:54.023 --> 00:49:57.103
+741. We will return some
+
+00:49:57.103 --> 00:50:01.059
+mist or fog.
+
+00:50:01.059 --> 00:50:04.059
+762 specifically is for ash like from
+
+00:50:04.059 --> 00:50:07.423
+a volcano. So
+
+00:50:07.423 --> 00:50:11.103
+else if our weather id
+
+00:50:11.103 --> 00:50:14.183
+is directly equal to
+
+00:50:14.183 --> 00:50:17.263
+762 we will return let's return
+
+00:50:17.263 --> 00:50:21.863
+a
+
+00:50:21.863 --> 00:50:25.423
+volcano 771 is for a squall
+
+00:50:25.423 --> 00:50:28.623
+that's a violent gust of wind else
+
+00:50:28.623 --> 00:50:31.743
+if our weather ID
+
+00:50:31.743 --> 00:50:35.943
+is directly equal to 771
+
+00:50:35.943 --> 00:50:40.423
+one we will
+
+00:50:40.423 --> 00:50:43.663
+return. Let's return that. A violent
+
+00:50:43.663 --> 00:50:47.583
+gust of wind, a squall.
+
+00:50:47.583 --> 00:50:50.783
+781 is for a tornado. Else
+
+00:50:50.783 --> 00:50:55.303
+if our weather ID is equal to
+
+00:50:55.303 --> 00:51:02.943
+781, return a tornado.
+
+00:51:02.943 --> 00:51:06.379
+800 exactly is for a clear sky.
+
+00:51:06.379 --> 00:51:09.343
+Else if our weather ID is equal
+
+00:51:09.343 --> 00:51:13.863
+to 800
+
+00:51:13.863 --> 00:51:17.943
+return a sun a sun
+
+00:51:17.943 --> 00:51:21.503
+emoji. Else if 801
+
+00:51:21.503 --> 00:51:23.899
+is less than or equal to our
+
+00:51:23.899 --> 00:51:27.103
+weather ID which is less
+
+00:51:27.103 --> 00:51:30.379
+than or equal to 804.
+
+00:51:30.379 --> 00:51:40.023
+We will return some
+
+00:51:40.023 --> 00:51:43.023
+clouds. Now, if there are no matches,
+
+00:51:43.023 --> 00:51:44.863
+let's return an empty string to not
+
+00:51:44.863 --> 00:51:48.059
+display anything. Okay, let's
+
+00:51:48.059 --> 00:51:51.059
+do a test
+
+00:51:51.059 --> 00:51:54.503
+run. Let's look up
+
+00:51:54.503 --> 00:51:57.503
+Miami. We get scattered clouds. It's
+
+00:51:57.503 --> 00:52:01.463
+94°. Los
+
+00:52:01.463 --> 00:52:03.503
+Angeles. Got the weather. We have a
+
+00:52:03.503 --> 00:52:06.059
+clear sky and a sun. Now, there's
+
+00:52:06.059 --> 00:52:08.783
+one fix we need to make. Let's
+
+00:52:08.783 --> 00:52:10.263
+say that I make up a city
+
+00:52:10.263 --> 00:52:13.263
+again. Blah blah blah.
+
+00:52:13.263 --> 00:52:15.899
+Got the weather. We should clear our
+
+00:52:15.899 --> 00:52:18.943
+emoji label and the weather description. But
+
+00:52:18.943 --> 00:52:22.303
+we still get that error message.
+
+00:52:22.303 --> 00:52:24.863
+So after we display our error within
+
+00:52:24.863 --> 00:52:27.823
+the display error method, after we set
+
+00:52:27.823 --> 00:52:30.699
+the text of the temperature label, let's
+
+00:52:30.699 --> 00:52:35.059
+take the emoji label self.oji
+
+00:52:35.059 --> 00:52:37.743
+label and call the clear method to
+
+00:52:37.743 --> 00:52:40.303
+clear it. Then we have to do
+
+00:52:40.303 --> 00:52:46.743
+this with the description label self.escription
+
+00:52:46.743 --> 00:52:50.143
+label and call the clear method.
+
+00:52:50.143 --> 00:52:51.463
+Now we should be able to clear
+
+00:52:51.463 --> 00:52:54.503
+it when we get an
+
+00:52:54.503 --> 00:52:58.059
+error. Okay, let's look up Houston.
+
+00:52:58.059 --> 00:53:01.143
+Get the weather. Few clouds.
+
+00:53:01.143 --> 00:53:05.059
+98°. Let's make up a city. Pizza
+
+00:53:05.059 --> 00:53:08.463
+City. Get the weather. Not found.
+
+00:53:08.463 --> 00:53:11.103
+City not found. And the emoji label
+
+00:53:11.103 --> 00:53:14.183
+and the weather description are
+
+00:53:14.183 --> 00:53:16.219
+cleared. Okay. What if I type in
+
+00:53:16.219 --> 00:53:19.343
+nothing? What happens? Let's get the weather.
+
+00:53:19.343 --> 00:53:21.583
+We have a bad request. Please check
+
+00:53:21.583 --> 00:53:24.539
+your input. That's if we have an
+
+00:53:24.539 --> 00:53:27.663
+HTTP status code of 400. We handled
+
+00:53:27.663 --> 00:53:31.263
+this exception. Bad request. All right,
+
+00:53:31.263 --> 00:53:34.863
+one last city. What about Paris?
+
+00:53:34.863 --> 00:53:37.823
+Let's get the weather. It is 68
+
+00:53:37.823 --> 00:53:40.863
+degrees Fahrenheit and there's light rain.
+
+00:53:40.863 --> 00:53:42.623
+All right, everybody. So, that is a
+
+00:53:42.623 --> 00:53:44.219
+weather app that you can make using
+
+00:53:44.219 --> 00:53:47.183
+Python. Add it to your portfolio and
+
+00:53:47.183 --> 00:53:49.183
+thanks for watching.
+

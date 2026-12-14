@@ -1,0 +1,521 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.010
+talk about membership operators in Python. They
+
+00:00:01.010 --> 00:00:03.729
+are the operators in and not in.
+
+00:00:03.729 --> 00:00:05.411
+They're used to test whether a value
+
+00:00:05.411 --> 00:00:07.569
+or a variable is found within a
+
+00:00:07.569 --> 00:00:09.889
+sequence which include but are not limited
+
+00:00:09.889 --> 00:00:13.049
+to strings, lists, tpples, sets, or
+
+00:00:13.049 --> 00:00:16.129
+dictionaries. Here's an example. I'm going to
+
+00:00:16.129 --> 00:00:19.411
+create a word, a secret word. Let's
+
+00:00:19.411 --> 00:00:22.450
+say apple. I'm going to turn this
+
+00:00:22.450 --> 00:00:24.370
+into a game. I will have a
+
+00:00:24.370 --> 00:00:26.770
+user guess a letter. I will accept
+
+00:00:26.770 --> 00:00:30.289
+some user input.
+
+00:00:30.289 --> 00:00:34.569
+Guess a letter in the
+
+00:00:34.569 --> 00:00:38.289
+secret word.
+
+00:00:38.289 --> 00:00:39.489
+What I would like to do is
+
+00:00:39.489 --> 00:00:41.649
+check to see if my letter is
+
+00:00:41.649 --> 00:00:44.370
+found in my word. I can write
+
+00:00:44.370 --> 00:00:47.450
+the following statement. if our
+
+00:00:47.450 --> 00:00:51.090
+letter in our word
+
+00:00:51.090 --> 00:00:52.930
+in is going to return a boolean
+
+00:00:52.930 --> 00:00:55.090
+value of true if that letter is
+
+00:00:55.090 --> 00:00:58.289
+found or false if it's not.
+
+00:00:58.289 --> 00:01:00.770
+So if our letter is found I'm
+
+00:01:00.770 --> 00:01:02.690
+going to print the following statement. I'll
+
+00:01:02.690 --> 00:01:06.049
+use an f string. There is
+
+00:01:06.049 --> 00:01:11.770
+a add a placeholder insert our
+
+00:01:11.770 --> 00:01:15.090
+letter else. Let's print.
+
+00:01:15.090 --> 00:01:18.729
+I'll use an F string. Our
+
+00:01:18.729 --> 00:01:22.170
+letter was not
+
+00:01:22.170 --> 00:01:25.170
+found. Let's test this. Guess
+
+00:01:25.170 --> 00:01:26.930
+a letter in the secret word. I
+
+00:01:26.930 --> 00:01:29.649
+will guess a capital A. So all
+
+00:01:29.649 --> 00:01:32.049
+these letters are uppercase. Do take note
+
+00:01:32.049 --> 00:01:34.850
+of that. Is there an A? There
+
+00:01:34.850 --> 00:01:37.330
+is an A. Let's guess a letter
+
+00:01:37.330 --> 00:01:40.170
+that's not within this word, such as
+
+00:01:40.170 --> 00:01:43.330
+Z. Z was not found. The
+
+00:01:43.330 --> 00:01:45.969
+in membership operator will test to see
+
+00:01:45.969 --> 00:01:48.209
+if a value or a variable is
+
+00:01:48.209 --> 00:01:50.770
+found within a sequence. If it is,
+
+00:01:50.770 --> 00:01:53.289
+it returns true. If not, it returns
+
+00:01:53.289 --> 00:01:55.809
+false. Or for the inverse, you could
+
+00:01:55.809 --> 00:01:59.010
+say not in. If letter is
+
+00:01:59.010 --> 00:02:01.250
+not in Word, we would have to
+
+00:02:01.250 --> 00:02:10.129
+flip these statements around.
+
+00:02:10.129 --> 00:02:12.690
+If this value or variable is not
+
+00:02:12.690 --> 00:02:15.889
+found in this sequence, it returns true,
+
+00:02:15.889 --> 00:02:18.209
+otherwise false. So, it does the opposite
+
+00:02:18.209 --> 00:02:20.690
+of in. Guess a letter in the
+
+00:02:20.690 --> 00:02:23.489
+secret word. Is there an E? There
+
+00:02:23.489 --> 00:02:27.250
+is an E. Is there a Q?
+
+00:02:27.250 --> 00:02:29.648
+Q was not found. Depending on the
+
+00:02:29.648 --> 00:02:31.330
+statement you're trying to write, you can
+
+00:02:31.330 --> 00:02:33.970
+use either in or not in, whichever
+
+00:02:33.970 --> 00:02:36.450
+makes more sense in that context. Let's
+
+00:02:36.450 --> 00:02:39.330
+go over another example. We were searching
+
+00:02:39.330 --> 00:02:41.170
+for a value or a variable found
+
+00:02:41.170 --> 00:02:44.450
+within a string. Let's try a set.
+
+00:02:44.450 --> 00:02:46.050
+List tpples and sets are going to
+
+00:02:46.050 --> 00:02:48.690
+behave similarly. I will create a set
+
+00:02:48.690 --> 00:02:51.728
+of students. For a set, you
+
+00:02:51.728 --> 00:02:54.050
+need a set of curly braces. Let's
+
+00:02:54.050 --> 00:02:57.610
+add a few student names such as
+
+00:02:57.610 --> 00:03:00.610
+Spongebob, Patrick,
+
+00:03:00.610 --> 00:03:03.690
+and
+
+00:03:03.690 --> 00:03:06.130
+Sandy. I will have a user. Type
+
+00:03:06.130 --> 00:03:09.488
+in a student to search for.
+
+00:03:09.488 --> 00:03:12.770
+We will accept some user input. Enter
+
+00:03:12.770 --> 00:03:17.568
+the name of a student.
+
+00:03:17.568 --> 00:03:20.568
+We're going to check if our
+
+00:03:20.568 --> 00:03:23.568
+student is in
+
+00:03:23.568 --> 00:03:26.610
+our sequence of students.
+
+00:03:26.610 --> 00:03:29.170
+If in returns true, let's print the
+
+00:03:29.170 --> 00:03:32.450
+following. I'll use an f string. Insert
+
+00:03:32.450 --> 00:03:38.170
+our student is a
+
+00:03:38.170 --> 00:03:41.970
+student. Else we will print.
+
+00:03:41.970 --> 00:03:46.970
+I'll use an fstring. Insert that
+
+00:03:46.970 --> 00:03:50.410
+student was not
+
+00:03:50.410 --> 00:03:54.050
+found. Enter the name of a student.
+
+00:03:54.050 --> 00:03:56.970
+Let's search for Spongebob. Spongebob is a
+
+00:03:56.970 --> 00:03:59.648
+student. Enter the name of a student.
+
+00:03:59.648 --> 00:04:03.690
+Let's attempt Squidward. Squidward was not
+
+00:04:03.690 --> 00:04:06.850
+found. And much like the first example,
+
+00:04:06.850 --> 00:04:09.250
+we can do the opposite. See if
+
+00:04:09.250 --> 00:04:11.410
+a value or a variable is not
+
+00:04:11.410 --> 00:04:14.050
+in a sequence. We would have to
+
+00:04:14.050 --> 00:04:19.610
+switch these statements
+
+00:04:19.610 --> 00:04:22.210
+around. Enter the name of a student.
+
+00:04:22.210 --> 00:04:25.050
+Is Sandy a student? Sandy is a
+
+00:04:25.050 --> 00:04:27.890
+student. Enter the name of a student.
+
+00:04:27.890 --> 00:04:30.970
+Is Larry a student? Larry was not
+
+00:04:30.970 --> 00:04:33.970
+found. Now we'll cover dictionaries.
+
+00:04:33.970 --> 00:04:37.488
+I will create a dictionary of grades.
+
+00:04:37.488 --> 00:04:40.610
+Student grades like a grade book.
+
+00:04:40.610 --> 00:04:43.728
+Let's say that the student of Sandy,
+
+00:04:43.728 --> 00:04:45.970
+she will be a key has a
+
+00:04:45.970 --> 00:04:51.450
+value of A.
+
+00:04:51.450 --> 00:04:53.970
+Squidward, the key of Squidward has a
+
+00:04:53.970 --> 00:04:57.290
+value of B.
+
+00:04:57.290 --> 00:05:01.090
+Spongebob, he is also a key.
+
+00:05:01.090 --> 00:05:04.930
+Spongebob has a grade of C.
+
+00:05:04.930 --> 00:05:08.130
+Then Patrick. Patrick
+
+00:05:08.130 --> 00:05:13.450
+has a grade of
+
+00:05:13.450 --> 00:05:17.690
+D. Here is my dictionary of
+
+00:05:17.690 --> 00:05:20.850
+grades. Then we'll search for a student.
+
+00:05:20.850 --> 00:05:23.930
+Student equals
+
+00:05:23.930 --> 00:05:27.090
+input. Enter the name of
+
+00:05:27.090 --> 00:05:31.010
+a student. We'll check
+
+00:05:31.010 --> 00:05:34.250
+if let me close this. If our
+
+00:05:34.250 --> 00:05:37.808
+student is found within grades,
+
+00:05:37.808 --> 00:05:40.770
+then I will print the following. We're
+
+00:05:40.770 --> 00:05:42.850
+looking for keys. Is there a matching
+
+00:05:42.850 --> 00:05:45.330
+key? If we find that student, I'll
+
+00:05:45.330 --> 00:05:48.370
+make this an F string. Let's display
+
+00:05:48.370 --> 00:05:54.728
+the associated value of that key.
+
+00:05:54.728 --> 00:05:57.850
+student students
+
+00:05:57.850 --> 00:06:01.568
+grade is I'll add a placeholder.
+
+00:06:01.568 --> 00:06:03.488
+Once we find a student, we have
+
+00:06:03.488 --> 00:06:06.090
+to get that value at the given
+
+00:06:06.090 --> 00:06:08.210
+key. To do that, we'll take our
+
+00:06:08.210 --> 00:06:12.050
+dictionary of grades at index
+
+00:06:12.050 --> 00:06:15.330
+of student. This will retrieve the value
+
+00:06:15.330 --> 00:06:18.130
+at a given key. If we don't
+
+00:06:18.130 --> 00:06:21.530
+find a student, we'll output the following.
+
+00:06:21.530 --> 00:06:25.770
+Again, I'll use an fstring.
+
+00:06:25.770 --> 00:06:29.250
+Student was not found.
+
+00:06:29.250 --> 00:06:31.250
+So now, if I search for a
+
+00:06:31.250 --> 00:06:34.130
+student such as Spongebob, we're given a
+
+00:06:34.130 --> 00:06:36.690
+grade. We're given the value at that
+
+00:06:36.690 --> 00:06:40.610
+key that we're searching for.
+
+00:06:40.610 --> 00:06:43.610
+Let's test Sandy. Sy's grade is
+
+00:06:43.610 --> 00:06:46.610
+A. Squidward.
+
+00:06:46.610 --> 00:06:50.770
+Squidward's grade is B. And Patrick.
+
+00:06:50.770 --> 00:06:53.330
+Patrick's grade is D. But Larry is
+
+00:06:53.330 --> 00:06:55.250
+not a student. If I search for
+
+00:06:55.250 --> 00:06:58.728
+him, well, Larry was not
+
+00:06:58.728 --> 00:07:02.090
+found. Let's go over one last
+
+00:07:02.090 --> 00:07:04.450
+example. We're going to create a variable
+
+00:07:04.450 --> 00:07:05.970
+of email. It's going to be a
+
+00:07:05.970 --> 00:07:12.250
+string. Type in whatever your email is.
+
+00:07:12.250 --> 00:07:14.210
+Brocodegmail.com. I would like to see if
+
+00:07:14.210 --> 00:07:16.930
+this email is valid. Does it contain
+
+00:07:16.930 --> 00:07:19.970
+at and a period? I will
+
+00:07:19.970 --> 00:07:23.568
+write if our value of at
+
+00:07:23.568 --> 00:07:28.010
+that character is in our
+
+00:07:28.010 --> 00:07:31.170
+email and a period is
+
+00:07:31.170 --> 00:07:34.930
+an email. We have two conditions.
+
+00:07:34.930 --> 00:07:37.250
+Check if at is an email and
+
+00:07:37.250 --> 00:07:39.488
+check if a period is an email.
+
+00:07:39.488 --> 00:07:42.210
+If so, it's a valid email. Then
+
+00:07:42.210 --> 00:07:45.330
+we'll print valid
+
+00:07:45.330 --> 00:07:48.370
+email. else we
+
+00:07:48.370 --> 00:07:51.808
+will print
+
+00:07:51.808 --> 00:07:55.728
+invalid email
+
+00:07:55.728 --> 00:07:59.290
+is my email valid that email is
+
+00:07:59.290 --> 00:08:02.488
+valid I'll get rid of the
+
+00:08:02.488 --> 00:08:05.568
+at invalid email
+
+00:08:05.568 --> 00:08:09.130
+I'll get rid of the period following
+
+00:08:09.130 --> 00:08:12.568
+Gmail that email is also
+
+00:08:12.568 --> 00:08:16.250
+invalid in this example we're checking two
+
+00:08:16.250 --> 00:08:19.170
+conditions If this value is found within
+
+00:08:19.170 --> 00:08:21.728
+this sequence and this value is found
+
+00:08:21.728 --> 00:08:24.850
+within this sequence. All right everybody. So
+
+00:08:24.850 --> 00:08:28.050
+those are membership operators in and not
+
+00:08:28.050 --> 00:08:31.170
+in. They will return a boolean based
+
+00:08:31.170 --> 00:08:33.330
+on whether a value or a variable
+
+00:08:33.330 --> 00:08:36.050
+is found within a sequence which include
+
+00:08:36.050 --> 00:08:38.930
+but are not limited to strings, lists,
+
+00:08:38.930 --> 00:08:42.130
+tpples, sets or dictionaries. And well everybody
+
+00:08:42.130 --> 00:08:47.250
+those are membership operators in Python.
+
+00:08:47.250 --> 00:08:48.930
+Hey, what's going on everybody? So, in
+
+00:08:48.930 --> 00:08:50.770
+today's video, I got to explain list
+
+00:08:50.770 --> 00:08:51.333
+comprehensions in Python. A list comprehension is
+

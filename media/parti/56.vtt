@@ -1,0 +1,485 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.430
+I got to talk about decorators in
+
+00:00:01.430 --> 00:00:04.388
+Python. A decorator is a function that
+
+00:00:04.388 --> 00:00:07.350
+extends the behavior of another function without
+
+00:00:07.350 --> 00:00:09.990
+modifying that base function. We pass the
+
+00:00:09.990 --> 00:00:12.070
+base function as an argument to the
+
+00:00:12.070 --> 00:00:15.030
+decorator function. For example, let's say we
+
+00:00:15.030 --> 00:00:16.870
+have a base function of get ice
+
+00:00:16.870 --> 00:00:18.148
+cream and you can pass in a
+
+00:00:18.148 --> 00:00:20.148
+flavor of ice cream. Well, some people
+
+00:00:20.148 --> 00:00:22.070
+might want sprinkles on their ice cream
+
+00:00:22.070 --> 00:00:23.750
+and others may not. They might just
+
+00:00:23.750 --> 00:00:25.910
+want plain vanilla. Well, we could add
+
+00:00:25.910 --> 00:00:28.548
+sprinkles by using a decorator. We're extending
+
+00:00:28.548 --> 00:00:30.148
+the behavior of a function where we
+
+00:00:30.148 --> 00:00:32.548
+get ice cream where we're adding sprinkles,
+
+00:00:32.548 --> 00:00:33.910
+but we may not want to change
+
+00:00:33.910 --> 00:00:35.910
+the base function because some people don't
+
+00:00:35.910 --> 00:00:38.468
+like sprinkles. Think of decorators that way.
+
+00:00:38.468 --> 00:00:40.790
+We're adding something to a base function
+
+00:00:40.790 --> 00:00:42.708
+without changing it. Here's how to create
+
+00:00:42.708 --> 00:00:44.870
+a decorator. Let's start with the base
+
+00:00:44.870 --> 00:00:48.030
+function. We will create a function to
+
+00:00:48.030 --> 00:00:50.790
+get ice cream. There will be no
+
+00:00:50.790 --> 00:00:53.350
+parameters for now. All we're going to
+
+00:00:53.350 --> 00:00:56.870
+do is print the following message.
+
+00:00:56.870 --> 00:01:00.070
+Here is your ice cream. And for
+
+00:01:00.070 --> 00:01:02.070
+fun, I'll add an emoji because I
+
+00:01:02.070 --> 00:01:05.110
+like emojis. I'll add an
+
+00:01:05.110 --> 00:01:07.750
+ice cream emoji. To call this function,
+
+00:01:07.750 --> 00:01:09.030
+all I got to do is call
+
+00:01:09.030 --> 00:01:12.070
+the get ice cream function. Here is
+
+00:01:12.070 --> 00:01:14.548
+your ice cream. Here's how to create
+
+00:01:14.548 --> 00:01:17.990
+a decorator. A decorator
+
+00:01:17.990 --> 00:01:20.110
+is a function. We'll need to define
+
+00:01:20.110 --> 00:01:23.628
+it. Define add
+
+00:01:23.628 --> 00:01:26.548
+sprinkles. Our decorator function is going to
+
+00:01:26.548 --> 00:01:30.148
+have one parameter, a function,
+
+00:01:30.148 --> 00:01:31.830
+but we'll just rename it to funk
+
+00:01:31.830 --> 00:01:33.830
+for short. We're going to pass a
+
+00:01:33.830 --> 00:01:38.228
+function to our decorator function.
+
+00:01:38.228 --> 00:01:40.950
+Within our decorator function, we will define
+
+00:01:40.950 --> 00:01:44.708
+an inner function of wrapper.
+
+00:01:44.708 --> 00:01:46.628
+Currently, there's no parameters. We'll set that
+
+00:01:46.628 --> 00:01:49.910
+up later. Within this wrapper
+
+00:01:49.910 --> 00:01:52.148
+function, we will call the function that
+
+00:01:52.148 --> 00:01:55.910
+we receive this parameter.
+
+00:01:55.910 --> 00:01:59.070
+Then we will return our wrapper
+
+00:01:59.070 --> 00:02:01.510
+function. Up until this point, we've been
+
+00:02:01.510 --> 00:02:03.510
+returning values, but now we're going to
+
+00:02:03.510 --> 00:02:06.468
+return an entire function. Here's the basic
+
+00:02:06.468 --> 00:02:09.430
+formula to create a decorator. To apply
+
+00:02:09.430 --> 00:02:12.070
+a decorator to a base function, preceding
+
+00:02:12.070 --> 00:02:14.950
+that function, you're going to add at
+
+00:02:14.950 --> 00:02:17.510
+the name of the decorator. So add
+
+00:02:17.510 --> 00:02:20.308
+sprinkles is a decorator. The base function
+
+00:02:20.308 --> 00:02:23.750
+is get ice cream. Within our decorator,
+
+00:02:23.750 --> 00:02:25.388
+how do we want to add sprinkles
+
+00:02:25.388 --> 00:02:29.350
+exactly? Currently, our decorator doesn't do anything.
+
+00:02:29.350 --> 00:02:32.148
+Here's what happens. We just print here
+
+00:02:32.148 --> 00:02:34.070
+is your ice cream. Let's say that
+
+00:02:34.070 --> 00:02:36.070
+before we're given our ice cream, we'll
+
+00:02:36.070 --> 00:02:39.510
+print a statement that we add sprinkles
+
+00:02:39.510 --> 00:02:42.228
+within our decorator. Imagine that we're replacing
+
+00:02:42.228 --> 00:02:45.870
+calling function with this print
+
+00:02:45.870 --> 00:02:49.030
+statement. Let's create another print statement where
+
+00:02:49.030 --> 00:02:52.468
+we add sprinkles before it.
+
+00:02:52.468 --> 00:02:56.830
+I will print the following
+
+00:02:56.830 --> 00:03:00.148
+message. You add sprinkles
+
+00:03:00.148 --> 00:03:04.190
+and I'll add an emoji. How about
+
+00:03:04.190 --> 00:03:07.670
+confetti? That could resemble sprinkles.
+
+00:03:07.670 --> 00:03:10.870
+Okay, let's see what happens. You add
+
+00:03:10.870 --> 00:03:14.628
+sprinkles. Here is your ice cream.
+
+00:03:14.628 --> 00:03:16.708
+We're decorating our base function of get
+
+00:03:16.708 --> 00:03:19.870
+ice cream with a decorator of add
+
+00:03:19.870 --> 00:03:23.030
+sprinkles. We're not modifying the base function.
+
+00:03:23.030 --> 00:03:25.670
+We're extending it. Now, we have a
+
+00:03:25.670 --> 00:03:28.468
+nested function of wrapper within our decorator.
+
+00:03:28.468 --> 00:03:30.628
+It is necessary to have this. Here's
+
+00:03:30.628 --> 00:03:32.628
+why. So, I'm not going to call
+
+00:03:32.628 --> 00:03:35.430
+the get ice cream function quite yet.
+
+00:03:35.430 --> 00:03:38.628
+So, nothing should happen.
+
+00:03:38.628 --> 00:03:44.750
+If I was to remove this
+
+00:03:44.750 --> 00:03:47.110
+wrapper, well, we'll end up calling this
+
+00:03:47.110 --> 00:03:49.308
+function as soon as we apply the
+
+00:03:49.308 --> 00:03:51.830
+decorator. We're not even calling the get
+
+00:03:51.830 --> 00:03:54.228
+ice cream function at all. We only
+
+00:03:54.228 --> 00:03:56.308
+want to execute this code when we
+
+00:03:56.308 --> 00:03:58.308
+want ice cream, not whenever we apply
+
+00:03:58.308 --> 00:04:01.350
+the decorator. That's why we
+
+00:04:01.350 --> 00:04:04.870
+need that wrapper function.
+
+00:04:04.870 --> 00:04:07.590
+We'll get ice cream and add sprinkles
+
+00:04:07.590 --> 00:04:11.270
+only when we call that function.
+
+00:04:11.270 --> 00:04:12.950
+Then at any point in my program,
+
+00:04:12.950 --> 00:04:15.870
+if I call the get ice cream
+
+00:04:15.870 --> 00:04:19.708
+function, then we get ice cream with
+
+00:04:19.708 --> 00:04:23.590
+sprinkles. Let's apply more than one decorator.
+
+00:04:23.590 --> 00:04:26.750
+We'll create a decorator to add fudge.
+
+00:04:26.750 --> 00:04:29.830
+Define add fudge.
+
+00:04:29.830 --> 00:04:32.308
+We have one parameter a function which
+
+00:04:32.308 --> 00:04:35.030
+we will rename as funk. We need
+
+00:04:35.030 --> 00:04:38.030
+an inner wrapper
+
+00:04:38.030 --> 00:04:39.910
+function. This is so that we don't
+
+00:04:39.910 --> 00:04:42.270
+call this function when we apply a
+
+00:04:42.270 --> 00:04:47.148
+decorator. I will
+
+00:04:47.148 --> 00:04:52.910
+print you add
+
+00:04:52.910 --> 00:04:55.510
+fudge. Close enough. We'll add a bar
+
+00:04:55.510 --> 00:04:58.548
+of chocolate. then
+
+00:04:58.548 --> 00:05:01.750
+call the base function that we receive.
+
+00:05:01.750 --> 00:05:04.830
+Then we need to return the wrapper
+
+00:05:04.830 --> 00:05:07.750
+function. All right. Given our base function,
+
+00:05:07.750 --> 00:05:10.308
+we can apply more than one decorator.
+
+00:05:10.308 --> 00:05:13.590
+Let's say that after adding sprinkles,
+
+00:05:13.590 --> 00:05:15.830
+we will apply the decorator where we
+
+00:05:15.830 --> 00:05:19.350
+add fudge. So now
+
+00:05:19.350 --> 00:05:22.270
+we have the following output. You add
+
+00:05:22.270 --> 00:05:25.030
+sprinkles, you add fudge. Here is your
+
+00:05:25.030 --> 00:05:27.910
+ice cream. So with decorators, you can
+
+00:05:27.910 --> 00:05:29.670
+apply more than one decorator to a
+
+00:05:29.670 --> 00:05:32.708
+base function. What if your base function
+
+00:05:32.708 --> 00:05:35.510
+accepts arguments? For example, when we get
+
+00:05:35.510 --> 00:05:36.870
+our ice cream, we need to pass
+
+00:05:36.870 --> 00:05:40.190
+in a flavor like
+
+00:05:40.190 --> 00:05:42.708
+vanilla. I will set up one parameter,
+
+00:05:42.708 --> 00:05:45.510
+a flavor. I will convert our print
+
+00:05:45.510 --> 00:05:48.228
+statement to be an string. Here is
+
+00:05:48.228 --> 00:05:51.270
+your add a placeholder
+
+00:05:51.270 --> 00:05:54.388
+flavor of ice cream. Let's run
+
+00:05:54.388 --> 00:05:57.750
+this and see what happens.
+
+00:05:57.750 --> 00:06:00.870
+All right, we have a type error.
+
+00:06:00.870 --> 00:06:03.030
+Our wrapper function isn't set up to
+
+00:06:03.030 --> 00:06:05.750
+accept arguments. What you'll see within wrapper
+
+00:06:05.750 --> 00:06:08.350
+functions is that they'll have parameters of
+
+00:06:08.350 --> 00:06:11.430
+args and quarks to accept any
+
+00:06:11.430 --> 00:06:14.950
+number of arguments and keyword arguments.
+
+00:06:14.950 --> 00:06:18.308
+Then when you call your base function,
+
+00:06:18.308 --> 00:06:20.950
+in this case get ice cream, we
+
+00:06:20.950 --> 00:06:22.388
+will also set this up to accept
+
+00:06:22.388 --> 00:06:25.750
+any number of arguments and keyword arguments.
+
+00:06:25.750 --> 00:06:27.270
+Let's do that within our add fudge
+
+00:06:27.270 --> 00:06:30.628
+decorator too. Our wrapper function will accept
+
+00:06:30.628 --> 00:06:33.590
+any number of arguments and keyword arguments.
+
+00:06:33.590 --> 00:06:35.910
+Same thing goes with the base function.
+
+00:06:35.910 --> 00:06:38.750
+And now this should work. You add
+
+00:06:38.750 --> 00:06:41.510
+sprinkles, you add fudge. Here is your
+
+00:06:41.510 --> 00:06:44.708
+vanilla ice cream or any other
+
+00:06:44.708 --> 00:06:48.430
+flavor of your choosing like
+
+00:06:48.430 --> 00:06:51.510
+chocolate. You add sprinkles, you add fudge.
+
+00:06:51.510 --> 00:06:54.070
+Here is your chocolate ice cream. All
+
+00:06:54.070 --> 00:06:57.110
+right, everybody. So, those are decorators. They're
+
+00:06:57.110 --> 00:07:00.228
+a function that extend the behavior of
+
+00:07:00.228 --> 00:07:02.468
+a base function. In this case, get
+
+00:07:02.468 --> 00:07:05.750
+ice cream. Decorators extend a function without
+
+00:07:05.750 --> 00:07:07.350
+modifying it. If you would like to
+
+00:07:07.350 --> 00:07:09.590
+apply a decorator to a function, you
+
+00:07:09.590 --> 00:07:11.830
+preede that function when you define it
+
+00:07:11.830 --> 00:07:14.548
+with at the name of the decorator
+
+00:07:14.548 --> 00:07:16.708
+and you can apply more than one.
+
+00:07:16.708 --> 00:07:18.708
+And well everybody, that is an introduction
+
+00:07:18.708 --> 00:07:21.910
+to decorators in Python. Hey
+
+00:07:21.910 --> 00:07:23.430
+everybody. So today I got to talk
+
+00:07:23.430 --> 00:07:25.350
+about exception handling in Python. An exception
+

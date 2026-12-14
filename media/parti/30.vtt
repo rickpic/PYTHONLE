@@ -1,0 +1,692 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.450
+Python. Hey everybody, today I need to
+
+00:00:01.450 --> 00:00:04.010
+explain functions. Think of a function as
+
+00:00:04.010 --> 00:00:06.649
+a block of reusable code. To invoke
+
+00:00:06.649 --> 00:00:08.250
+a function, you place a set of
+
+00:00:08.250 --> 00:00:11.130
+parenthesis after the function name. To invoke
+
+00:00:11.130 --> 00:00:13.450
+it, here's a scenario. I need to
+
+00:00:13.450 --> 00:00:15.769
+sing happy birthday three times. I know
+
+00:00:15.769 --> 00:00:17.450
+it's a weird example, but it makes
+
+00:00:17.450 --> 00:00:18.889
+a lot of sense. Just trust me
+
+00:00:18.889 --> 00:00:20.490
+on this. If I need to sing
+
+00:00:20.490 --> 00:00:22.809
+happy birthday three times, I would write
+
+00:00:22.809 --> 00:00:24.410
+something like this. I'm going to create
+
+00:00:24.410 --> 00:00:32.450
+my own version of the happy birthday
+
+00:00:32.450 --> 00:00:35.210
+song. This is one verse. If I
+
+00:00:35.210 --> 00:00:37.130
+need to repeat this code three times
+
+00:00:37.130 --> 00:00:39.849
+without using functions, I could either repeat
+
+00:00:39.849 --> 00:00:42.330
+this code or maybe place it within
+
+00:00:42.330 --> 00:00:45.450
+a loop. So, here's my happy
+
+00:00:45.450 --> 00:00:47.849
+birthday song three times. But there's a
+
+00:00:47.849 --> 00:00:49.849
+better way of handling this that doesn't
+
+00:00:49.849 --> 00:00:52.649
+involve repeating our code or using loops.
+
+00:00:52.649 --> 00:00:54.130
+What if I could write this code
+
+00:00:54.130 --> 00:00:56.570
+once then reuse it whenever I need
+
+00:00:56.570 --> 00:00:59.370
+to? That's where functions come in. To
+
+00:00:59.370 --> 00:01:02.330
+define a function, you would type def
+
+00:01:02.330 --> 00:01:04.809
+then a unique function name. Let's name
+
+00:01:04.809 --> 00:01:08.170
+this function the happy birthday function.
+
+00:01:08.170 --> 00:01:10.889
+Add a set of parenthesis a colon.
+
+00:01:10.889 --> 00:01:12.729
+Any code that belongs to the function
+
+00:01:12.729 --> 00:01:15.610
+you'll want to indent underneath. Then to
+
+00:01:15.610 --> 00:01:18.490
+invoke this function, I would type the
+
+00:01:18.490 --> 00:01:20.970
+name of the function, happy birthday, add
+
+00:01:20.970 --> 00:01:24.050
+a set of parenthesis, and that's
+
+00:01:24.050 --> 00:01:26.889
+it. When you invoke this function, you
+
+00:01:26.889 --> 00:01:29.290
+will execute this code once. If I
+
+00:01:29.290 --> 00:01:31.610
+need to execute this code three times,
+
+00:01:31.610 --> 00:01:33.490
+I would just call it two more
+
+00:01:33.490 --> 00:01:36.809
+times. Happy birthday. Happy birthday. Happy birthday.
+
+00:01:36.809 --> 00:01:38.330
+To invoke a function, you type the
+
+00:01:38.330 --> 00:01:39.689
+function name, then add a set of
+
+00:01:39.689 --> 00:01:41.769
+parenthesis. I like to think of the
+
+00:01:41.769 --> 00:01:43.849
+parenthesis as a pair of telephones talking
+
+00:01:43.849 --> 00:01:45.929
+to each other. You call a function
+
+00:01:45.929 --> 00:01:48.649
+to invoke it. Hey, happy birthday function.
+
+00:01:48.649 --> 00:01:51.290
+Execute your code. With functions, you are
+
+00:01:51.290 --> 00:01:53.610
+able to send data directly to a
+
+00:01:53.610 --> 00:01:55.929
+function using what are known as arguments.
+
+00:01:55.929 --> 00:01:58.729
+You can send values or variables directly
+
+00:01:58.729 --> 00:02:00.889
+to a function. Place any data within
+
+00:02:00.889 --> 00:02:02.649
+the set of parenthesis. I'll send my
+
+00:02:02.649 --> 00:02:05.130
+function a first name. Any data you
+
+00:02:05.130 --> 00:02:08.010
+send a function are known as arguments,
+
+00:02:08.010 --> 00:02:09.530
+but you need a matching set of
+
+00:02:09.530 --> 00:02:12.170
+parameters that are in order. What exactly
+
+00:02:12.170 --> 00:02:14.010
+is the data we're sending in? Well,
+
+00:02:14.010 --> 00:02:15.849
+it's a name. I will add one
+
+00:02:15.849 --> 00:02:18.170
+parameter to my happy birthday function. I
+
+00:02:18.170 --> 00:02:21.050
+will name this data name. A parameter
+
+00:02:21.050 --> 00:02:23.130
+is kind of like a temporary variable
+
+00:02:23.130 --> 00:02:25.210
+that's used within a function. I'm going
+
+00:02:25.210 --> 00:02:28.410
+to replace this instance of u with
+
+00:02:28.410 --> 00:02:31.689
+a name. I will use an fstring.
+
+00:02:31.689 --> 00:02:34.090
+Replace U with a placeholder. I will
+
+00:02:34.090 --> 00:02:37.450
+add my parameter name. So, happy
+
+00:02:37.450 --> 00:02:40.490
+birthday to bro. We could pass in
+
+00:02:40.490 --> 00:02:44.769
+some other names. What about
+
+00:02:44.769 --> 00:02:48.929
+Steve and
+
+00:02:48.929 --> 00:02:51.689
+Joe? Here we are. Happy birthday to
+
+00:02:51.689 --> 00:02:54.250
+bro. Happy birthday to Steve. Happy birthday
+
+00:02:54.250 --> 00:02:56.809
+to Joe. When you invoke a function,
+
+00:02:56.809 --> 00:02:58.809
+you can send more than one argument.
+
+00:02:58.809 --> 00:03:01.450
+Let's send an age this time. I'll
+
+00:03:01.450 --> 00:03:05.130
+send 20, 30,
+
+00:03:05.130 --> 00:03:08.410
+and 40. But when I run this,
+
+00:03:08.410 --> 00:03:10.649
+we have an error. We're passing in
+
+00:03:10.649 --> 00:03:13.210
+two arguments, but our function is set
+
+00:03:13.210 --> 00:03:15.050
+up only to take one. I would
+
+00:03:15.050 --> 00:03:17.450
+need a matching number of arguments. To
+
+00:03:17.450 --> 00:03:19.649
+invoke this function, we will need two
+
+00:03:19.649 --> 00:03:22.570
+parameters. We have a name and we
+
+00:03:22.570 --> 00:03:25.769
+have an age. Then let's use this
+
+00:03:25.769 --> 00:03:28.490
+age. You are. Let's make this line
+
+00:03:28.490 --> 00:03:32.050
+an F string.
+
+00:03:32.050 --> 00:03:37.250
+age years old. Let's try that
+
+00:03:37.250 --> 00:03:40.250
+again. Happy birthday to bro, you are
+
+00:03:40.250 --> 00:03:42.570
+20 years old. Happy birthday to Steve,
+
+00:03:42.570 --> 00:03:44.570
+you are 30 years old. Happy birthday
+
+00:03:44.570 --> 00:03:46.649
+to Joe, you are 40 years old.
+
+00:03:46.649 --> 00:03:48.330
+When you invoke a function, you can
+
+00:03:48.330 --> 00:03:50.250
+pass in some data. Those are known
+
+00:03:50.250 --> 00:03:52.729
+as arguments, but you'll need a matching
+
+00:03:52.729 --> 00:03:55.769
+set of parameters. The order does matter.
+
+00:03:55.769 --> 00:03:57.130
+Let's see what happens when I switch
+
+00:03:57.130 --> 00:04:01.809
+these two parameters. age then
+
+00:04:01.809 --> 00:04:04.970
+name. Happy birthday 220, you are bro
+
+00:04:04.970 --> 00:04:08.010
+years old. Happy birthday 230, you are
+
+00:04:08.010 --> 00:04:11.050
+Steve years old. Happy birthday 240, you
+
+00:04:11.050 --> 00:04:13.769
+are Joe years old. So the position
+
+00:04:13.769 --> 00:04:16.170
+of the parameters does matter. Same thing
+
+00:04:16.170 --> 00:04:18.490
+goes with the arguments. You also could
+
+00:04:18.490 --> 00:04:21.689
+name these parameters something unique. Maybe X
+
+00:04:21.689 --> 00:04:24.729
+and Y. Happy birthday to X. You
+
+00:04:24.729 --> 00:04:28.010
+are Years old. That's also
+
+00:04:28.010 --> 00:04:30.570
+valid. Let's try another example. I'm going
+
+00:04:30.570 --> 00:04:33.689
+to create a function to display
+
+00:04:33.689 --> 00:04:36.809
+an invoice. There
+
+00:04:36.809 --> 00:04:40.330
+will be three parameters, a username,
+
+00:04:40.330 --> 00:04:45.330
+an amount, and a due
+
+00:04:45.330 --> 00:04:49.210
+date. Let's print hello.
+
+00:04:49.210 --> 00:04:55.970
+I should make this an F string.
+
+00:04:55.970 --> 00:04:59.490
+username. We'll use another
+
+00:04:59.490 --> 00:05:03.729
+fing your bill
+
+00:05:03.729 --> 00:05:07.370
+of amount.
+
+00:05:07.370 --> 00:05:09.370
+Let's precede this placeholder with the unit
+
+00:05:09.370 --> 00:05:11.769
+of currency. I will also add a
+
+00:05:11.769 --> 00:05:15.010
+format specifier
+
+00:05:15.010 --> 00:05:18.490
+2F is due
+
+00:05:18.490 --> 00:05:21.530
+on our due date. whatever that parameter
+
+00:05:21.530 --> 00:05:24.010
+is. To invoke this function, we will
+
+00:05:24.010 --> 00:05:26.250
+type the function's name, add a set
+
+00:05:26.250 --> 00:05:29.370
+of parenthesis, a username, an amount,
+
+00:05:29.370 --> 00:05:32.090
+and a due date. Let's make up
+
+00:05:32.090 --> 00:05:35.130
+some username, an amount, I
+
+00:05:35.130 --> 00:05:38.090
+guess $42.50. I'm just making up a
+
+00:05:38.090 --> 00:05:41.290
+number here. Then a due date, the
+
+00:05:41.290 --> 00:05:44.490
+1st of January, I guess. Here's
+
+00:05:44.490 --> 00:05:46.649
+my invoice. Hello, bro code. Your bill
+
+00:05:46.649 --> 00:05:49.290
+of $42.50 50 cents is due on
+
+00:05:49.290 --> 00:05:52.570
+January 1st. Let's change these arguments.
+
+00:05:52.570 --> 00:05:56.130
+Joe Schmo is the username. He owes
+
+00:05:56.130 --> 00:05:59.689
+$100 and one penny. Due on
+
+00:05:59.689 --> 00:06:02.570
+the 1st of February or January 2nd,
+
+00:06:02.570 --> 00:06:04.010
+depending on how you read dates in
+
+00:06:04.010 --> 00:06:06.889
+your region. Hello, Joe Mo. Your bill
+
+00:06:06.889 --> 00:06:09.889
+of $1001 is due on
+
+00:06:09.889 --> 00:06:12.889
+1/2. That's another example. Now, we
+
+00:06:12.889 --> 00:06:15.450
+need to explain the return statement. Return
+
+00:06:15.450 --> 00:06:17.370
+is a statement that is used to
+
+00:06:17.370 --> 00:06:20.250
+end a function and send a result
+
+00:06:20.250 --> 00:06:22.570
+back to the caller. Here's an example.
+
+00:06:22.570 --> 00:06:25.050
+We have a variable Z. Z will
+
+00:06:25.050 --> 00:06:27.929
+equal we'll invoke a function to add
+
+00:06:27.929 --> 00:06:30.570
+two numbers together such as the numbers
+
+00:06:30.570 --> 00:06:32.970
+1 and two. When we invoke a
+
+00:06:32.970 --> 00:06:35.769
+function, we can send some data back.
+
+00:06:35.769 --> 00:06:38.170
+After adding 1 and two, we will
+
+00:06:38.170 --> 00:06:40.809
+send the result which would be three.
+
+00:06:40.809 --> 00:06:42.649
+Then this value can be assigned to
+
+00:06:42.649 --> 00:06:45.290
+a variable. then we can print whatever
+
+00:06:45.290 --> 00:06:48.250
+Z is. So let's create some functions.
+
+00:06:48.250 --> 00:06:50.330
+Let's create a function to add two
+
+00:06:50.330 --> 00:06:53.530
+numbers together. The parameters will be X
+
+00:06:53.530 --> 00:06:56.610
+and Y. Let's say
+
+00:06:56.610 --> 00:06:59.769
+Z equals X
+
+00:06:59.769 --> 00:07:03.530
++ Y. Then we will return
+
+00:07:03.530 --> 00:07:06.250
+our value Z. So I'm not going
+
+00:07:06.250 --> 00:07:09.290
+to print Z directly right now.
+
+00:07:09.290 --> 00:07:12.610
+Let's subtract X and Y.
+
+00:07:12.610 --> 00:07:16.410
+Subtract Z = X - Y.
+
+00:07:16.410 --> 00:07:21.010
+Return Z.
+
+00:07:21.010 --> 00:07:26.130
+Multiply X *
+
+00:07:26.130 --> 00:07:31.490
+Y then
+
+00:07:31.490 --> 00:07:34.649
+divide. X / Y return
+
+00:07:34.649 --> 00:07:37.370
+Z. Let's invoke our add function. Pass
+
+00:07:37.370 --> 00:07:40.490
+in two numbers, one and two. Then
+
+00:07:40.490 --> 00:07:44.170
+I'm going to print the result.
+
+00:07:44.170 --> 00:07:46.729
+After adding these two numbers together, the
+
+00:07:46.729 --> 00:07:50.849
+result is three. What about
+
+00:07:50.849 --> 00:07:54.170
+subtract? Subtract 1 and two.
+
+00:07:54.170 --> 00:08:00.290
+The result is -1.
+
+00:08:00.290 --> 00:08:03.769
+Multiply. The result is two.
+
+00:08:03.769 --> 00:08:06.970
+Then divide.
+
+00:08:06.970 --> 00:08:10.090
+1 / 2 is 0.5. After
+
+00:08:10.090 --> 00:08:12.490
+we resolve this function, a value is
+
+00:08:12.490 --> 00:08:14.809
+returned. Just imagine that after we finish
+
+00:08:14.809 --> 00:08:17.610
+this function, this function becomes whatever is
+
+00:08:17.610 --> 00:08:20.769
+returned three. This function becomes
+
+00:08:20.769 --> 00:08:24.170
+-1. This function becomes two.
+
+00:08:24.170 --> 00:08:27.250
+This function becomes
+
+00:08:27.250 --> 00:08:30.050
+0.5. Let's write something a little more
+
+00:08:30.050 --> 00:08:32.970
+complex. We will create a function to
+
+00:08:32.970 --> 00:08:36.410
+create a full name. Create
+
+00:08:36.410 --> 00:08:38.970
+name. We'll need two parameters for a
+
+00:08:38.970 --> 00:08:40.809
+first name and a last name. I'll
+
+00:08:40.809 --> 00:08:43.929
+name these first and last.
+
+00:08:43.929 --> 00:08:45.130
+What do we want to do within
+
+00:08:45.130 --> 00:08:48.250
+this function? Let's capitalize the user's first
+
+00:08:48.250 --> 00:08:51.849
+name. First equals first dot
+
+00:08:51.849 --> 00:08:54.889
+capitalize method. Then do the
+
+00:08:54.889 --> 00:08:58.010
+same thing with the last name.
+
+00:08:58.010 --> 00:09:02.490
+Last equals last. capitalize.
+
+00:09:02.490 --> 00:09:04.729
+Then I'm going to return the user's
+
+00:09:04.729 --> 00:09:07.689
+first name plus their last name. Then
+
+00:09:07.689 --> 00:09:09.050
+I'll add a space in between their
+
+00:09:09.050 --> 00:09:12.090
+first and last name. This is
+
+00:09:12.090 --> 00:09:14.889
+also valid. Outside of the function, let's
+
+00:09:14.889 --> 00:09:18.010
+create a full name variable. Then invoke
+
+00:09:18.010 --> 00:09:21.210
+the create name function. So this
+
+00:09:21.210 --> 00:09:22.970
+function is going to capitalize the first
+
+00:09:22.970 --> 00:09:25.290
+and last name for us. I'll type
+
+00:09:25.290 --> 00:09:28.330
+in my first name all lowercase.
+
+00:09:28.330 --> 00:09:31.290
+Same thing with my last name. Then
+
+00:09:31.290 --> 00:09:35.010
+let's print our full
+
+00:09:35.010 --> 00:09:37.210
+name. And here is my full name
+
+00:09:37.210 --> 00:09:40.250
+variable. We sent our function some arguments.
+
+00:09:40.250 --> 00:09:42.330
+We have some parameters set up. We
+
+00:09:42.330 --> 00:09:45.130
+took those values, made them uppercase, then
+
+00:09:45.130 --> 00:09:48.010
+concatenated these strings together, then returned them
+
+00:09:48.010 --> 00:09:49.929
+as a single string. Let's try this
+
+00:09:49.929 --> 00:09:53.010
+with a different name.
+
+00:09:53.010 --> 00:09:56.769
+Spongebob
+
+00:09:56.769 --> 00:09:59.610
+Squarepants. Spongebob now has a full name.
+
+00:09:59.610 --> 00:10:01.210
+The first and last names are now
+
+00:10:01.210 --> 00:10:03.929
+capitalized. Using the return statement, you can
+
+00:10:03.929 --> 00:10:06.250
+return some data back to the place
+
+00:10:06.250 --> 00:10:08.490
+in which you call a function. Well,
+
+00:10:08.490 --> 00:10:11.290
+everybody, that's a function. It's a section
+
+00:10:11.290 --> 00:10:14.010
+of reusable code. To call a function,
+
+00:10:14.010 --> 00:10:16.010
+you type the function's name, add a
+
+00:10:16.010 --> 00:10:18.250
+set of parenthesis. You can send a
+
+00:10:18.250 --> 00:10:20.330
+function some data, which are known as
+
+00:10:20.330 --> 00:10:22.649
+arguments, but you'll need a matching set
+
+00:10:22.649 --> 00:10:24.809
+of parameters. You also do have the
+
+00:10:24.809 --> 00:10:27.130
+option of returning some data back to
+
+00:10:27.130 --> 00:10:28.889
+the place in which you invoke a
+
+00:10:28.889 --> 00:10:30.649
+function. We'll be using functions a lot
+
+00:10:30.649 --> 00:10:31.929
+in the future, but we will get
+
+00:10:31.929 --> 00:10:34.010
+more practice with them. And those are
+
+00:10:34.010 --> 00:10:37.010
+functions in
+
+00:10:37.010 --> 00:10:37.883
+Python. Hey everybody, today I'm going to
+

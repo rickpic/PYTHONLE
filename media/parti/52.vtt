@@ -1,0 +1,362 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.508
+Python. Hey, what's going on everybody? Today
+
+00:00:01.508 --> 00:00:03.268
+I'm going to talk about static methods
+
+00:00:03.268 --> 00:00:06.230
+in Python. A static method is a
+
+00:00:06.230 --> 00:00:08.948
+method that belongs to a class rather
+
+00:00:08.948 --> 00:00:11.948
+than any object from that class, any
+
+00:00:11.948 --> 00:00:15.108
+instance. Instance methods, we're already familiar with
+
+00:00:15.108 --> 00:00:17.268
+them. They are methods that belong to
+
+00:00:17.268 --> 00:00:20.230
+individual objects created from that class. They're
+
+00:00:20.230 --> 00:00:22.870
+best for operations on instances of that
+
+00:00:22.870 --> 00:00:26.470
+class, any objects. Whereas static methods,
+
+00:00:26.470 --> 00:00:28.630
+they're best for utility functions within a
+
+00:00:28.630 --> 00:00:30.870
+class that do not need access to
+
+00:00:30.870 --> 00:00:33.750
+class data. I'll demonstrate the differences between
+
+00:00:33.750 --> 00:00:36.710
+an instance method and a static method.
+
+00:00:36.710 --> 00:00:40.268
+We'll begin by creating a class of
+
+00:00:40.268 --> 00:00:45.230
+employee. We'll need a constructor. Let's define
+
+00:00:45.230 --> 00:00:48.070
+that. To create an employee object, we'll
+
+00:00:48.070 --> 00:00:51.750
+need a name and a job position.
+
+00:00:51.750 --> 00:00:55.108
+We will assign self.name
+
+00:00:55.108 --> 00:00:58.428
+equals name.
+
+00:00:58.428 --> 00:01:02.390
+self.position equals position.
+
+00:01:02.390 --> 00:01:04.948
+We will create an instance method of
+
+00:01:04.948 --> 00:01:08.590
+get info. We will return employee
+
+00:01:08.590 --> 00:01:11.710
+info. We will return an
+
+00:01:11.710 --> 00:01:14.870
+fstring where we will display
+
+00:01:14.870 --> 00:01:17.948
+self.name. name
+
+00:01:17.948 --> 00:01:22.508
+equals
+
+00:01:22.508 --> 00:01:26.310
+self.position. Get info is an instance method.
+
+00:01:26.310 --> 00:01:28.070
+Each object that we create from this
+
+00:01:28.070 --> 00:01:30.470
+class will have their own get info
+
+00:01:30.470 --> 00:01:32.710
+method to return the information on that
+
+00:01:32.710 --> 00:01:35.870
+object. The object's name and the object's
+
+00:01:35.870 --> 00:01:39.508
+position. Now we'll create a static method.
+
+00:01:39.508 --> 00:01:41.428
+To create a static method, we need
+
+00:01:41.428 --> 00:01:45.428
+a decorator of static method.
+
+00:01:45.428 --> 00:01:48.150
+Static methods are best for general utility
+
+00:01:48.150 --> 00:01:50.948
+functions within a class. We'll define a
+
+00:01:50.948 --> 00:01:53.108
+method to check to see if a
+
+00:01:53.108 --> 00:01:55.910
+job a position is valid, which we
+
+00:01:55.910 --> 00:02:00.428
+will name is valid
+
+00:02:00.428 --> 00:02:03.508
+position. So static methods, they don't have
+
+00:02:03.508 --> 00:02:05.590
+self as the first argument. We're not
+
+00:02:05.590 --> 00:02:07.508
+working with any objects created from this
+
+00:02:07.508 --> 00:02:09.268
+class. To check to see if a
+
+00:02:09.268 --> 00:02:11.188
+position is valid, we will pass in
+
+00:02:11.188 --> 00:02:13.508
+a job position, which I will name
+
+00:02:13.508 --> 00:02:16.630
+as position.
+
+00:02:16.630 --> 00:02:22.268
+I will create a list of valid
+
+00:02:22.268 --> 00:02:24.550
+positions. Let's assume that our company is
+
+00:02:24.550 --> 00:02:27.070
+the Krusty Krab. What are some valid
+
+00:02:27.070 --> 00:02:30.790
+positions? A manager is a valid position,
+
+00:02:30.790 --> 00:02:34.310
+a cashier, a cook,
+
+00:02:34.310 --> 00:02:39.268
+then let's say a janitor.
+
+00:02:39.268 --> 00:02:41.910
+Then we will return we'll use a
+
+00:02:41.910 --> 00:02:45.108
+membership operator. Check if
+
+00:02:45.108 --> 00:02:48.470
+position that we receive
+
+00:02:48.470 --> 00:02:54.108
+is in our list of valid
+
+00:02:54.108 --> 00:02:56.150
+positions. What we have done is that
+
+00:02:56.150 --> 00:02:58.550
+we have created a static method. We
+
+00:02:58.550 --> 00:03:00.390
+don't need to rely on any objects
+
+00:03:00.390 --> 00:03:03.710
+to use this method. For
+
+00:03:03.710 --> 00:03:06.310
+example, to use a static method, we
+
+00:03:06.310 --> 00:03:08.710
+will use the name of the class
+
+00:03:08.710 --> 00:03:10.630
+rather than any object that we create
+
+00:03:10.630 --> 00:03:14.150
+from this class such as this.
+
+00:03:14.150 --> 00:03:17.348
+We don't need to do that. We
+
+00:03:17.348 --> 00:03:19.990
+type the class name followed by the
+
+00:03:19.990 --> 00:03:25.790
+static method is valid
+
+00:03:25.790 --> 00:03:27.990
+position. Then I did set this up
+
+00:03:27.990 --> 00:03:30.710
+to accept one argument. Let's check to
+
+00:03:30.710 --> 00:03:35.310
+see if a cook is a valid
+
+00:03:35.310 --> 00:03:37.590
+position. Then I do need to print
+
+00:03:37.590 --> 00:03:41.508
+this. What is the output?
+
+00:03:41.508 --> 00:03:44.310
+A cook is a valid position. What
+
+00:03:44.310 --> 00:03:47.428
+about a rocket scientist? That would
+
+00:03:47.428 --> 00:03:51.348
+probably be Sy's job. That is false.
+
+00:03:51.348 --> 00:03:53.348
+A rocket scientist is not a valid
+
+00:03:53.348 --> 00:03:56.390
+position at the Krusty Krab. This
+
+00:03:56.390 --> 00:03:58.470
+is a static method. It belongs to
+
+00:03:58.470 --> 00:04:00.948
+the class, not any object created from
+
+00:04:00.948 --> 00:04:03.268
+that class. Now let's create a few
+
+00:04:03.268 --> 00:04:07.188
+employee objects. Let's say employee 1
+
+00:04:07.188 --> 00:04:10.310
+equals a new employee. We
+
+00:04:10.310 --> 00:04:11.670
+have to pass in a name and
+
+00:04:11.670 --> 00:04:14.470
+a job. Eugene will be the first
+
+00:04:14.470 --> 00:04:17.508
+name. That's Mr. Krabs. He will be
+
+00:04:17.508 --> 00:04:21.790
+a manager. Employee
+
+00:04:21.790 --> 00:04:27.390
+2 equals employee
+
+00:04:27.390 --> 00:04:30.670
+Squidward will be a
+
+00:04:30.670 --> 00:04:34.550
+cashier. Employee 3
+
+00:04:34.550 --> 00:04:37.670
+equals employee. Employee
+
+00:04:37.670 --> 00:04:40.870
+3 will be Spongebob. Spongebob will
+
+00:04:40.870 --> 00:04:43.990
+be a cook. To call
+
+00:04:43.990 --> 00:04:46.230
+an instance method, we have to access
+
+00:04:46.230 --> 00:04:47.910
+one of the instances of the class
+
+00:04:47.910 --> 00:04:50.630
+in order to use it. If I
+
+00:04:50.630 --> 00:04:52.310
+want to check the info on employee
+
+00:04:52.310 --> 00:04:55.948
+1, I will access that object, that
+
+00:04:55.948 --> 00:04:59.750
+instance. Use the get info method.
+
+00:04:59.750 --> 00:05:02.910
+Then I need to print
+
+00:05:02.910 --> 00:05:06.028
+it. Take employee one, get the
+
+00:05:06.028 --> 00:05:09.428
+info. Eugene is the manager.
+
+00:05:09.428 --> 00:05:11.348
+Let's do this with employee 2 and
+
+00:05:11.348 --> 00:05:14.830
+employee
+
+00:05:14.830 --> 00:05:17.830
+3. Eugene, Mr. Krabs, is the
+
+00:05:17.830 --> 00:05:20.790
+manager. Squidward is the cashier. Spongebob is
+
+00:05:20.790 --> 00:05:23.590
+the cook. For an instance method, you
+
+00:05:23.590 --> 00:05:26.268
+access an object, then call the instance
+
+00:05:26.268 --> 00:05:29.508
+method. With a static method, you only
+
+00:05:29.508 --> 00:05:31.590
+need to access that class. You don't
+
+00:05:31.590 --> 00:05:33.108
+even need to create any objects from
+
+00:05:33.108 --> 00:05:36.990
+that class. It's a general utility
+
+00:05:36.990 --> 00:05:39.750
+method. All right, everybody. Those are static
+
+00:05:39.750 --> 00:05:42.150
+methods. They're a method that belongs to
+
+00:05:42.150 --> 00:05:44.710
+a class rather than any objects created
+
+00:05:44.710 --> 00:05:47.108
+from that class. They're usually used for
+
+00:05:47.108 --> 00:05:49.910
+general utility functions that do not need
+
+00:05:49.910 --> 00:05:52.870
+access to class data. And well everybody,
+
+00:05:52.870 --> 00:05:56.230
+those are static methods in Python.
+
+00:05:56.230 --> 00:05:57.817
+Hey, what's going on people? So today
+

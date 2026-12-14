@@ -1,0 +1,1250 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.590
+In today's video, we're going to create
+
+00:00:01.590 --> 00:00:04.630
+a beginner's slot machine program using Python.
+
+00:00:04.630 --> 00:00:07.028
+This project's meant for beginners. So, let's
+
+00:00:07.028 --> 00:00:09.510
+get started. When creating a project, I
+
+00:00:09.510 --> 00:00:11.190
+like to break up that project into
+
+00:00:11.190 --> 00:00:13.350
+different sections, then tackle them one at
+
+00:00:13.350 --> 00:00:15.108
+a time. So, with the slot machine,
+
+00:00:15.108 --> 00:00:16.390
+what are some of the different functions
+
+00:00:16.390 --> 00:00:18.630
+we'll need? Well, we'll need to spin
+
+00:00:18.630 --> 00:00:20.948
+a row. We'll define a function to
+
+00:00:20.948 --> 00:00:24.230
+spin row as a placeholder.
+
+00:00:24.230 --> 00:00:25.830
+I'll write pass. We'll return to this
+
+00:00:25.830 --> 00:00:28.868
+function later. We need to display or
+
+00:00:28.868 --> 00:00:32.868
+print the row. Print
+
+00:00:32.868 --> 00:00:36.470
+row.
+
+00:00:36.470 --> 00:00:38.470
+If somebody gets matching symbols on the
+
+00:00:38.470 --> 00:00:40.150
+slot machine, we need to give them
+
+00:00:40.150 --> 00:00:43.868
+a payout, we'll create a function to
+
+00:00:43.868 --> 00:00:47.028
+get payout. In this function, we'll
+
+00:00:47.028 --> 00:00:48.630
+calculate what that payout is going to
+
+00:00:48.630 --> 00:00:50.708
+be, but again, we'll get to that
+
+00:00:50.708 --> 00:00:52.948
+later. We'll write the majority of our
+
+00:00:52.948 --> 00:00:57.150
+code within a main
+
+00:00:57.150 --> 00:00:59.350
+function. At the end of this program,
+
+00:00:59.350 --> 00:01:01.350
+I will add the if statement of
+
+00:01:01.350 --> 00:01:04.470
+if dunder name is equal to
+
+00:01:04.470 --> 00:01:07.630
+a string of dunder
+
+00:01:07.630 --> 00:01:10.150
+main. Then we will call the main
+
+00:01:10.150 --> 00:01:13.350
+function which drives our code. This program
+
+00:01:13.350 --> 00:01:15.510
+can be imported or standalone. It is
+
+00:01:15.510 --> 00:01:17.430
+good practice to have this if statement.
+
+00:01:17.430 --> 00:01:18.788
+A majority of the code we're going
+
+00:01:18.788 --> 00:01:19.910
+to write is going to be within
+
+00:01:19.910 --> 00:01:22.230
+our main function. So within our main
+
+00:01:22.230 --> 00:01:24.390
+function, let's declare the variables we'll need
+
+00:01:24.390 --> 00:01:26.948
+throughout this program. We will need a
+
+00:01:26.948 --> 00:01:29.350
+starting balance which I will just name
+
+00:01:29.350 --> 00:01:32.150
+balance. We will start with 100 as
+
+00:01:32.150 --> 00:01:35.190
+in $100. We'll need to
+
+00:01:35.190 --> 00:01:37.830
+display some sort of welcome message. Let's
+
+00:01:37.830 --> 00:01:41.350
+print something. We will print welcome
+
+00:01:41.350 --> 00:01:46.270
+to let's name our game Python
+
+00:01:46.270 --> 00:01:48.550
+slots. Just for some flavor, I'm going
+
+00:01:48.550 --> 00:01:50.948
+to add some text decoration. Just a
+
+00:01:50.948 --> 00:01:53.830
+bunch of asterisks. I think it'll look
+
+00:01:53.830 --> 00:01:57.510
+cool, but you don't have to.
+
+00:01:57.510 --> 00:02:01.868
+Let's display our symbols. We're going to
+
+00:02:01.868 --> 00:02:05.190
+use symbols. I'll add some emojis.
+
+00:02:05.190 --> 00:02:07.510
+We'll use emojis in this program in
+
+00:02:07.510 --> 00:02:09.430
+place of images. If you're on Windows,
+
+00:02:09.430 --> 00:02:10.868
+you can hold down the window key
+
+00:02:10.868 --> 00:02:14.470
+plus semicolon. Let's add a cherry.
+
+00:02:14.470 --> 00:02:15.750
+You typically see a lot of fruit
+
+00:02:15.750 --> 00:02:21.070
+in slot machines. A
+
+00:02:21.070 --> 00:02:25.630
+watermelon. a
+
+00:02:25.630 --> 00:02:27.990
+lemon. There's also a lot of bells
+
+00:02:27.990 --> 00:02:31.910
+for some reason, but we'll add those.
+
+00:02:31.910 --> 00:02:34.990
+And a
+
+00:02:34.990 --> 00:02:43.708
+star. Let me just align
+
+00:02:43.708 --> 00:02:47.590
+everything. Let's do a test run.
+
+00:02:47.590 --> 00:02:50.708
+Welcome to Python slots. Let me
+
+00:02:50.708 --> 00:02:53.990
+make one adjustment.
+
+00:02:53.990 --> 00:02:57.270
+Okay, I'm happy with that.
+
+00:02:57.270 --> 00:03:00.470
+So, after our welcome message, we'll continue
+
+00:03:00.470 --> 00:03:03.830
+playing this game while our balance
+
+00:03:03.830 --> 00:03:06.150
+is greater than zero. While we still
+
+00:03:06.150 --> 00:03:08.948
+have money, we can continue playing. We
+
+00:03:08.948 --> 00:03:11.948
+will print I'll use an
+
+00:03:11.948 --> 00:03:15.830
+fstring current balance
+
+00:03:15.830 --> 00:03:18.390
+colon space. I'll add a placeholder. Pick
+
+00:03:18.390 --> 00:03:20.750
+a unit of currency. I'll pick American
+
+00:03:20.750 --> 00:03:24.108
+dollars. Then we will display the user's
+
+00:03:24.108 --> 00:03:26.708
+balance. We will prompt the user to
+
+00:03:26.708 --> 00:03:28.550
+enter in their bet which we will
+
+00:03:28.550 --> 00:03:31.750
+assign to a variable of bet.
+
+00:03:31.750 --> 00:03:35.150
+So
+
+00:03:35.150 --> 00:03:39.868
+input place your bet
+
+00:03:39.868 --> 00:03:43.670
+amount. Let's do a test run.
+
+00:03:43.670 --> 00:03:47.108
+Welcome to Python slots. Current balance $100.
+
+00:03:47.108 --> 00:03:50.070
+Place your bet amount. We won't deduce
+
+00:03:50.070 --> 00:03:51.990
+the bed amount from the balance quite
+
+00:03:51.990 --> 00:03:53.270
+yet. I just want to be sure
+
+00:03:53.270 --> 00:03:57.028
+that we can enter in something. $1.
+
+00:03:57.028 --> 00:04:00.708
+Good. $10. $100.
+
+00:04:00.708 --> 00:04:02.708
+What if somebody types in a word
+
+00:04:02.708 --> 00:04:05.510
+like pizza? We need to prevent that
+
+00:04:05.510 --> 00:04:10.028
+input and correct
+
+00:04:10.028 --> 00:04:13.510
+it. We'll check if take our bet.
+
+00:04:13.510 --> 00:04:16.868
+use the is digit method.
+
+00:04:16.868 --> 00:04:18.788
+Is our bet a digit? If somebody
+
+00:04:18.788 --> 00:04:21.108
+types in a word like pizza, we
+
+00:04:21.108 --> 00:04:23.190
+need to tell them that's not valid.
+
+00:04:23.190 --> 00:04:25.590
+So, this will return true if our
+
+00:04:25.590 --> 00:04:28.070
+bet is a digit. But we're going
+
+00:04:28.070 --> 00:04:31.270
+to use the not logical operator. If
+
+00:04:31.270 --> 00:04:34.390
+our bet is not a digit,
+
+00:04:34.390 --> 00:04:38.590
+then do this. We will
+
+00:04:38.590 --> 00:04:41.750
+print please enter a
+
+00:04:41.750 --> 00:04:45.108
+valid number
+
+00:04:45.108 --> 00:04:47.990
+followed by the continue keyword. The continue
+
+00:04:47.990 --> 00:04:50.868
+keyword will skip the current iteration of
+
+00:04:50.868 --> 00:04:54.230
+this loop and start from the beginning.
+
+00:04:54.230 --> 00:04:57.948
+Let's test
+
+00:04:57.948 --> 00:05:01.070
+it. Place your bet amount.
+
+00:05:01.070 --> 00:05:03.910
+Pizza. Please enter a valid number. We
+
+00:05:03.910 --> 00:05:05.590
+have our current balance again. Place your
+
+00:05:05.590 --> 00:05:09.028
+bet amount. I'll type in one.
+
+00:05:09.028 --> 00:05:10.550
+Okay, we did not get that message
+
+00:05:10.550 --> 00:05:12.868
+of please enter a valid number. This
+
+00:05:12.868 --> 00:05:16.310
+bet of $1 is valid.
+
+00:05:16.310 --> 00:05:18.788
+So if our bet is a digit,
+
+00:05:18.788 --> 00:05:20.470
+we'll convert it to be an integer
+
+00:05:20.470 --> 00:05:22.708
+using type casting because when you accept
+
+00:05:22.708 --> 00:05:24.868
+user input, it's a string. It has
+
+00:05:24.868 --> 00:05:27.868
+the string data type. Let's reassign our
+
+00:05:27.868 --> 00:05:30.948
+bet. Type cast our bet as an
+
+00:05:30.948 --> 00:05:34.150
+integer.
+
+00:05:34.150 --> 00:05:35.830
+Then we will check to see if
+
+00:05:35.830 --> 00:05:38.788
+our bet is greater than our balance.
+
+00:05:38.788 --> 00:05:41.150
+People can't bet money that they don't
+
+00:05:41.150 --> 00:05:44.230
+have. If the bet is
+
+00:05:44.230 --> 00:05:47.430
+greater than the current balance, if bet
+
+00:05:47.430 --> 00:05:49.750
+is greater than balance, we will print
+
+00:05:49.750 --> 00:05:53.230
+this message instead.
+
+00:05:53.230 --> 00:05:56.630
+Insufficient funds.
+
+00:05:56.630 --> 00:06:00.750
+Then
+
+00:06:00.750 --> 00:06:03.670
+continue. If somebody tries to bet negative
+
+00:06:03.670 --> 00:06:06.590
+money or no money, we'll add this
+
+00:06:06.590 --> 00:06:09.590
+statement. If bet is less than
+
+00:06:09.590 --> 00:06:14.590
+or equal to zero, we will
+
+00:06:14.590 --> 00:06:18.230
+print bet must be greater
+
+00:06:18.230 --> 00:06:25.190
+than zero and continue.
+
+00:06:25.190 --> 00:06:27.190
+If all these checks pass, if our
+
+00:06:27.190 --> 00:06:29.270
+bet is not a digit, if our
+
+00:06:29.270 --> 00:06:31.590
+bet is greater than our balance, or
+
+00:06:31.590 --> 00:06:33.990
+if our bet is greater than zero,
+
+00:06:33.990 --> 00:06:38.670
+we will take our original
+
+00:06:38.670 --> 00:06:41.670
+balance minus equals our bet to
+
+00:06:41.670 --> 00:06:45.630
+subtract it. Let's do a test
+
+00:06:45.630 --> 00:06:49.430
+run. Place your bet amount. Pizza.
+
+00:06:49.430 --> 00:06:52.910
+Please enter a valid number. I will
+
+00:06:52.910 --> 00:06:56.390
+bet one cajillion dollars.
+
+00:06:56.390 --> 00:07:00.750
+Insufficient funds. Yeah, no kidding.
+
+00:07:00.750 --> 00:07:04.230
+0. Bet must be greater than zero.
+
+00:07:04.230 --> 00:07:07.108
+What about $1? Our bet should be
+
+00:07:07.108 --> 00:07:10.390
+subtracted from our balance. Let's try 10.
+
+00:07:10.390 --> 00:07:13.510
+We are now down to 89. Let's
+
+00:07:13.510 --> 00:07:16.630
+bet $90.
+
+00:07:16.630 --> 00:07:20.230
+Insufficient funds. 89.
+
+00:07:20.230 --> 00:07:23.350
+And that has appeared to work. Once
+
+00:07:23.350 --> 00:07:25.670
+we subtract our bet from our balance,
+
+00:07:25.670 --> 00:07:30.910
+we will call the function to spin
+
+00:07:30.910 --> 00:07:33.510
+row. This function is going to return
+
+00:07:33.510 --> 00:07:35.910
+a list which we will assign to
+
+00:07:35.910 --> 00:07:39.430
+be row. Row will be a list.
+
+00:07:39.430 --> 00:07:41.430
+Using the spin row function, we have
+
+00:07:41.430 --> 00:07:44.150
+to generate three random symbols then return
+
+00:07:44.150 --> 00:07:46.230
+them within a list. We'll work on
+
+00:07:46.230 --> 00:07:49.430
+the spin row function next. Within
+
+00:07:49.430 --> 00:07:51.670
+our spin row function, we will declare
+
+00:07:51.670 --> 00:07:55.108
+a list of symbols.
+
+00:07:55.108 --> 00:07:58.390
+Add your symbols,
+
+00:07:58.390 --> 00:08:02.590
+but these need to be
+
+00:08:02.590 --> 00:08:18.868
+strings. Make sure they're all comma separated.
+
+00:08:18.868 --> 00:08:20.868
+There we go. This is where list
+
+00:08:20.868 --> 00:08:23.830
+comprehensions can come in. If you don't
+
+00:08:23.830 --> 00:08:25.910
+know what a list comprehension is, here's
+
+00:08:25.910 --> 00:08:28.708
+an alternative. We will declare an empty
+
+00:08:28.708 --> 00:08:31.390
+list of results. This is an empty
+
+00:08:31.390 --> 00:08:33.670
+list. We need a for loop to
+
+00:08:33.670 --> 00:08:37.788
+generate three random symbols. We could say
+
+00:08:37.788 --> 00:08:41.510
+for symbol in
+
+00:08:41.510 --> 00:08:44.630
+range three. This
+
+00:08:44.630 --> 00:08:47.670
+for loop will iterate three times. During
+
+00:08:47.670 --> 00:08:50.630
+each iteration, let's take our empty list
+
+00:08:50.630 --> 00:08:54.390
+of results. Use the append method.
+
+00:08:54.390 --> 00:08:58.270
+We will append a random
+
+00:08:58.270 --> 00:09:02.028
+choice among our
+
+00:09:02.028 --> 00:09:04.550
+symbols. So we need to import the
+
+00:09:04.550 --> 00:09:07.750
+random module.
+
+00:09:07.750 --> 00:09:10.788
+We'll do so at the top. Import
+
+00:09:10.788 --> 00:09:14.070
+random. We're telling the random module
+
+00:09:14.070 --> 00:09:16.310
+to pick a random choice from this
+
+00:09:16.310 --> 00:09:19.590
+list of symbols. Then we will append
+
+00:09:19.590 --> 00:09:22.390
+them to our empty list of results.
+
+00:09:22.390 --> 00:09:24.550
+After we escape the for loop, we
+
+00:09:24.550 --> 00:09:28.390
+will return our results.
+
+00:09:28.390 --> 00:09:30.708
+It's a list. Now, a much better
+
+00:09:30.708 --> 00:09:33.510
+option is to use a list comprehension.
+
+00:09:33.510 --> 00:09:35.910
+Here's how. It's going to be a
+
+00:09:35.910 --> 00:09:39.350
+lot more concise. We will return
+
+00:09:39.350 --> 00:09:41.750
+a list. Within the list we will
+
+00:09:41.750 --> 00:09:45.190
+write a list comprehension for every
+
+00:09:45.190 --> 00:09:48.430
+let's say symbol in
+
+00:09:48.430 --> 00:09:51.430
+range three. There
+
+00:09:51.430 --> 00:09:53.670
+is no condition. What do we want
+
+00:09:53.670 --> 00:09:57.510
+to return during each iteration?
+
+00:09:57.510 --> 00:10:01.310
+Access the random module. Use the choice
+
+00:10:01.310 --> 00:10:04.670
+method. Then pass in our
+
+00:10:04.670 --> 00:10:08.230
+symbols. Symbol isn't used in this example.
+
+00:10:08.230 --> 00:10:09.830
+What you may see people do is
+
+00:10:09.830 --> 00:10:12.948
+use an underscore as a placeholder. Basically,
+
+00:10:12.948 --> 00:10:16.070
+what we're saying is for every iteration
+
+00:10:16.070 --> 00:10:19.430
+in range three, return a random symbol.
+
+00:10:19.430 --> 00:10:20.788
+That's all we need for the spin
+
+00:10:20.788 --> 00:10:23.830
+row function. Going back,
+
+00:10:23.830 --> 00:10:26.948
+we have our list of row. Afterwards,
+
+00:10:26.948 --> 00:10:28.788
+I am going to print it to
+
+00:10:28.788 --> 00:10:32.070
+test it. Print row.
+
+00:10:32.070 --> 00:10:34.708
+And we should have three random symbols
+
+00:10:34.708 --> 00:10:37.510
+after making a bet. All right, it
+
+00:10:37.510 --> 00:10:40.990
+looks like it's
+
+00:10:40.990 --> 00:10:44.350
+working. We'll make a few changes
+
+00:10:44.350 --> 00:10:47.670
+though. Instead of printing our row,
+
+00:10:47.670 --> 00:10:52.990
+I'm going to print the word
+
+00:10:52.990 --> 00:10:55.590
+spinning, I will add a new line
+
+00:10:55.590 --> 00:10:57.590
+character just to give us some space
+
+00:10:57.590 --> 00:10:59.990
+like after this word of spinning. Then
+
+00:10:59.990 --> 00:11:04.670
+we will call the print row
+
+00:11:04.670 --> 00:11:07.830
+function. We'll pass in one argument,
+
+00:11:07.830 --> 00:11:10.550
+our row, that's returned to us after
+
+00:11:10.550 --> 00:11:13.270
+we spin the row. So going to
+
+00:11:13.270 --> 00:11:15.510
+our print row function, we need to
+
+00:11:15.510 --> 00:11:17.750
+set up one parameter, our row that
+
+00:11:17.750 --> 00:11:19.190
+we receive. It's going to be a
+
+00:11:19.190 --> 00:11:21.350
+list. One easy way to print the
+
+00:11:21.350 --> 00:11:23.350
+elements of a list is that we
+
+00:11:23.350 --> 00:11:25.510
+can print pick some sort of separator
+
+00:11:25.510 --> 00:11:27.350
+for each item in the list. For
+
+00:11:27.350 --> 00:11:29.590
+example, I'll just print a space. With
+
+00:11:29.590 --> 00:11:32.230
+strings, there are built-in methods. we will
+
+00:11:32.230 --> 00:11:34.948
+use the join method then pass in
+
+00:11:34.948 --> 00:11:37.990
+our list or other iterable. Basically what
+
+00:11:37.990 --> 00:11:40.390
+we're saying using the join method we're
+
+00:11:40.390 --> 00:11:42.230
+going to take our iterable in this
+
+00:11:42.230 --> 00:11:44.868
+case our list join each element by
+
+00:11:44.868 --> 00:11:49.630
+a space a space character. Here's the
+
+00:11:49.630 --> 00:11:52.788
+result. We have three symbols. You
+
+00:11:52.788 --> 00:11:55.190
+could join them by a different character.
+
+00:11:55.190 --> 00:11:58.470
+I'll add a vertical bar.
+
+00:11:58.470 --> 00:12:00.630
+Enter your bet amount $1. Now we
+
+00:12:00.630 --> 00:12:02.470
+have a vertical bar between each of
+
+00:12:02.470 --> 00:12:04.630
+these symbols. We could include more than
+
+00:12:04.630 --> 00:12:06.550
+one character. I'll add a space before
+
+00:12:06.550 --> 00:12:08.948
+and after this vertical bar just to
+
+00:12:08.948 --> 00:12:12.150
+space things out. I
+
+00:12:12.150 --> 00:12:14.550
+think that looks a lot better. And
+
+00:12:14.550 --> 00:12:15.910
+you don't have to, but I'm going
+
+00:12:15.910 --> 00:12:17.830
+to add some text decoration before and
+
+00:12:17.830 --> 00:12:23.630
+after. I'll add a bunch of
+
+00:12:23.630 --> 00:12:27.470
+asterisks. Let's see what we're working
+
+00:12:27.470 --> 00:12:32.070
+with. Not bad.
+
+00:12:32.070 --> 00:12:34.070
+So every time we make a bet,
+
+00:12:34.070 --> 00:12:37.510
+we get a new set of symbols.
+
+00:12:37.510 --> 00:12:39.510
+Now what if all three symbols match?
+
+00:12:39.510 --> 00:12:41.510
+We need to calculate a payout and
+
+00:12:41.510 --> 00:12:43.270
+give it to the user cuz well
+
+00:12:43.270 --> 00:12:46.310
+they won. So after we
+
+00:12:46.310 --> 00:12:49.868
+print our row, we will call the
+
+00:12:49.868 --> 00:12:53.108
+get payout function, but we will pass
+
+00:12:53.108 --> 00:12:56.150
+in our row. It's a list. And
+
+00:12:56.150 --> 00:12:58.788
+our bet. How much did we bet?
+
+00:12:58.788 --> 00:13:01.830
+We will be returned with a payout
+
+00:13:01.830 --> 00:13:04.550
+which we will add to our balance.
+
+00:13:04.550 --> 00:13:09.390
+Let's go to the get payout
+
+00:13:09.390 --> 00:13:11.830
+function. We're sending two arguments to our
+
+00:13:11.830 --> 00:13:15.190
+get payout function. A row
+
+00:13:15.190 --> 00:13:17.830
+and a bet. We have to check
+
+00:13:17.830 --> 00:13:20.070
+to see if each element in our
+
+00:13:20.070 --> 00:13:21.670
+row is all the same. Is it
+
+00:13:21.670 --> 00:13:23.350
+all the same character? We can do
+
+00:13:23.350 --> 00:13:26.390
+that with an if statement. If our
+
+00:13:26.390 --> 00:13:28.708
+row at index of zero, that's going
+
+00:13:28.708 --> 00:13:31.270
+to be the first symbol, is equal
+
+00:13:31.270 --> 00:13:34.708
+to row at index one,
+
+00:13:34.708 --> 00:13:38.270
+that's the second symbol, is equal to
+
+00:13:38.270 --> 00:13:41.270
+row at the second index, and that's
+
+00:13:41.270 --> 00:13:44.070
+the third symbol. If all three symbols
+
+00:13:44.070 --> 00:13:46.830
+match, we have to return the bet
+
+00:13:46.830 --> 00:13:49.430
+multiplied. Within our if statement, we will
+
+00:13:49.430 --> 00:13:52.390
+add another if statement. I will check
+
+00:13:52.390 --> 00:13:55.310
+to see if our row at index
+
+00:13:55.310 --> 00:13:58.948
+zero is equal to our first symbol
+
+00:13:58.948 --> 00:14:01.910
+of cherry. Be sure to place it
+
+00:14:01.910 --> 00:14:05.350
+within quotes because it's a string.
+
+00:14:05.350 --> 00:14:07.190
+Now, the reason I'm only checking if
+
+00:14:07.190 --> 00:14:09.190
+row at index zero is a cherry
+
+00:14:09.190 --> 00:14:11.270
+emoji, all these symbols are going to
+
+00:14:11.270 --> 00:14:13.108
+be the same. If we're within this
+
+00:14:13.108 --> 00:14:15.750
+if statement, all of these symbols are
+
+00:14:15.750 --> 00:14:17.270
+going to match. We only need to
+
+00:14:17.270 --> 00:14:18.788
+check one of them. It could be
+
+00:14:18.788 --> 00:14:21.590
+zero, one, or two. But I'll just
+
+00:14:21.590 --> 00:14:23.270
+add zero. They're all going to be
+
+00:14:23.270 --> 00:14:26.028
+the same regardless. If somebody has all
+
+00:14:26.028 --> 00:14:29.150
+cherries, we will return their
+
+00:14:29.150 --> 00:14:32.150
+bet times three or some
+
+00:14:32.150 --> 00:14:33.750
+other amount. You can make the payouts
+
+00:14:33.750 --> 00:14:37.270
+higher or lower. Else if
+
+00:14:37.270 --> 00:14:40.310
+row at index zero is equal
+
+00:14:40.310 --> 00:14:43.550
+to a
+
+00:14:43.550 --> 00:14:47.270
+watermelon, then we will return their bet
+
+00:14:47.270 --> 00:14:50.390
+times four. So watermelons are worth
+
+00:14:50.390 --> 00:14:54.150
+more than cherries.
+
+00:14:54.150 --> 00:14:57.310
+Else if row at index
+
+00:14:57.310 --> 00:15:01.948
+zero is equal to a
+
+00:15:01.948 --> 00:15:05.590
+lemon, we will return their bet
+
+00:15:05.590 --> 00:15:09.108
+time 5.
+
+00:15:09.108 --> 00:15:12.550
+Else if row at index zero
+
+00:15:12.550 --> 00:15:16.430
+is equal to a
+
+00:15:16.430 --> 00:15:19.590
+bell, let's give them time 10.
+
+00:15:19.590 --> 00:15:26.868
+Return bet* 10.
+
+00:15:26.868 --> 00:15:30.470
+else if row at index zero
+
+00:15:30.470 --> 00:15:33.190
+is equal to a star that's worth
+
+00:15:33.190 --> 00:15:36.310
+the most. We will
+
+00:15:36.310 --> 00:15:39.990
+return their bet time 20.
+
+00:15:39.990 --> 00:15:41.350
+Make sure we're not within our if
+
+00:15:41.350 --> 00:15:43.910
+statement anymore. If all three symbols don't
+
+00:15:43.910 --> 00:15:45.670
+match within our list, we don't want
+
+00:15:45.670 --> 00:15:47.430
+to give the user anything. They lost
+
+00:15:47.430 --> 00:15:51.350
+that spin. We will return zero.
+
+00:15:51.350 --> 00:15:52.550
+That's all we need for the get
+
+00:15:52.550 --> 00:15:56.470
+payout function. Scrolling back down
+
+00:15:56.470 --> 00:15:59.028
+after receiving a payout, it's returned to
+
+00:15:59.028 --> 00:16:01.350
+us from this function. We'll check to
+
+00:16:01.350 --> 00:16:04.910
+see if our payout is greater than
+
+00:16:04.910 --> 00:16:08.230
+zero. That means they want to spin.
+
+00:16:08.230 --> 00:16:11.270
+I will print. I'll
+
+00:16:11.270 --> 00:16:14.788
+use an F string. U1
+
+00:16:14.788 --> 00:16:17.108
+I'll add a placeholder. Proceed this with
+
+00:16:17.108 --> 00:16:19.990
+a unit of currency. I'll use dollars.
+
+00:16:19.990 --> 00:16:23.910
+will display the payout.
+
+00:16:23.910 --> 00:16:25.350
+Else if they did not receive a
+
+00:16:25.350 --> 00:16:28.310
+payout, that means they lost that spin.
+
+00:16:28.310 --> 00:16:31.310
+We will print sorry
+
+00:16:31.310 --> 00:16:35.708
+you lost this
+
+00:16:35.708 --> 00:16:38.990
+round. Then take our
+
+00:16:38.990 --> 00:16:42.390
+balance. This is our original balance. Plus
+
+00:16:42.390 --> 00:16:45.108
+equals our payout. In most cases, the
+
+00:16:45.108 --> 00:16:47.028
+payout is going to be zero. But
+
+00:16:47.028 --> 00:16:48.948
+if the user wins something, we will
+
+00:16:48.948 --> 00:16:51.190
+add that to the balance. Okay, let's
+
+00:16:51.190 --> 00:16:54.310
+do a test run.
+
+00:16:54.310 --> 00:16:57.028
+I will bet $1. Sorry, you lost
+
+00:16:57.028 --> 00:17:00.108
+this round. And my current balance is
+
+00:17:00.108 --> 00:17:03.430
+99. Let's bet again.
+
+00:17:03.430 --> 00:17:04.630
+I'll just keep on doing this until
+
+00:17:04.630 --> 00:17:07.750
+I win.
+
+00:17:07.750 --> 00:17:09.190
+We're going to lose more times than
+
+00:17:09.190 --> 00:17:16.630
+what we win.
+
+00:17:16.630 --> 00:17:19.028
+Okay, see I got all bells. It
+
+00:17:19.028 --> 00:17:21.830
+says you won $10. Once somebody runs
+
+00:17:21.830 --> 00:17:23.190
+out of money, we want to stop
+
+00:17:23.190 --> 00:17:25.028
+them from playing or if they would
+
+00:17:25.028 --> 00:17:27.510
+like to exit. We'll create a variable
+
+00:17:27.510 --> 00:17:30.948
+of play again.
+
+00:17:30.948 --> 00:17:34.108
+We will accept some user
+
+00:17:34.108 --> 00:17:37.150
+input. Do you want to
+
+00:17:37.150 --> 00:17:41.910
+spin again?
+
+00:17:41.910 --> 00:17:47.230
+We'll add y for yes slashn for
+
+00:17:47.230 --> 00:17:50.630
+no. If our variable of play again
+
+00:17:50.630 --> 00:17:53.830
+does not equal a character of
+
+00:17:53.830 --> 00:17:56.708
+capital y, then we will break to
+
+00:17:56.708 --> 00:17:58.948
+break out of this loop. Let's do
+
+00:17:58.948 --> 00:18:01.590
+a test run. Enter your bet amount.
+
+00:18:01.590 --> 00:18:03.590
+I'll just bet a dollar. Do you
+
+00:18:03.590 --> 00:18:04.948
+want to spin again? If I type
+
+00:18:04.948 --> 00:18:07.430
+in anything besides a capital Y, we
+
+00:18:07.430 --> 00:18:10.630
+will exit. I will type in no.
+
+00:18:10.630 --> 00:18:14.108
+Then we
+
+00:18:14.108 --> 00:18:16.310
+exit. Enter your bet amount. I'll bet
+
+00:18:16.310 --> 00:18:18.708
+a dollar. If somebody were to type
+
+00:18:18.708 --> 00:18:21.830
+in a lowercase Y, that doesn't register.
+
+00:18:21.830 --> 00:18:23.590
+We'll make it uppercase by following our
+
+00:18:23.590 --> 00:18:25.670
+input with the upper method to make
+
+00:18:25.670 --> 00:18:28.670
+it uppercase. Place your bet. A
+
+00:18:28.670 --> 00:18:31.910
+dollar. Hey, I won. I won $3.
+
+00:18:31.910 --> 00:18:33.270
+Do you want to play again? I'll
+
+00:18:33.270 --> 00:18:35.750
+type in a lowercase Y. Yes, I
+
+00:18:35.750 --> 00:18:37.990
+would like to play again, but I
+
+00:18:37.990 --> 00:18:39.430
+did not hold shift in order to
+
+00:18:39.430 --> 00:18:41.910
+make this a capital Y. That will
+
+00:18:41.910 --> 00:18:45.310
+still register. And our current balance is
+
+00:18:45.310 --> 00:18:48.470
+$12. We're ahead currently. Place your bet
+
+00:18:48.470 --> 00:18:51.630
+amount. I'll bet $10. We lost this
+
+00:18:51.630 --> 00:18:54.868
+round. I will press N
+
+00:18:54.868 --> 00:18:56.470
+because I don't want to play again.
+
+00:18:56.470 --> 00:18:58.868
+Then we exit. So at the end
+
+00:18:58.868 --> 00:19:02.070
+of our program,
+
+00:19:02.070 --> 00:19:05.070
+I will print I'll use an
+
+00:19:05.070 --> 00:19:08.070
+fstring game over
+
+00:19:08.070 --> 00:19:11.108
+your final balance
+
+00:19:11.108 --> 00:19:13.670
+is I'll add a placeholder. Pick a
+
+00:19:13.670 --> 00:19:16.550
+unit of currency. I'll pick dollars. Display
+
+00:19:16.550 --> 00:19:18.948
+our balance. Then I'll just add some
+
+00:19:18.948 --> 00:19:21.270
+text decoration before and after to make
+
+00:19:21.270 --> 00:19:27.510
+it all look nice.
+
+00:19:27.510 --> 00:19:30.470
+Okay, let's play this one last time.
+
+00:19:30.470 --> 00:19:31.910
+Enter your bet amount. I'll bet a
+
+00:19:31.910 --> 00:19:34.070
+dollar. Sorry, you lost this round. Do
+
+00:19:34.070 --> 00:19:35.470
+you want to spin again? Yes, I
+
+00:19:35.470 --> 00:19:38.708
+do. I will bet $5.
+
+00:19:38.708 --> 00:19:40.948
+You lost. Spin again. Yes, I will
+
+00:19:40.948 --> 00:19:44.830
+bet 10.
+
+00:19:44.830 --> 00:19:47.910
+20 again. I'll bet 20.
+
+00:19:47.910 --> 00:19:53.108
+I keep losing.
+
+00:19:53.108 --> 00:19:54.788
+I'm running out of money, guys. Hey,
+
+00:19:54.788 --> 00:19:56.708
+I won $10, though. Do you want
+
+00:19:56.708 --> 00:19:59.108
+to spin again? No. Game over. Your
+
+00:19:59.108 --> 00:20:01.910
+final balance is $13. That's why you
+
+00:20:01.910 --> 00:20:03.750
+shouldn't gamble. You tend to lose more
+
+00:20:03.750 --> 00:20:05.590
+money than what you gain. All right,
+
+00:20:05.590 --> 00:20:07.510
+everybody. So, that is a slot machine
+
+00:20:07.510 --> 00:20:10.948
+program you can write using Python. Hello
+
+00:20:10.948 --> 00:20:12.550
+everybody. Today, I'm going to show you
+
+00:20:12.550 --> 00:20:14.283
+how we can write a substitution cipher
+

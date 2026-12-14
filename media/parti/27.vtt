@@ -1,0 +1,515 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.036
+game as an exercise.
+
+00:00:00.036 --> 00:00:01.956
+Hey everybody. So today we're going to
+
+00:00:01.956 --> 00:00:04.517
+create a number guessing game using Python.
+
+00:00:04.517 --> 00:00:06.597
+This is a project meant for beginners.
+
+00:00:06.597 --> 00:00:08.597
+By completing this project, it will help
+
+00:00:08.597 --> 00:00:11.397
+us reinforce our understanding of previous topics.
+
+00:00:11.397 --> 00:00:15.036
+Let's begin. We will import the random
+
+00:00:15.036 --> 00:00:17.156
+module. We'll need to pick a random
+
+00:00:17.156 --> 00:00:18.996
+number. The random module is going to
+
+00:00:18.996 --> 00:00:21.477
+handle that for us. What is the
+
+00:00:21.477 --> 00:00:23.156
+range of random numbers for our number
+
+00:00:23.156 --> 00:00:27.477
+guessing game? We'll store those as variables.
+
+00:00:27.477 --> 00:00:29.956
+We will have one variable named lowest
+
+00:00:29.956 --> 00:00:32.597
+number. I'll set that to be one
+
+00:00:32.597 --> 00:00:35.116
+as well as a variable for highest
+
+00:00:35.116 --> 00:00:37.437
+number which I will set to be
+
+00:00:37.437 --> 00:00:39.557
+100. Feel free to pick a different
+
+00:00:39.557 --> 00:00:41.397
+range if you would like. I'll set
+
+00:00:41.397 --> 00:00:43.557
+the range to be 1 through 100.
+
+00:00:43.557 --> 00:00:45.637
+A random number will be selected between
+
+00:00:45.637 --> 00:00:48.837
+this range which will be stored within
+
+00:00:48.837 --> 00:00:51.397
+a variable named answer. What is the
+
+00:00:51.397 --> 00:00:53.956
+correct answer? So to choose a random
+
+00:00:53.956 --> 00:00:56.837
+number between these two values, we will
+
+00:00:56.837 --> 00:01:00.116
+access the random module called the
+
+00:01:00.116 --> 00:01:03.237
+rand int method. We will choose
+
+00:01:03.237 --> 00:01:06.917
+a random integer between these two values.
+
+00:01:06.917 --> 00:01:10.477
+The two arguments will be lowest
+
+00:01:10.477 --> 00:01:15.036
+num, highest num. For the second
+
+00:01:15.036 --> 00:01:18.277
+argument, let's perform a test run. I
+
+00:01:18.277 --> 00:01:22.196
+will print my answer.
+
+00:01:22.196 --> 00:01:23.797
+the number is going to be between
+
+00:01:23.797 --> 00:01:27.036
+1 and
+
+00:01:27.036 --> 00:01:30.397
+100. Okay, we know that that
+
+00:01:30.397 --> 00:01:33.797
+works. Here's a few more variables.
+
+00:01:33.797 --> 00:01:35.237
+We need to keep track of the
+
+00:01:35.237 --> 00:01:36.996
+number of wrong guesses which I will
+
+00:01:36.996 --> 00:01:40.116
+store as a variable named guesses.
+
+00:01:40.116 --> 00:01:42.036
+We want the user to keep guessing
+
+00:01:42.036 --> 00:01:45.237
+as long as our application is running.
+
+00:01:45.237 --> 00:01:47.477
+We will create a boolean variable of
+
+00:01:47.477 --> 00:01:49.477
+is running which we will set to
+
+00:01:49.477 --> 00:01:52.357
+be true. Once the user wins the
+
+00:01:52.357 --> 00:01:54.677
+game, we will set is running to
+
+00:01:54.677 --> 00:01:57.877
+be false.
+
+00:01:57.877 --> 00:02:01.116
+We will print a welcome
+
+00:02:01.116 --> 00:02:05.116
+message. Let's say Python
+
+00:02:05.116 --> 00:02:08.956
+number guessing
+
+00:02:08.956 --> 00:02:12.116
+game. We will prompt the user. I'll
+
+00:02:12.116 --> 00:02:15.877
+use an fstring. Select
+
+00:02:15.877 --> 00:02:19.156
+a number between.
+
+00:02:19.156 --> 00:02:22.717
+I'll add two
+
+00:02:22.717 --> 00:02:25.717
+placeholders. Select a number between our
+
+00:02:25.717 --> 00:02:29.757
+lowest number and our highest
+
+00:02:29.757 --> 00:02:32.757
+number. Python number guessing game. Select
+
+00:02:32.757 --> 00:02:35.877
+a number between 1 and 100. Now,
+
+00:02:35.877 --> 00:02:37.317
+if I was to change the range
+
+00:02:37.317 --> 00:02:41.196
+of these variables, that should be
+
+00:02:41.196 --> 00:02:44.116
+reflected temporarily. I changed the lowest number
+
+00:02:44.116 --> 00:02:45.877
+to be 10 and the highest number
+
+00:02:45.877 --> 00:02:49.757
+to be 1,00. But let's set that
+
+00:02:49.757 --> 00:02:53.517
+back. Between one and 100 is
+
+00:02:53.517 --> 00:02:55.877
+good. We'll need a while loop to
+
+00:02:55.877 --> 00:02:58.996
+continue the game each round. We will
+
+00:02:58.996 --> 00:03:02.237
+say while is
+
+00:03:02.237 --> 00:03:04.917
+running. Since is running is a boolean,
+
+00:03:04.917 --> 00:03:06.677
+we don't need to say while is
+
+00:03:06.677 --> 00:03:09.076
+running equals true. We can just say
+
+00:03:09.076 --> 00:03:12.036
+while is running while this value remains
+
+00:03:12.036 --> 00:03:15.557
+true. Continue playing the game.
+
+00:03:15.557 --> 00:03:17.196
+We will ask the user for some
+
+00:03:17.196 --> 00:03:20.196
+input. We will create a local variable
+
+00:03:20.196 --> 00:03:24.036
+of guess. Guess equals
+
+00:03:24.036 --> 00:03:27.196
+use the input function. Then enter a
+
+00:03:27.196 --> 00:03:31.357
+prompt. Enter your
+
+00:03:31.357 --> 00:03:34.156
+guess. There's one thing we want to
+
+00:03:34.156 --> 00:03:36.917
+check. Python number guessing game. Select a
+
+00:03:36.917 --> 00:03:39.156
+number between 1 and 100. Enter your
+
+00:03:39.156 --> 00:03:41.076
+guess. What if somebody doesn't type in
+
+00:03:41.076 --> 00:03:42.437
+a number like they type in the
+
+00:03:42.437 --> 00:03:45.397
+word pizza? We should let the user
+
+00:03:45.397 --> 00:03:48.477
+know that that's an invalid
+
+00:03:48.477 --> 00:03:51.877
+guess. We'll write the following if statement.
+
+00:03:51.877 --> 00:03:54.996
+If our guess use the
+
+00:03:54.996 --> 00:03:58.196
+is digit method. If our
+
+00:03:58.196 --> 00:04:01.156
+guess is a digit a number, then
+
+00:04:01.156 --> 00:04:03.397
+we will execute any code underneath this
+
+00:04:03.397 --> 00:04:05.397
+if statement. For the time being, I'll
+
+00:04:05.397 --> 00:04:07.277
+write pass. We'll get back to that
+
+00:04:07.277 --> 00:04:11.156
+later. Else we will do something else.
+
+00:04:11.156 --> 00:04:15.116
+Let's print the following. print
+
+00:04:15.116 --> 00:04:18.317
+invalid
+
+00:04:18.317 --> 00:04:21.237
+guess. Let's copy this print statement because
+
+00:04:21.237 --> 00:04:22.677
+I'm lazy and I don't feel like
+
+00:04:22.677 --> 00:04:27.036
+typing it out. Please
+
+00:04:27.036 --> 00:04:30.036
+select a number between our
+
+00:04:30.036 --> 00:04:32.837
+lowest number and our highest number. Let's
+
+00:04:32.837 --> 00:04:35.956
+try that again.
+
+00:04:35.956 --> 00:04:38.397
+I will guess pizza, which isn't a
+
+00:04:38.397 --> 00:04:41.397
+number. And we get the message invalid
+
+00:04:41.397 --> 00:04:43.797
+guess. Please select a number between 1
+
+00:04:43.797 --> 00:04:47.717
+and 100. All right, that works.
+
+00:04:47.717 --> 00:04:50.477
+Underneath our if statement, we'll write the
+
+00:04:50.477 --> 00:04:52.837
+following. Once we get a guess that
+
+00:04:52.837 --> 00:04:54.597
+is a digit, we need to convert
+
+00:04:54.597 --> 00:04:56.196
+it to a number because when you
+
+00:04:56.196 --> 00:04:59.237
+accept user input, it's a string. We
+
+00:04:59.237 --> 00:05:02.357
+will reassign our guess equal to type
+
+00:05:02.357 --> 00:05:08.116
+cast our guess as an integer.
+
+00:05:08.116 --> 00:05:10.517
+Then increase the number of guesses by
+
+00:05:10.517 --> 00:05:13.797
+one. Guesses plus equals 1 because
+
+00:05:13.797 --> 00:05:17.076
+we have already made one guess. Here's
+
+00:05:17.076 --> 00:05:20.277
+another scenario. What if somebody guesses
+
+00:05:20.277 --> 00:05:23.317
+a number outside of this range like
+
+00:05:23.317 --> 00:05:26.437
+one cajillion? Well, we
+
+00:05:26.437 --> 00:05:28.277
+should give a warning that that guess
+
+00:05:28.277 --> 00:05:31.637
+isn't valid.
+
+00:05:31.637 --> 00:05:34.677
+If our guess is lower
+
+00:05:34.677 --> 00:05:38.036
+than the lowest number
+
+00:05:38.036 --> 00:05:41.156
+or our guess is greater
+
+00:05:41.156 --> 00:05:44.437
+than the highest number,
+
+00:05:44.437 --> 00:05:47.797
+we will print the following.
+
+00:05:47.797 --> 00:05:51.996
+That number is out of
+
+00:05:51.996 --> 00:05:58.517
+range and I will reprompt the user.
+
+00:05:58.517 --> 00:06:00.357
+Please select a number between the lowest
+
+00:06:00.357 --> 00:06:03.837
+number and the highest
+
+00:06:03.837 --> 00:06:06.917
+number. Let's perform a test run.
+
+00:06:06.917 --> 00:06:10.677
+I will guess one cajillion.
+
+00:06:10.677 --> 00:06:12.517
+That number is out of range. Please
+
+00:06:12.517 --> 00:06:15.797
+select a number between 1 and 100.
+
+00:06:15.797 --> 00:06:18.237
+We'll add an else if statement. Else
+
+00:06:18.237 --> 00:06:21.237
+if our guess
+
+00:06:21.237 --> 00:06:23.956
+is less than our answer, we will
+
+00:06:23.956 --> 00:06:27.237
+print the following.
+
+00:06:27.237 --> 00:06:32.557
+too low. Try
+
+00:06:32.557 --> 00:06:36.437
+again. Else if our guess
+
+00:06:36.437 --> 00:06:39.877
+is greater than our answer,
+
+00:06:39.877 --> 00:06:43.076
+we will print to
+
+00:06:43.076 --> 00:06:46.116
+high. Try again. If
+
+00:06:46.116 --> 00:06:49.156
+our guess isn't less than our answer
+
+00:06:49.156 --> 00:06:50.996
+and our guess isn't greater than our
+
+00:06:50.996 --> 00:06:53.076
+answer, that means we must have the
+
+00:06:53.076 --> 00:06:56.517
+correct answer. within an else statement
+
+00:06:56.517 --> 00:07:00.477
+we will print. I'll use an F
+
+00:07:00.477 --> 00:07:03.477
+string. Correct.
+
+00:07:03.477 --> 00:07:06.677
+The answer was insert
+
+00:07:06.677 --> 00:07:10.116
+our answer, our answer variable.
+
+00:07:10.116 --> 00:07:13.196
+Then print the number of guesses it
+
+00:07:13.196 --> 00:07:17.076
+took. Number of guesses.
+
+00:07:17.076 --> 00:07:20.597
+Add a placeholder. Place in our guesses
+
+00:07:20.597 --> 00:07:23.076
+within the placeholder. Now to escape the
+
+00:07:23.076 --> 00:07:25.477
+while loop, we will take our boolean
+
+00:07:25.477 --> 00:07:28.317
+variable of is running, which is normally
+
+00:07:28.317 --> 00:07:30.677
+true, and set that to be false
+
+00:07:30.677 --> 00:07:33.477
+to escape. And that should be all
+
+00:07:33.477 --> 00:07:35.597
+we need. Let's run this one last
+
+00:07:35.597 --> 00:07:38.437
+time. Python number guessing game. Select a
+
+00:07:38.437 --> 00:07:41.637
+number between 1 and 100. Let's select
+
+00:07:41.637 --> 00:07:44.277
+a number right in the middle. 50.
+
+00:07:44.277 --> 00:07:46.517
+Too low. Try again. So the number
+
+00:07:46.517 --> 00:07:49.677
+is between 50 and 100.
+
+00:07:49.677 --> 00:07:52.677
+75. Too high. It's between
+
+00:07:52.677 --> 00:07:56.717
+50 and 75. Then
+
+00:07:56.717 --> 00:08:01.837
+62. Too high.
+
+00:08:01.837 --> 00:08:06.477
+56. 53.
+
+00:08:06.477 --> 00:08:09.717
+55. Correct. The answer was 55.
+
+00:08:09.717 --> 00:08:12.996
+Number of guesses. It took me six.
+
+00:08:12.996 --> 00:08:15.076
+All right, everybody. That is a Python
+
+00:08:15.076 --> 00:08:17.557
+number guessing game you yourself can create
+
+00:08:17.557 --> 00:08:21.557
+as a mini project.
+
+00:08:21.557 --> 00:08:21.617
+Hey everybody. In today's topic, I thought
+

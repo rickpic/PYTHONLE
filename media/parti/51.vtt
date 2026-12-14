@@ -1,0 +1,278 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.453
+to talk about duct typing in Python.
+
+00:00:01.453 --> 00:00:03.573
+Duct typing is another way to achieve
+
+00:00:03.573 --> 00:00:06.733
+polymorphism besides using inheritance. Objects
+
+00:00:06.733 --> 00:00:08.091
+can be treated as if they're a
+
+00:00:08.091 --> 00:00:09.851
+different type as long as they meet
+
+00:00:09.851 --> 00:00:12.413
+the minimum necessary attributes and methods required
+
+00:00:12.413 --> 00:00:15.053
+of them. It follows this adage. If
+
+00:00:15.053 --> 00:00:17.053
+it looks like a duck and quacks
+
+00:00:17.053 --> 00:00:18.893
+like a duck, it must be a
+
+00:00:18.893 --> 00:00:21.691
+duck. As long as an object resembles
+
+00:00:21.691 --> 00:00:23.851
+another, it could also be treated of
+
+00:00:23.851 --> 00:00:26.413
+that type. So in this example, let's
+
+00:00:26.413 --> 00:00:29.453
+create a class of animal.
+
+00:00:29.453 --> 00:00:31.931
+We will have a class attribute of
+
+00:00:31.931 --> 00:00:34.813
+alive. If you're an animal, you will
+
+00:00:34.813 --> 00:00:37.133
+have an attribute of alive. You're a
+
+00:00:37.133 --> 00:00:40.413
+living creature. Let's create a class
+
+00:00:40.413 --> 00:00:43.293
+of dog. The dog class will inherit
+
+00:00:43.293 --> 00:00:46.091
+from the animal class. They will inherit
+
+00:00:46.091 --> 00:00:49.053
+the alive attribute. Let's also define a
+
+00:00:49.053 --> 00:00:51.691
+speak method. If you're a dog, you
+
+00:00:51.691 --> 00:00:55.413
+gain the ability to speak. We will
+
+00:00:55.413 --> 00:00:58.493
+print woof. Then we'll create
+
+00:00:58.493 --> 00:01:02.011
+a cat class. Class
+
+00:01:02.011 --> 00:01:05.293
+cat inherits from animal. For the speak
+
+00:01:05.293 --> 00:01:09.053
+method, we will print meow.
+
+00:01:09.053 --> 00:01:11.053
+Let's create a list of animals. What
+
+00:01:11.053 --> 00:01:13.053
+do these two classes have in common?
+
+00:01:13.053 --> 00:01:16.011
+They both can be considered animals. Let's
+
+00:01:16.011 --> 00:01:18.893
+create a list of animals. We will
+
+00:01:18.893 --> 00:01:21.851
+construct a dog object and a cat
+
+00:01:21.851 --> 00:01:24.493
+object. If I was to write a
+
+00:01:24.493 --> 00:01:27.611
+for loop for every animal
+
+00:01:27.611 --> 00:01:30.973
+in my list of animals,
+
+00:01:30.973 --> 00:01:33.973
+have each animal use its speak
+
+00:01:33.973 --> 00:01:37.053
+method, which will result in the
+
+00:01:37.053 --> 00:01:39.453
+dog going woof, the cat going meow,
+
+00:01:39.453 --> 00:01:42.573
+they're both speaking. What if we add
+
+00:01:42.573 --> 00:01:44.253
+a class that has nothing to do
+
+00:01:44.253 --> 00:01:47.851
+with animals like class
+
+00:01:47.851 --> 00:01:51.133
+car? Cars will have a
+
+00:01:51.133 --> 00:01:54.813
+horn method. That's how they speak.
+
+00:01:54.813 --> 00:01:57.893
+When you honk the horn, you will
+
+00:01:57.893 --> 00:02:01.213
+print honk. Within
+
+00:02:01.213 --> 00:02:03.691
+my list of animals, let's create a
+
+00:02:03.691 --> 00:02:06.011
+car object. It really doesn't belong in
+
+00:02:06.011 --> 00:02:09.973
+here, but let's see what
+
+00:02:09.973 --> 00:02:12.893
+happens. We have an attribute error. Car
+
+00:02:12.893 --> 00:02:16.333
+object has no attribute speak.
+
+00:02:16.333 --> 00:02:19.453
+Our car object doesn't have the minimum
+
+00:02:19.453 --> 00:02:22.493
+necessary attributes and methods.
+
+00:02:22.493 --> 00:02:24.893
+When iterating through this list of animals,
+
+00:02:24.893 --> 00:02:27.691
+we're calling each animal speak method, which
+
+00:02:27.691 --> 00:02:30.493
+our car object doesn't have, but it
+
+00:02:30.493 --> 00:02:32.653
+does have a horn method. So, what
+
+00:02:32.653 --> 00:02:35.413
+if we rename our horn method as
+
+00:02:35.413 --> 00:02:39.653
+speak? Maybe it's an AI car or
+
+00:02:39.653 --> 00:02:42.493
+something. Well, this would work. The dog
+
+00:02:42.493 --> 00:02:44.653
+goes woof. The cat goes meow. The
+
+00:02:44.653 --> 00:02:47.771
+car goes honk. So
+
+00:02:47.771 --> 00:02:51.053
+our car object, it quacks
+
+00:02:51.053 --> 00:02:53.453
+like a duck. We could consider it
+
+00:02:53.453 --> 00:02:56.173
+a duck. It has the minimum necessary
+
+00:02:56.173 --> 00:02:59.691
+methods to be considered an animal.
+
+00:02:59.691 --> 00:03:02.931
+Animals inherit this alive attribute. Let's utilize
+
+00:03:02.931 --> 00:03:06.733
+that. After the animal speaks,
+
+00:03:06.733 --> 00:03:10.253
+let's print their alive attribute.
+
+00:03:10.253 --> 00:03:13.771
+Print my animals alive attribute.
+
+00:03:13.771 --> 00:03:16.813
+my car object doesn't have that attribute.
+
+00:03:16.813 --> 00:03:19.373
+We get an attribute error. Car object
+
+00:03:19.373 --> 00:03:22.493
+has no attribute alive. But if
+
+00:03:22.493 --> 00:03:25.851
+I was to add that attribute
+
+00:03:25.851 --> 00:03:29.813
+alive equals
+
+00:03:29.813 --> 00:03:32.333
+false, we have true for the dog,
+
+00:03:32.333 --> 00:03:34.333
+it's living. True for the cat, it's
+
+00:03:34.333 --> 00:03:36.813
+living. But false for the car, it's
+
+00:03:36.813 --> 00:03:40.413
+not living. It's not a living creature.
+
+00:03:40.413 --> 00:03:43.531
+My car meets the minimum necessary requirements
+
+00:03:43.531 --> 00:03:45.691
+to be considered an animal. If I
+
+00:03:45.691 --> 00:03:48.771
+were to set this to be
+
+00:03:48.771 --> 00:03:50.733
+alive, well then it would be a
+
+00:03:50.733 --> 00:03:53.173
+living car. Kind of like the movie
+
+00:03:53.173 --> 00:03:56.333
+Cars. So with Python, duct typing
+
+00:03:56.333 --> 00:03:59.373
+is another way to achieve polymorphism besides
+
+00:03:59.373 --> 00:04:01.771
+using inheritance. As long as an object
+
+00:04:01.771 --> 00:04:04.653
+has the minimum necessary attributes and methods,
+
+00:04:04.653 --> 00:04:05.931
+you could treat it as a different
+
+00:04:05.931 --> 00:04:08.011
+type of object. If it looks like
+
+00:04:08.011 --> 00:04:10.173
+a duck and quacks like a duck,
+
+00:04:10.173 --> 00:04:12.173
+it must be a duck. And well
+
+00:04:12.173 --> 00:04:15.253
+everybody, that is duck typing in
+
+00:04:15.253 --> 00:04:16.583
+Python. Hey, what's going on everybody? Today
+

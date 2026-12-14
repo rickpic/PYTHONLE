@@ -1,0 +1,476 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.375
+So today we got to talk about
+
+00:00:01.375 --> 00:00:04.657
+both multiple and multi-level inheritance. We'll
+
+00:00:04.657 --> 00:00:07.375
+begin with multiple inheritance. That's when a
+
+00:00:07.375 --> 00:00:09.937
+child class inherits from more than one
+
+00:00:09.937 --> 00:00:12.737
+parent class. For example, a class of
+
+00:00:12.737 --> 00:00:15.215
+C can inherit the traits from both
+
+00:00:15.215 --> 00:00:18.017
+class A and B. In Python, you
+
+00:00:18.017 --> 00:00:20.657
+can have more than one parent. Multi-level
+
+00:00:20.657 --> 00:00:22.417
+inheritance we'll talk about near the end
+
+00:00:22.417 --> 00:00:24.657
+of this topic. So in this example,
+
+00:00:24.657 --> 00:00:27.975
+we're going to create two parent classes.
+
+00:00:27.975 --> 00:00:31.457
+prey. I'll write pass for now.
+
+00:00:31.457 --> 00:00:35.657
+And
+
+00:00:35.657 --> 00:00:40.215
+predator we'll create a class of
+
+00:00:40.215 --> 00:00:44.537
+rabbit, a class of
+
+00:00:44.537 --> 00:00:50.937
+hawk, then class
+
+00:00:50.937 --> 00:00:53.697
+fish. Rabbit, hawk, and fish are going
+
+00:00:53.697 --> 00:00:56.697
+to be children classes. Prey and
+
+00:00:56.697 --> 00:00:59.537
+predator will be parents. If one of
+
+00:00:59.537 --> 00:01:02.097
+these classes, rabbit, hawk, or fish, inherit
+
+00:01:02.097 --> 00:01:04.697
+from prey, they get the ability to
+
+00:01:04.697 --> 00:01:08.135
+flee. We will define a method of
+
+00:01:08.135 --> 00:01:10.417
+flee. All we'll do in this example
+
+00:01:10.417 --> 00:01:13.617
+is print the following text.
+
+00:01:13.617 --> 00:01:17.055
+This animal is fleeing.
+
+00:01:17.055 --> 00:01:19.215
+If you're a predator, you get the
+
+00:01:19.215 --> 00:01:22.257
+method to hunt. Define
+
+00:01:22.257 --> 00:01:25.497
+hunt. We will
+
+00:01:25.497 --> 00:01:30.617
+print this animal is
+
+00:01:30.617 --> 00:01:33.697
+hunting. Rabbits, they will inherit from the
+
+00:01:33.697 --> 00:01:36.657
+prey class. They're typically not predators except
+
+00:01:36.657 --> 00:01:38.497
+that one rabbit in Montipython and the
+
+00:01:38.497 --> 00:01:41.295
+Holy Grail. That's the exception. Rabbit will
+
+00:01:41.295 --> 00:01:44.337
+inherit the prey class. Then it
+
+00:01:44.337 --> 00:01:47.457
+gets access to a flea method. Hawks
+
+00:01:47.457 --> 00:01:50.417
+are predators. They will inherit the predator
+
+00:01:50.417 --> 00:01:53.617
+class. Now fish, they will
+
+00:01:53.617 --> 00:01:56.657
+hunt smaller fish and flee from bigger
+
+00:01:56.657 --> 00:01:59.375
+fish. You can consider fish both prey
+
+00:01:59.375 --> 00:02:02.017
+and predators. So they will inherit both
+
+00:02:02.017 --> 00:02:05.697
+classes. We will use multiple inheritance.
+
+00:02:05.697 --> 00:02:07.617
+They will inherit everything from the prey
+
+00:02:07.617 --> 00:02:10.817
+class and the predator class. Now let's
+
+00:02:10.817 --> 00:02:12.257
+see if this does in fact work.
+
+00:02:12.257 --> 00:02:14.657
+Now we'll create a rabbit object. Rabbit
+
+00:02:14.657 --> 00:02:17.375
+equals rabbit. There are no parameter setup.
+
+00:02:17.375 --> 00:02:18.737
+We don't need to send any arguments
+
+00:02:18.737 --> 00:02:22.617
+to the constructor. hawk equals
+
+00:02:22.617 --> 00:02:26.215
+hawk and fish equals
+
+00:02:26.215 --> 00:02:28.737
+fish. So, let's take our rabbit object
+
+00:02:28.737 --> 00:02:31.257
+and they should have a flea method.
+
+00:02:31.257 --> 00:02:34.657
+Rabbit.flea method. This animal is fleeing,
+
+00:02:34.657 --> 00:02:36.177
+but they do not have a hunt
+
+00:02:36.177 --> 00:02:39.375
+method because they're not predators.
+
+00:02:39.375 --> 00:02:42.737
+Rabbit object has no attribute hunt.
+
+00:02:42.737 --> 00:02:46.497
+Hawks can hunt. They're predators.
+
+00:02:46.497 --> 00:02:49.135
+They inherited that method. This animal is
+
+00:02:49.135 --> 00:02:52.215
+hunting, but they can't flee. They're not
+
+00:02:52.215 --> 00:02:56.097
+prey. Hawk object has no attribute flee.
+
+00:02:56.097 --> 00:02:58.497
+Fish can do both. They inherit from
+
+00:02:58.497 --> 00:03:01.737
+the prey class and the predator
+
+00:03:01.737 --> 00:03:04.817
+class. Fish.fle. This animal
+
+00:03:04.817 --> 00:03:07.817
+is fleeing.
+
+00:03:07.817 --> 00:03:11.215
+Fish.unt. This animal is hunting. Children
+
+00:03:11.215 --> 00:03:12.895
+classes can inherit from more than one
+
+00:03:12.895 --> 00:03:14.817
+parent, which is what we did for
+
+00:03:14.817 --> 00:03:18.177
+fish. They are both prey and predators.
+
+00:03:18.177 --> 00:03:20.657
+Whereas in rabbits are just prey, hawks
+
+00:03:20.657 --> 00:03:22.657
+are just predators. If you need to
+
+00:03:22.657 --> 00:03:24.737
+inherit from more than one parent, you
+
+00:03:24.737 --> 00:03:26.737
+just add that additional class to the
+
+00:03:26.737 --> 00:03:30.135
+inheritance list. With multi-level
+
+00:03:30.135 --> 00:03:33.135
+inheritance, a parent can inherit from
+
+00:03:33.135 --> 00:03:36.975
+another parent. We will create a class
+
+00:03:36.975 --> 00:03:40.295
+of animal. And for now, I'll write
+
+00:03:40.295 --> 00:03:43.055
+pass. Prey and predator are going to
+
+00:03:43.055 --> 00:03:45.617
+inherit from the animal class. So, we
+
+00:03:45.617 --> 00:03:49.737
+need to add animal to each inheritance
+
+00:03:49.737 --> 00:03:52.975
+list. Let's say if you're an animal,
+
+00:03:52.975 --> 00:03:55.697
+you get a method to eat. All
+
+00:03:55.697 --> 00:03:58.857
+animals will eat.
+
+00:03:58.857 --> 00:04:02.135
+Print this animal is
+
+00:04:02.135 --> 00:04:07.337
+eating and you can sleep. Define
+
+00:04:07.337 --> 00:04:10.895
+sleep. Print this
+
+00:04:10.895 --> 00:04:15.215
+animal is sleeping.
+
+00:04:15.215 --> 00:04:18.177
+So think of rabbit, hawk, and fish
+
+00:04:18.177 --> 00:04:21.777
+as children classes. Prey and predator
+
+00:04:21.777 --> 00:04:24.895
+are those classes parents, and animal
+
+00:04:24.895 --> 00:04:27.937
+is the grandparent. Prey and predator will
+
+00:04:27.937 --> 00:04:31.135
+inherit everything that the animal class has.
+
+00:04:31.135 --> 00:04:33.777
+Rabbit, hawk, and fish will inherit everything
+
+00:04:33.777 --> 00:04:36.497
+the prey and predator classes have. So
+
+00:04:36.497 --> 00:04:38.975
+now our rabbit, hawk, and fish classes
+
+00:04:38.975 --> 00:04:41.135
+should have the ability to eat and
+
+00:04:41.135 --> 00:04:45.017
+sleep. And we'll test that.
+
+00:04:45.017 --> 00:04:49.097
+Rabbit. This animal is eating.
+
+00:04:49.097 --> 00:04:52.177
+Rabbit. This animal is sleeping. Let's
+
+00:04:52.177 --> 00:04:55.777
+check out fish. fish fish.
+
+00:04:55.777 --> 00:04:59.697
+This animal is eating. Fish.
+
+00:04:59.697 --> 00:05:02.975
+This animal is sleeping. Okay,
+
+00:05:02.975 --> 00:05:04.577
+we're going to expand upon our example
+
+00:05:04.577 --> 00:05:07.697
+a little bit. Let me zoom out.
+
+00:05:07.697 --> 00:05:09.457
+Each of our objects is going to
+
+00:05:09.457 --> 00:05:11.697
+have a name. Our rabbit will have
+
+00:05:11.697 --> 00:05:14.975
+a first name of bugs. Hawk will
+
+00:05:14.975 --> 00:05:18.097
+be Tony as in Tony Hawk. Our
+
+00:05:18.097 --> 00:05:21.697
+fish will be Nemo.
+
+00:05:21.697 --> 00:05:23.375
+Within our classes, we don't have any
+
+00:05:23.375 --> 00:05:26.577
+constructor set up. In which class should
+
+00:05:26.577 --> 00:05:29.777
+we assign the name attribute? Let's
+
+00:05:29.777 --> 00:05:33.135
+do so within our animal class.
+
+00:05:33.135 --> 00:05:36.577
+So, we will define a constructor
+
+00:05:36.577 --> 00:05:40.017
+to assign these attributes. we will receive
+
+00:05:40.017 --> 00:05:44.215
+a name. We'll assign
+
+00:05:44.215 --> 00:05:47.215
+self.name equals name. Now, with
+
+00:05:47.215 --> 00:05:49.697
+these other classes, if you're not assigning
+
+00:05:49.697 --> 00:05:51.617
+any attributes or if you don't need
+
+00:05:51.617 --> 00:05:54.177
+any other initialization logic, you don't need
+
+00:05:54.177 --> 00:05:57.457
+a constructor. We'll implicitly use the constructor
+
+00:05:57.457 --> 00:06:00.657
+we inherit from the parent. Let's convert
+
+00:06:00.657 --> 00:06:02.257
+each of these print statements to an
+
+00:06:02.257 --> 00:06:07.135
+fstring.
+
+00:06:07.135 --> 00:06:18.375
+Replace animal with
+
+00:06:18.375 --> 00:06:21.375
+self.name. Now let's have our rabbit
+
+00:06:21.375 --> 00:06:24.537
+use the eat
+
+00:06:24.537 --> 00:06:30.937
+method. Oh, we should get rid of
+
+00:06:30.937 --> 00:06:34.295
+this. There we go. Bugs is
+
+00:06:34.295 --> 00:06:37.457
+eating rabbit.
+
+00:06:37.457 --> 00:06:41.097
+Bugs is sleeping. Rabbit
+
+00:06:41.097 --> 00:06:44.097
+flee. Bugs is fleeing. Let's check out
+
+00:06:44.097 --> 00:06:46.257
+our hawk. Hawks don't have a flea
+
+00:06:46.257 --> 00:06:50.375
+method because they're predators, not
+
+00:06:50.375 --> 00:06:53.857
+prey. Let's eat. Tony is eating.
+
+00:06:53.857 --> 00:06:57.777
+Let's sleep. Tony is sleeping.
+
+00:06:57.777 --> 00:07:00.937
+Let's hunt. Tony is
+
+00:07:00.937 --> 00:07:03.937
+hunting. Let's check our fish next.
+
+00:07:03.937 --> 00:07:06.577
+Our fish can eat. Nemo is eating.
+
+00:07:06.577 --> 00:07:10.497
+Our fish can sleep. Nemo is sleeping.
+
+00:07:10.497 --> 00:07:13.577
+They can flee. Nemo is
+
+00:07:13.577 --> 00:07:16.895
+fleeing and hunt.
+
+00:07:16.895 --> 00:07:19.937
+Nemo is hunting. Okay, everybody. That is
+
+00:07:19.937 --> 00:07:23.295
+both multiple and multi-level inheritance.
+
+00:07:23.295 --> 00:07:26.337
+With multiple inheritance, a child can
+
+00:07:26.337 --> 00:07:29.055
+inherit from more than one parent class.
+
+00:07:29.055 --> 00:07:31.135
+You just add each additional class to
+
+00:07:31.135 --> 00:07:34.457
+the inheritance list. With multi-level
+
+00:07:34.457 --> 00:07:37.135
+inheritance, a child can inherit from a
+
+00:07:37.135 --> 00:07:40.257
+parent which inherits from another parent.
+
+00:07:40.257 --> 00:07:42.895
+Class C can inherit from B where
+
+00:07:42.895 --> 00:07:45.777
+class B inherits from A. Think of
+
+00:07:45.777 --> 00:07:47.537
+C as the child, B is the
+
+00:07:47.537 --> 00:07:50.657
+parent and A as the grandparent. C
+
+00:07:50.657 --> 00:07:52.737
+will have all the attributes and methods
+
+00:07:52.737 --> 00:07:55.215
+even available within the grandparent class of
+
+00:07:55.215 --> 00:07:57.537
+A. And well everybody that is both
+
+00:07:57.537 --> 00:08:01.215
+multiple and multi-level inheritance in Python.
+
+00:08:01.215 --> 00:08:03.135
+Hey everybody. So today I got to
+
+00:08:03.135 --> 00:08:03.333
+talk about the super function in Python.
+

@@ -1,0 +1,920 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.959
+Python. Hello friends, it's me again. Today
+
+00:00:01.959 --> 00:00:05.159
+I need to explain arbitrary arguments. Arbitrary
+
+00:00:05.159 --> 00:00:07.880
+meaning a varying amount of arguments. We
+
+00:00:07.880 --> 00:00:09.239
+don't know how many arguments the user
+
+00:00:09.239 --> 00:00:10.279
+is going to pass in when they
+
+00:00:10.279 --> 00:00:12.600
+invoke a function. To accept a varying
+
+00:00:12.600 --> 00:00:14.760
+amount of arguments, developers tend to use
+
+00:00:14.760 --> 00:00:18.119
+these parameters of args and quarks.
+
+00:00:18.119 --> 00:00:21.600
+Args means arguments. Quarks means keyword
+
+00:00:21.600 --> 00:00:24.360
+arguments. You would want to prefix each
+
+00:00:24.360 --> 00:00:26.840
+of these parameters with the unpacking operator,
+
+00:00:26.840 --> 00:00:28.680
+which is an asterisk. When you invoke
+
+00:00:28.680 --> 00:00:30.999
+a function that has args or quarks
+
+00:00:30.999 --> 00:00:33.159
+as parameters, you will pack all of
+
+00:00:33.159 --> 00:00:35.800
+those arguments into a tpple if it's
+
+00:00:35.800 --> 00:00:38.279
+args or a dictionary if the parameter
+
+00:00:38.279 --> 00:00:40.999
+is quarks. Let's go over an example.
+
+00:00:40.999 --> 00:00:43.400
+I will create a function to add
+
+00:00:43.400 --> 00:00:46.640
+two numbers together. define add
+
+00:00:46.640 --> 00:00:49.800
+function there will be two parameters
+
+00:00:49.800 --> 00:00:52.840
+a comma b all I'm
+
+00:00:52.840 --> 00:00:56.800
+going to do is return a +
+
+00:00:56.800 --> 00:00:59.480
+b I will invoke this function pass
+
+00:00:59.480 --> 00:01:01.560
+in two arguments because we have two
+
+00:01:01.560 --> 00:01:04.680
+parameters set up one 2 then I'm
+
+00:01:04.680 --> 00:01:07.920
+going to print the
+
+00:01:07.920 --> 00:01:11.159
+result big surprise there my function return
+
+00:01:11.159 --> 00:01:13.239
+three all right well what if I
+
+00:01:13.239 --> 00:01:15.560
+would like to pass in three parameters
+
+00:01:15.560 --> 00:01:17.800
+this time. Well, I can no longer
+
+00:01:17.800 --> 00:01:20.600
+use this function. The add function takes
+
+00:01:20.600 --> 00:01:23.560
+two positional arguments, but three were given.
+
+00:01:23.560 --> 00:01:25.640
+I could modify this function so that
+
+00:01:25.640 --> 00:01:27.640
+it could accept a varying amount of
+
+00:01:27.640 --> 00:01:30.760
+arguments, any amount. I'm going to replace
+
+00:01:30.760 --> 00:01:33.800
+the parameters with asterisk then
+
+00:01:33.800 --> 00:01:36.920
+the word args meaning arguments. So when
+
+00:01:36.920 --> 00:01:39.159
+we use the unpacking operator, what's going
+
+00:01:39.159 --> 00:01:40.680
+to happen now is that with the
+
+00:01:40.680 --> 00:01:42.999
+arguments that we pass into this function,
+
+00:01:42.999 --> 00:01:44.520
+we will pack them all into a
+
+00:01:44.520 --> 00:01:46.600
+tpple. And if you don't believe me,
+
+00:01:46.600 --> 00:01:49.079
+let's test it. I'm going to print
+
+00:01:49.079 --> 00:01:52.360
+the type of args.
+
+00:01:52.360 --> 00:01:53.720
+Then I'm going to remove this print
+
+00:01:53.720 --> 00:01:57.320
+statement for now. My parameter args
+
+00:01:57.320 --> 00:01:58.600
+is a tpple that I could work
+
+00:01:58.600 --> 00:02:00.600
+with. We can use the built-in methods
+
+00:02:00.600 --> 00:02:02.520
+of this tpple or we could iterate
+
+00:02:02.520 --> 00:02:05.640
+over it. I'm going to iterate over
+
+00:02:05.640 --> 00:02:08.840
+this tpple for every arg
+
+00:02:08.840 --> 00:02:12.279
+in args for every argument
+
+00:02:12.279 --> 00:02:14.920
+in arguments. What we'll do is create
+
+00:02:14.920 --> 00:02:16.920
+a variable named total to keep track
+
+00:02:16.920 --> 00:02:20.039
+of the total. Total
+
+00:02:20.039 --> 00:02:22.999
+plus equals the current arg that we're
+
+00:02:22.999 --> 00:02:25.480
+iterating over. Then at the end I
+
+00:02:25.480 --> 00:02:28.760
+will return the total.
+
+00:02:28.760 --> 00:02:31.959
+Let's print the result. Print. Add these
+
+00:02:31.959 --> 00:02:34.760
+three numbers together. There we are. My
+
+00:02:34.760 --> 00:02:36.680
+total is six. Then we can pass
+
+00:02:36.680 --> 00:02:38.880
+in any amount of arguments. Four this
+
+00:02:38.880 --> 00:02:41.959
+time, maybe five
+
+00:02:41.959 --> 00:02:45.079
+or even one.
+
+00:02:45.079 --> 00:02:47.800
+With my parameter args, you can change
+
+00:02:47.800 --> 00:02:50.760
+this name to something else like nums
+
+00:02:50.760 --> 00:02:55.039
+meaning numbers for every num in
+
+00:02:55.039 --> 00:02:58.840
+nums. Total plus equals num.
+
+00:02:58.840 --> 00:03:00.840
+This would work too. The name of
+
+00:03:00.840 --> 00:03:02.920
+the parameter isn't as important as the
+
+00:03:02.920 --> 00:03:06.360
+unpacking operator. Just by typical naming conventions,
+
+00:03:06.360 --> 00:03:08.680
+people tend to stick with args. But
+
+00:03:08.680 --> 00:03:11.560
+the parameter name can vary. Let's try
+
+00:03:11.560 --> 00:03:14.279
+a different example. Let's create a function
+
+00:03:14.279 --> 00:03:18.320
+to display somebody's name. Display
+
+00:03:18.320 --> 00:03:20.999
+name. We will accept a varying amount
+
+00:03:20.999 --> 00:03:24.199
+of arguments. Use the unpacking operator.
+
+00:03:24.199 --> 00:03:26.360
+Then follow the unpacking operator with the
+
+00:03:26.360 --> 00:03:30.279
+unique parameter name. For every arg
+
+00:03:30.279 --> 00:03:33.480
+in args, let's
+
+00:03:33.480 --> 00:03:36.760
+print each argument. Then replace
+
+00:03:36.760 --> 00:03:38.680
+the ending character of my print statement
+
+00:03:38.680 --> 00:03:41.720
+with a space. Now sometimes
+
+00:03:41.720 --> 00:03:43.959
+people can have a varying number of
+
+00:03:43.959 --> 00:03:45.720
+names in their full name. There can
+
+00:03:45.720 --> 00:03:47.560
+be a first name, middle name, last
+
+00:03:47.560 --> 00:03:50.840
+name, maiden name, a title, etc. So,
+
+00:03:50.840 --> 00:03:53.239
+I'm going to pass in just a
+
+00:03:53.239 --> 00:03:57.920
+first name and a last name.
+
+00:03:57.920 --> 00:04:01.360
+Spongebob
+
+00:04:01.360 --> 00:04:03.480
+Squarepants. If I need to add a
+
+00:04:03.480 --> 00:04:06.999
+middle name, I can do that. Spongebob
+
+00:04:06.999 --> 00:04:10.560
+Herald Squarepants or a
+
+00:04:10.560 --> 00:04:15.999
+title Dr. Spongebob Herald
+
+00:04:15.999 --> 00:04:20.680
+Squarepants. The third
+
+00:04:20.680 --> 00:04:22.440
+Yeah, as I was saying with the
+
+00:04:22.440 --> 00:04:25.640
+unpacking operator followed by a unique parameter
+
+00:04:25.640 --> 00:04:27.800
+name, you can pack all of these
+
+00:04:27.800 --> 00:04:30.920
+arguments into a tuple which you can
+
+00:04:30.920 --> 00:04:33.920
+use within this function. Now let's discuss
+
+00:04:33.920 --> 00:04:37.560
+quarks. You use two unpacking operators.
+
+00:04:37.560 --> 00:04:39.800
+Then typically people follow this with the
+
+00:04:39.800 --> 00:04:42.840
+word quarks meaning keyword arguments.
+
+00:04:42.840 --> 00:04:45.400
+It allows you to pass multiple keyword
+
+00:04:45.400 --> 00:04:47.239
+arguments which we discussed in the last
+
+00:04:47.239 --> 00:04:49.239
+topic. I think this would be great
+
+00:04:49.239 --> 00:04:52.480
+for an address. Define
+
+00:04:52.480 --> 00:04:56.640
+print address
+
+00:04:56.640 --> 00:04:59.720
+function. Use double asterisks.
+
+00:04:59.720 --> 00:05:01.159
+Then we can add a parameter name,
+
+00:05:01.159 --> 00:05:04.279
+but people usually stick with quarks, meaning
+
+00:05:04.279 --> 00:05:07.159
+keyword arguments. Just as a placeholder, I'm
+
+00:05:07.159 --> 00:05:08.920
+going to type pass. Pass doesn't do
+
+00:05:08.920 --> 00:05:10.600
+anything. I want this program to be
+
+00:05:10.600 --> 00:05:12.119
+able to run. We'll get back to
+
+00:05:12.119 --> 00:05:14.760
+this function momentarily. I'm going to invoke
+
+00:05:14.760 --> 00:05:18.159
+this function. print
+
+00:05:18.159 --> 00:05:21.360
+address. Then pass in multiple keyword
+
+00:05:21.360 --> 00:05:23.800
+arguments. With an address, you would typically
+
+00:05:23.800 --> 00:05:26.999
+have a street,
+
+00:05:26.999 --> 00:05:30.800
+a city,
+
+00:05:30.800 --> 00:05:33.079
+state. Depending on what country you live
+
+00:05:33.079 --> 00:05:34.520
+in, you may have more or less
+
+00:05:34.520 --> 00:05:36.760
+of these keyword arguments. I live in
+
+00:05:36.760 --> 00:05:39.560
+the United States. We have a state.
+
+00:05:39.560 --> 00:05:42.680
+Then a zip code. Okay. My
+
+00:05:42.680 --> 00:05:45.079
+street will be I'm just making something
+
+00:05:45.079 --> 00:05:48.999
+up here. One, two, three. Fake street.
+
+00:05:48.999 --> 00:05:53.279
+City will be Detroit,
+
+00:05:53.279 --> 00:05:56.800
+state, Michigan. Zip
+
+00:05:56.800 --> 00:06:00.199
+code 5 43 2 1.
+
+00:06:00.199 --> 00:06:01.640
+Just to make this look better, I'm
+
+00:06:01.640 --> 00:06:02.920
+going to place each of these keyword
+
+00:06:02.920 --> 00:06:04.840
+arguments on a new line. For me,
+
+00:06:04.840 --> 00:06:06.840
+that's just more readable, but you do
+
+00:06:06.840 --> 00:06:08.880
+you. When I pass in these keyword
+
+00:06:08.880 --> 00:06:12.320
+arguments, we will pack them into a
+
+00:06:12.320 --> 00:06:15.640
+dictionary. Just to prove it, let's print
+
+00:06:15.640 --> 00:06:18.640
+the type of
+
+00:06:18.640 --> 00:06:21.920
+quarks. Look at that class
+
+00:06:21.920 --> 00:06:24.600
+dictionary. Within this function, you can treat
+
+00:06:24.600 --> 00:06:27.079
+quarks as if it's a dictionary. There's
+
+00:06:27.079 --> 00:06:28.999
+a lot of built-in methods. Or we
+
+00:06:28.999 --> 00:06:31.320
+could iterate over the keys, the values,
+
+00:06:31.320 --> 00:06:33.800
+or both. to iterate over the values.
+
+00:06:33.800 --> 00:06:37.480
+Let's say for every value in
+
+00:06:37.480 --> 00:06:42.720
+our dictionary quarks dot values
+
+00:06:42.720 --> 00:06:46.720
+method print every
+
+00:06:46.720 --> 00:06:49.800
+value. Here's all the values
+
+00:06:49.800 --> 00:06:52.039
+for the keys. Let's change this for
+
+00:06:52.039 --> 00:06:55.600
+loop to be for every key in
+
+00:06:55.600 --> 00:07:00.159
+quarks keys method print every
+
+00:07:00.159 --> 00:07:03.320
+key. Here are the keys for both.
+
+00:07:03.320 --> 00:07:06.640
+You could say for every key,
+
+00:07:06.640 --> 00:07:09.680
+value in quarks do items
+
+00:07:09.680 --> 00:07:12.520
+method print every key. Actually, let me
+
+00:07:12.520 --> 00:07:15.400
+turn this into an F string. Print
+
+00:07:15.400 --> 00:07:18.800
+every key
+
+00:07:18.800 --> 00:07:23.600
+colon
+
+00:07:23.600 --> 00:07:26.760
+value. The items method will return key
+
+00:07:26.760 --> 00:07:29.400
+value pairs. We can pass in a
+
+00:07:29.400 --> 00:07:32.680
+varying amount of keyword arguments. I'm
+
+00:07:32.680 --> 00:07:36.400
+going to add an apartment number. Apartment
+
+00:07:36.400 --> 00:07:41.039
+equals
+
+00:07:41.039 --> 00:07:44.039
+100. Our keyword argument of apartment
+
+00:07:44.039 --> 00:07:45.959
+was packed into a dictionary along with
+
+00:07:45.959 --> 00:07:48.279
+all these other keyword arguments. So that's
+
+00:07:48.279 --> 00:07:49.560
+kind of nice. We can pass in
+
+00:07:49.560 --> 00:07:52.039
+a varying amount of keyword arguments. Let's
+
+00:07:52.039 --> 00:07:53.959
+cover an exercise. We're going to use
+
+00:07:53.959 --> 00:07:58.119
+both args and quarks together.
+
+00:07:58.119 --> 00:08:01.999
+We will print a shipping label. Define
+
+00:08:01.999 --> 00:08:05.320
+shipping label function. The parameters
+
+00:08:05.320 --> 00:08:08.640
+will be both args,
+
+00:08:08.640 --> 00:08:10.840
+quarks. Then just for now, I'm going
+
+00:08:10.840 --> 00:08:13.159
+to write pass just so that this
+
+00:08:13.159 --> 00:08:14.920
+program will work for now. We'll fill
+
+00:08:14.920 --> 00:08:17.480
+in the shipping label function momentarily. When
+
+00:08:17.480 --> 00:08:20.360
+we invoke the shipping label function, we
+
+00:08:20.360 --> 00:08:23.800
+will first pass in any positional arguments
+
+00:08:23.800 --> 00:08:26.199
+followed by keyword arguments. and it won't
+
+00:08:26.199 --> 00:08:27.800
+work the other way around. I'll prove
+
+00:08:27.800 --> 00:08:30.440
+that in a little bit. So, let's
+
+00:08:30.440 --> 00:08:35.920
+say we have Dr.
+
+00:08:35.920 --> 00:08:39.800
+Spongebob Squarepants
+
+00:08:39.800 --> 00:08:42.999
+the third.
+
+00:08:42.999 --> 00:08:45.480
+Then I'll add my keyword arguments. I'm
+
+00:08:45.480 --> 00:08:46.440
+going to put this on a new
+
+00:08:46.440 --> 00:08:49.560
+line. Street equals 1
+
+00:08:49.560 --> 00:08:53.959
+2 3 fake street.
+
+00:08:53.959 --> 00:08:58.079
+Apartment equals
+
+00:08:58.079 --> 00:09:04.640
+100. City equals
+
+00:09:04.640 --> 00:09:09.199
+Detroit. State equals
+
+00:09:09.199 --> 00:09:12.360
+Michigan. Zip equals
+
+00:09:12.360 --> 00:09:15.480
+543 2 1. When we
+
+00:09:15.480 --> 00:09:17.640
+invoke this function, we have a mix
+
+00:09:17.640 --> 00:09:20.640
+of arbitrary positional arguments and
+
+00:09:20.640 --> 00:09:23.800
+arbitrary keyword arguments. This shipping
+
+00:09:23.800 --> 00:09:27.239
+label function is designed to accept both.
+
+00:09:27.239 --> 00:09:29.520
+You do need args first followed by
+
+00:09:29.520 --> 00:09:32.039
+quarks. This program will run. But if
+
+00:09:32.039 --> 00:09:33.999
+we have it the other way around,
+
+00:09:33.999 --> 00:09:37.239
+quarks followed by args,
+
+00:09:37.239 --> 00:09:39.400
+it's not going to function properly. You
+
+00:09:39.400 --> 00:09:42.159
+can see that we have a syntax
+
+00:09:42.159 --> 00:09:44.680
+error. With your parameters, make sure that
+
+00:09:44.680 --> 00:09:48.600
+your keyword arguments follow your positional arguments.
+
+00:09:48.600 --> 00:09:52.039
+Let's iterate over the positional arguments first.
+
+00:09:52.039 --> 00:09:55.119
+For every arg in
+
+00:09:55.119 --> 00:09:58.239
+args, let's print each
+
+00:09:58.239 --> 00:10:00.920
+arg. Then I will change the ending
+
+00:10:00.920 --> 00:10:02.680
+character of my print statement to be
+
+00:10:02.680 --> 00:10:05.720
+a space. Here's the name of the
+
+00:10:05.720 --> 00:10:07.800
+user who we're shipping something to with
+
+00:10:07.800 --> 00:10:10.920
+the shipping label function.
+
+00:10:10.920 --> 00:10:13.159
+I will print a new line. Then
+
+00:10:13.159 --> 00:10:15.680
+we will iterate over all the keyword
+
+00:10:15.680 --> 00:10:19.400
+arguments. For every value
+
+00:10:19.400 --> 00:10:22.840
+in my dictionary quarks
+
+00:10:22.840 --> 00:10:25.959
+dot values method, I
+
+00:10:25.959 --> 00:10:28.999
+will print each value.
+
+00:10:28.999 --> 00:10:30.760
+Then I will change the ending character
+
+00:10:30.760 --> 00:10:34.239
+of my print statement to be a
+
+00:10:34.239 --> 00:10:36.360
+space. All right, it's not looking too
+
+00:10:36.360 --> 00:10:39.079
+bad so far. If you were to
+
+00:10:39.079 --> 00:10:42.720
+remove some keyword arguments or some positional
+
+00:10:42.720 --> 00:10:45.640
+arguments, this should work still, which it
+
+00:10:45.640 --> 00:10:47.959
+does. I'm going to change the format
+
+00:10:47.959 --> 00:10:50.680
+of this address slightly. Let's add our
+
+00:10:50.680 --> 00:10:53.800
+street on one line, then the city,
+
+00:10:53.800 --> 00:10:55.600
+state, and zip code on the next
+
+00:10:55.600 --> 00:10:58.959
+line. Let's get rid of this for
+
+00:10:58.959 --> 00:11:01.400
+loop. To print the street, I'm going
+
+00:11:01.400 --> 00:11:04.360
+to print use an F string. add
+
+00:11:04.360 --> 00:11:07.999
+a placeholder
+
+00:11:07.999 --> 00:11:11.720
+quarks.get method. I'm going to get the
+
+00:11:11.720 --> 00:11:14.520
+street key. With this get method, you'll
+
+00:11:14.520 --> 00:11:16.199
+probably need to place them within single
+
+00:11:16.199 --> 00:11:18.600
+quotes because if you use double quotes,
+
+00:11:18.600 --> 00:11:20.440
+Python gets confused as to where this
+
+00:11:20.440 --> 00:11:24.199
+fring ends. We will use single quotes.
+
+00:11:24.199 --> 00:11:26.279
+Let's test it. All right, we have
+
+00:11:26.279 --> 00:11:28.680
+a street. On the next line, we
+
+00:11:28.680 --> 00:11:33.760
+will print the city, state, and zip.
+
+00:11:33.760 --> 00:11:39.199
+print ft string placeholder
+
+00:11:39.199 --> 00:11:42.360
+quarks.get within single quotes
+
+00:11:42.360 --> 00:11:47.520
+the city I'll add another
+
+00:11:47.520 --> 00:11:50.800
+placeholder
+
+00:11:50.800 --> 00:11:54.520
+quarks.get state
+
+00:11:54.520 --> 00:11:58.640
+then
+
+00:11:58.640 --> 00:12:01.640
+quarks.getzip. Let's see what we have. All
+
+00:12:01.640 --> 00:12:04.760
+right, not too bad. What if the
+
+00:12:04.760 --> 00:12:08.520
+user has an apartment keyword? Apartment equals
+
+00:12:08.520 --> 00:12:12.199
+number 100.
+
+00:12:12.199 --> 00:12:14.039
+Well, we should probably add that too.
+
+00:12:14.039 --> 00:12:16.360
+Within this top print statement, I will
+
+00:12:16.360 --> 00:12:19.880
+add another placeholder. Invoke
+
+00:12:19.880 --> 00:12:22.840
+the get method of the dictionary. The
+
+00:12:22.840 --> 00:12:26.279
+key we are looking for is apartment
+
+00:12:26.279 --> 00:12:29.159
+Dr. Spongebob Squarepants 23 Fake Street, apartment
+
+00:12:29.159 --> 00:12:32.999
+number 100, Detroit, Michigan 54321.
+
+00:12:32.999 --> 00:12:34.760
+What if our print statement is set
+
+00:12:34.760 --> 00:12:36.760
+up to display a street and an
+
+00:12:36.760 --> 00:12:39.999
+apartment, but the user doesn't have an
+
+00:12:39.999 --> 00:12:42.999
+apartment? This would display none, and we
+
+00:12:42.999 --> 00:12:45.239
+don't want that. I'm thinking what we'll
+
+00:12:45.239 --> 00:12:47.560
+do is we'll place this print statement
+
+00:12:47.560 --> 00:12:50.760
+within an if statement. What
+
+00:12:50.760 --> 00:12:53.840
+we'll check is
+
+00:12:53.840 --> 00:13:00.320
+if apartment in
+
+00:13:00.320 --> 00:13:03.400
+quarks. If there's an apartment key
+
+00:13:03.400 --> 00:13:06.520
+in quarks, our dictionary, then print
+
+00:13:06.520 --> 00:13:09.560
+this line.
+
+00:13:09.560 --> 00:13:13.079
+Else we will print
+
+00:13:13.079 --> 00:13:17.680
+just the
+
+00:13:17.680 --> 00:13:20.440
+street. The person doesn't have an apartment.
+
+00:13:20.440 --> 00:13:22.999
+We won't print the apartment then. But
+
+00:13:22.999 --> 00:13:25.440
+if they do have an apartment, apartment
+
+00:13:25.440 --> 00:13:28.920
+equals number 100,
+
+00:13:28.920 --> 00:13:31.720
+then we will 123 Fake Street, apartment
+
+00:13:31.720 --> 00:13:35.320
+number 100. Here's a challenge round.
+
+00:13:35.320 --> 00:13:36.680
+What if a user has a PO
+
+00:13:36.680 --> 00:13:41.199
+box? Let's change apartment to PO
+
+00:13:41.199 --> 00:13:44.760
+box. The string will be PO
+
+00:13:44.760 --> 00:13:47.920
+box number 100,1. I
+
+00:13:47.920 --> 00:13:51.320
+suppose I'll add an else- if statement.
+
+00:13:51.320 --> 00:13:54.720
+else if
+
+00:13:54.720 --> 00:13:57.880
+PO box in
+
+00:13:57.880 --> 00:14:01.239
+our dictionary quarks.
+
+00:14:01.239 --> 00:14:04.039
+Let's print the street. I'll copy this
+
+00:14:04.039 --> 00:14:07.640
+line, paste it,
+
+00:14:07.640 --> 00:14:10.880
+followed by a second print
+
+00:14:10.880 --> 00:14:17.279
+statement. Quarks.getp
+
+00:14:17.279 --> 00:14:20.279
+box. There we are. Dr. for Spongebob
+
+00:14:20.279 --> 00:14:24.119
+Squarepants 123 Fake Street PO Box 10001
+
+00:14:24.119 --> 00:14:27.159
+Detroit Michigan 54321. All right,
+
+00:14:27.159 --> 00:14:29.800
+everybody. Those are arbitrary arguments. When you
+
+00:14:29.800 --> 00:14:31.640
+invoke a function, you can pass in
+
+00:14:31.640 --> 00:14:34.279
+a varying amount of arguments. Set up
+
+00:14:34.279 --> 00:14:36.440
+your parameter to be args for a
+
+00:14:36.440 --> 00:14:40.119
+varying amount of non-keyword arguments or quarks
+
+00:14:40.119 --> 00:14:43.079
+for a varying amount of keyword arguments.
+
+00:14:43.079 --> 00:14:44.360
+You can set up both in your
+
+00:14:44.360 --> 00:14:46.840
+parameters, which we did for this exercise.
+
+00:14:46.840 --> 00:14:49.640
+And well everybody those are arbitrary arguments
+
+00:14:49.640 --> 00:14:53.333
+in Python.
+

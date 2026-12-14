@@ -1,0 +1,443 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.090
+default arguments in Python.
+
+00:00:00.090 --> 00:00:02.170
+Hey friends, it's me again. Today I'm
+
+00:00:02.170 --> 00:00:05.050
+going to explain keyword arguments. A keyword
+
+00:00:05.050 --> 00:00:07.929
+argument is an argument preceded by an
+
+00:00:07.929 --> 00:00:10.170
+identifier. It has a few benefits. It
+
+00:00:10.170 --> 00:00:12.090
+helps with readability and the order of
+
+00:00:12.090 --> 00:00:14.729
+the arguments doesn't matter if they're keywords.
+
+00:00:14.729 --> 00:00:17.130
+Keyword arguments are one of four basic
+
+00:00:17.130 --> 00:00:20.809
+styles of arguments. We discussed positional, default,
+
+00:00:20.809 --> 00:00:23.130
+then next we'll discuss arbitrary, but today
+
+00:00:23.130 --> 00:00:25.530
+we'll be focusing on keyword. Suppose I
+
+00:00:25.530 --> 00:00:27.849
+have a function to display a message
+
+00:00:27.849 --> 00:00:30.250
+like a greeting. I will name this
+
+00:00:30.250 --> 00:00:32.649
+function the hello function. We will need
+
+00:00:32.649 --> 00:00:35.849
+a greeting, a title,
+
+00:00:35.849 --> 00:00:39.130
+Mr., Mrs., doctor,
+
+00:00:39.130 --> 00:00:43.210
+a first name, then a last name.
+
+00:00:43.210 --> 00:00:44.490
+All I'm going to do within this
+
+00:00:44.490 --> 00:00:47.809
+function is print anstring. I will
+
+00:00:47.809 --> 00:00:51.330
+print my
+
+00:00:51.330 --> 00:00:54.769
+greeting the user's
+
+00:00:54.769 --> 00:00:58.490
+title, first name,
+
+00:00:58.490 --> 00:01:01.769
+last name. Then to invoke the hello
+
+00:01:01.769 --> 00:01:03.849
+function, I will need to pass in
+
+00:01:03.849 --> 00:01:06.970
+four arguments. A greeting, a title,
+
+00:01:06.970 --> 00:01:09.050
+a first name, and a last name.
+
+00:01:09.050 --> 00:01:13.330
+So for my greeting, let's say
+
+00:01:13.330 --> 00:01:16.689
+hello. The title will be
+
+00:01:16.689 --> 00:01:19.889
+mister. The first name will be
+
+00:01:19.889 --> 00:01:24.050
+Spongebob. Last name
+
+00:01:24.050 --> 00:01:26.729
+Squarepants. So you know this does work.
+
+00:01:26.729 --> 00:01:29.769
+We're currently using positional arguments. The position
+
+00:01:29.769 --> 00:01:32.090
+of these arguments does matter. So what
+
+00:01:32.090 --> 00:01:34.490
+if I were to switch these around?
+
+00:01:34.490 --> 00:01:37.530
+We have hello Spongebob Squarepants
+
+00:01:37.530 --> 00:01:40.929
+followed by mister. Hello Spongebob Squarepants
+
+00:01:40.929 --> 00:01:44.170
+mister. An optional feature when sending arguments
+
+00:01:44.170 --> 00:01:46.250
+to a function is that we could
+
+00:01:46.250 --> 00:01:49.210
+turn these into keyword arguments. Prefix any
+
+00:01:49.210 --> 00:01:51.130
+arguments with the name of the parameter
+
+00:01:51.130 --> 00:01:54.929
+followed by equals. Title equals
+
+00:01:54.929 --> 00:01:58.490
+mister first equals Spongebob.
+
+00:01:58.490 --> 00:02:01.610
+Last equals Squarepants. Then with these keyword
+
+00:02:01.610 --> 00:02:04.490
+arguments, the order really doesn't matter. Maybe
+
+00:02:04.490 --> 00:02:08.290
+we move the first name to the
+
+00:02:08.290 --> 00:02:10.410
+end. And the still would print out
+
+00:02:10.410 --> 00:02:12.330
+is the same thing. We have title,
+
+00:02:12.330 --> 00:02:14.729
+first name, last name. If you're mixing
+
+00:02:14.729 --> 00:02:17.769
+and matching positional arguments and keyword arguments,
+
+00:02:17.769 --> 00:02:19.050
+you want to be sure that the
+
+00:02:19.050 --> 00:02:21.370
+positional arguments are first. So if I
+
+00:02:21.370 --> 00:02:23.290
+was to move the string, our greeting
+
+00:02:23.290 --> 00:02:26.570
+to the end,
+
+00:02:26.570 --> 00:02:28.729
+well, this technically wouldn't work. We have
+
+00:02:28.729 --> 00:02:31.929
+a syntax error. Positional arguments follow keyword
+
+00:02:31.929 --> 00:02:34.970
+arguments. So, make sure any positional arguments
+
+00:02:34.970 --> 00:02:38.330
+are first before using any keyword arguments.
+
+00:02:38.330 --> 00:02:40.729
+Two helpful benefits of using keyword arguments
+
+00:02:40.729 --> 00:02:42.729
+is that it helps with readability and
+
+00:02:42.729 --> 00:02:44.809
+the order of the arguments doesn't matter.
+
+00:02:44.809 --> 00:02:46.490
+We know what this argument is as
+
+00:02:46.490 --> 00:02:49.370
+well as these two title, last name,
+
+00:02:49.370 --> 00:02:53.290
+first name. Let's say we have
+
+00:02:53.290 --> 00:02:55.729
+a first name and a last name.
+
+00:02:55.729 --> 00:02:59.450
+John James.
+
+00:02:59.450 --> 00:03:01.370
+These two names kind of sound like
+
+00:03:01.370 --> 00:03:03.769
+first names. Is our first name John
+
+00:03:03.769 --> 00:03:05.689
+or is it James? We could use
+
+00:03:05.689 --> 00:03:08.649
+keyword arguments to clarify which is which.
+
+00:03:08.649 --> 00:03:10.410
+You thought John was the first name,
+
+00:03:10.410 --> 00:03:12.410
+but it's actually the last name and
+
+00:03:12.410 --> 00:03:15.450
+the first name is James.
+
+00:03:15.450 --> 00:03:18.410
+Then our title is still the same.
+
+00:03:18.410 --> 00:03:21.530
+Hello, Mr. James John. Let's cover another
+
+00:03:21.530 --> 00:03:24.570
+example. I'm going to print the numbers
+
+00:03:24.570 --> 00:03:27.210
+1 through 10 using a for loop
+
+00:03:27.210 --> 00:03:31.050
+for x in range 1,
+
+00:03:31.050 --> 00:03:34.490
+11 because the second argument is exclusive.
+
+00:03:34.490 --> 00:03:38.330
+Then I will print x.
+
+00:03:38.330 --> 00:03:40.250
+After each print statement, we print a
+
+00:03:40.250 --> 00:03:42.250
+new line. Do you remember in previous
+
+00:03:42.250 --> 00:03:44.250
+topics how we would follow our print
+
+00:03:44.250 --> 00:03:47.290
+statement with comma and then a
+
+00:03:47.290 --> 00:03:50.889
+new character such as a space?
+
+00:03:50.889 --> 00:03:53.849
+While end is a keyword argument found
+
+00:03:53.849 --> 00:03:56.889
+within the built-in print statement, in place
+
+00:03:56.889 --> 00:03:58.889
+of ending each print statement with a
+
+00:03:58.889 --> 00:04:00.889
+new line, we are using this keyword
+
+00:04:00.889 --> 00:04:02.889
+argument of end and sending it to
+
+00:04:02.889 --> 00:04:06.010
+be a space. Another one is separate
+
+00:04:06.010 --> 00:04:08.809
+that's found within the print statement. Maybe
+
+00:04:08.809 --> 00:04:11.929
+we have some numbers. They're all
+
+00:04:11.929 --> 00:04:15.570
+separate
+
+00:04:15.570 --> 00:04:18.570
+strings. The numbers 1 through 5.
+
+00:04:18.570 --> 00:04:21.210
+I can use the separate keyword argument
+
+00:04:21.210 --> 00:04:23.769
+then separate each of these strings with
+
+00:04:23.769 --> 00:04:26.410
+a given character or characters. I will
+
+00:04:26.410 --> 00:04:29.250
+separate each of these strings with a
+
+00:04:29.250 --> 00:04:32.010
+dash. A lot of built-in functions such
+
+00:04:32.010 --> 00:04:34.250
+as the print function. They have some
+
+00:04:34.250 --> 00:04:36.649
+keyword arguments you can use. Let's go
+
+00:04:36.649 --> 00:04:39.769
+over an exercise now. We're going to
+
+00:04:39.769 --> 00:04:41.849
+create a function to generate a phone
+
+00:04:41.849 --> 00:04:43.530
+number, but we'll need to pass in
+
+00:04:43.530 --> 00:04:46.010
+a country code, area code, the first
+
+00:04:46.010 --> 00:04:48.170
+three digits, and the last four digits.
+
+00:04:48.170 --> 00:04:51.849
+Let's define this function as define get
+
+00:04:51.849 --> 00:04:55.050
+phone to get a phone number.
+
+00:04:55.050 --> 00:04:58.250
+We have a country code
+
+00:04:58.250 --> 00:05:01.290
+area code first
+
+00:05:01.290 --> 00:05:04.570
+meaning first few digits then last meaning
+
+00:05:04.570 --> 00:05:07.849
+last few digits. We will return
+
+00:05:07.849 --> 00:05:10.970
+an fstring. We will place
+
+00:05:10.970 --> 00:05:13.970
+our country code first
+
+00:05:13.970 --> 00:05:18.050
+dash then our area code
+
+00:05:18.050 --> 00:05:21.570
+dash the first few digits
+
+00:05:21.570 --> 00:05:24.609
+dash the last few
+
+00:05:24.609 --> 00:05:28.290
+digits my phone number phone num
+
+00:05:28.290 --> 00:05:31.130
+equals I will invoke the get phone
+
+00:05:31.130 --> 00:05:34.090
+number function we just created but we'll
+
+00:05:34.090 --> 00:05:37.130
+need a country code
+
+00:05:37.130 --> 00:05:40.410
+an area code.
+
+00:05:40.410 --> 00:05:43.689
+First few digits, then last few digits.
+
+00:05:43.689 --> 00:05:46.889
+And remember, the order doesn't necessarily matter.
+
+00:05:46.889 --> 00:05:48.970
+Usually, I try and be consistent with
+
+00:05:48.970 --> 00:05:51.130
+the order of the parameters. Make up
+
+00:05:51.130 --> 00:05:52.889
+a phone number. I'm in the United
+
+00:05:52.889 --> 00:05:55.849
+States. My country code is 1. Area
+
+00:05:55.849 --> 00:05:58.889
+code 1 2 3. The
+
+00:05:58.889 --> 00:06:01.130
+next few digits will be 456. The
+
+00:06:01.130 --> 00:06:04.090
+last few will be 7890. Then let's
+
+00:06:04.090 --> 00:06:08.929
+print this phone number. print phone
+
+00:06:08.929 --> 00:06:12.010
+num and here is my phone number.
+
+00:06:12.010 --> 00:06:13.530
+Although you can change it up based
+
+00:06:13.530 --> 00:06:14.970
+on how you do phone numbers in
+
+00:06:14.970 --> 00:06:16.970
+your country. This is typically how you
+
+00:06:16.970 --> 00:06:18.170
+would see a phone number in the
+
+00:06:18.170 --> 00:06:20.649
+United States. All right, everybody. So those
+
+00:06:20.649 --> 00:06:23.689
+are keyword arguments. They are just arguments
+
+00:06:23.689 --> 00:06:26.729
+preceded by an identifier that matches the
+
+00:06:26.729 --> 00:06:29.050
+name of a function's parameters. It does
+
+00:06:29.050 --> 00:06:31.210
+help with readability and the order of
+
+00:06:31.210 --> 00:06:33.769
+the arguments doesn't matter. When invoking a
+
+00:06:33.769 --> 00:06:35.769
+function, it could be helpful to identify
+
+00:06:35.769 --> 00:06:38.250
+some of these arguments. And well everybody,
+
+00:06:38.250 --> 00:06:42.769
+those are keyword arguments in
+
+00:06:42.769 --> 00:06:43.650
+Python. Hello friends, it's me again. Today
+

@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.053
+lineedit widgets in piqt5.
+
+00:00:00.053 --> 00:00:02.213
+Hello everybody. So in today's video I'm
+
+00:00:02.213 --> 00:00:05.497
+going to explain setting stylesheets in piqt5.
+
+00:00:05.497 --> 00:00:08.533
+CSS means cascading stylesheets. If you're not
+
+00:00:08.533 --> 00:00:10.777
+familiar with CSS you can still follow
+
+00:00:10.777 --> 00:00:13.893
+along but knowing CSS is helpful.
+
+00:00:13.893 --> 00:00:15.577
+As a reminder, I do have a
+
+00:00:15.577 --> 00:00:17.977
+full free course on YouTube on HTML
+
+00:00:17.977 --> 00:00:19.577
+and CSS if you would like to
+
+00:00:19.577 --> 00:00:22.697
+learn more. Let's begin. For this demonstration,
+
+00:00:22.697 --> 00:00:24.937
+we will need the following imports. We
+
+00:00:24.937 --> 00:00:26.937
+will be designing some buttons. We will
+
+00:00:26.937 --> 00:00:30.137
+import Q push button.
+
+00:00:30.137 --> 00:00:31.977
+We'll be working with the layout manager.
+
+00:00:31.977 --> 00:00:35.577
+We will import Q widget.
+
+00:00:35.577 --> 00:00:37.977
+And for a horizontal layout manager, we
+
+00:00:37.977 --> 00:00:41.977
+will need QH box
+
+00:00:41.977 --> 00:00:44.857
+layout. So import these three from the
+
+00:00:44.857 --> 00:00:47.977
+module of QT widgets. Now in previous
+
+00:00:47.977 --> 00:00:50.213
+topics, we've set the geometry of our
+
+00:00:50.213 --> 00:00:52.697
+window. Since we're using a layout manager,
+
+00:00:52.697 --> 00:00:55.097
+we don't necessarily need that anymore. So
+
+00:00:55.097 --> 00:00:57.097
+I'm going to delete it. In the
+
+00:00:57.097 --> 00:00:58.697
+past, I have also created a method
+
+00:00:58.697 --> 00:01:01.177
+to initialize our user interface and we
+
+00:01:01.177 --> 00:01:02.857
+are calling that within the constructor of
+
+00:01:02.857 --> 00:01:05.257
+our main window. We will create three
+
+00:01:05.257 --> 00:01:08.533
+push button widgets. Self do.button
+
+00:01:08.533 --> 00:01:11.297
+Button one will be the first button
+
+00:01:11.297 --> 00:01:14.213
+equals take our Q push button class
+
+00:01:14.213 --> 00:01:16.697
+and call the constructor. We can add
+
+00:01:16.697 --> 00:01:18.373
+text to the button. We will pass
+
+00:01:18.373 --> 00:01:20.457
+that as an argument. Now since we're
+
+00:01:20.457 --> 00:01:22.137
+using a layout manager, we don't need
+
+00:01:22.137 --> 00:01:24.177
+to add this button to self our
+
+00:01:24.177 --> 00:01:26.857
+window. We don't need to do that.
+
+00:01:26.857 --> 00:01:29.977
+Let's create two more buttons. We'll have
+
+00:01:29.977 --> 00:01:32.697
+button two and button three. Button two
+
+00:01:32.697 --> 00:01:34.617
+will say number two. Button three will
+
+00:01:34.617 --> 00:01:37.017
+say number three. Now we'll create a
+
+00:01:37.017 --> 00:01:39.893
+layout manager. Under normal circumstances, we can't
+
+00:01:39.893 --> 00:01:41.657
+add a layout manager to our main
+
+00:01:41.657 --> 00:01:44.373
+window. With main window widgets, there's already
+
+00:01:44.373 --> 00:01:47.097
+a specified layout and format. We're going
+
+00:01:47.097 --> 00:01:49.097
+to add a layout manager to a
+
+00:01:49.097 --> 00:01:51.817
+central widget. And this widget will be
+
+00:01:51.817 --> 00:01:54.373
+added to the main window. Let's take
+
+00:01:54.373 --> 00:01:56.137
+care of that within our initialize user
+
+00:01:56.137 --> 00:02:00.737
+interface method. We will create a central
+
+00:02:00.737 --> 00:02:03.893
+widget equals call the constructor
+
+00:02:03.893 --> 00:02:07.177
+of Q widget. Then we will take
+
+00:02:07.177 --> 00:02:10.533
+self that means our window and
+
+00:02:10.533 --> 00:02:13.977
+set the central widget.
+
+00:02:13.977 --> 00:02:17.017
+Set central widget
+
+00:02:17.017 --> 00:02:19.257
+then pass in our central widget to
+
+00:02:19.257 --> 00:02:21.533
+set it. Then we will create a
+
+00:02:21.533 --> 00:02:24.137
+layout. We will call the constructor within
+
+00:02:24.137 --> 00:02:27.417
+the class of qhbox layout. Let's
+
+00:02:27.417 --> 00:02:30.617
+name this layout hbox for a
+
+00:02:30.617 --> 00:02:34.297
+horizontal box. Equals
+
+00:02:34.297 --> 00:02:37.497
+call the constructor within this class. We
+
+00:02:37.497 --> 00:02:41.417
+will take our layout of horizontal box.
+
+00:02:41.417 --> 00:02:44.737
+Then add the following widgets. Add
+
+00:02:44.737 --> 00:02:47.937
+widget self.button
+
+00:02:47.937 --> 00:02:50.937
+one. We'll do this with two
+
+00:02:50.937 --> 00:02:53.977
+and three. Then
+
+00:02:53.977 --> 00:02:55.737
+the last thing we need to do
+
+00:02:55.737 --> 00:02:59.257
+is take our central widget,
+
+00:02:59.257 --> 00:03:02.373
+call the set layout method,
+
+00:03:02.373 --> 00:03:05.337
+then pass in our layout manager. And
+
+00:03:05.337 --> 00:03:07.737
+now we should have those three buttons.
+
+00:03:07.737 --> 00:03:10.777
+They're all arranged horizontally. Now
+
+00:03:10.777 --> 00:03:12.937
+we're going to apply some CSS like
+
+00:03:12.937 --> 00:03:15.497
+styling using the method of set style
+
+00:03:15.497 --> 00:03:18.297
+sheet. Here's how. Rather than apply the
+
+00:03:18.297 --> 00:03:21.417
+CSS properties individually such as self.button
+
+00:03:21.417 --> 00:03:25.017
+button one set stylesheet.
+
+00:03:25.017 --> 00:03:26.617
+And in the past, we've passed in
+
+00:03:26.617 --> 00:03:29.657
+individual CSS properties. We're instead
+
+00:03:29.657 --> 00:03:31.737
+going to set the stylesheet of our
+
+00:03:31.737 --> 00:03:34.697
+window self. We have a lot to
+
+00:03:34.697 --> 00:03:37.097
+write. Instead of double quotes, we're going
+
+00:03:37.097 --> 00:03:40.577
+to use triple
+
+00:03:40.577 --> 00:03:43.657
+quotes. Triple quotes are used to write
+
+00:03:43.657 --> 00:03:45.893
+very long strings in a more organized
+
+00:03:45.893 --> 00:03:48.457
+way. All of the CSS properties that
+
+00:03:48.457 --> 00:03:49.893
+we're going to write are going to
+
+00:03:49.893 --> 00:03:52.053
+be within this set of triple quotes.
+
+00:03:52.053 --> 00:03:54.297
+So, let me give you a demonstration.
+
+00:03:54.297 --> 00:03:57.257
+We could individually apply CSS like properties
+
+00:03:57.257 --> 00:03:59.337
+to each of these widgets, but we
+
+00:03:59.337 --> 00:04:01.417
+could select an entire class of widgets,
+
+00:04:01.417 --> 00:04:03.893
+too. Let's select the class of Q
+
+00:04:03.893 --> 00:04:06.617
+push button, then add a set of
+
+00:04:06.617 --> 00:04:09.893
+curly braces. The
+
+00:04:09.893 --> 00:04:12.777
+following CSS properties will apply to all
+
+00:04:12.777 --> 00:04:15.977
+Q push button widgets. So currently
+
+00:04:15.977 --> 00:04:18.373
+this is what we have. We'll increase
+
+00:04:18.373 --> 00:04:21.577
+the font size for every push button.
+
+00:04:21.577 --> 00:04:23.577
+So we will add the following property
+
+00:04:23.577 --> 00:04:26.617
+of font size. Then set it to
+
+00:04:26.617 --> 00:04:28.857
+be 40 pixels each. Be sure to
+
+00:04:28.857 --> 00:04:32.337
+end each CSS property with a
+
+00:04:32.337 --> 00:04:34.697
+semicolon. So the font size is now
+
+00:04:34.697 --> 00:04:37.737
+40 for every button. Let's set the
+
+00:04:37.737 --> 00:04:40.857
+font. Font family. I
+
+00:04:40.857 --> 00:04:45.097
+will pick Ariel.
+
+00:04:45.097 --> 00:04:47.657
+Let's add some padding. We can add
+
+00:04:47.657 --> 00:04:49.577
+some space around the text and the
+
+00:04:49.577 --> 00:04:52.777
+button itself. So
+
+00:04:52.777 --> 00:04:54.937
+with padding, if I was to set
+
+00:04:54.937 --> 00:04:58.457
+this to 75 pixels,
+
+00:04:58.457 --> 00:05:00.777
+we would have 75 pixels worth of
+
+00:05:00.777 --> 00:05:02.937
+space between the text and the border
+
+00:05:02.937 --> 00:05:04.617
+of the button. I would like to
+
+00:05:04.617 --> 00:05:07.417
+change the dimensions of the padding. So,
+
+00:05:07.417 --> 00:05:10.053
+let's apply 15 pixels to the top
+
+00:05:10.053 --> 00:05:12.937
+and bottom of the button and 75
+
+00:05:12.937 --> 00:05:16.657
+to the sides. That's
+
+00:05:16.657 --> 00:05:19.617
+better. Margin is the space around a
+
+00:05:19.617 --> 00:05:22.137
+button. Let's set the margin to be
+
+00:05:22.137 --> 00:05:25.337
+25 pixels. Now, the buttons
+
+00:05:25.337 --> 00:05:28.657
+are more spread out. If this was
+
+00:05:28.657 --> 00:05:31.893
+250, they would really be spread out.
+
+00:05:31.893 --> 00:05:34.053
+That's margin. It's the space around a
+
+00:05:34.053 --> 00:05:38.657
+widget. Let's set that back to
+
+00:05:38.657 --> 00:05:42.737
+25. I'm going to change the border.
+
+00:05:42.737 --> 00:05:46.657
+Border 3 pixels
+
+00:05:46.657 --> 00:05:49.337
+solid. This would change the border of
+
+00:05:49.337 --> 00:05:51.497
+the buttons. We now have a black
+
+00:05:51.497 --> 00:05:54.297
+border that's 3 pixels in width. If
+
+00:05:54.297 --> 00:05:55.737
+you would like to round the corners,
+
+00:05:55.737 --> 00:05:58.053
+we can use border radius. I will
+
+00:05:58.053 --> 00:06:01.257
+set that to be 15 pixels.
+
+00:06:01.257 --> 00:06:03.257
+With all the buttons, the corners are
+
+00:06:03.257 --> 00:06:06.457
+now rounded. Within our set stylesheet
+
+00:06:06.457 --> 00:06:09.177
+method, we're applying all of these CSS
+
+00:06:09.177 --> 00:06:12.533
+like properties to every push button.
+
+00:06:12.533 --> 00:06:13.893
+Now, what if you would like to
+
+00:06:13.893 --> 00:06:16.857
+apply CSS properties to only one widget
+
+00:06:16.857 --> 00:06:19.817
+rather than all of them? Here's how.
+
+00:06:19.817 --> 00:06:21.893
+With each of our widgets, buttons 1,
+
+00:06:21.893 --> 00:06:23.577
+2, and three, we need to set
+
+00:06:23.577 --> 00:06:26.373
+an object name. Let's do that before
+
+00:06:26.373 --> 00:06:28.857
+we call the set stylesheet method. We
+
+00:06:28.857 --> 00:06:32.417
+will take our buttons self.button button
+
+00:06:32.417 --> 00:06:35.893
+one. Call the set object
+
+00:06:35.893 --> 00:06:38.777
+name method. Then pass in a name
+
+00:06:38.777 --> 00:06:41.337
+for this widget. We'll keep the name
+
+00:06:41.337 --> 00:06:44.457
+the same as button one. So
+
+00:06:44.457 --> 00:06:46.373
+let's do this with button two and
+
+00:06:46.373 --> 00:06:49.417
+button three, button two,
+
+00:06:49.417 --> 00:06:52.857
+button three. Within the context
+
+00:06:52.857 --> 00:06:55.337
+of set stylesheet, we will refer to
+
+00:06:55.337 --> 00:06:58.213
+these widgets by their object name. Buttons
+
+00:06:58.213 --> 00:07:01.097
+1, 2, and three. And now we
+
+00:07:01.097 --> 00:07:04.213
+can select them individually. Let's say
+
+00:07:04.213 --> 00:07:06.213
+that with button one, I would like
+
+00:07:06.213 --> 00:07:08.937
+the background color to be red. We're
+
+00:07:08.937 --> 00:07:11.097
+going to access our class of Q
+
+00:07:11.097 --> 00:07:13.457
+push button. Follow this with a pound
+
+00:07:13.457 --> 00:07:15.617
+sign. I like to call it a
+
+00:07:15.617 --> 00:07:18.857
+hashtag. Then we need the object name
+
+00:07:18.857 --> 00:07:21.497
+button one. Button one refers to the
+
+00:07:21.497 --> 00:07:24.053
+widget of button one. Again, I kept
+
+00:07:24.053 --> 00:07:25.977
+the name the same. Then we need
+
+00:07:25.977 --> 00:07:28.533
+a set of curly braces. Between the
+
+00:07:28.533 --> 00:07:30.297
+set of curly braces, we can list
+
+00:07:30.297 --> 00:07:33.417
+one or many different CSS properties.
+
+00:07:33.417 --> 00:07:36.777
+Let's change the background color.
+
+00:07:36.777 --> 00:07:40.053
+I will set it to be red.
+
+00:07:40.053 --> 00:07:42.297
+And now the background color of only
+
+00:07:42.297 --> 00:07:44.457
+that button is red and not all
+
+00:07:44.457 --> 00:07:47.177
+of them. If I was to set
+
+00:07:47.177 --> 00:07:49.657
+the background color within the class, well
+
+00:07:49.657 --> 00:07:52.857
+then all of them would be red.
+
+00:07:52.857 --> 00:07:55.097
+Okay. Okay, so with button two, I'll
+
+00:07:55.097 --> 00:07:57.137
+just copy what we have and paste
+
+00:07:57.137 --> 00:08:00.137
+it. We are selecting the ID of
+
+00:08:00.137 --> 00:08:02.697
+button two. Let's set the background color
+
+00:08:02.697 --> 00:08:05.817
+to be green. So
+
+00:08:05.817 --> 00:08:08.213
+then the background color is now green
+
+00:08:08.213 --> 00:08:11.937
+and button
+
+00:08:11.937 --> 00:08:18.457
+three. Button three will be blue.
+
+00:08:18.457 --> 00:08:20.297
+If you would like a greater variety
+
+00:08:20.297 --> 00:08:22.373
+of colors, I recommend looking up a
+
+00:08:22.373 --> 00:08:25.213
+color picker, you can just Google color
+
+00:08:25.213 --> 00:08:27.417
+picker. So, if I would like a
+
+00:08:27.417 --> 00:08:30.137
+very specific shade of red, I can
+
+00:08:30.137 --> 00:08:33.497
+pick that. Let's go with that.
+
+00:08:33.497 --> 00:08:35.097
+There are a few options provided to
+
+00:08:35.097 --> 00:08:39.937
+you. You can use hex
+
+00:08:39.937 --> 00:08:42.373
+values. Now, we have a very specific
+
+00:08:42.373 --> 00:08:49.213
+shade of red. You can use
+
+00:08:49.213 --> 00:08:52.373
+RGB RGB enclose
+
+00:08:52.373 --> 00:08:53.817
+it within a set of parenthesis and
+
+00:08:53.817 --> 00:08:56.937
+then paste those numbers or
+
+00:08:56.937 --> 00:09:00.533
+my favorite which is HSL. HSL
+
+00:09:00.533 --> 00:09:04.893
+means hue, saturation and
+
+00:09:04.893 --> 00:09:07.977
+lightness. We will enclose our values within
+
+00:09:07.977 --> 00:09:11.097
+HSL. If you copy these values directly
+
+00:09:11.097 --> 00:09:12.777
+from Google, you would have to remove
+
+00:09:12.777 --> 00:09:15.817
+this degree symbol. I
+
+00:09:15.817 --> 00:09:17.977
+like HSL because I can also control
+
+00:09:17.977 --> 00:09:20.697
+the saturation and the lightness pretty easily.
+
+00:09:20.697 --> 00:09:22.937
+Okay, let's pick a very specific shade
+
+00:09:22.937 --> 00:09:26.053
+of green. That's good.
+
+00:09:26.053 --> 00:09:30.337
+I would say I'll use the HSL
+
+00:09:30.337 --> 00:09:33.817
+values. HSL.
+
+00:09:33.817 --> 00:09:36.937
+Remove the degree symbol.
+
+00:09:36.937 --> 00:09:38.533
+And now we have a very specific
+
+00:09:38.533 --> 00:09:42.577
+shade of green and
+
+00:09:42.577 --> 00:09:53.777
+blue. That's good. I would
+
+00:09:53.777 --> 00:09:56.857
+say that's not too bad. If
+
+00:09:56.857 --> 00:09:59.417
+you're already familiar with CSS, we can
+
+00:09:59.417 --> 00:10:01.977
+apply pseudo classes such as when we
+
+00:10:01.977 --> 00:10:03.977
+hover over one of the buttons. Here's
+
+00:10:03.977 --> 00:10:07.497
+how. Let's copy these three blocks,
+
+00:10:07.497 --> 00:10:10.817
+then paste them
+
+00:10:10.817 --> 00:10:13.817
+again. We can add CSS properties.
+
+00:10:13.817 --> 00:10:16.213
+When we hover over something, we have
+
+00:10:16.213 --> 00:10:18.777
+to use the hover pseudo class. After
+
+00:10:18.777 --> 00:10:21.417
+the ID of each of our buttons,
+
+00:10:21.417 --> 00:10:24.457
+we will add colon hover.
+
+00:10:24.457 --> 00:10:27.177
+We can apply the following CSS properties
+
+00:10:27.177 --> 00:10:29.577
+when we hover over the buttons. All
+
+00:10:29.577 --> 00:10:31.297
+I'm going to do is up the
+
+00:10:31.297 --> 00:10:35.297
+lightness, let's say by 20%
+
+00:10:35.297 --> 00:10:37.577
+each. Then when we hover over one
+
+00:10:37.577 --> 00:10:39.817
+of the buttons, the lightness is going
+
+00:10:39.817 --> 00:10:44.497
+to change. We apply the new CSS
+
+00:10:44.497 --> 00:10:46.777
+properties. All right, everybody. So that is
+
+00:10:46.777 --> 00:10:49.257
+a more in-depth explanation of the set
+
+00:10:49.257 --> 00:10:52.667
+stylesheet method in PIQT5.
+

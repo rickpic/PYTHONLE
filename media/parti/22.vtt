@@ -1,0 +1,563 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.867
+lists. 2D meaning two-dimensional. You do also
+
+00:00:02.867 --> 00:00:05.346
+have the capability of creating 2D tpples.
+
+00:00:05.346 --> 00:00:06.947
+I thought today we would use 2D
+
+00:00:06.947 --> 00:00:09.426
+lists just because they're pretty flexible. A
+
+00:00:09.426 --> 00:00:12.546
+two-dimensional list is just a list made
+
+00:00:12.546 --> 00:00:14.787
+up of lists. It's really useful if
+
+00:00:14.787 --> 00:00:16.466
+you ever need a grid or matrix
+
+00:00:16.466 --> 00:00:18.187
+of data, kind of like an Excel
+
+00:00:18.187 --> 00:00:21.267
+spreadsheet. Let's create three lists. A
+
+00:00:21.267 --> 00:00:25.147
+list of fruit,
+
+00:00:25.147 --> 00:00:28.466
+vegetables, and meat.
+
+00:00:28.466 --> 00:00:30.227
+I'm going to speed up this video.
+
+00:00:30.227 --> 00:00:31.426
+Feel free to pause if you need
+
+00:00:31.426 --> 00:00:45.307
+to catch up.
+
+00:00:45.307 --> 00:00:47.827
+Here I have three lists. A list
+
+00:00:47.827 --> 00:00:50.627
+of fruit, vegetables, and meat. Each of
+
+00:00:50.627 --> 00:00:53.667
+these lists is a one-dimensional list. To
+
+00:00:53.667 --> 00:00:55.587
+create a two-dimensional list, well, you would
+
+00:00:55.587 --> 00:00:58.386
+begin by creating a one-dimensional list. Let's
+
+00:00:58.386 --> 00:01:01.506
+create a list of groceries.
+
+00:01:01.506 --> 00:01:02.787
+All I would need to do is
+
+00:01:02.787 --> 00:01:05.426
+add my individual lists as elements to
+
+00:01:05.426 --> 00:01:08.546
+the outer list, the 2D list. We
+
+00:01:08.546 --> 00:01:12.747
+have fruits, vegetables, and
+
+00:01:12.747 --> 00:01:15.587
+meats. Normally, to print a list or
+
+00:01:15.587 --> 00:01:18.307
+your other collections, you would print the
+
+00:01:18.307 --> 00:01:21.426
+name of the list. In my
+
+00:01:21.426 --> 00:01:23.506
+list, fruits, I have apple, orange, banana,
+
+00:01:23.506 --> 00:01:25.587
+coconut. To access or change one of
+
+00:01:25.587 --> 00:01:27.426
+the elements, you would type the name
+
+00:01:27.426 --> 00:01:29.187
+of the list, then use the index
+
+00:01:29.187 --> 00:01:32.227
+operator. So fruits at index of zero
+
+00:01:32.227 --> 00:01:35.506
+is a pineapple. Again,
+
+00:01:35.506 --> 00:01:37.267
+with a 2D list, it's a little
+
+00:01:37.267 --> 00:01:39.346
+different. If I were to print my
+
+00:01:39.346 --> 00:01:42.546
+2D list of groceries, we
+
+00:01:42.546 --> 00:01:44.627
+would lay out the entire 2D list
+
+00:01:44.627 --> 00:01:47.747
+flat. We have individual lists separated with
+
+00:01:47.747 --> 00:01:50.147
+a comma, all enclosed within a set
+
+00:01:50.147 --> 00:01:52.546
+of square brackets. Taking the elements found
+
+00:01:52.546 --> 00:01:54.707
+within our 2D list, I'm going to
+
+00:01:54.707 --> 00:01:57.107
+line these up kind of like this.
+
+00:01:57.107 --> 00:01:58.867
+It kind of represents a grid or
+
+00:01:58.867 --> 00:02:01.987
+matrix with rows and columns. Each individual
+
+00:02:01.987 --> 00:02:05.267
+list resembles a row. Each element resembles
+
+00:02:05.267 --> 00:02:07.346
+a column. If I were to print
+
+00:02:07.346 --> 00:02:10.386
+groceries at index zero in
+
+00:02:10.386 --> 00:02:12.627
+place of returning one element found within
+
+00:02:12.627 --> 00:02:14.947
+one of the lists, that would return
+
+00:02:14.947 --> 00:02:17.747
+an entire row. So groceries at index
+
+00:02:17.747 --> 00:02:21.027
+zero is my fruits list. Groceries
+
+00:02:21.027 --> 00:02:24.466
+at index one is my vegetables list.
+
+00:02:24.466 --> 00:02:26.787
+groceries at index 2 is my meats
+
+00:02:26.787 --> 00:02:29.187
+list. For one of the elements found
+
+00:02:29.187 --> 00:02:30.867
+within one of the rows, you would
+
+00:02:30.867 --> 00:02:34.147
+need two indices. If I need the
+
+00:02:34.147 --> 00:02:36.227
+apple from the first row within my
+
+00:02:36.227 --> 00:02:38.707
+2D list of groceries, that would be
+
+00:02:38.707 --> 00:02:41.747
+row 0, column 0. It's kind of
+
+00:02:41.747 --> 00:02:45.107
+like coordinates. Row 0, column 0.
+
+00:02:45.107 --> 00:02:49.067
+That would be my apple.
+
+00:02:49.067 --> 00:02:52.787
+01, which is an orange.
+
+00:02:52.787 --> 00:02:56.627
+02 is banana, 03 is coconut.
+
+00:02:56.627 --> 00:02:58.307
+For the next row, I would set
+
+00:02:58.307 --> 00:03:01.827
+the first index to be one.
+
+00:03:01.827 --> 00:03:04.947
+Row one, column zero, that would be
+
+00:03:04.947 --> 00:03:06.867
+celery. I'm going to speedrun this real
+
+00:03:06.867 --> 00:03:07.907
+quick just to show you all the
+
+00:03:07.907 --> 00:03:11.506
+different elements. 1 one is carrots,
+
+00:03:11.506 --> 00:03:13.506
+one two is potatoes. If we try
+
+00:03:13.506 --> 00:03:16.627
+to access 13, that index
+
+00:03:16.627 --> 00:03:18.466
+is out of range because we only
+
+00:03:18.466 --> 00:03:21.346
+have three elements within this row. So
+
+00:03:21.346 --> 00:03:23.187
+then the next row would have an
+
+00:03:23.187 --> 00:03:26.307
+index of two. Column 0
+
+00:03:26.307 --> 00:03:29.426
+would be chicken.
+
+00:03:29.426 --> 00:03:32.907
+2 1 is fish. 2 is
+
+00:03:32.907 --> 00:03:35.907
+turkey. 2 3 is out of bounds.
+
+00:03:35.907 --> 00:03:37.747
+To access an element from a 2D
+
+00:03:37.747 --> 00:03:39.907
+list, you would need two indices in
+
+00:03:39.907 --> 00:03:42.307
+place of one because using just one
+
+00:03:42.307 --> 00:03:45.426
+would return the entire row like so.
+
+00:03:45.426 --> 00:03:47.426
+Now, when you declare a 2D list,
+
+00:03:47.426 --> 00:03:49.426
+you don't need to necessarily give each
+
+00:03:49.426 --> 00:03:51.667
+inner list a name. We could do
+
+00:03:51.667 --> 00:03:55.107
+something like this.
+
+00:03:55.107 --> 00:03:57.747
+I'm going to replace these names with
+
+00:03:57.747 --> 00:04:01.386
+the
+
+00:04:01.386 --> 00:04:03.346
+rows. I'm just going to put these
+
+00:04:03.346 --> 00:04:04.627
+on a new line to make it
+
+00:04:04.627 --> 00:04:09.386
+more
+
+00:04:09.386 --> 00:04:12.707
+readable. There, that would work, too.
+
+00:04:12.707 --> 00:04:14.627
+Just separate each inner list with a
+
+00:04:14.627 --> 00:04:16.867
+comma, then enclose everything with a set
+
+00:04:16.867 --> 00:04:19.346
+of square brackets. If you ever need
+
+00:04:19.346 --> 00:04:20.947
+to iterate over the elements of a
+
+00:04:20.947 --> 00:04:23.827
+2D list, you can use nested loops.
+
+00:04:23.827 --> 00:04:25.267
+If I were to use a single
+
+00:04:25.267 --> 00:04:28.386
+for loop, let's say for every uh
+
+00:04:28.386 --> 00:04:32.827
+maybe collection, for every collection
+
+00:04:32.827 --> 00:04:35.907
+in groceries, let's
+
+00:04:35.907 --> 00:04:40.587
+print what our collection
+
+00:04:40.587 --> 00:04:43.346
+is. Using a single for loop would
+
+00:04:43.346 --> 00:04:45.827
+iterate over the rows. But to also
+
+00:04:45.827 --> 00:04:48.067
+iterate over the elements found within each
+
+00:04:48.067 --> 00:04:51.747
+row, we would use a nested loop.
+
+00:04:51.747 --> 00:04:56.587
+for every food in our
+
+00:04:56.587 --> 00:05:01.386
+collection. Let's print what our food
+
+00:05:01.386 --> 00:05:04.147
+is. Using nested loops, we can iterate
+
+00:05:04.147 --> 00:05:05.827
+over all of the elements found within
+
+00:05:05.827 --> 00:05:07.426
+our 2D list. But I'm going to
+
+00:05:07.426 --> 00:05:09.346
+make this more organized like that grid
+
+00:05:09.346 --> 00:05:11.827
+structure we have. I'm going to replace
+
+00:05:11.827 --> 00:05:13.506
+the new line character at the end
+
+00:05:13.506 --> 00:05:16.707
+of a print statement with a space.
+
+00:05:16.707 --> 00:05:18.707
+Then when we exit the nested loop,
+
+00:05:18.707 --> 00:05:20.067
+I will print a new line by
+
+00:05:20.067 --> 00:05:23.346
+using just an empty print statement there.
+
+00:05:23.346 --> 00:05:25.747
+That kind of resembles our grid structure,
+
+00:05:25.747 --> 00:05:28.827
+we have rows and we have
+
+00:05:28.827 --> 00:05:31.827
+columns. With two-dimensional collections, you're
+
+00:05:31.827 --> 00:05:34.147
+not limited to just lists. You could
+
+00:05:34.147 --> 00:05:36.867
+create a list of tpples. So the
+
+00:05:36.867 --> 00:05:38.627
+inner rows will be surrounded with a
+
+00:05:38.627 --> 00:05:42.027
+set of
+
+00:05:42.027 --> 00:05:44.466
+parenthesis. You know, this is also valid
+
+00:05:44.466 --> 00:05:47.027
+too. Or you could make a 2D
+
+00:05:47.027 --> 00:05:49.027
+tpple. It's a tpple that's made up
+
+00:05:49.027 --> 00:05:51.827
+of tpples. You could make a tpple
+
+00:05:51.827 --> 00:05:54.787
+made up of sets. Sets are enclosed
+
+00:05:54.787 --> 00:05:59.787
+with a set of curly
+
+00:05:59.787 --> 00:06:01.987
+braces. Here we have a tpple made
+
+00:06:01.987 --> 00:06:04.707
+of sets. Use whatever is best for
+
+00:06:04.707 --> 00:06:07.147
+your own programs. Let's go over an
+
+00:06:07.147 --> 00:06:10.227
+exercise. Let's create a two-dimensional keypad
+
+00:06:10.227 --> 00:06:11.506
+that you would normally find on a
+
+00:06:11.506 --> 00:06:14.546
+phone. We have three data types. a
+
+00:06:14.546 --> 00:06:17.587
+list, a set or a tpple.
+
+00:06:17.587 --> 00:06:19.827
+The elements in a set are unordered,
+
+00:06:19.827 --> 00:06:21.747
+so we can't use that. These numbers
+
+00:06:21.747 --> 00:06:23.506
+need to be in order. If we
+
+00:06:23.506 --> 00:06:25.346
+have the option, a tpple is faster
+
+00:06:25.346 --> 00:06:27.667
+than a list. A tpple is ordered
+
+00:06:27.667 --> 00:06:29.827
+and unchangeable, so we should use it
+
+00:06:29.827 --> 00:06:32.466
+if we can, and that's perfectly fine.
+
+00:06:32.466 --> 00:06:34.867
+Let's create a 2D tpple this time.
+
+00:06:34.867 --> 00:06:38.707
+I will name this 2D tpple numpad.
+
+00:06:38.707 --> 00:06:41.027
+We have an outer set of parenthesis,
+
+00:06:41.027 --> 00:06:42.707
+then an inner set of parenthesis for
+
+00:06:42.707 --> 00:06:46.187
+each row. We will have four
+
+00:06:46.187 --> 00:06:49.267
+rows. The first row will be 1
+
+00:06:49.267 --> 00:06:52.386
+2 3. The second row, I'm
+
+00:06:52.386 --> 00:06:54.267
+going to put this on a new
+
+00:06:54.267 --> 00:06:57.627
+line. 4 5
+
+00:06:57.627 --> 00:07:00.466
+6. The next row will be 7
+
+00:07:00.466 --> 00:07:03.587
+8 9. Then the last row
+
+00:07:03.587 --> 00:07:08.027
+will be an asterisk character. Then
+
+00:07:08.027 --> 00:07:11.587
+zero. Then the pound sign. So numpad
+
+00:07:11.587 --> 00:07:14.707
+in this case is a 2D tpple.
+
+00:07:14.707 --> 00:07:16.386
+Let's use a for loop to iterate
+
+00:07:16.386 --> 00:07:18.307
+over every row. This will be the
+
+00:07:18.307 --> 00:07:21.506
+outer loop. For every maybe row
+
+00:07:21.506 --> 00:07:24.667
+for every row in
+
+00:07:24.667 --> 00:07:29.787
+numpad, let's begin by printing our
+
+00:07:29.787 --> 00:07:32.307
+row. So we're printing every row in
+
+00:07:32.307 --> 00:07:34.227
+our numpad, but I'd like to remove
+
+00:07:34.227 --> 00:07:37.426
+the parenthesis. Let's create
+
+00:07:37.426 --> 00:07:40.667
+a nested loop for
+
+00:07:40.667 --> 00:07:44.067
+every maybe num for num
+
+00:07:44.067 --> 00:07:47.267
+in row.
+
+00:07:47.267 --> 00:07:50.587
+Print whatever that num
+
+00:07:50.587 --> 00:07:54.386
+is. We have one long vertical line.
+
+00:07:54.386 --> 00:07:56.307
+Let's replace the new line character at
+
+00:07:56.307 --> 00:07:57.987
+the end of our print statement with
+
+00:07:57.987 --> 00:08:01.267
+a space.
+
+00:08:01.267 --> 00:08:03.267
+Then when we escape the nested loop,
+
+00:08:03.267 --> 00:08:07.187
+let's print a new line.
+
+00:08:07.187 --> 00:08:09.827
+And there is our telephone number pad.
+
+00:08:09.827 --> 00:08:11.107
+You can see it's a grid made
+
+00:08:11.107 --> 00:08:13.747
+up of rows and columns. So yeah,
+
+00:08:13.747 --> 00:08:15.867
+that's a 2D list. Well, a 2D
+
+00:08:15.867 --> 00:08:18.466
+collection. It's a collection that's made up
+
+00:08:18.466 --> 00:08:20.947
+of collections. Then with our numpad, we
+
+00:08:20.947 --> 00:08:23.107
+made a 2D tuple. If you ever
+
+00:08:23.107 --> 00:08:24.867
+need a grid or matrix of data,
+
+00:08:24.867 --> 00:08:27.346
+a 2D collection would work perfect. And
+
+00:08:27.346 --> 00:08:28.333
+there you have it, everybody. Those are
+

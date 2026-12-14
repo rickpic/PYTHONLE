@@ -1,0 +1,437 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.637
+Python. All right people, we're talking about
+
+00:00:01.637 --> 00:00:04.757
+logical operators today. Logical operators allow
+
+00:00:04.757 --> 00:00:07.477
+us to evaluate multiple conditions. We can
+
+00:00:07.477 --> 00:00:10.277
+link them together. There's three we'll discuss
+
+00:00:10.277 --> 00:00:13.317
+or and not. We'll begin
+
+00:00:13.317 --> 00:00:15.797
+with or. With or we can check
+
+00:00:15.797 --> 00:00:18.037
+more than one condition. If at least
+
+00:00:18.037 --> 00:00:20.197
+one of those conditions is true, then
+
+00:00:20.197 --> 00:00:22.677
+the entire statement is true. Here's an
+
+00:00:22.677 --> 00:00:24.837
+example. Let's say we have an outdoor
+
+00:00:24.837 --> 00:00:27.717
+event. And I will create two variables.
+
+00:00:27.717 --> 00:00:30.916
+One temp, meaning temperature. Let's
+
+00:00:30.916 --> 00:00:33.637
+say that this is in Celsius, 25°
+
+00:00:33.637 --> 00:00:36.677
+C. Pick Fahrenheit if you would like.
+
+00:00:36.677 --> 00:00:38.997
+And I will create a boolean variable
+
+00:00:38.997 --> 00:00:41.637
+of is raining. I will set that
+
+00:00:41.637 --> 00:00:43.597
+to be false. It is currently not
+
+00:00:43.597 --> 00:00:46.677
+raining. If the temperature is too hot,
+
+00:00:46.677 --> 00:00:49.637
+too cold, or it's raining, then I
+
+00:00:49.637 --> 00:00:52.117
+will cancel this outdoor event. We'll write
+
+00:00:52.117 --> 00:00:54.677
+an if statement to check that. If
+
+00:00:54.677 --> 00:00:57.797
+our temp short for temperature is greater
+
+00:00:57.797 --> 00:01:01.436
+than let's say 35 35°
+
+00:01:01.436 --> 00:01:04.396
+C then I'll use the or logical
+
+00:01:04.396 --> 00:01:07.477
+operator or if our temp is
+
+00:01:07.477 --> 00:01:10.597
+less than zero
+
+00:01:10.597 --> 00:01:14.637
+or if is raining is
+
+00:01:14.637 --> 00:01:17.277
+true. If one of these conditions is
+
+00:01:17.277 --> 00:01:20.077
+true, we're going to cancel our outdoor
+
+00:01:20.077 --> 00:01:23.396
+event. So let's print the following.
+
+00:01:23.396 --> 00:01:29.277
+The outdoor event is
+
+00:01:29.277 --> 00:01:33.357
+cancelled. Else we will print something
+
+00:01:33.357 --> 00:01:36.637
+else. The outdoor
+
+00:01:36.637 --> 00:01:41.197
+event is still
+
+00:01:41.197 --> 00:01:44.436
+scheduled. The temperature is reasonable
+
+00:01:44.436 --> 00:01:47.916
+and is raining is false. It's not
+
+00:01:47.916 --> 00:01:51.396
+raining. So we print the else clause.
+
+00:01:51.396 --> 00:01:54.436
+The outdoor event is still scheduled. What
+
+00:01:54.436 --> 00:01:59.757
+if the temperature was really hot, like
+
+00:01:59.757 --> 00:02:03.557
+36°? Well, the outdoor event is cancelled.
+
+00:02:03.557 --> 00:02:06.956
+What if it's cold?
+
+00:02:06.956 --> 00:02:10.117
+-5°. The outdoor event is canled.
+
+00:02:10.117 --> 00:02:12.757
+This condition was true. Therefore, we execute
+
+00:02:12.757 --> 00:02:15.317
+the if statement. Or what if the
+
+00:02:15.317 --> 00:02:18.117
+temperature is reasonable, but it's raining? Is
+
+00:02:18.117 --> 00:02:21.237
+raining is true. Well, then the
+
+00:02:21.237 --> 00:02:23.876
+outdoor event is still canled. So with
+
+00:02:23.876 --> 00:02:26.517
+the or logical operator, at least one
+
+00:02:26.517 --> 00:02:28.997
+of these conditions needs to be true.
+
+00:02:28.997 --> 00:02:31.317
+If one of these conditions is true,
+
+00:02:31.317 --> 00:02:34.597
+you could consider the entire statement true.
+
+00:02:34.597 --> 00:02:37.077
+Now let's cover and. With and, we
+
+00:02:37.077 --> 00:02:39.956
+can link two conditions together. Both conditions
+
+00:02:39.956 --> 00:02:41.956
+must be true in order for that
+
+00:02:41.956 --> 00:02:44.916
+entire statement to be true. So again
+
+00:02:44.916 --> 00:02:46.956
+let's say we have temp short for
+
+00:02:46.956 --> 00:02:49.717
+temperature and we have a boolean variable
+
+00:02:49.717 --> 00:02:52.277
+of is sunny. I will set that
+
+00:02:52.277 --> 00:02:55.396
+to be true. We will check if
+
+00:02:55.396 --> 00:02:58.517
+our temp is greater than or equal
+
+00:02:58.517 --> 00:03:01.956
+to 28°
+
+00:03:01.956 --> 00:03:05.916
+and is it sunny. Is
+
+00:03:05.916 --> 00:03:08.916
+sunny if it's hot and if it's
+
+00:03:08.916 --> 00:03:11.396
+sunny. If this is true, let's print
+
+00:03:11.396 --> 00:03:15.077
+the following. It is
+
+00:03:15.077 --> 00:03:18.197
+hot outside. For fun,
+
+00:03:18.197 --> 00:03:19.717
+I'm going to add an emoji, but
+
+00:03:19.717 --> 00:03:22.117
+you don't have to. I just think
+
+00:03:22.117 --> 00:03:24.037
+it's more entertaining that way, but you
+
+00:03:24.037 --> 00:03:27.916
+do you. And I will
+
+00:03:27.916 --> 00:03:32.637
+print it is
+
+00:03:32.637 --> 00:03:35.797
+sunny. Sometimes these emojis are formatted differently.
+
+00:03:35.797 --> 00:03:36.837
+I'm just going to copy it from
+
+00:03:36.837 --> 00:03:39.876
+somewhere else. That's better. Currently, the
+
+00:03:39.876 --> 00:03:42.837
+temperature is 25 25° C and it's
+
+00:03:42.837 --> 00:03:45.797
+sunny. This condition was false, but this
+
+00:03:45.797 --> 00:03:48.157
+one is true. With the and logical
+
+00:03:48.157 --> 00:03:51.237
+operator, both conditions must be true
+
+00:03:51.237 --> 00:03:52.517
+in order for us to execute this
+
+00:03:52.517 --> 00:03:56.956
+block of code. If our temperature was
+
+00:03:56.956 --> 00:03:59.997
+30°, well, then both conditions are
+
+00:03:59.997 --> 00:04:02.997
+true. It is hot outside and it
+
+00:04:02.997 --> 00:04:06.277
+is sunny. Let's write a few more.
+
+00:04:06.277 --> 00:04:09.277
+Let's add else if. Else if the
+
+00:04:09.277 --> 00:04:12.357
+temp is less than or equal
+
+00:04:12.357 --> 00:04:15.757
+to zero and is
+
+00:04:15.757 --> 00:04:19.557
+sunny. We will print something else.
+
+00:04:19.557 --> 00:04:23.237
+It is cold outside.
+
+00:04:23.237 --> 00:04:26.277
+I'll change the emoji and
+
+00:04:26.277 --> 00:04:29.637
+it is sunny. Let's set the temperature
+
+00:04:29.637 --> 00:04:33.477
+to be5°.
+
+00:04:33.477 --> 00:04:36.077
+It is cold outside and it is
+
+00:04:36.077 --> 00:04:39.077
+sunny. Both these conditions are true. So
+
+00:04:39.077 --> 00:04:41.797
+we do this instead. You can link
+
+00:04:41.797 --> 00:04:43.477
+as many conditions together as you would
+
+00:04:43.477 --> 00:04:45.637
+like. Let's see if our temperature is
+
+00:04:45.637 --> 00:04:49.117
+within a certain range. Else if
+
+00:04:49.117 --> 00:04:52.997
+temp is less than 28
+
+00:04:52.997 --> 00:04:56.157
+and our temp is greater than
+
+00:04:56.157 --> 00:04:59.757
+zero and is
+
+00:04:59.757 --> 00:05:01.876
+sunny. to check to see if something
+
+00:05:01.876 --> 00:05:03.557
+is within a certain range. There is
+
+00:05:03.557 --> 00:05:06.997
+a shortcut too. PyCharm is recommending this.
+
+00:05:06.997 --> 00:05:10.037
+We can simplify chain comparisons.
+
+00:05:10.037 --> 00:05:12.757
+So this effectively does the same thing.
+
+00:05:12.757 --> 00:05:15.396
+If 28 is greater than our temp
+
+00:05:15.396 --> 00:05:17.797
+and our temp is greater than zero
+
+00:05:17.797 --> 00:05:21.477
+and it's sunny, then we will print
+
+00:05:21.477 --> 00:05:28.876
+it is warm outside rather than
+
+00:05:28.876 --> 00:05:31.956
+hot. and it's still sunny. So, let's
+
+00:05:31.956 --> 00:05:35.317
+say our temperature is 20° C
+
+00:05:35.317 --> 00:05:38.916
+and it's sunny. It is warm outside
+
+00:05:38.916 --> 00:05:41.956
+and it is sunny. Now, we
+
+00:05:41.956 --> 00:05:44.597
+have the not logical operator. It inverts
+
+00:05:44.597 --> 00:05:46.677
+the condition. We are checking to see
+
+00:05:46.677 --> 00:05:49.077
+if something is either not false or
+
+00:05:49.077 --> 00:05:51.876
+not true. So, let's check to see
+
+00:05:51.876 --> 00:05:54.517
+if it's not sunny. Really, I'll just
+
+00:05:54.517 --> 00:05:59.956
+copy what we have and paste it.
+
+00:05:59.956 --> 00:06:05.277
+else if not is
+
+00:06:05.277 --> 00:06:13.916
+sunny then that means it's
+
+00:06:13.916 --> 00:06:20.717
+cloudy and let's use a cloud
+
+00:06:20.717 --> 00:06:23.717
+emoji. So basically not does the opposite
+
+00:06:23.717 --> 00:06:25.477
+of what you're looking for. We are
+
+00:06:25.477 --> 00:06:28.677
+checking if not is sunny. Is sunny
+
+00:06:28.677 --> 00:06:31.717
+is false. Then this condition is true.
+
+00:06:31.717 --> 00:06:35.357
+Okay. Let's say our temp is
+
+00:06:35.357 --> 00:06:39.517
+28. Is sunny is now
+
+00:06:39.517 --> 00:06:42.557
+false. It is hot outside. It is
+
+00:06:42.557 --> 00:06:46.797
+cloudy. What if our temperature was
+
+00:06:46.797 --> 00:06:49.436
+zero? It is cold outside. It is
+
+00:06:49.436 --> 00:06:52.357
+cloudy. What if the temperature was reasonable
+
+00:06:52.357 --> 00:06:55.396
+like 20°? It is warm
+
+00:06:55.396 --> 00:06:58.677
+outside. It is cloudy. So not
+
+00:06:58.677 --> 00:07:01.157
+it inverts the condition. If it's true,
+
+00:07:01.157 --> 00:07:03.157
+it's now false. If it's false, it's
+
+00:07:03.157 --> 00:07:05.876
+now true. All right, everybody. So those
+
+00:07:05.876 --> 00:07:08.277
+are logical operators. They allow us to
+
+00:07:08.277 --> 00:07:11.717
+evaluate multiple conditions. With or,
+
+00:07:11.717 --> 00:07:13.797
+at least one condition must be true.
+
+00:07:13.797 --> 00:07:16.677
+With and, both conditions must be true.
+
+00:07:16.677 --> 00:07:19.557
+And not. Not does the opposite. It
+
+00:07:19.557 --> 00:07:22.037
+inverts the condition. We check if something
+
+00:07:22.037 --> 00:07:24.997
+is not false or not true. And
+
+00:07:24.997 --> 00:07:28.783
+well everybody, those are logical operators in
+

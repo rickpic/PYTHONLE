@@ -1,0 +1,629 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.460
+a working alarm clock using [Music]
+
+00:00:07.460 --> 00:00:09.740
+Python. For this project, we will need
+
+00:00:09.740 --> 00:00:12.778
+the following imports. We will import
+
+00:00:12.778 --> 00:00:15.340
+time. We'll be updating our clock every
+
+00:00:15.340 --> 00:00:17.340
+second. The time module is going to
+
+00:00:17.340 --> 00:00:20.060
+help us with that as well as
+
+00:00:20.060 --> 00:00:23.098
+import date time. The datetime
+
+00:00:23.098 --> 00:00:25.098
+module allows us to work with string
+
+00:00:25.098 --> 00:00:28.060
+representations of a time. In my opinion,
+
+00:00:28.060 --> 00:00:29.740
+the easiest way to work with sound
+
+00:00:29.740 --> 00:00:32.778
+effects is to actually use pygame.
+
+00:00:32.778 --> 00:00:35.900
+So we will import pygame.
+
+00:00:35.900 --> 00:00:37.340
+Now you may need to download the
+
+00:00:37.340 --> 00:00:39.900
+pygame package. Here I'm getting a message
+
+00:00:39.900 --> 00:00:42.540
+that there's no module named pygame. There
+
+00:00:42.540 --> 00:00:43.740
+might be a link to install it
+
+00:00:43.740 --> 00:00:46.140
+even too. One way in which you
+
+00:00:46.140 --> 00:00:48.540
+can download the Pygame package is to
+
+00:00:48.540 --> 00:00:51.340
+open up a terminal then use pip.
+
+00:00:51.340 --> 00:00:54.540
+Pip is Python's package manager. pip
+
+00:00:54.540 --> 00:00:58.178
+install
+
+00:00:58.178 --> 00:01:00.900
+Pygame. All right, we have our three
+
+00:01:00.900 --> 00:01:05.140
+imports. Let's create a function to set
+
+00:01:05.140 --> 00:01:09.858
+alarm. We have one parameter an alarm
+
+00:01:09.858 --> 00:01:13.140
+time. And for now I'll write
+
+00:01:13.140 --> 00:01:15.980
+pass. Our alarm time parameter is going
+
+00:01:15.980 --> 00:01:18.060
+to be a string representation of a
+
+00:01:18.060 --> 00:01:21.178
+time in military time.
+
+00:01:21.178 --> 00:01:22.858
+I would like to start this program
+
+00:01:22.858 --> 00:01:24.820
+if I'm running my main Python file
+
+00:01:24.820 --> 00:01:27.140
+directly. I can add the following if
+
+00:01:27.140 --> 00:01:30.300
+statement. If dunder name
+
+00:01:30.300 --> 00:01:34.018
+is equal to a string of dunder
+
+00:01:34.018 --> 00:01:36.380
+main. If we are running this main
+
+00:01:36.380 --> 00:01:38.858
+Python file directly then we will set
+
+00:01:38.858 --> 00:01:40.698
+the alarm. But first we have to
+
+00:01:40.698 --> 00:01:42.300
+prompt the user what they would like
+
+00:01:42.300 --> 00:01:44.460
+to set the alarm to. So we
+
+00:01:44.460 --> 00:01:47.698
+will define a variable of alarm time
+
+00:01:47.698 --> 00:01:50.938
+equals ask for some user input using
+
+00:01:50.938 --> 00:01:53.660
+the input function. We will prompt the
+
+00:01:53.660 --> 00:01:56.858
+user to enter the alarm
+
+00:01:56.858 --> 00:02:00.420
+time and give a format
+
+00:02:00.420 --> 00:02:04.140
+hours, minutes and seconds.
+
+00:02:04.140 --> 00:02:05.420
+Again this is going to be in
+
+00:02:05.420 --> 00:02:08.300
+military time. Once we have our alarm
+
+00:02:08.300 --> 00:02:10.500
+time, we will call the set alarm
+
+00:02:10.500 --> 00:02:14.580
+function and pass in our alarm
+
+00:02:14.580 --> 00:02:17.178
+time. All right, we are now within
+
+00:02:17.178 --> 00:02:19.820
+the set alarm function. When we call
+
+00:02:19.820 --> 00:02:22.380
+this function, let's print the following. I'll
+
+00:02:22.380 --> 00:02:25.980
+use an fstring alarm set
+
+00:02:25.980 --> 00:02:29.778
+for then include the alarm
+
+00:02:29.778 --> 00:02:32.300
+time. You will need an MP3 file
+
+00:02:32.300 --> 00:02:34.460
+to work with. If you don't have
+
+00:02:34.460 --> 00:02:37.820
+one available, here's one recommendation.
+
+00:02:37.820 --> 00:02:40.858
+You could use YouTube's audio library and
+
+00:02:40.858 --> 00:02:42.900
+then search for sound effects or some
+
+00:02:42.900 --> 00:02:45.820
+music. These audio files are only allowed
+
+00:02:45.820 --> 00:02:49.340
+for non-commercial use outside of YouTube.
+
+00:02:49.340 --> 00:02:50.618
+So, you can search for a song
+
+00:02:50.618 --> 00:02:52.698
+or some sound effects. Find one that
+
+00:02:52.698 --> 00:02:55.740
+you like and download it.
+
+00:02:55.740 --> 00:02:57.098
+Once you find a song that you
+
+00:02:57.098 --> 00:03:01.340
+like, move it to your project folder.
+
+00:03:01.340 --> 00:03:03.460
+Now I will create a variable of
+
+00:03:03.460 --> 00:03:06.778
+sound file equals.
+
+00:03:06.778 --> 00:03:09.098
+This will be a relative or absolute
+
+00:03:09.098 --> 00:03:11.980
+file path. My MP3 file is right
+
+00:03:11.980 --> 00:03:14.220
+next to my main Python file. I
+
+00:03:14.220 --> 00:03:16.220
+only need to list the file name.
+
+00:03:16.220 --> 00:03:18.698
+I named mine my music and this
+
+00:03:18.698 --> 00:03:21.258
+is an MP3 file. I'm going to
+
+00:03:21.258 --> 00:03:23.018
+perform a test run. We're not going
+
+00:03:23.018 --> 00:03:25.980
+to play our sound quite yet. We
+
+00:03:25.980 --> 00:03:27.980
+do have this output that displays that
+
+00:03:27.980 --> 00:03:30.540
+says hello from the Pygame community. Let's
+
+00:03:30.540 --> 00:03:32.580
+say I set my alarm to 9:00
+
+00:03:32.580 --> 00:03:35.740
+a.m. Then enter alarm set for
+
+00:03:35.740 --> 00:03:38.380
+9:00 a.m. If you would like to
+
+00:03:38.380 --> 00:03:40.778
+suppress this output for Pygame, we can
+
+00:03:40.778 --> 00:03:43.540
+navigate to our virtual environment. Go to
+
+00:03:43.540 --> 00:03:46.698
+library Pygame underneath this
+
+00:03:46.698 --> 00:03:50.660
+file named dunder
+
+00:03:50.660 --> 00:03:52.938
+init. Let's scroll all the way to
+
+00:03:52.938 --> 00:03:56.300
+the bottom.
+
+00:03:56.300 --> 00:03:58.300
+And we should have this if statement.
+
+00:03:58.300 --> 00:04:00.140
+We display the version of Pygame we're
+
+00:04:00.140 --> 00:04:02.220
+using and a print statement of hello
+
+00:04:02.220 --> 00:04:04.938
+from the Pygame community. We could comment
+
+00:04:04.938 --> 00:04:07.500
+this out or even just delete it.
+
+00:04:07.500 --> 00:04:11.098
+That is the most simple solution.
+
+00:04:11.098 --> 00:04:14.420
+So we shouldn't get that message
+
+00:04:14.420 --> 00:04:16.778
+anymore. We're going to create a boolean
+
+00:04:16.778 --> 00:04:19.980
+variable of is running. Is our
+
+00:04:19.980 --> 00:04:21.980
+alarm clock running? I will set that
+
+00:04:21.980 --> 00:04:25.420
+to be true. While
+
+00:04:25.420 --> 00:04:28.460
+is running while this is true, we
+
+00:04:28.460 --> 00:04:31.660
+will continue the alarm clock.
+
+00:04:31.660 --> 00:04:34.500
+We need to get the current time.
+
+00:04:34.500 --> 00:04:37.820
+Current time equals
+
+00:04:37.820 --> 00:04:41.178
+we will access the datetime module.
+
+00:04:41.178 --> 00:04:44.858
+Access the class of date time.
+
+00:04:44.858 --> 00:04:46.540
+Call the now method to get the
+
+00:04:46.540 --> 00:04:49.420
+time and date. Right now we could
+
+00:04:49.420 --> 00:04:52.540
+method chain the string format method
+
+00:04:52.540 --> 00:04:55.660
+strf time I would like
+
+00:04:55.660 --> 00:04:58.140
+the hours minutes and seconds but not
+
+00:04:58.140 --> 00:05:01.938
+the date. So we will type percent
+
+00:05:01.938 --> 00:05:04.820
+h colon let me zoom out a
+
+00:05:04.820 --> 00:05:08.300
+little percent m for minutes
+
+00:05:08.300 --> 00:05:11.900
+and percent s for seconds.
+
+00:05:11.900 --> 00:05:14.938
+We're getting the hours, minutes, and seconds
+
+00:05:14.938 --> 00:05:17.420
+of the date and time right now
+
+00:05:17.420 --> 00:05:19.500
+and storing it within this variable of
+
+00:05:19.500 --> 00:05:22.618
+current time. Then
+
+00:05:22.618 --> 00:05:26.540
+I'm going to print the current time.
+
+00:05:26.540 --> 00:05:29.018
+We'll perform a test run. However, currently
+
+00:05:29.018 --> 00:05:31.258
+we're within an infinite loop. At the
+
+00:05:31.258 --> 00:05:32.698
+end of the while loop, I'll set
+
+00:05:32.698 --> 00:05:36.420
+is running to be
+
+00:05:36.420 --> 00:05:39.258
+false. Okay. Enter the alarm time. Let's
+
+00:05:39.258 --> 00:05:42.460
+say 10:00 a.m. Alarm
+
+00:05:42.460 --> 00:05:44.618
+set for 10:00 a.m. and the time
+
+00:05:44.618 --> 00:05:47.340
+for me right now is 9:42 and
+
+00:05:47.340 --> 00:05:50.380
+16 seconds. We'll get
+
+00:05:50.380 --> 00:05:51.660
+rid of this line where we set
+
+00:05:51.660 --> 00:05:54.380
+is running to be false. Instead, I'm
+
+00:05:54.380 --> 00:05:57.178
+going to access the time module and
+
+00:05:57.178 --> 00:05:59.420
+call the sleep method. We will pass
+
+00:05:59.420 --> 00:06:01.500
+in a number of seconds to sleep.
+
+00:06:01.500 --> 00:06:04.540
+So, 1 second. I'll set the
+
+00:06:04.540 --> 00:06:07.500
+alarm to be 10:00 a.m. Now, the
+
+00:06:07.500 --> 00:06:11.778
+time should update every second, which it
+
+00:06:11.778 --> 00:06:14.858
+is. However, when the current time is
+
+00:06:14.858 --> 00:06:17.098
+equal to the alarm time, we have
+
+00:06:17.098 --> 00:06:20.778
+to trigger the alarm.
+
+00:06:20.778 --> 00:06:23.740
+So, after printing the current time, we
+
+00:06:23.740 --> 00:06:25.580
+will write an if statement to check
+
+00:06:25.580 --> 00:06:28.698
+if the current time is equal
+
+00:06:28.698 --> 00:06:32.778
+to the alarm time.
+
+00:06:32.778 --> 00:06:34.778
+If this is true, then let's print
+
+00:06:34.778 --> 00:06:41.220
+the following. Wake
+
+00:06:41.220 --> 00:06:43.740
+up. And I'll add an emoji cuz
+
+00:06:43.740 --> 00:06:46.858
+it's silly. Once our alarm
+
+00:06:46.858 --> 00:06:49.098
+triggers, we will set is running to
+
+00:06:49.098 --> 00:06:52.140
+be false within this if statement. Let's
+
+00:06:52.140 --> 00:06:54.220
+do a test run. We're not going
+
+00:06:54.220 --> 00:06:57.500
+to play the sound quite yet.
+
+00:06:57.500 --> 00:07:01.660
+I will set the alarm to 9:45.
+
+00:07:01.660 --> 00:07:02.938
+and then I'll come back a little
+
+00:07:02.938 --> 00:07:06.980
+bit
+
+00:07:06.980 --> 00:07:10.140
+later. All right. Once
+
+00:07:10.140 --> 00:07:13.018
+the current time matches the alarm time,
+
+00:07:13.018 --> 00:07:15.740
+we print wake up and set is
+
+00:07:15.740 --> 00:07:17.580
+running to be false to exit the
+
+00:07:17.580 --> 00:07:20.778
+while loop and then subsequently exiting
+
+00:07:20.778 --> 00:07:22.938
+the program. Now we need to play
+
+00:07:22.938 --> 00:07:26.540
+an MP3 file.
+
+00:07:26.540 --> 00:07:30.060
+We will access our package of Pygame.
+
+00:07:30.060 --> 00:07:33.660
+access the module of mixer.
+
+00:07:33.660 --> 00:07:35.820
+So mixer is a module for loading
+
+00:07:35.820 --> 00:07:38.460
+and playing sounds, but we have to
+
+00:07:38.460 --> 00:07:41.178
+initialize it, but we're going to initialize
+
+00:07:41.178 --> 00:07:44.460
+it with init to initialize.
+
+00:07:44.460 --> 00:07:46.858
+The initialize method is another way to
+
+00:07:46.858 --> 00:07:49.098
+call the constructor. We can pass in
+
+00:07:49.098 --> 00:07:52.300
+some keyword arguments for the frequency, size,
+
+00:07:52.300 --> 00:07:55.178
+channels, buffer, all that, but that might
+
+00:07:55.178 --> 00:07:56.618
+be a little too complicated for us
+
+00:07:56.618 --> 00:07:58.858
+at this level. We'll use the default
+
+00:07:58.858 --> 00:08:01.820
+settings by not passing in anything. The
+
+00:08:01.820 --> 00:08:03.858
+next step is to load our sound
+
+00:08:03.858 --> 00:08:07.340
+file. Access the package of pygame.
+
+00:08:07.340 --> 00:08:10.778
+Access the module of mixer.
+
+00:08:10.778 --> 00:08:13.820
+Access the module of music. Then
+
+00:08:13.820 --> 00:08:16.618
+call the load method. We will load
+
+00:08:16.618 --> 00:08:20.420
+our sound
+
+00:08:20.420 --> 00:08:23.178
+file. Our sound file contains the file
+
+00:08:23.178 --> 00:08:26.060
+path to our MP3 file. Once we
+
+00:08:26.060 --> 00:08:28.098
+load our music, we have to play
+
+00:08:28.098 --> 00:08:31.938
+it.
+
+00:08:31.938 --> 00:08:35.460
+Pygamemixer music call the play
+
+00:08:35.460 --> 00:08:38.380
+method. Our MP3 file is only going
+
+00:08:38.380 --> 00:08:40.618
+to play for a brief second. I'll
+
+00:08:40.618 --> 00:08:42.858
+demonstrate that. I will set the alarm
+
+00:08:42.858 --> 00:08:46.618
+to 949
+
+00:08:46.618 --> 00:08:50.018
+and just give it a few
+
+00:08:50.018 --> 00:08:53.460
+seconds.
+
+00:08:53.460 --> 00:08:56.540
+Our sound file stops playing
+
+00:08:56.540 --> 00:08:59.258
+when the program terminates. What we need
+
+00:08:59.258 --> 00:09:01.258
+to do next is continue playing our
+
+00:09:01.258 --> 00:09:04.060
+sound file while that sound file is
+
+00:09:04.060 --> 00:09:08.820
+busy. We will add a while loop.
+
+00:09:08.820 --> 00:09:13.698
+file access
+
+00:09:13.698 --> 00:09:16.938
+pygamemixer dot music
+
+00:09:16.938 --> 00:09:20.698
+call the get busy method.
+
+00:09:20.698 --> 00:09:23.820
+This returns a boolean. If our song
+
+00:09:23.820 --> 00:09:26.938
+is busy, if it's still playing, then
+
+00:09:26.938 --> 00:09:29.380
+we will call the time modules sleep
+
+00:09:29.380 --> 00:09:32.858
+method and sleep for 1 second.
+
+00:09:32.858 --> 00:09:35.420
+Once the song finishes or we terminate
+
+00:09:35.420 --> 00:09:38.540
+the program prematurely, the sound file will
+
+00:09:38.540 --> 00:09:41.178
+no longer be busy. So, this should
+
+00:09:41.178 --> 00:09:45.098
+be the finished product. Let's test it.
+
+00:09:45.098 --> 00:09:50.018
+I will set the alarm for
+
+00:09:50.018 --> 00:09:51.900
+952. And we just have to give
+
+00:09:51.900 --> 00:09:59.570
+it some time.
+
+00:09:59.570 --> 00:10:12.083
+[Music]
+

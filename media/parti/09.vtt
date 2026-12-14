@@ -1,0 +1,212 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.879
+Hey everybody. In this topic, we're going
+
+00:00:01.879 --> 00:00:04.200
+to create a temperature conversion program as
+
+00:00:04.200 --> 00:00:06.520
+an exercise. We'll begin by asking what
+
+00:00:06.520 --> 00:00:10.720
+the current unit of measurement is. Unit
+
+00:00:10.720 --> 00:00:13.840
+equals will accept some user
+
+00:00:13.840 --> 00:00:17.760
+input. Is this
+
+00:00:17.760 --> 00:00:22.399
+temperature in
+
+00:00:22.399 --> 00:00:29.560
+Celsius or Fahrenheit?
+
+00:00:29.560 --> 00:00:32.919
+C slashF
+
+00:00:32.919 --> 00:00:35.720
+then we will ask for the temperature.
+
+00:00:35.720 --> 00:00:37.399
+I'll store the temperature in a variable
+
+00:00:37.399 --> 00:00:42.800
+named temp meaning temperature. temp equals
+
+00:00:42.800 --> 00:00:47.280
+input enter the
+
+00:00:47.280 --> 00:00:49.800
+temperature. Then we should cast our user
+
+00:00:49.800 --> 00:00:53.840
+input as a floatingoint
+
+00:00:53.840 --> 00:00:57.080
+number. If unit is
+
+00:00:57.080 --> 00:01:00.160
+equal to
+
+00:01:00.160 --> 00:01:02.680
+C, I'll fill this in momentarily. I'm
+
+00:01:02.680 --> 00:01:05.919
+just going to write pass as a
+
+00:01:05.919 --> 00:01:09.080
+placeholder. Else if unit
+
+00:01:09.080 --> 00:01:11.560
+is equal to F, we will do
+
+00:01:11.560 --> 00:01:15.000
+something else.
+
+00:01:15.000 --> 00:01:17.640
+Else, let's print something. Just an error
+
+00:01:17.640 --> 00:01:19.720
+message of some sort using an F
+
+00:01:19.720 --> 00:01:22.960
+string.
+
+00:01:22.960 --> 00:01:26.160
+unit is an
+
+00:01:26.160 --> 00:01:30.080
+invalid unit of
+
+00:01:30.080 --> 00:01:33.960
+measurement. Let's test this else statement.
+
+00:01:33.960 --> 00:01:36.359
+Is the temperature in Celsius or Fahrenheit?
+
+00:01:36.359 --> 00:01:37.960
+What if I were to type K
+
+00:01:37.960 --> 00:01:40.280
+for Kelvin? I'll make up some temperature
+
+00:01:40.280 --> 00:01:43.480
+like 100. K is an invalid unit
+
+00:01:43.480 --> 00:01:45.800
+of measurement. All right, we know the
+
+00:01:45.800 --> 00:01:48.439
+else statement works. Let's convert Fahrenheit to
+
+00:01:48.439 --> 00:01:51.399
+Celsius using this formula. We will take
+
+00:01:51.399 --> 00:01:54.960
+our temperature
+
+00:01:54.960 --> 00:01:58.800
+equals 9 * our
+
+00:01:58.800 --> 00:02:02.280
+temp / 5
+
+00:02:02.280 --> 00:02:05.399
++ 32. I'll take all of this
+
+00:02:05.399 --> 00:02:08.200
+and use the round function. We'll round
+
+00:02:08.200 --> 00:02:11.640
+to one decimal place.
+
+00:02:11.640 --> 00:02:13.560
+Then we will print the current temperature
+
+00:02:13.560 --> 00:02:18.000
+in Fahrenheit. I'll use an F
+
+00:02:18.000 --> 00:02:22.480
+string. The Temperature
+
+00:02:22.480 --> 00:02:26.359
+in Fahrenheit is
+
+00:02:26.359 --> 00:02:30.160
+our temp variable degrees
+
+00:02:30.160 --> 00:02:34.000
+Fahrenheit. Let's test this if
+
+00:02:34.000 --> 00:02:36.600
+statement. Is the temperature in Celsius or
+
+00:02:36.600 --> 00:02:39.879
+Fahrenheit? It is currently in Celsius. What
+
+00:02:39.879 --> 00:02:44.080
+is 33° in Celsius converted to
+
+00:02:44.080 --> 00:02:49.080
+Fahrenheit? The temperature in Fahrenheit is 91.4°.
+
+00:02:49.080 --> 00:02:51.000
+All right, so this section is working.
+
+00:02:51.000 --> 00:02:53.720
+Let's work on the else statement. Else,
+
+00:02:53.720 --> 00:02:55.960
+if our unit is currently in Fahrenheit,
+
+00:02:55.960 --> 00:02:59.399
+we'll convert to Celsius.
+
+00:02:59.399 --> 00:03:03.320
+That formula is temp equals
+
+00:03:03.320 --> 00:03:07.000
+our temperature minus 32
+
+00:03:07.000 --> 00:03:10.000
+* 5 /
+
+00:03:10.000 --> 00:03:12.840
+9. Then I will round the result
+
+00:03:12.840 --> 00:03:18.520
+to one decimal place.
+
+00:03:18.520 --> 00:03:22.280
+Then we'll print the temperature in Celsius.
+
+00:03:22.280 --> 00:03:26.640
+The temperature in Celsius is
+
+00:03:26.640 --> 00:03:29.919
+temp° C for
+
+00:03:29.919 --> 00:03:32.280
+Celsius. Is the temperature in Celsius or
+
+00:03:32.280 --> 00:03:36.160
+Fahrenheit? It is currently in
+
+00:03:36.160 --> 00:03:40.560
+Fahrenheit. Enter the temperature.
+
+00:03:40.560 --> 00:03:46.200
+91.4. The temperature in Celsius is 33.0°.
+
+00:03:46.200 --> 00:03:48.600
+Well everybody that is a simple temperature
+
+00:03:48.600 --> 00:03:57.680
+conversion program in
+
+00:03:57.680 --> 00:03:58.483
+Python. All right people, we're talking about
+

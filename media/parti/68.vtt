@@ -1,0 +1,1058 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.330
+using PIQT5. Hey
+
+00:00:00.330 --> 00:00:02.410
+yeah everybody. So in today's video we're
+
+00:00:02.410 --> 00:00:04.650
+going to create this stopwatch program using
+
+00:00:04.650 --> 00:00:07.770
+Python's PIQT5 library. Once that's out
+
+00:00:07.770 --> 00:00:08.810
+of the way you will need the
+
+00:00:08.810 --> 00:00:12.010
+following imports. Import cis.
+
+00:00:12.010 --> 00:00:14.726
+CIS means system. It handles system variables
+
+00:00:14.726 --> 00:00:16.886
+for your Python interpreter. We will need
+
+00:00:16.886 --> 00:00:20.366
+the following widgets from
+
+00:00:20.366 --> 00:00:23.410
+piqt5. Access the module of
+
+00:00:23.410 --> 00:00:26.410
+QT widgets. Widgets
+
+00:00:26.410 --> 00:00:29.090
+are the building blocks of a PIQT5
+
+00:00:29.090 --> 00:00:32.850
+application. We will import the following widgets.
+
+00:00:32.850 --> 00:00:36.366
+Q application.
+
+00:00:36.366 --> 00:00:40.450
+Q widget. Q
+
+00:00:40.450 --> 00:00:43.970
+label. Q push
+
+00:00:43.970 --> 00:00:47.490
+button. QV box
+
+00:00:47.490 --> 00:00:51.010
+layout. and QH box
+
+00:00:51.010 --> 00:00:53.046
+layout. Let me put these on a
+
+00:00:53.046 --> 00:00:54.530
+new line just so we can read
+
+00:00:54.530 --> 00:00:57.726
+everything from the package of
+
+00:00:57.726 --> 00:01:01.046
+PIQT5. Access QT core.
+
+00:01:01.046 --> 00:01:04.130
+We will import Q
+
+00:01:04.130 --> 00:01:07.046
+timer. Our timer will emit a signal
+
+00:01:07.046 --> 00:01:09.130
+after a given interval, which is what
+
+00:01:09.130 --> 00:01:12.010
+we need for a stopwatch. Q time
+
+00:01:12.010 --> 00:01:14.250
+to keep track of the time and
+
+00:01:14.250 --> 00:01:16.886
+QT for alignment. Let's do a test
+
+00:01:16.886 --> 00:01:18.850
+run to be sure that there's no
+
+00:01:18.850 --> 00:01:21.290
+errors. Looks like L and label should
+
+00:01:21.290 --> 00:01:24.650
+be capital. There we go.
+
+00:01:24.650 --> 00:01:27.046
+No errors. Once you have the following
+
+00:01:27.046 --> 00:01:30.170
+imports, we will construct a class, a
+
+00:01:30.170 --> 00:01:33.366
+class of stopwatch,
+
+00:01:33.366 --> 00:01:35.450
+which will inherit from the base class
+
+00:01:35.450 --> 00:01:38.570
+of Q widget. Our stopwatch will
+
+00:01:38.570 --> 00:01:40.886
+be a widget. We will need a
+
+00:01:40.886 --> 00:01:45.290
+constructor. We'll define that dunder init.
+
+00:01:45.290 --> 00:01:47.530
+No arguments besides self. If we have
+
+00:01:47.530 --> 00:01:49.130
+arguments to pass to the parent of
+
+00:01:49.130 --> 00:01:52.170
+Q widget, we will call the superass
+
+00:01:52.170 --> 00:01:55.046
+the parent. Call the constructor of the
+
+00:01:55.046 --> 00:01:58.250
+parent. No arguments currently.
+
+00:01:58.250 --> 00:01:59.850
+Now if we are running this file
+
+00:01:59.850 --> 00:02:01.770
+directly, we'll use an if statement to
+
+00:02:01.770 --> 00:02:05.450
+verify that if dunder name
+
+00:02:05.450 --> 00:02:08.046
+is equal to a string of dunder
+
+00:02:08.046 --> 00:02:10.490
+main. If this is true, if we
+
+00:02:10.490 --> 00:02:12.970
+are running this file directly, then we
+
+00:02:12.970 --> 00:02:16.250
+will construct a stopwatch. We will create
+
+00:02:16.250 --> 00:02:19.366
+an app object. Call the constructor within
+
+00:02:19.366 --> 00:02:22.410
+the Q application class. Pass in the
+
+00:02:22.410 --> 00:02:25.930
+following access cis our system
+
+00:02:25.930 --> 00:02:29.690
+access argv which means arguments.
+
+00:02:29.690 --> 00:02:31.450
+This is if we're using command line
+
+00:02:31.450 --> 00:02:34.090
+arguments, which we won't be using, but
+
+00:02:34.090 --> 00:02:35.930
+it's nice to futureroof our code just
+
+00:02:35.930 --> 00:02:37.930
+in case we do in the future.
+
+00:02:37.930 --> 00:02:41.206
+We will create a stopwatch object.
+
+00:02:41.206 --> 00:02:44.570
+Stopwatch equals call the constructor within
+
+00:02:44.570 --> 00:02:47.610
+our class of stopwatch. Our
+
+00:02:47.610 --> 00:02:49.770
+window is not going to show unless
+
+00:02:49.770 --> 00:02:52.046
+we call the show method. Take our
+
+00:02:52.046 --> 00:02:55.130
+stopwatch. Call the show method.
+
+00:02:55.130 --> 00:02:56.490
+Now our window is only going to
+
+00:02:56.490 --> 00:02:59.610
+show for a brief second.
+
+00:02:59.610 --> 00:03:02.010
+We need to ensure a clean exit.
+
+00:03:02.010 --> 00:03:04.726
+We can access cis. Call the exit
+
+00:03:04.726 --> 00:03:07.726
+method. pass in the
+
+00:03:07.726 --> 00:03:12.290
+following app then call the
+
+00:03:12.290 --> 00:03:15.450
+exec method. This method starts
+
+00:03:15.450 --> 00:03:18.970
+the main event loop and handles events.
+
+00:03:18.970 --> 00:03:20.330
+So then we should have a basic
+
+00:03:20.330 --> 00:03:22.726
+window which stays in place until we
+
+00:03:22.726 --> 00:03:24.970
+close it. We now have the main
+
+00:03:24.970 --> 00:03:27.770
+skeletal structure of a PIQT5 application set
+
+00:03:27.770 --> 00:03:29.206
+up. If you're one of the people
+
+00:03:29.206 --> 00:03:30.810
+that have jumped ahead up until this
+
+00:03:30.810 --> 00:03:33.206
+point, we have a class of stopwatch
+
+00:03:33.206 --> 00:03:36.170
+which inherits from the Q widget class.
+
+00:03:36.170 --> 00:03:38.810
+We've constructed a stopwatch object and we're
+
+00:03:38.810 --> 00:03:41.206
+showing it. So now we can begin
+
+00:03:41.206 --> 00:03:43.770
+designing our stopwatch. We will create a
+
+00:03:43.770 --> 00:03:47.366
+time object. self dot time
+
+00:03:47.366 --> 00:03:50.250
+equals call the constructor within the class
+
+00:03:50.250 --> 00:03:52.970
+of Q time. For arguments, we'll pass
+
+00:03:52.970 --> 00:03:56.130
+in the hours, minutes, seconds, and
+
+00:03:56.130 --> 00:03:59.206
+milliseconds all zero. We
+
+00:03:59.206 --> 00:04:03.010
+need a label for the stopwatch. self.time
+
+00:04:03.010 --> 00:04:06.010
+time label equals
+
+00:04:06.010 --> 00:04:09.046
+call the constructor of Q label. What
+
+00:04:09.046 --> 00:04:11.610
+would we like the text to say?
+
+00:04:11.610 --> 00:04:14.490
+I'll display some placeholder text. A bunch
+
+00:04:14.490 --> 00:04:17.770
+of zeros. 0
+
+00:04:17.770 --> 00:04:21.046
+hours, minutes, seconds, and milliseconds.
+
+00:04:21.046 --> 00:04:23.450
+We will add this label to self,
+
+00:04:23.450 --> 00:04:26.490
+our stopwatch. We need a start
+
+00:04:26.490 --> 00:04:30.450
+button. Self.st Start button
+
+00:04:30.450 --> 00:04:33.450
+equals call the constructor within
+
+00:04:33.450 --> 00:04:35.770
+Q push button. What would we like
+
+00:04:35.770 --> 00:04:38.090
+the text of the button to say?
+
+00:04:38.090 --> 00:04:40.650
+Let's say start. We are adding this
+
+00:04:40.650 --> 00:04:44.130
+button to self. Our
+
+00:04:44.130 --> 00:04:47.130
+stopwatch. We need a stop button.
+
+00:04:47.130 --> 00:04:50.250
+Let's replace start with stop. Change
+
+00:04:50.250 --> 00:04:53.530
+the text from start to stop and
+
+00:04:53.530 --> 00:04:56.570
+reset. The name of
+
+00:04:56.570 --> 00:04:59.690
+this button will be the reset button.
+
+00:04:59.690 --> 00:05:02.810
+The text will be reset. We will
+
+00:05:02.810 --> 00:05:04.886
+need a timer to emit a signal
+
+00:05:04.886 --> 00:05:09.410
+at a given interval. self.time timer
+
+00:05:09.410 --> 00:05:12.570
+equals call the constructor within the class
+
+00:05:12.570 --> 00:05:15.886
+Q timer. Then pass in
+
+00:05:15.886 --> 00:05:18.090
+self. We're going to call a method
+
+00:05:18.090 --> 00:05:21.610
+of initialize UI self.init
+
+00:05:21.610 --> 00:05:24.650
+UI. But we still have to define
+
+00:05:24.650 --> 00:05:28.170
+this method. All right. Within our stopwatch
+
+00:05:28.170 --> 00:05:31.290
+class, we need the following methods.
+
+00:05:31.290 --> 00:05:34.810
+A method of init UI.
+
+00:05:34.810 --> 00:05:36.410
+This is where we'll be designing the
+
+00:05:36.410 --> 00:05:38.810
+user interface. I'll write pass for now
+
+00:05:38.810 --> 00:05:41.930
+as a placeholder. We
+
+00:05:41.930 --> 00:05:44.970
+need a method to start
+
+00:05:44.970 --> 00:05:47.850
+to start the stopwatch. That is a
+
+00:05:47.850 --> 00:05:50.930
+method to stop the
+
+00:05:50.930 --> 00:05:56.530
+stopwatch. a method to reset the
+
+00:05:56.530 --> 00:05:59.290
+stopwatch. We'll create a method to format
+
+00:05:59.290 --> 00:06:02.570
+our time. Format time.
+
+00:06:02.570 --> 00:06:05.130
+Besides self, there's one parameter. We have
+
+00:06:05.130 --> 00:06:07.530
+to pass in a time to format.
+
+00:06:07.530 --> 00:06:09.690
+We will be returning a string, a
+
+00:06:09.690 --> 00:06:13.130
+string representation of the current time
+
+00:06:13.130 --> 00:06:16.290
+and a method to update our
+
+00:06:16.290 --> 00:06:19.726
+display. Update
+
+00:06:19.726 --> 00:06:23.650
+display. Here are the six methods we'll
+
+00:06:23.650 --> 00:06:26.650
+need. Within our initialize user interface
+
+00:06:26.650 --> 00:06:28.886
+method, we will set the title of
+
+00:06:28.886 --> 00:06:32.046
+the window because right now it says
+
+00:06:32.046 --> 00:06:35.770
+Python. We will take self our stopwatch.
+
+00:06:35.770 --> 00:06:40.366
+Call the set window title
+
+00:06:40.366 --> 00:06:44.206
+method and we will pass in
+
+00:06:44.206 --> 00:06:46.726
+stopwatch. That should change the title of
+
+00:06:46.726 --> 00:06:49.530
+the window to stopwatch. We're going to
+
+00:06:49.530 --> 00:06:51.770
+use a vertical layout manager for the
+
+00:06:51.770 --> 00:06:54.886
+label and the buttons. We will
+
+00:06:54.886 --> 00:06:58.366
+create a layout manager named VBox. vbox
+
+00:06:58.366 --> 00:07:01.490
+equals call the constructor of
+
+00:07:01.490 --> 00:07:04.610
+QV box
+
+00:07:04.610 --> 00:07:07.930
+layout. We will take our layout manager
+
+00:07:07.930 --> 00:07:11.810
+and add the following
+
+00:07:11.810 --> 00:07:15.566
+widgets. self.time
+
+00:07:15.566 --> 00:07:21.410
+label. Then our start, stop and reset
+
+00:07:21.410 --> 00:07:24.850
+buttons, start
+
+00:07:24.850 --> 00:07:28.410
+button, stop button
+
+00:07:28.410 --> 00:07:33.970
+and reset
+
+00:07:33.970 --> 00:07:37.206
+button. We will take self
+
+00:07:37.206 --> 00:07:40.330
+set the layout pass in
+
+00:07:40.330 --> 00:07:44.566
+our vertical layout manager.
+
+00:07:44.566 --> 00:07:46.810
+So, we have all of our buttons.
+
+00:07:46.810 --> 00:07:48.690
+We have our widgets arranged in a
+
+00:07:48.690 --> 00:07:50.810
+column. We're going to take our time
+
+00:07:50.810 --> 00:07:53.810
+label and also center it
+
+00:07:53.810 --> 00:07:56.770
+horizontally. We will take our time label
+
+00:07:56.770 --> 00:08:00.170
+self.time label.
+
+00:08:00.170 --> 00:08:04.010
+Call the set alignment method.
+
+00:08:04.010 --> 00:08:07.130
+Access our class of QT.
+
+00:08:07.130 --> 00:08:11.330
+access the flag of align
+
+00:08:11.330 --> 00:08:14.090
+center. That's going to center align the
+
+00:08:14.090 --> 00:08:16.566
+time. It should be aligned both vertically
+
+00:08:16.566 --> 00:08:20.250
+and horizontally. Now with your buttons,
+
+00:08:20.250 --> 00:08:22.650
+they're arranged in a column. We could
+
+00:08:22.650 --> 00:08:26.330
+group them together horizontally. Here's how.
+
+00:08:26.330 --> 00:08:28.650
+We will create a horizontal layout manager
+
+00:08:28.650 --> 00:08:31.770
+of HBox. hbox equals
+
+00:08:31.770 --> 00:08:36.930
+call the constructor of QHBOX
+
+00:08:36.930 --> 00:08:39.530
+layout. Instead of adding these buttons directly
+
+00:08:39.530 --> 00:08:44.530
+to our vertical layout manager, let's cut
+
+00:08:44.530 --> 00:08:48.490
+them. Paste them underneath HBox.
+
+00:08:48.490 --> 00:08:52.566
+Replace Vbox with HBox.
+
+00:08:52.566 --> 00:08:56.610
+Then with our vertical layout manager
+
+00:08:56.610 --> 00:08:59.610
+Vbox, we will add our
+
+00:08:59.610 --> 00:09:03.886
+layout of
+
+00:09:03.886 --> 00:09:06.810
+Hbox. This group of buttons is arranged
+
+00:09:06.810 --> 00:09:10.170
+vertically with the time label.
+
+00:09:10.170 --> 00:09:13.530
+Now we'll be applying a stylesheet. Access
+
+00:09:13.530 --> 00:09:16.970
+self our stopwatch. Call the set
+
+00:09:16.970 --> 00:09:20.010
+style sheet method. We
+
+00:09:20.010 --> 00:09:22.810
+can pass in one extremely long string
+
+00:09:22.810 --> 00:09:25.366
+with a set of triple quotes. All
+
+00:09:25.366 --> 00:09:27.610
+of the CSS like properties we'll add
+
+00:09:27.610 --> 00:09:29.046
+will do so between the set of
+
+00:09:29.046 --> 00:09:32.650
+triple quotes. Let's select our buttons.
+
+00:09:32.650 --> 00:09:35.690
+Q push button. We are selecting
+
+00:09:35.690 --> 00:09:38.886
+an entire class. Within
+
+00:09:38.886 --> 00:09:41.046
+a set of curly braces, let's add
+
+00:09:41.046 --> 00:09:43.770
+the property a font size. The font
+
+00:09:43.770 --> 00:09:45.366
+size of all buttons will be 50
+
+00:09:45.366 --> 00:09:49.130
+pixels.
+
+00:09:49.130 --> 00:09:52.330
+Let's customize our label. Select the class
+
+00:09:52.330 --> 00:09:55.366
+of Q label within a set
+
+00:09:55.366 --> 00:09:58.610
+of curly braces. Let's add the following
+
+00:09:58.610 --> 00:10:03.650
+properties. Font size will be
+
+00:10:03.650 --> 00:10:05.770
+120. If you would like, we can
+
+00:10:05.770 --> 00:10:08.530
+add a background color too to the
+
+00:10:08.530 --> 00:10:12.450
+label. We can select a background
+
+00:10:12.450 --> 00:10:16.410
+color temporarily. I will select blue.
+
+00:10:16.410 --> 00:10:18.170
+But we can pick more specific shades
+
+00:10:18.170 --> 00:10:22.090
+of blue or another color. Here's how.
+
+00:10:22.090 --> 00:10:23.690
+You can look up a color picker
+
+00:10:23.690 --> 00:10:26.726
+and select a very specific color. You
+
+00:10:26.726 --> 00:10:30.650
+can use hex values, RGB, or HSL.
+
+00:10:30.650 --> 00:10:33.046
+I've already selected a color. I'm going
+
+00:10:33.046 --> 00:10:36.090
+to copy these HSL values. So, instead
+
+00:10:36.090 --> 00:10:38.930
+of a color name, we will select
+
+00:10:38.930 --> 00:10:42.170
+HSL. Then paste those values.
+
+00:10:42.170 --> 00:10:43.930
+If you have a degree symbol, you
+
+00:10:43.930 --> 00:10:46.810
+will need to remove that. And now
+
+00:10:46.810 --> 00:10:48.490
+we have a very specific shade of
+
+00:10:48.490 --> 00:10:50.970
+blue. I will also round the corners
+
+00:10:50.970 --> 00:10:54.170
+of our label. Add the property
+
+00:10:54.170 --> 00:10:56.810
+of border radius. I will set that
+
+00:10:56.810 --> 00:10:59.850
+to be 20 pixels. This will
+
+00:10:59.850 --> 00:11:02.566
+round the corners between each button and
+
+00:11:02.566 --> 00:11:05.610
+label. We'll add some padding. We're going
+
+00:11:05.610 --> 00:11:08.850
+to use multiple selectors. We will
+
+00:11:08.850 --> 00:11:12.090
+select all push buttons and
+
+00:11:12.090 --> 00:11:15.206
+all labels. apply the following
+
+00:11:15.206 --> 00:11:18.650
+properties to each. I will add padding
+
+00:11:18.650 --> 00:11:22.690
+of 20 pixels around these
+
+00:11:22.690 --> 00:11:25.130
+widgets. And I will also make the
+
+00:11:25.130 --> 00:11:28.970
+font weight bold.
+
+00:11:28.970 --> 00:11:32.530
+Font weight will be
+
+00:11:32.530 --> 00:11:34.650
+bold. All right, I think that looks
+
+00:11:34.650 --> 00:11:36.970
+pretty good. Hey, this is Bro from
+
+00:11:36.970 --> 00:11:38.810
+the future. I am currently editing this
+
+00:11:38.810 --> 00:11:40.490
+video. If you would like, you can
+
+00:11:40.490 --> 00:11:43.530
+add a font family. One font that
+
+00:11:43.530 --> 00:11:46.726
+I think looks really good is Calibri.
+
+00:11:46.726 --> 00:11:48.330
+We'll apply that to all push buttons
+
+00:11:48.330 --> 00:11:51.450
+and Q labels. I really like this
+
+00:11:51.450 --> 00:11:53.610
+font. I think it fits a stopwatch,
+
+00:11:53.610 --> 00:11:54.650
+but it's up to you if you
+
+00:11:54.650 --> 00:11:56.010
+would like to change the font. I
+
+00:11:56.010 --> 00:11:58.410
+just thought I would mention that. Now,
+
+00:11:58.410 --> 00:12:00.250
+we just have to add some functionality
+
+00:12:00.250 --> 00:12:03.366
+because these buttons don't do anything.
+
+00:12:03.366 --> 00:12:05.130
+For each of our buttons, we have
+
+00:12:05.130 --> 00:12:07.770
+to connect a signal to a slot.
+
+00:12:07.770 --> 00:12:10.330
+We will take our start button self.
+
+00:12:10.330 --> 00:12:13.450
+Start button
+
+00:12:13.450 --> 00:12:16.010
+with the signal of clicked. We will
+
+00:12:16.010 --> 00:12:18.726
+connect the following slot. We will call
+
+00:12:18.726 --> 00:12:21.886
+the start method self.st start
+
+00:12:21.886 --> 00:12:25.410
+method. Let's do this with the stop
+
+00:12:25.410 --> 00:12:29.206
+button. Change start to stop
+
+00:12:29.206 --> 00:12:32.850
+clicked connect self.s stop
+
+00:12:32.850 --> 00:12:36.330
+method reset
+
+00:12:36.330 --> 00:12:39.366
+self.reset reset button called the
+
+00:12:39.366 --> 00:12:42.566
+reset method.
+
+00:12:42.566 --> 00:12:44.886
+At a given interval, we're going to
+
+00:12:44.886 --> 00:12:48.010
+update our display
+
+00:12:48.010 --> 00:12:51.450
+self.time timer during a signal
+
+00:12:51.450 --> 00:12:54.650
+of timeout. We will connect
+
+00:12:54.650 --> 00:12:58.530
+the following method. self.update
+
+00:12:58.530 --> 00:13:01.886
+display self.update
+
+00:13:01.886 --> 00:13:04.970
+display. Within our start method, we will
+
+00:13:04.970 --> 00:13:07.690
+take our timer self.time a timer. Call
+
+00:13:07.690 --> 00:13:10.566
+the start method. Pass in 10 for
+
+00:13:10.566 --> 00:13:13.770
+10 milliseconds. We will set an
+
+00:13:13.770 --> 00:13:18.690
+interval for a timeout every 10
+
+00:13:18.690 --> 00:13:21.366
+milliseconds. Within our stop method, we will
+
+00:13:21.366 --> 00:13:24.170
+take our timer and instead call the
+
+00:13:24.170 --> 00:13:27.206
+stop method.
+
+00:13:27.206 --> 00:13:28.650
+We'll get back to reset in just
+
+00:13:28.650 --> 00:13:30.886
+a moment. Let's work on the format
+
+00:13:30.886 --> 00:13:33.850
+time method. From our time that we
+
+00:13:33.850 --> 00:13:35.530
+pass in, we have to get the
+
+00:13:35.530 --> 00:13:38.566
+hours, minutes, seconds, and milliseconds. We
+
+00:13:38.566 --> 00:13:42.410
+will create some local variables. Hours equals
+
+00:13:42.410 --> 00:13:44.810
+access our time that we pass in.
+
+00:13:44.810 --> 00:13:48.330
+Call the hour method to return hours.
+
+00:13:48.330 --> 00:13:51.530
+We have variable minutes. Time dot
+
+00:13:51.530 --> 00:13:53.650
+call the minute method to return the
+
+00:13:53.650 --> 00:13:56.886
+minutes. We have a variable of seconds.
+
+00:13:56.886 --> 00:13:59.610
+seconds seconds equals take our time. Call
+
+00:13:59.610 --> 00:14:04.770
+the second method. Then for
+
+00:14:04.770 --> 00:14:07.770
+milliseconds access our time call
+
+00:14:07.770 --> 00:14:10.850
+the mc which means
+
+00:14:10.850 --> 00:14:14.130
+milliseconds and call it this is a
+
+00:14:14.130 --> 00:14:16.886
+method. I'm going to return a string
+
+00:14:16.886 --> 00:14:20.810
+an string to represent the time.
+
+00:14:20.810 --> 00:14:24.770
+We will add four placeholders
+
+00:14:24.770 --> 00:14:27.770
+hours and milliseconds. Each
+
+00:14:27.770 --> 00:14:30.170
+will be separated with a colon except
+
+00:14:30.170 --> 00:14:32.970
+for milliseconds which will be a dot
+
+00:14:32.970 --> 00:14:36.690
+a period. We will display the
+
+00:14:36.690 --> 00:14:39.850
+hours. I'll add some leading zeros. Two
+
+00:14:39.850 --> 00:14:44.610
+leading zeros. Let's do this for
+
+00:14:44.610 --> 00:14:47.530
+minutes. We're using a format specifier for
+
+00:14:47.530 --> 00:14:52.770
+two leading zeros as well.
+
+00:14:52.770 --> 00:15:00.726
+Seconds and milliseconds.
+
+00:15:00.726 --> 00:15:02.170
+Now we will work on the update
+
+00:15:02.170 --> 00:15:04.566
+display method. We have to get the
+
+00:15:04.566 --> 00:15:08.206
+time self dot time
+
+00:15:08.206 --> 00:15:12.170
+equals we will take our time
+
+00:15:12.170 --> 00:15:18.130
+but call the add milliseconds method
+
+00:15:18.130 --> 00:15:20.970
+mcs then pass in 10 for 10
+
+00:15:20.970 --> 00:15:24.010
+milliseconds. We're going to take our
+
+00:15:24.010 --> 00:15:27.886
+time label self.time
+
+00:15:27.886 --> 00:15:31.850
+label and set the text of it.
+
+00:15:31.850 --> 00:15:35.770
+We will call our format time method.
+
+00:15:35.770 --> 00:15:36.726
+But we have to pass in a
+
+00:15:36.726 --> 00:15:41.330
+time. We will be passing in
+
+00:15:41.330 --> 00:15:45.290
+selftime. Let's see what we have currently.
+
+00:15:45.290 --> 00:15:48.490
+We can start the stopwatch and
+
+00:15:48.490 --> 00:15:52.010
+we can stop it. However, we're displaying
+
+00:15:52.010 --> 00:15:54.490
+three digits for the milliseconds. We can
+
+00:15:54.490 --> 00:15:58.250
+eliminate that within format time.
+
+00:15:58.250 --> 00:16:00.250
+When we get the milliseconds, we will
+
+00:16:00.250 --> 00:16:03.366
+use integer division. We
+
+00:16:03.366 --> 00:16:05.930
+will divide by 10. This will convert
+
+00:16:05.930 --> 00:16:08.886
+our milliseconds from three digits to two.
+
+00:16:08.886 --> 00:16:11.930
+We're basically dividing by 10.
+
+00:16:11.930 --> 00:16:15.490
+So, here's our stopwatch. currently we can
+
+00:16:15.490 --> 00:16:18.726
+start, we can stop, we can start
+
+00:16:18.726 --> 00:16:21.450
+again and we can stop again. Now
+
+00:16:21.450 --> 00:16:24.810
+we just need to reset. Here's how.
+
+00:16:24.810 --> 00:16:27.610
+Within the reset method, we will take
+
+00:16:27.610 --> 00:16:30.566
+our timer self.time timer use the stop
+
+00:16:30.566 --> 00:16:33.690
+method to stop. We will reassign
+
+00:16:33.690 --> 00:16:36.886
+our time call the constructor
+
+00:16:36.886 --> 00:16:39.046
+of Q time. We have to pass
+
+00:16:39.046 --> 00:16:42.090
+in hours, minutes, seconds, and milliseconds.
+
+00:16:42.090 --> 00:16:44.330
+They're all going to be zero. We're
+
+00:16:44.330 --> 00:16:47.130
+resetting our time. And then we'll reset
+
+00:16:47.130 --> 00:16:49.970
+the text again of our time label.
+
+00:16:49.970 --> 00:16:53.366
+self.time label. Call the set
+
+00:16:53.366 --> 00:16:56.490
+text method. When we set the text,
+
+00:16:56.490 --> 00:16:58.490
+we will first format it with the
+
+00:16:58.490 --> 00:17:01.130
+format time method. But we have to
+
+00:17:01.130 --> 00:17:03.130
+pass in a time. We will pass
+
+00:17:03.130 --> 00:17:06.566
+in selftime.
+
+00:17:06.566 --> 00:17:07.690
+And now we should be able to
+
+00:17:07.690 --> 00:17:12.046
+reset our stopwatch. We can
+
+00:17:12.046 --> 00:17:15.530
+start, we can stop,
+
+00:17:15.530 --> 00:17:18.810
+we can reset, start again,
+
+00:17:18.810 --> 00:17:22.010
+and stop again. All right, everybody.
+
+00:17:22.010 --> 00:17:23.770
+So, that is a cool stopwatch that
+
+00:17:23.770 --> 00:17:26.886
+you can make using Python.
+
+00:17:26.886 --> 00:17:28.970
+Hey, uh, what's going on everybody? So,
+
+00:17:28.970 --> 00:17:30.490
+in today's video, we're going to create
+
+00:17:30.490 --> 00:17:30.667
+a working weather app that fetches real-time
+

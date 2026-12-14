@@ -1,0 +1,14 @@
+# video: troppo grandi per GitHub, si scaricano a parte (vedi README)
+media/**/*.mp4
+
+# file del Mac e di Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# strumenti di lavoro, non servono al sito
+.claude/
+.taste-skill/
+
+# appunti personali che non fanno parte del sito
+successioni_monotone.*

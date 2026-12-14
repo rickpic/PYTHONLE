@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>PYTHONLE</title>
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@vscode/codicons@0.0.36/dist/codicon.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-view="vHome">
+<a class="skip" href="#main">Vai al contenuto</a>
+
+<!-- Barra di navigazione in alto, come sui siti Apple: sul telefono le sezioni vanno nella barra delle schede in basso -->
+<header class="topnav">
+  <button class="brand" id="logoBtn" aria-label="PYTHONLE, torna a Oggi">
+    <svg viewBox="0 0 28 28" width="26" height="26" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#c4ff3d"/><path d="M8 9.2 4.6 14 8 18.8M20 9.2 23.4 14 20 18.8" fill="none" stroke="#0b0d05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.6 19.6V8.4h3.1a3.1 3.1 0 0 1 0 6.2h-3.1" fill="none" stroke="#0b0d05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span translate="no">Pythonle</span>
+  </button>
+  <nav class="navlinks" id="tabs" aria-label="Sezioni">
+    <button data-view="home" class="on"><i class="codicon codicon-home" aria-hidden="true"></i><span>Oggi</span></button>
+    <button data-view="list"><i class="codicon codicon-checklist" aria-hidden="true"></i><span>Allenamento</span></button>
+    <button data-view="corso"><i class="codicon codicon-play-circle" aria-hidden="true"></i><span>Corso</span></button>
+    <button data-view="impara"><i class="codicon codicon-book" aria-hidden="true"></i><span>Impara</span></button>
+    <button data-view="prova"><i class="codicon codicon-watch" aria-hidden="true"></i><span>Prova</span></button>
+    <button data-view="bottoni" id="tabBottoni" class="hidden"><i class="codicon codicon-mortar-board" aria-hidden="true"></i><span>Bottoni</span></button>
+  </nav>
+  <div class="navutil">
+    <button id="btnTheme" title="Tema chiaro o scuro" aria-label="Cambia tema"><i class="codicon codicon-color-mode" aria-hidden="true"></i></button>
+    <button id="btnStats" title="Statistiche della sfida del giorno" aria-label="Statistiche"><i class="codicon codicon-graph" aria-hidden="true"></i></button>
+    <button id="btnHelp" title="Come funziona e punteggio" aria-label="Aiuto"><i class="codicon codicon-question" aria-hidden="true"></i></button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- OGGI: un saluto con il fatto del giorno, poi la griglia di 12 colonne (3/3/3/3, 9/3, 6/6, 12) -->
+  <section id="vHome" class="screen">
+    <header class="hero">
+      <h1 class="title" id="homeGreet">Buongiorno.</h1>
+      <p class="lede" id="homeDate"></p>
+      <div class="row cta"><button class="btn primary big" id="btnHero">Inizia la sfida</button><button class="btn big" id="btnHow">Come funziona</button></div>
+    </header>
+    <div class="kstrip" id="kpis"></div>
+    <div class="grid12">
+      <div class="panel daily s8 rv" id="dailyBox"></div>
+      <div class="panel s4 home-rings rv" style="--i:1"><h2>Avanzamento</h2><div class="rings" id="rings"></div></div>
+      <div class="panel s6 nextlez rv" id="nextBox"></div>
+      <div class="panel s6 week rv" style="--i:1" id="weekBox"></div>
+      <div class="panel s12 rv">
+        <div class="cardhead"><h2>Capitoli</h2><div class="legend"><span><i class="sw code"></i>esercizi di codice</span><span><i class="sw quiz"></i>quiz</span></div></div>
+        <div class="bars" id="bars"></div>
+        <div class="row actions"><button class="btn primary" id="btnContinua">Continua ad allenarti</button><button class="btn" id="btnProvaHome">Prova a tempo</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORSO VIDEO -->
+  <section id="vCorso" class="screen hidden">
+    <header class="titlerow"><div><h1 class="title">Corso video</h1><p class="lede">Le lezioni del video, divise in moduli come le settimane di un corso, con appunti ed esercizi.</p></div></header>
+    <div class="corso">
+      <aside class="panel side">
+        <h2>Moduli</h2>
+        <div id="modList"></div>
+        <div class="pos">
+          <label for="posIn">Nel video sono arrivato a</label>
+          <div class="row"><input id="posIn" name="pos" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" value="6:00:00"><button class="btn" id="posSet">Salva</button></div>
+          <p class="tip">Si aggiorna da solo mentre guardi il video qui.</p>
+        </div>
+      </aside>
+      <div class="corsomain">
+        <div class="player">
+          <div class="panel">
+            <div class="cardhead"><h2 id="mTitle"></h2><span class="meta" id="mSub"></span></div>
+            <div class="videowrap"><video id="vid" controls preload="none" playsinline poster="media/poster.jpg"><track kind="subtitles" srclang="en" label="Sottotitoli (inglese)" src="media/corso.it.vtt"></video></div>
+            <div class="vidnav"><div class="nowplay" id="nowPlay" aria-live="polite"></div>
+              <div class="row"><button class="btn small" id="lezPrev" aria-label="Lezione precedente"><i class="codicon codicon-chevron-left" aria-hidden="true"></i>Precedente</button><button class="btn small" id="lezNext" aria-label="Lezione successiva">Successiva<i class="codicon codicon-chevron-right" aria-hidden="true"></i></button></div></div>
+          </div>
+          <div class="panel lezpanel">
+            <div class="cardhead"><h2>Indice del video</h2>
+              <div class="tabs2 mini" id="lezMode" role="group" aria-label="Lezioni da mostrare"><button data-v="all">Tutto</button><button data-v="mod">Modulo</button></div></div>
+            <div class="lezlist" id="mLez"></div>
+          </div>
+        </div>
+        <div class="panel"><h2>Appunti</h2><div class="appunti" id="mApp"></div></div>
+        <div class="panel">
+          <div class="cardhead"><h2>Problem set</h2><button class="btn" id="mAll">Tutti gli esercizi di questi capitoli</button></div>
+          <p class="meta" id="mPsInfo"></p>
+          <div class="rows" id="mPs"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALLENAMENTO -->
+  <section id="vList" class="screen hidden">
+    <header class="titlerow">
+      <div><h1 class="title">Allenamento</h1><p class="lede" id="listInfo"></p></div>
+      <div class="row"><button class="btn" id="btnRandom">Una a caso</button><button class="btn primary" id="btnBegin">Inizia la prima da fare</button></div>
+    </header>
+    <div class="train">
+      <aside class="panel side">
+        <div class="cardhead"><h2>Capitoli</h2><div class="quick"><button id="chAll">Tutti</button><button id="chNone">Nessuno</button></div></div>
+        <div id="chList"></div>
+        <p class="tip">Doppio clic su un capitolo per tenere solo quello.</p>
+      </aside>
+      <div class="trainmain">
+        <div class="tabsrow">
+          <div class="tabs2" id="fState" role="tablist" aria-label="Stato"><button data-v="">Tutte</button><button data-v="todo">Da fare</button><button data-v="done">Risolte</button><button data-v="review">Da ripassare</button></div>
+          <label class="chk vistochk" id="fVisto" title="Nasconde gli esercizi che usano cose che nel corso non hai ancora visto"><input type="checkbox" name="visto"><span class="nm">Solo quello che ho già visto nel corso</span></label>
+          <span class="meta num" id="listHint"></span>
+          <button class="linkbtn" id="btnReset2">Azzera filtri</button>
+        </div>
+        <div class="toolbar">
+          <div class="search"><i class="codicon codicon-search" aria-hidden="true"></i><input type="search" id="fQ" name="q" autocomplete="off" spellcheck="false" placeholder="Cerca per titolo o testo…" aria-label="Cerca"></div>
+          <div class="fgroup"><span class="flab">Livello</span><div class="chips2" id="fDiff"></div></div>
+          <div class="fgroup"><span class="flab">Tipo</span><div class="chips2" id="fKind"></div></div>
+        </div>
+        <div class="meter wide" aria-hidden="true"><i id="listMeter"></i></div>
+        <div id="groups"></div>
+        <div class="more"><button class="btn hidden" id="btnMore">Mostra altre</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESERCIZIO DI CODICE: il workbench come in VS Code -->
+  <section id="vCode" class="hidden wb">
+    <div class="provabar hidden" id="provaBar1"></div>
+    <div class="wbmain" id="wbMain">
+      <aside class="wbside" aria-label="Consegna">
+        <div class="wbhead">
+          <span class="wbtitle">Consegna</span><span class="sp"></span>
+          <span class="row navbtns" id="navBtns">
+            <button class="ib" id="btnPrev" title="Esercizio precedente" aria-label="Esercizio precedente"><i class="codicon codicon-arrow-up" aria-hidden="true"></i></button>
+            <button class="ib" id="btnNext" title="Esercizio successivo" aria-label="Esercizio successivo"><i class="codicon codicon-arrow-down" aria-hidden="true"></i></button>
+          </span>
+        </div>
+        <div class="wbscroll">
+          <article class="prob">
+            <h1 class="title" id="pTitle"></h1>
+            <div class="tags" id="pTags"></div>
+            <div class="ptext" id="pText"></div>
+            <div class="sig" id="pSig"></div>
+            <h2 id="exTitle">Esempi</h2>
+            <div id="pEx"></div>
+            <div id="pFiles"></div>
+            <p class="meta" id="pMeta"></p>
+          </article>
+        </div>
+      </aside>
+      <div class="sash v" id="sashSide" role="separator" aria-orientation="vertical" aria-label="Ridimensiona la consegna" tabindex="0"></div>
+      <div class="wbeditor">
+        <div class="etabs">
+          <div class="etabs-list" role="tablist" aria-label="File aperti">
+            <div class="etab on" id="tabMain" role="tab" aria-selected="true" tabindex="0"><i class="codicon codicon-file-code" aria-hidden="true"></i><span id="fname">soluzione.py</span></div>
+            <div id="fileTabs"></div>
+          </div>
+          <div class="eacts">
+            <button class="ib run" id="btnScript" title="Esegui il file Python (F5)" aria-label="Esegui il file Python"><i class="codicon codicon-play" aria-hidden="true"></i></button>
+            <button class="ib" id="btnRun" title="Prova gli esempi (⌘/Ctrl+Invio)" aria-label="Prova gli esempi"><i class="codicon codicon-beaker" aria-hidden="true"></i></button>
+            <button class="ib" id="btnReset" title="Rimetti il codice iniziale" aria-label="Rimetti il codice iniziale"><i class="codicon codicon-discard" aria-hidden="true"></i></button>
+            <button class="ib" id="btnGive" title="Arrenditi e guarda la soluzione" aria-label="Arrenditi"><i class="codicon codicon-flag" aria-hidden="true"></i><span class="givelab">Arrenditi</span></button>
+            <button class="btn primary small" id="btnSubmit" title="Prova tutti i test, anche quelli nascosti (⌘/Ctrl+⇧+Invio)">Invia</button>
+          </div>
+        </div>
+        <div class="crumbs"><button class="crumb" id="btnBack">Allenamento</button><i class="codicon codicon-chevron-right" aria-hidden="true"></i><span id="cSub"></span><i class="codicon codicon-chevron-right" aria-hidden="true"></i><span id="crumbFile">soluzione.py</span></div>
+        <div id="editor"></div>
+        <div class="sash h" id="sashPanel" role="separator" aria-orientation="horizontal" aria-label="Ridimensiona il pannello" tabindex="0"></div>
+        <div class="wbpanel" id="wbPanel">
+          <div class="ptabs" role="tablist">
+            <button data-p="problems" role="tab">Problemi <span class="pcount" id="probCount"></span></button>
+            <button data-p="term" role="tab">Terminale</button>
+            <button data-p="test" role="tab" class="on">Test</button>
+            <span class="sp"></span>
+            <button class="ib" id="btnClear" title="Pulisci il terminale" aria-label="Pulisci il terminale"><i class="codicon codicon-clear-all" aria-hidden="true"></i></button>
+            <button class="ib" id="btnMaxPanel" title="Ingrandisci il pannello" aria-label="Ingrandisci il pannello"><i class="codicon codicon-chevron-up" aria-hidden="true"></i></button>
+          </div>
+          <div class="pane" id="paneTest" aria-live="polite"></div>
+          <div class="pane hidden" id="paneConsole"><div id="conOut"></div><div class="prompt"><span aria-hidden="true">&gt;&gt;&gt;</span><input id="conIn" name="repl" spellcheck="false" autocomplete="off" aria-label="Istruzione Python" placeholder="scrivi un'istruzione Python e premi Invio…"></div></div>
+          <div class="pane hidden" id="paneProblems"></div>
+        </div>
+      </div>
+    </div>
+    <footer class="statusbar">
+      <span class="sbi" id="pyState">Python…</span>
+      <button class="sbi" id="sbProb" title="Mostra i problemi">0 errori</button>
+      <span class="sbi" title="Tempo"><i class="codicon codicon-watch" aria-hidden="true"></i><b class="num" id="timer">00:00</b></span>
+      <span class="sp"></span>
+      <span class="sbi tokinfo" title="Token: i pezzi del tuo codice (nomi, numeri, operatori, parentesi) contati come fa Python. Spazi, a capo e commenti non contano. Il riferimento è quanti token usa la soluzione dell'esercizio: più sei sotto, più punti prendi.">Lunghezza <b class="num" id="hTok">–</b> <span id="hPar"></span></span>
+      <span class="sbi tokinfo" id="hStyleBox" title="Punti stile: costrutti Python premiati (comprehension, lambda, ricorsione…).">Stile <b class="num" id="hStyle">–</b></span>
+      <span class="sbi num" id="sbPos">Rg 1, Col 1</span>
+      <span class="sbi wide">Spazi: 4</span>
+      <span class="sbi wide">UTF-8</span>
+      <span class="sbi wide" id="sbJedi"></span>
+      <span class="sbi" id="sbLang"><i class="codicon codicon-json" aria-hidden="true"></i>Python 3.12</span>
+    </footer>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="vQuiz" class="screen hidden">
+    <div class="provabar hidden" id="provaBar2"></div>
+    <div class="quizwrap">
+      <div class="crumbs plain"><button class="crumb" id="qBack">Allenamento</button><i class="codicon codicon-chevron-right" aria-hidden="true"></i><span id="qSub"></span></div>
+      <div class="panel quiz">
+        <h1 class="title" id="qTitle"></h1>
+        <div class="tags" id="qTags"></div>
+        <div class="q" id="qText"></div>
+        <pre class="snip hidden" id="qSnip"></pre>
+        <div class="opts" id="qOpts"></div>
+        <div class="explain hidden" id="qExplain" aria-live="polite"></div>
+        <div class="row navbtns"><button class="btn" id="qPrev"><i class="codicon codicon-arrow-left" aria-hidden="true"></i>Precedente</button><button class="btn primary" id="qNext">Successiva<i class="codicon codicon-arrow-right" aria-hidden="true"></i></button></div>
+      </div>
+      <p class="keyhint">Tasti: a, b, c, d per rispondere · Invio o freccia destra per andare avanti</p>
+    </div>
+  </section>
+
+  <!-- IMPARA: le spiegazioni per chi non ha mai programmato (spiegazioni.js, da tools/spiegazioni.py) -->
+  <section id="vImpara" class="screen hidden">
+    <div class="impwrap">
+      <nav class="impnav" id="impNav" aria-label="Argomenti"></nav>
+      <article class="impart" id="impArt"></article>
+    </div>
+  </section>
+
+  <!-- ESAMI DEL PROF. BOTTONI: solo gli originali, con i test ufficiali -->
+  <section id="vBottoni" class="screen hidden">
+    <header class="titlerow"><div><h1 class="title">Esami Bottoni</h1><p class="lede">Solo gli esami di laboratorio originali del prof. Bottoni, senza varianti né esercizi mescolati. Il testo è quello dell'esame e il tuo codice viene controllato con i suoi test ufficiali (<code>grade.py</code>), eseguiti così come sono.</p></div></header>
+    <div class="botgrid" id="botList"></div>
+  </section>
+
+  <!-- PROVA A TEMPO -->
+  <section id="vProva" class="screen hidden">
+    <header class="titlerow"><div><h1 class="title">Prova a tempo</h1><p class="lede">Esercizi e domande da risolvere entro un tempo limite. Il codice vale in proporzione ai test che passano, anche quelli nascosti; soluzioni e spiegazioni si vedono solo alla consegna.</p></div></header>
+    <div class="provagrid">
+      <div class="panel setup">
+        <h2>Nuova prova</h2>
+        <div class="fields">
+          <label for="pCode">Esercizi di codice</label><select id="pCode"><option>3</option><option selected>4</option><option>5</option><option>6</option></select>
+          <label for="pQuiz">Domande a risposta multipla</label><select id="pQuiz"><option>0</option><option>5</option><option selected>8</option><option>12</option><option>16</option></select>
+          <label for="pTime">Durata</label><select id="pTime"><option value="30">30 minuti</option><option value="60">1 ora</option><option value="90" selected>1 ora e mezza</option><option value="120">2 ore</option></select>
+          <label for="pLevel">Livello degli esercizi</label><select id="pLevel"><option value="mix" selected>Misto: medi, difficili e almeno un boss</option><option value="boss">Solo boss</option><option value="soft">Facili e medi</option></select>
+          <label for="pCh">Capitoli</label><select id="pCh"></select>
+        </div>
+        <div class="row actions"><button class="btn primary" id="btnProvaStart">Inizia la prova</button><button class="btn hidden" id="btnProvaResume">Riprendi la prova in corso</button></div>
+      </div>
+      <div class="panel">
+        <h2>Come si calcola il risultato</h2>
+        <table class="ft">
+          <tr><td>Esercizio di codice</td><td class="num">10 punti</td></tr>
+          <tr><td>Esercizio con una parte dei test passati</td><td class="num">in proporzione</td></tr>
+          <tr><td>Domanda a risposta multipla giusta</td><td class="num">2 punti</td></tr>
+          <tr><td>Risultato</td><td class="num">punti ÷ massimo</td></tr>
+        </table>
+        <h2 style="margin-top:22px">Prove precedenti</h2>
+        <div class="hist" id="provaHist"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal hidden" id="help" role="dialog" aria-modal="true" aria-labelledby="helpT"><div class="panel">
+  <h2 id="helpT">Come funziona</h2>
+  <ul class="rules">
+    <li><b>Oggi</b>: una sfida di codice al giorno, uguale per tutti, a tempo. Il cronometro parte quando la inizi e non si ferma se chiudi la pagina.</li>
+    <li><b>Allenamento</b>: più di 1000 tra esercizi e quiz, divisi per capitolo (seguendo <i>Concetti di informatica e fondamenti di Python</i> di Horstmann) e per livello: facile, medio, difficile e <b>boss</b> (prove lunghe e complete).</li>
+    <li><b>Tipi di esercizi</b>: <i>programma</i> (scrivi tutto il codice senza <code>def</code>: i dati arrivano da <code>input()</code> o da variabili già pronte in cima al file, il risultato si mostra con <code>print()</code>), <i>funzione</i> (nei capitoli dove serve: funzioni, classi, ricorsione), <i>che cosa stampa</i> (scrivi l'output a mano) e <i>quiz</i>. Nell'Allenamento li scegli con il filtro Tipo.</li>
+    <li><b>Prova a tempo</b>: un set di esercizi e domande con un tempo limite e un punteggio finale in percentuale.</li>
+    <li>Nell'editor: <b>Esegui</b> (F5) lancia il programma nel terminale, dove puoi rispondere a <code>input()</code> e provare espressioni come in IDLE; <b>Prova gli esempi</b> (⌘/Ctrl+Invio) controlla gli esempi visibili; <b>Invia</b> (⌘/Ctrl+⇧+Invio) prova anche i test nascosti.</li>
+    <li id="helpRun">Python gira nel browser (Pyodide). I file degli esercizi sui file sono già nella cartella di lavoro: aprili con <code>open('nome.txt')</code>. <code>eval</code> ed <code>exec</code> sono vietati.</li>
+  </ul>
+  <h2>Punteggio</h2>
+  <div class="formula">punti = 1000 × D × T × L × S × E</div>
+  <table class="brk">
+    <tr><td><b>D</b> difficoltà</td><td class="num">×0.8 – ×1.5</td><td>facile 0.8, medio 1, difficile 1.25, boss 1.5</td></tr>
+    <tr><td><b>T</b> tempo</td><td class="num">0.3 – 1</td><td>0.3 + 0.7 × ½<sup>minuti/20</sup>: il bonus tempo si dimezza ogni 20 minuti</td></tr>
+    <tr><td><b>L</b> lunghezza</td><td class="num">0.5 – 1.3</td><td>√(riferimento ÷ token). Il riferimento è il numero di token della soluzione dell'esercizio</td></tr>
+    <tr><td><b>S</b> stile</td><td class="num">0.9 – 1.5</td><td>1 + 0.04 × punti stile</td></tr>
+    <tr><td><b>E</b> errori</td><td class="num">0.6 – 1</td><td>−8% per ogni invio fallito</td></tr>
+  </table>
+  <p class="meta">Contano i <b>token</b> e non i caratteri: nomi leggibili, spazi e commenti non costano nulla.</p>
+  <h3>Punti stile (analisi dell'AST)</h3>
+  <p class="meta">Ogni costrutto conta una volta sola: ripeterlo non aiuta e i token in più costano.</p>
+  <table class="ft">
+    <tr><td>Comprehension · espressione generatrice · lambda</td><td class="num">+2 ciascuna</td></tr>
+    <tr><td>map / filter / reduce / sorted·min·max con key=</td><td class="num">+2</td></tr>
+    <tr><td>itertools · functools · collections · operator · heapq · bisect</td><td class="num">+2</td></tr>
+    <tr><td>Ricorsione · yield · walrus := · match/case</td><td class="num">+2 ciascuno</td></tr>
+    <tr><td>Comprehension annidata · unpacking * / ** · a if c else b</td><td class="num">+1 ciascuno</td></tr>
+    <tr><td>Slicing con passo o negativo · zip/enumerate/any/all · decoratori</td><td class="num">+1 ciascuno</td></tr>
+    <tr><td>range(len(…))</td><td class="num">−2</td></tr>
+    <tr><td>global / nonlocal</td><td class="num">−1</td></tr>
+  </table>
+  <p class="meta">Statistiche, progressi e codice restano in questo browser, su questo Mac.</p>
+  <div class="row actions"><button class="btn primary" data-close>Ho capito</button></div>
+</div></div>
+
+<div class="modal hidden" id="statsBox" role="dialog" aria-modal="true" aria-labelledby="statsT"><div class="panel">
+  <h2 id="statsT">Sfida del giorno</h2>
+  <div class="stats" id="statsNums"></div>
+  <div class="stats two" id="statsNums2"></div>
+  <h3>Punteggi</h3>
+  <div class="dist" id="dist"></div>
+  <p class="meta" id="nextIn"></p>
+  <details><summary id="yTitle">Sfida di ieri · soluzione</summary><pre class="refcode" id="yCode"></pre></details>
+  <div class="row actions"><button class="btn primary" id="btnShare2">Copia risultato</button><button class="btn" data-close>Chiudi</button></div>
+</div></div>
+
+<div class="modal hidden" id="resultBox" role="dialog" aria-modal="true" aria-labelledby="rTitle"><div class="panel">
+  <h2 id="rTitle">Risolta</h2>
+  <div class="score" id="rScore"></div>
+  <table class="brk" id="rBrk"></table>
+  <h3>Stile</h3>
+  <div class="chips" id="rChips"></div>
+  <details><summary>Soluzione di riferimento</summary><pre class="refcode" id="rRef"></pre></details>
+  <div class="row actions"><button class="btn" id="btnShare">Copia risultato</button><button class="btn primary" id="btnResNext">Successiva</button><button class="btn" data-close>Chiudi</button></div>
+</div></div>
+
+<div class="modal hidden" id="provaBox" role="dialog" aria-modal="true" aria-labelledby="prT"><div class="panel">
+  <h2 id="prT">Risultato della prova</h2>
+  <div class="score" id="prScore"></div>
+  <p class="meta" id="prInfo"></p>
+  <table class="brk" id="prTable"></table>
+  <p class="meta">Clicca su un esercizio per rivederlo con la soluzione di riferimento.</p>
+  <div class="row actions"><button class="btn" data-close>Chiudi</button></div>
+</div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/loader.js"></script>
+<script src="lingue.js"></script>
+<script src="pixel.js"></script>
+<script src="novita.js"></script>
+<script src="bottoni.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
