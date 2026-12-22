@@ -1,0 +1,524 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.593
+Hey everybody. In this video, I'm going
+
+00:00:01.593 --> 00:00:02.713
+to show you how we can connect
+
+00:00:02.713 --> 00:00:05.311
+to an API using Python. In this
+
+00:00:05.311 --> 00:00:07.355
+demonstration, we're going to connect to the
+
+00:00:07.355 --> 00:00:09.433
+Poke API to get some information on
+
+00:00:09.433 --> 00:00:11.433
+a Pokémon of our choosing. I'm assuming
+
+00:00:11.433 --> 00:00:12.791
+that most of us are familiar with
+
+00:00:12.791 --> 00:00:14.471
+Pokémon. I thought it'd be a fun
+
+00:00:14.471 --> 00:00:17.593
+example. So, according to this API,
+
+00:00:17.593 --> 00:00:19.593
+we can look up a Pokémon such
+
+00:00:19.593 --> 00:00:22.791
+as Pikachu.
+
+00:00:22.791 --> 00:00:23.991
+Then we can get the stats for
+
+00:00:23.991 --> 00:00:27.791
+Pikachu, such as Pikachu's
+
+00:00:27.791 --> 00:00:30.951
+name, height, ID number,
+
+00:00:30.951 --> 00:00:32.951
+and all sorts of moves and abilities
+
+00:00:32.951 --> 00:00:35.033
+that a Pikachu may have. We will
+
+00:00:35.033 --> 00:00:39.233
+need this URL, but we'll handle that
+
+00:00:39.233 --> 00:00:41.511
+later. Our first step is that we're
+
+00:00:41.511 --> 00:00:44.151
+going to import the requests library to
+
+00:00:44.151 --> 00:00:46.873
+make an API request. However, when I
+
+00:00:46.873 --> 00:00:49.433
+run this, I have a module not
+
+00:00:49.433 --> 00:00:53.193
+found error. No module named requests.
+
+00:00:53.193 --> 00:00:55.033
+Requests is one package we'll have to
+
+00:00:55.033 --> 00:00:57.273
+install. It's not normally included with the
+
+00:00:57.273 --> 00:00:59.511
+standard Python download. If I was to
+
+00:00:59.511 --> 00:01:01.355
+go to my project folder, go to
+
+00:01:01.355 --> 00:01:04.393
+my virtual environment library
+
+00:01:04.393 --> 00:01:07.311
+site packages. There is no package for
+
+00:01:07.311 --> 00:01:10.393
+requests. We'll have to download that. With
+
+00:01:10.393 --> 00:01:12.151
+PyCharm and VS Code, there is a
+
+00:01:12.151 --> 00:01:15.111
+built-in terminal that we can use to
+
+00:01:15.111 --> 00:01:17.193
+download the request package. We can use
+
+00:01:17.193 --> 00:01:19.433
+pip. Pip is a package manager for
+
+00:01:19.433 --> 00:01:22.273
+Python. It's normally included when you install
+
+00:01:22.273 --> 00:01:26.753
+Python. We'll type pip install
+
+00:01:26.753 --> 00:01:29.951
+requests. It'll take just a
+
+00:01:29.951 --> 00:01:32.073
+second. And now we have that package
+
+00:01:32.073 --> 00:01:35.193
+of requests within our project folder.
+
+00:01:35.193 --> 00:01:38.311
+If I run this again, that error
+
+00:01:38.311 --> 00:01:41.111
+goes away. process finished with exit code
+
+00:01:41.111 --> 00:01:44.791
+zero. That means there were no errors.
+
+00:01:44.791 --> 00:01:46.873
+Going back to our Pokemon API, we
+
+00:01:46.873 --> 00:01:49.593
+will need this URL. Let me zoom
+
+00:01:49.593 --> 00:01:54.831
+in so you can see
+
+00:01:54.831 --> 00:01:57.111
+it. I'm going to store that as
+
+00:01:57.111 --> 00:01:59.273
+a base URL so it's easier to
+
+00:01:59.273 --> 00:02:02.471
+work with. For convenience,
+
+00:02:02.471 --> 00:02:05.311
+I'm going to create a function name.
+
+00:02:05.311 --> 00:02:08.913
+Get Pokemon
+
+00:02:08.913 --> 00:02:10.951
+info. To get some info on a
+
+00:02:10.951 --> 00:02:12.631
+Pokemon, we'll have to pass in the
+
+00:02:12.631 --> 00:02:14.631
+name of a Pokemon. For now, I'll
+
+00:02:14.631 --> 00:02:17.991
+write pass. Outside of this function,
+
+00:02:17.991 --> 00:02:20.393
+let's say we have a variable of
+
+00:02:20.393 --> 00:02:23.873
+Pokemon name. Pick a
+
+00:02:23.873 --> 00:02:27.355
+Pokemon. I will pick Pikachu for now.
+
+00:02:27.355 --> 00:02:29.193
+Then I will call the get Pokemon
+
+00:02:29.193 --> 00:02:32.593
+info function. then pass in my Pokemon
+
+00:02:32.593 --> 00:02:35.511
+name. Remember that your parameters can be
+
+00:02:35.511 --> 00:02:38.073
+named different than your arguments. When you
+
+00:02:38.073 --> 00:02:39.511
+send data to a function, you can
+
+00:02:39.511 --> 00:02:42.713
+rename it to something else temporarily.
+
+00:02:42.713 --> 00:02:43.593
+Now that we have the name of
+
+00:02:43.593 --> 00:02:44.951
+the Pokémon we would like to look
+
+00:02:44.951 --> 00:02:48.151
+up, we can complete the URL.
+
+00:02:48.151 --> 00:02:51.753
+This will be an string.
+
+00:02:51.753 --> 00:02:53.831
+So with our Pokemon API, we have
+
+00:02:53.831 --> 00:02:56.393
+the base URL followed by the word
+
+00:02:56.393 --> 00:02:59.951
+Pokemon, then the name of a
+
+00:02:59.951 --> 00:03:03.193
+Pokemon. So we have the base URL.
+
+00:03:03.193 --> 00:03:05.991
+I'll add a placeholder and insert it
+
+00:03:05.991 --> 00:03:08.991
+forward slash the word Pokémon
+
+00:03:08.991 --> 00:03:12.631
+slash the name of that Pokémon.
+
+00:03:12.631 --> 00:03:14.433
+In this example, it's going to be
+
+00:03:14.433 --> 00:03:18.471
+Pikachu. We now have the full URL.
+
+00:03:18.471 --> 00:03:21.355
+We'll access the request module, use the
+
+00:03:21.355 --> 00:03:24.355
+get method and pass in that
+
+00:03:24.355 --> 00:03:26.873
+URL. This method is going to return
+
+00:03:26.873 --> 00:03:30.233
+a response object which I will assign
+
+00:03:30.233 --> 00:03:33.873
+to response. Response is a response
+
+00:03:33.873 --> 00:03:36.393
+object. And I'm just going to print
+
+00:03:36.393 --> 00:03:38.151
+our response just to see what we're
+
+00:03:38.151 --> 00:03:41.355
+working with.
+
+00:03:41.355 --> 00:03:43.593
+Here's our response object. It has a
+
+00:03:43.593 --> 00:03:46.393
+status code. This is an HTTP status
+
+00:03:46.393 --> 00:03:49.355
+code of 200. 200 means the response
+
+00:03:49.355 --> 00:03:52.393
+was okay. Here's a few
+
+00:03:52.393 --> 00:03:55.671
+examples of response codes. You're probably familiar
+
+00:03:55.671 --> 00:03:59.631
+with 404. Not
+
+00:03:59.631 --> 00:04:03.273
+found. So, we are looking for 200.
+
+00:04:03.273 --> 00:04:06.631
+The response is okay.
+
+00:04:06.631 --> 00:04:09.593
+After we get our response, I'll add
+
+00:04:09.593 --> 00:04:12.593
+an if statement. If our
+
+00:04:12.593 --> 00:04:15.355
+response our response object does have an
+
+00:04:15.355 --> 00:04:17.593
+attribute of status code to read what
+
+00:04:17.593 --> 00:04:20.393
+the status code is. If this status
+
+00:04:20.393 --> 00:04:23.511
+code is equal to 200 that means
+
+00:04:23.511 --> 00:04:26.393
+the response is okay. But for now
+
+00:04:26.393 --> 00:04:29.593
+I'll write pass. Else I'm
+
+00:04:29.593 --> 00:04:32.233
+going to print the following. else I'm
+
+00:04:32.233 --> 00:04:35.233
+going to print failed
+
+00:04:35.233 --> 00:04:38.433
+to retrieve
+
+00:04:38.433 --> 00:04:40.873
+data and I will print the status
+
+00:04:40.873 --> 00:04:44.991
+code of the response
+
+00:04:44.991 --> 00:04:48.791
+object. So temporarily I will print
+
+00:04:48.791 --> 00:04:53.713
+data retrieved if it was
+
+00:04:53.713 --> 00:04:56.753
+successful. I can't spell.
+
+00:04:56.753 --> 00:04:59.951
+Okay, we have our data. Data was
+
+00:04:59.951 --> 00:05:02.553
+retrieved. If our status code of our
+
+00:05:02.553 --> 00:05:05.991
+response object is equal to 200,
+
+00:05:05.991 --> 00:05:09.111
+I will take our response object and
+
+00:05:09.111 --> 00:05:12.471
+use the JSON method. Our response
+
+00:05:12.471 --> 00:05:14.951
+is a JSON format. Using this method,
+
+00:05:14.951 --> 00:05:17.193
+we'll convert it to a Python dictionary.
+
+00:05:17.193 --> 00:05:19.593
+It will consist of key value pairs
+
+00:05:19.593 --> 00:05:22.151
+much like a JSON file, but I'm
+
+00:05:22.151 --> 00:05:24.951
+going to assign that to a variable
+
+00:05:24.951 --> 00:05:28.073
+of Pokemon data so it's
+
+00:05:28.073 --> 00:05:31.113
+easier to work with.
+
+00:05:31.113 --> 00:05:37.393
+Then I will print our Pokemon
+
+00:05:37.393 --> 00:05:41.113
+data. So here's the data on Pikachu.
+
+00:05:41.113 --> 00:05:44.233
+It's really difficult to read all this.
+
+00:05:44.233 --> 00:05:46.669
+You can see some keywords. We have
+
+00:05:46.669 --> 00:05:49.669
+abilities, base experience. This
+
+00:05:49.669 --> 00:05:53.273
+is an extremely large dictionary.
+
+00:05:53.273 --> 00:05:55.829
+Once we have our dictionary, I will
+
+00:05:55.829 --> 00:05:58.829
+return that dictionary of Pokemon
+
+00:05:58.829 --> 00:06:00.873
+data back to the place where we
+
+00:06:00.873 --> 00:06:03.593
+call this function and I will store
+
+00:06:03.593 --> 00:06:07.149
+that as a variable. Pokemon
+
+00:06:07.149 --> 00:06:10.713
+info equals get Pokemon info.
+
+00:06:10.713 --> 00:06:13.829
+Pass in a Pokemon's name. And now
+
+00:06:13.829 --> 00:06:15.433
+we should have a dictionary that we
+
+00:06:15.433 --> 00:06:20.233
+can work with. Let me zoom out.
+
+00:06:20.233 --> 00:06:22.393
+If our dictionary exists, we can use
+
+00:06:22.393 --> 00:06:26.073
+the if keyword. If Pokemon info,
+
+00:06:26.073 --> 00:06:29.113
+if that's true. If it exists, this
+
+00:06:29.113 --> 00:06:31.553
+will be true. I will print the
+
+00:06:31.553 --> 00:06:35.509
+following. I'll use an f string.
+
+00:06:35.509 --> 00:06:37.669
+To access the value of a dictionary,
+
+00:06:37.669 --> 00:06:39.669
+we can access it by a key.
+
+00:06:39.669 --> 00:06:42.793
+We'll take our dictionary of Pokémon info.
+
+00:06:42.793 --> 00:06:46.713
+Access the key of name.
+
+00:06:46.713 --> 00:06:49.913
+Let's see what happens exactly. we
+
+00:06:49.913 --> 00:06:53.713
+get Pikachu. Let's get Pikachu's ID
+
+00:06:53.713 --> 00:06:56.553
+number. We will access the key of
+
+00:06:56.553 --> 00:06:59.913
+ID. The given value is 25.
+
+00:06:59.913 --> 00:07:05.473
+Pikachu is the 25th Pokémon in the
+
+00:07:05.473 --> 00:07:09.633
+franchise. Let's get Pikachu's
+
+00:07:09.633 --> 00:07:12.633
+height. Pikachu's height is four. I don't
+
+00:07:12.633 --> 00:07:13.989
+know what unit of measurement they use
+
+00:07:13.989 --> 00:07:16.313
+in that franchise. 4 feet or 4
+
+00:07:16.313 --> 00:07:22.509
+in. I don't know. Let's get Pikachu's
+
+00:07:22.509 --> 00:07:26.393
+weight. Pikachu's weight is 60
+
+00:07:26.393 --> 00:07:29.829
+60 lb 60 kg. I don't know.
+
+00:07:29.829 --> 00:07:31.273
+Just to make this look nice, I'm
+
+00:07:31.273 --> 00:07:36.829
+going to add name,
+
+00:07:36.829 --> 00:07:41.793
+ID, height, and
+
+00:07:41.793 --> 00:07:44.873
+weight. That looks much better.
+
+00:07:44.873 --> 00:07:47.033
+Let's pick a different Pokemon. I will
+
+00:07:47.033 --> 00:07:54.113
+pick my favorite Pokemon of
+
+00:07:54.113 --> 00:07:58.073
+Tyloian. Failed to retrieve data.
+
+00:07:58.073 --> 00:08:00.033
+Does that have to be a lowercase
+
+00:08:00.033 --> 00:08:03.033
+T? Yes, it does. Okay. So,
+
+00:08:03.033 --> 00:08:06.233
+name Tyloian. I'll follow the name
+
+00:08:06.233 --> 00:08:12.829
+with the capitaliz method to make it
+
+00:08:12.829 --> 00:08:15.509
+capital. There we go. So, my favorite
+
+00:08:15.509 --> 00:08:18.633
+Pokemon is Typhloian. ID is
+
+00:08:18.633 --> 00:08:21.669
+157. Typhloian's height is 17
+
+00:08:21.669 --> 00:08:25.113
+and weight is 795. All right, everybody.
+
+00:08:25.113 --> 00:08:26.553
+That is one way in which we
+
+00:08:26.553 --> 00:08:28.793
+can connect to an API using Python.
+
+00:08:28.793 --> 00:08:30.713
+Also, tell me what your favorite Pokémon
+
+00:08:30.713 --> 00:08:33.333
+is in the comment section down below.
+

@@ -1,0 +1,233 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.799
+All right, everybody. Here's an exercise for
+
+00:00:01.799 --> 00:00:05.080
+you. We will validate some user input.
+
+00:00:05.080 --> 00:00:07.000
+We would like a user to enter
+
+00:00:07.000 --> 00:00:09.960
+in a valid username. However, there's a
+
+00:00:09.960 --> 00:00:12.600
+couple of rules. The username can be
+
+00:00:12.600 --> 00:00:15.319
+no more than 12 characters long. The
+
+00:00:15.319 --> 00:00:18.520
+username must not contain any spaces
+
+00:00:18.520 --> 00:00:22.480
+and the username must not contain any
+
+00:00:22.480 --> 00:00:26.279
+digits. Let's assign a variable named username
+
+00:00:26.279 --> 00:00:30.040
+equals input. Enter
+
+00:00:30.040 --> 00:00:33.120
+a user
+
+00:00:33.120 --> 00:00:35.640
+name. First, let's check to see if
+
+00:00:35.640 --> 00:00:37.880
+our user input is more than 12
+
+00:00:37.880 --> 00:00:40.440
+characters long. We can do that using
+
+00:00:40.440 --> 00:00:43.160
+the length function. we will find the
+
+00:00:43.160 --> 00:00:46.200
+length of our username. The
+
+00:00:46.200 --> 00:00:48.839
+length function returns an integer. Let's check
+
+00:00:48.839 --> 00:00:51.160
+to see if the length of our
+
+00:00:51.160 --> 00:00:54.759
+username is greater than 12 characters.
+
+00:00:54.759 --> 00:00:58.239
+If it is, we'll print a
+
+00:00:58.239 --> 00:01:01.640
+message. Your username
+
+00:01:01.640 --> 00:01:04.920
+can't be more than 12
+
+00:01:04.920 --> 00:01:09.200
+characters.
+
+00:01:09.200 --> 00:01:13.040
+else we will print using an
+
+00:01:13.040 --> 00:01:16.520
+fstring welcome whatever our username
+
+00:01:16.520 --> 00:01:19.560
+variable is. Let's try
+
+00:01:19.560 --> 00:01:22.680
+it. I'll type in my first name,
+
+00:01:22.680 --> 00:01:25.160
+last name, then add a whole bunch
+
+00:01:25.160 --> 00:01:28.680
+of characters afterwards. Your username
+
+00:01:28.680 --> 00:01:32.120
+can't be more than 12 characters.
+
+00:01:32.120 --> 00:01:35.680
+Let's type in something that's under 12
+
+00:01:35.680 --> 00:01:38.680
+characters. Yep. And that appears to work.
+
+00:01:38.680 --> 00:01:41.560
+Okay, so we have accomplished task number
+
+00:01:41.560 --> 00:01:44.440
+one. Our username can't be more than
+
+00:01:44.440 --> 00:01:47.480
+12 characters. Next, our username
+
+00:01:47.480 --> 00:01:50.719
+must not contain any
+
+00:01:50.719 --> 00:01:53.400
+spaces. We can use the find method
+
+00:01:53.400 --> 00:01:56.839
+of a string. Username.find.
+
+00:01:56.839 --> 00:01:59.920
+We will find any spaces. That's a
+
+00:01:59.920 --> 00:02:02.920
+character. If no spaces are found,
+
+00:02:02.920 --> 00:02:06.360
+this method will return -1.
+
+00:02:06.360 --> 00:02:09.719
+Using an else if statement
+
+00:02:09.719 --> 00:02:13.080
+I'll add not if the find method
+
+00:02:13.080 --> 00:02:16.799
+of
+
+00:02:16.799 --> 00:02:20.080
+username
+
+00:02:20.080 --> 00:02:23.680
+equals1. If the result is not
+
+00:02:23.680 --> 00:02:26.759
+-1 meaning we found a space
+
+00:02:26.759 --> 00:02:30.160
+we will print your
+
+00:02:30.160 --> 00:02:34.719
+username can't contain
+
+00:02:34.719 --> 00:02:37.160
+spaces. I'll type in my first and
+
+00:02:37.160 --> 00:02:40.200
+last name. You might need to think
+
+00:02:40.200 --> 00:02:43.719
+of something that's underneath 12 characters.
+
+00:02:43.719 --> 00:02:46.440
+Your username can't contain spaces. So, we
+
+00:02:46.440 --> 00:02:49.640
+have accomplished rule number two. Three.
+
+00:02:49.640 --> 00:02:52.839
+Username must not contain digits. We
+
+00:02:52.839 --> 00:02:56.000
+can use the is alpha method of
+
+00:02:56.000 --> 00:02:58.839
+strings. The is alpha method returns a
+
+00:02:58.839 --> 00:03:02.480
+boolean if a string only contains alphabetical
+
+00:03:02.480 --> 00:03:05.480
+characters. So, let's copy that.
+
+00:03:05.480 --> 00:03:09.319
+I'll add another else if statement not
+
+00:03:09.319 --> 00:03:13.520
+username is
+
+00:03:13.520 --> 00:03:17.279
+alpha. Then we will print
+
+00:03:17.279 --> 00:03:20.880
+your username
+
+00:03:20.880 --> 00:03:24.440
+can't contain numbers.
+
+00:03:24.440 --> 00:03:26.600
+I guess technically is alpha would check
+
+00:03:26.600 --> 00:03:28.839
+for spaces too, but I'd rather have
+
+00:03:28.839 --> 00:03:30.839
+that be handled within a different if
+
+00:03:30.839 --> 00:03:34.160
+statement. All right, I'll type
+
+00:03:34.160 --> 00:03:38.000
+in a username. I'll include some
+
+00:03:38.000 --> 00:03:41.279
+digits. Your username can't contain
+
+00:03:41.279 --> 00:03:44.000
+numbers. All right, I think we've accomplished
+
+00:03:44.000 --> 00:03:46.839
+this. Let me make up a username
+
+00:03:46.839 --> 00:03:50.680
+following these three rules. Yep,
+
+00:03:50.680 --> 00:03:52.440
+it seems to check out. All right,
+
+00:03:52.440 --> 00:03:54.440
+everybody. And that is a few useful
+
+00:03:54.440 --> 00:03:58.000
+string methods that you may be interested
+
+00:03:58.000 --> 00:03:58.833
+in. Hey everybody. In this topic, I'm
+

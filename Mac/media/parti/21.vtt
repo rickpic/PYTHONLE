@@ -1,0 +1,464 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.233
+Python. Hello everybody. Today we will
+
+00:00:02.233 --> 00:00:04.633
+be creating a shopping cart program. This
+
+00:00:04.633 --> 00:00:06.553
+program will be an exercise to follow
+
+00:00:06.553 --> 00:00:09.353
+the previous lesson on lists, sets, and
+
+00:00:09.353 --> 00:00:11.273
+tpples. The more that we practice with
+
+00:00:11.273 --> 00:00:13.113
+those collections, the better we'll be at
+
+00:00:13.113 --> 00:00:14.473
+using them. So, I thought we'd create
+
+00:00:14.473 --> 00:00:15.832
+an exercise to get the hang of
+
+00:00:15.832 --> 00:00:18.073
+it before moving on. In this program,
+
+00:00:18.073 --> 00:00:21.113
+we will have two lists. Foods.
+
+00:00:21.113 --> 00:00:23.113
+These lists will be empty. We'll declare
+
+00:00:23.113 --> 00:00:25.353
+them, but not use them quite yet.
+
+00:00:25.353 --> 00:00:28.513
+And prices, then a
+
+00:00:28.513 --> 00:00:31.993
+total. Total equals zero.
+
+00:00:31.993 --> 00:00:34.153
+The reason that I'm not using tpples
+
+00:00:34.153 --> 00:00:36.713
+is that tpples are unchangeable. We're going
+
+00:00:36.713 --> 00:00:38.473
+to ask a user what food they
+
+00:00:38.473 --> 00:00:40.393
+would like to buy. We can't append
+
+00:00:40.393 --> 00:00:42.553
+any elements to a tpple. We're not
+
+00:00:42.553 --> 00:00:44.872
+using sets because sets are unordered. I
+
+00:00:44.872 --> 00:00:47.033
+mean, I guess technically you could, but
+
+00:00:47.033 --> 00:00:48.393
+at the end of this program, I'm
+
+00:00:48.393 --> 00:00:50.153
+going to print our shopping cart in
+
+00:00:50.153 --> 00:00:52.153
+order. So, I think lists would probably
+
+00:00:52.153 --> 00:00:53.752
+be the best. We have an empty
+
+00:00:53.752 --> 00:00:55.752
+list of foods and an empty list
+
+00:00:55.752 --> 00:00:58.633
+of prices. We'll use a while loop.
+
+00:00:58.633 --> 00:01:01.752
+While true. If our
+
+00:01:01.752 --> 00:01:03.912
+condition is set to true, we'll need
+
+00:01:03.912 --> 00:01:05.033
+some way to break out of the
+
+00:01:05.033 --> 00:01:07.113
+while loop. We'll need a break statement
+
+00:01:07.113 --> 00:01:10.153
+somewhere. We'll get to that later. We
+
+00:01:10.153 --> 00:01:11.673
+will ask the user what food would
+
+00:01:11.673 --> 00:01:14.593
+they like to buy. Let's declare variable
+
+00:01:14.593 --> 00:01:17.872
+food equal to
+
+00:01:17.872 --> 00:01:22.912
+input enter a food to
+
+00:01:22.912 --> 00:01:25.752
+buy. To exit the while loop, you
+
+00:01:25.752 --> 00:01:32.233
+need to press Q to quit.
+
+00:01:32.233 --> 00:01:36.073
+Then let's check if food
+
+00:01:36.073 --> 00:01:39.593
+is equal to Q lowercase Q
+
+00:01:39.593 --> 00:01:41.832
+then we will break. We're not done
+
+00:01:41.832 --> 00:01:43.353
+with the program but let's at least
+
+00:01:43.353 --> 00:01:46.832
+test it.
+
+00:01:46.832 --> 00:01:49.993
+Pizza hamburger hot
+
+00:01:49.993 --> 00:01:52.792
+dog Q to quit. Okay, it looks
+
+00:01:52.792 --> 00:01:55.033
+like it works. Now, what if somebody
+
+00:01:55.033 --> 00:01:58.673
+types in uppercase Q?
+
+00:01:58.673 --> 00:02:02.633
+Pizza hamburger uppercase Q.
+
+00:02:02.633 --> 00:02:05.673
+Well, we can't actually quit. After
+
+00:02:05.673 --> 00:02:09.273
+accepting our user input, if food
+
+00:02:09.273 --> 00:02:12.073
+lower method, this will take our input,
+
+00:02:12.073 --> 00:02:15.593
+make it lowercase just for a comparison.
+
+00:02:15.593 --> 00:02:18.993
+Let's try that again.
+
+00:02:18.993 --> 00:02:21.993
+Pizza hamburger.
+
+00:02:21.993 --> 00:02:24.313
+I'll type capital Q to quit and
+
+00:02:24.313 --> 00:02:27.033
+that is valid. Follow food with the
+
+00:02:27.033 --> 00:02:29.513
+lower method to temporarily make the user
+
+00:02:29.513 --> 00:02:32.473
+input lowercase just in case they type
+
+00:02:32.473 --> 00:02:35.513
+in capital Q. If the user doesn't
+
+00:02:35.513 --> 00:02:38.193
+want to quit, let's add an else
+
+00:02:38.193 --> 00:02:41.353
+statement. Else, let's take our foods,
+
+00:02:41.353 --> 00:02:44.153
+use the append method, then add whatever
+
+00:02:44.153 --> 00:02:46.553
+food the user typed in. We'll also
+
+00:02:46.553 --> 00:02:49.673
+need a price. Let's ask a user
+
+00:02:49.673 --> 00:02:53.233
+for the price. price
+
+00:02:53.233 --> 00:02:56.393
+equals input
+
+00:02:56.393 --> 00:02:59.433
+enter the price of let's use an
+
+00:02:59.433 --> 00:03:03.872
+F string
+
+00:03:03.872 --> 00:03:07.073
+a whatever food the user types
+
+00:03:07.073 --> 00:03:09.513
+in pick a unit of currency I'll
+
+00:03:09.513 --> 00:03:12.953
+pick dollars we are working with numbers
+
+00:03:12.953 --> 00:03:14.473
+we should type cast our input as
+
+00:03:14.473 --> 00:03:17.513
+a floatingoint number since we're
+
+00:03:17.513 --> 00:03:20.393
+working with prices so we will accept
+
+00:03:20.393 --> 00:03:22.792
+a price. Add our food item to
+
+00:03:22.792 --> 00:03:24.872
+our list of foods. Do the same
+
+00:03:24.872 --> 00:03:28.792
+thing with prices. prices.append
+
+00:03:28.792 --> 00:03:31.673
+whatever the price was. And that is
+
+00:03:31.673 --> 00:03:34.313
+the while loop. Let's test this program
+
+00:03:34.313 --> 00:03:38.033
+again to be sure that everything's working.
+
+00:03:38.033 --> 00:03:41.473
+Pizza. Pizza will be
+
+00:03:41.473 --> 00:03:45.433
+$5.99. Enter a food to buy. Hamburger.
+
+00:03:45.433 --> 00:03:49.193
+Hamburgers will be 350. Hot dog.
+
+00:03:49.193 --> 00:03:51.993
+Hot dogs will be 175. I would
+
+00:03:51.993 --> 00:03:53.673
+like to quit. I will type either
+
+00:03:53.673 --> 00:03:56.153
+capital Q or lowercase Q. Both will
+
+00:03:56.153 --> 00:03:58.153
+work. And we have escaped the while
+
+00:03:58.153 --> 00:03:59.993
+loop. So the while loop is now
+
+00:03:59.993 --> 00:04:02.313
+complete. Outside of the while loop, let's
+
+00:04:02.313 --> 00:04:05.033
+display our shopping cart. Let's print some
+
+00:04:05.033 --> 00:04:08.233
+decorative text.
+
+00:04:08.233 --> 00:04:11.832
+Maybe five dashes your cart.
+
+00:04:11.832 --> 00:04:15.033
+Then another five dashes. I will then
+
+00:04:15.033 --> 00:04:17.113
+iterate over all of the elements found
+
+00:04:17.113 --> 00:04:20.393
+within my foods list. For
+
+00:04:20.393 --> 00:04:24.433
+every food in my list of
+
+00:04:24.433 --> 00:04:28.113
+foods, let's print each food
+
+00:04:28.113 --> 00:04:30.872
+item. Let's take a look so far.
+
+00:04:30.872 --> 00:04:32.713
+Again, we have a pizza. The price
+
+00:04:32.713 --> 00:04:35.832
+was $5.99. Hamburger,
+
+00:04:35.832 --> 00:04:38.912
+the price was 350. Hot
+
+00:04:38.912 --> 00:04:42.953
+dog 175. Q to quit.
+
+00:04:42.953 --> 00:04:46.073
+Okay, your cart that
+
+00:04:46.073 --> 00:04:48.633
+will display the individual list items. If
+
+00:04:48.633 --> 00:04:50.313
+you would rather have these list items
+
+00:04:50.313 --> 00:04:53.912
+arranged horizontally in one line,
+
+00:04:53.912 --> 00:04:57.353
+you can add this keyword end equals.
+
+00:04:57.353 --> 00:04:59.273
+This end keyword will replace the new
+
+00:04:59.273 --> 00:05:00.553
+line character at the end of a
+
+00:05:00.553 --> 00:05:02.713
+print statement with some other character like
+
+00:05:02.713 --> 00:05:05.832
+a space. Let's try that again.
+
+00:05:05.832 --> 00:05:07.113
+I'll try not to take too much
+
+00:05:07.113 --> 00:05:12.513
+time. Pizza
+
+00:05:12.513 --> 00:05:16.993
+5.99. Hamburger
+
+00:05:16.993 --> 00:05:21.713
+350. Hot dog
+
+00:05:21.713 --> 00:05:24.713
+175. Q to quit. Yeah,
+
+00:05:24.713 --> 00:05:27.752
+that's much better. We are horizontally listing
+
+00:05:27.752 --> 00:05:29.273
+all of the different items within our
+
+00:05:29.273 --> 00:05:31.033
+list. You could revert back to the
+
+00:05:31.033 --> 00:05:32.872
+vertical list if you'd prefer that. I'll
+
+00:05:32.872 --> 00:05:34.953
+keep my output like this. Then we
+
+00:05:34.953 --> 00:05:36.393
+will need to iterate and add up
+
+00:05:36.393 --> 00:05:39.832
+all the prices. For every price
+
+00:05:39.832 --> 00:05:42.872
+in prices, we do have a total
+
+00:05:42.872 --> 00:05:46.553
+variable that we declared. Let's utilize that.
+
+00:05:46.553 --> 00:05:50.313
+Total equals total plus price.
+
+00:05:50.313 --> 00:05:53.273
+Otherwise, we could shorten this to plus
+
+00:05:53.273 --> 00:05:55.473
+equals price. That would do the same
+
+00:05:55.473 --> 00:05:59.153
+thing. Then we will display the
+
+00:05:59.153 --> 00:06:03.273
+total. Print. I'll use an fstring.
+
+00:06:03.273 --> 00:06:06.553
+Your total is
+
+00:06:06.553 --> 00:06:08.233
+I'll add a unit of currency. I
+
+00:06:08.233 --> 00:06:11.872
+picked the dollar sign. Whatever the total
+
+00:06:11.872 --> 00:06:14.473
+is. Okay, let's run this program one
+
+00:06:14.473 --> 00:06:17.673
+last time. Enter a
+
+00:06:17.673 --> 00:06:21.393
+food to buy. Pizza, which was
+
+00:06:21.393 --> 00:06:24.752
+$5.99. Hamburger, which was
+
+00:06:24.752 --> 00:06:27.912
+350. Hot dogs, they
+
+00:06:27.912 --> 00:06:31.393
+are 175. Q to
+
+00:06:31.393 --> 00:06:34.393
+quit. Here's your shopping cart. I'm just
+
+00:06:34.393 --> 00:06:35.752
+going to add one new line real
+
+00:06:35.752 --> 00:06:38.553
+quick right before we display the total.
+
+00:06:38.553 --> 00:06:49.073
+Just an empty print
+
+00:06:49.073 --> 00:06:52.313
+statement. Here are the results. Your cart,
+
+00:06:52.313 --> 00:06:56.912
+pizza, hamburger, hot dog. Your total is
+
+00:06:56.912 --> 00:06:59.353
+$11.24. All right, everybody. Well, that is
+
+00:06:59.353 --> 00:07:01.353
+a shopping cart program. I thought this
+
+00:07:01.353 --> 00:07:02.953
+would be a fun exercise to follow
+
+00:07:02.953 --> 00:07:05.752
+the previous lesson on lists, sets, and
+
+00:07:05.752 --> 00:07:08.233
+tpples. And well, yeah, that is a
+
+00:07:08.233 --> 00:07:12.193
+shopping cart program in
+
+00:07:12.193 --> 00:07:14.872
+Python. Hey, what's going on everybody? So,
+
+00:07:14.872 --> 00:07:17.113
+today I'm going to be explaining 2D
+
+00:07:17.113 --> 00:07:17.367
+lists. 2D meaning two-dimensional. You do also
+

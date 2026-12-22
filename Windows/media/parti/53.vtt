@@ -1,0 +1,413 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.413
+Hey, what's going on people? So today
+
+00:00:00.413 --> 00:00:02.093
+I got to talk about class methods
+
+00:00:02.093 --> 00:00:05.933
+in Python. A class method allows operations
+
+00:00:05.933 --> 00:00:08.333
+related to the class itself. They take
+
+00:00:08.333 --> 00:00:11.053
+CLS as the first parameter whereas instance
+
+00:00:11.053 --> 00:00:13.933
+methods will take self. Self refers to
+
+00:00:13.933 --> 00:00:17.053
+any object created from that class. Cls
+
+00:00:17.053 --> 00:00:19.691
+meaning class refers to the class not
+
+00:00:19.691 --> 00:00:22.653
+any objects. Here's an example. We will
+
+00:00:22.653 --> 00:00:26.573
+create a class of student.
+
+00:00:26.573 --> 00:00:28.653
+We'll need a constructor to construct some
+
+00:00:28.653 --> 00:00:31.853
+student objects. All students
+
+00:00:31.853 --> 00:00:35.653
+will have a name and a
+
+00:00:35.653 --> 00:00:38.853
+GPA. self.name equals
+
+00:00:38.853 --> 00:00:42.413
+name. self.gpa equals
+
+00:00:42.413 --> 00:00:45.451
+GPA. We will also create
+
+00:00:45.451 --> 00:00:48.451
+a class variable for this demonstration of
+
+00:00:48.451 --> 00:00:50.893
+count. We will count how many students
+
+00:00:50.893 --> 00:00:53.933
+we create. Whenever
+
+00:00:53.933 --> 00:00:56.653
+we construct a student object, we will
+
+00:00:56.653 --> 00:00:59.933
+access the class of student take our
+
+00:00:59.933 --> 00:01:03.291
+count variable incremented by one.
+
+00:01:03.291 --> 00:01:05.773
+Whenever we create a student object increase
+
+00:01:05.773 --> 00:01:08.813
+count by one. I will create
+
+00:01:08.813 --> 00:01:14.053
+an instance method of get
+
+00:01:14.053 --> 00:01:17.131
+info. Instance methods have self as the
+
+00:01:17.131 --> 00:01:20.173
+first parameter. We're referring to the object
+
+00:01:20.173 --> 00:01:23.173
+we're currently working with. I will
+
+00:01:23.173 --> 00:01:26.253
+return an fstring where we
+
+00:01:26.253 --> 00:01:28.853
+will display the students name and their
+
+00:01:28.853 --> 00:01:32.053
+GPA. self.name
+
+00:01:32.053 --> 00:01:35.093
+name
+
+00:01:35.093 --> 00:01:38.413
+self.gpa. I'll add a comment that this
+
+00:01:38.413 --> 00:01:42.093
+is an instance method.
+
+00:01:42.093 --> 00:01:44.333
+Now to create a class method to
+
+00:01:44.333 --> 00:01:46.733
+work with class data, we will declare
+
+00:01:46.733 --> 00:01:49.573
+a class method with a class method
+
+00:01:49.573 --> 00:01:52.933
+decorator. Class
+
+00:01:52.933 --> 00:01:54.973
+method. What we're going to do is
+
+00:01:54.973 --> 00:01:58.013
+define a method to get the count
+
+00:01:58.013 --> 00:02:01.131
+the class variable of count. This method
+
+00:02:01.131 --> 00:02:04.893
+will be called get count.
+
+00:02:04.893 --> 00:02:07.611
+Rather than self as the first parameter,
+
+00:02:07.611 --> 00:02:10.733
+we'll be working with a class cls
+
+00:02:10.733 --> 00:02:13.773
+meaning class. I will return
+
+00:02:13.773 --> 00:02:17.053
+an fstring total
+
+00:02:17.053 --> 00:02:20.053
+number of
+
+00:02:20.053 --> 00:02:23.173
+students. Add a placeholder
+
+00:02:23.173 --> 00:02:26.371
+cls count. Let's test
+
+00:02:26.371 --> 00:02:29.371
+this. To call a class method, you
+
+00:02:29.371 --> 00:02:31.211
+take the name of the class followed
+
+00:02:31.211 --> 00:02:34.333
+by the class method get count.
+
+00:02:34.333 --> 00:02:39.333
+And then we do need to print
+
+00:02:39.333 --> 00:02:41.531
+this. What is the count of my
+
+00:02:41.531 --> 00:02:44.853
+current students? Total number of students is
+
+00:02:44.853 --> 00:02:48.333
+zero. Let's create a few student objects.
+
+00:02:48.333 --> 00:02:50.973
+We will create student one equals call
+
+00:02:50.973 --> 00:02:53.291
+the student constructor. We have to pass
+
+00:02:53.291 --> 00:02:55.853
+in a name and a GPA. Let's
+
+00:02:55.853 --> 00:02:58.973
+say that the name is Spongebob. Spongebob
+
+00:02:58.973 --> 00:03:02.173
+has a GPA of 3.2. We'll
+
+00:03:02.173 --> 00:03:05.211
+create two more students. Student
+
+00:03:05.211 --> 00:03:08.253
+two. Student three. Student two
+
+00:03:08.253 --> 00:03:11.371
+will be Patrick. Patrick has
+
+00:03:11.371 --> 00:03:14.853
+a 2.0. Then
+
+00:03:14.853 --> 00:03:17.973
+Sandy. Syy's smart. In fact, she's a
+
+00:03:17.973 --> 00:03:21.611
+genius. She has a perfect 4.0.
+
+00:03:21.611 --> 00:03:24.253
+Now, let's count the number of students.
+
+00:03:24.253 --> 00:03:28.173
+Total number of students is three.
+
+00:03:28.173 --> 00:03:31.291
+When we call this class method, we
+
+00:03:31.291 --> 00:03:34.333
+can access or modify class data.
+
+00:03:34.333 --> 00:03:37.531
+This class variable of count. Rather than
+
+00:03:37.531 --> 00:03:41.093
+using self, we use CLS for the
+
+00:03:41.093 --> 00:03:44.573
+class. Let's create one more class method.
+
+00:03:44.573 --> 00:03:46.893
+This time I'll calculate the total GPA
+
+00:03:46.893 --> 00:03:50.093
+of all my students.
+
+00:03:50.093 --> 00:03:51.853
+We'll need a class variable to hold
+
+00:03:51.853 --> 00:03:55.493
+that data. Let's say total
+
+00:03:55.493 --> 00:03:58.893
+GPA equals zero.
+
+00:03:58.893 --> 00:04:01.691
+Whenever we construct a student object, we
+
+00:04:01.691 --> 00:04:04.573
+will access our class of student get
+
+00:04:04.573 --> 00:04:07.773
+the total GPA.
+
+00:04:07.773 --> 00:04:10.813
+Then add plus equals this student's
+
+00:04:10.813 --> 00:04:14.013
+GPA that we have just created.
+
+00:04:14.013 --> 00:04:17.451
+Basically speaking, the total GPA, this variable
+
+00:04:17.451 --> 00:04:19.371
+is going to accumulate all of the
+
+00:04:19.371 --> 00:04:21.691
+GPA of every student and store it
+
+00:04:21.691 --> 00:04:24.173
+as a sum. To find the average,
+
+00:04:24.173 --> 00:04:25.691
+we're going to divide it by the
+
+00:04:25.691 --> 00:04:28.013
+count, the number of students. We'll do
+
+00:04:28.013 --> 00:04:30.173
+that within a class method. To create
+
+00:04:30.173 --> 00:04:32.013
+a class method, again, we need to
+
+00:04:32.013 --> 00:04:35.451
+use the class method decorator.
+
+00:04:35.451 --> 00:04:38.493
+I will define a method of get
+
+00:04:38.493 --> 00:04:41.853
+average GPA. The first parameter is
+
+00:04:41.853 --> 00:04:45.053
+cls for class. I will
+
+00:04:45.053 --> 00:04:48.893
+check if cls count
+
+00:04:48.893 --> 00:04:52.093
+the count variable of my class
+
+00:04:52.093 --> 00:04:54.333
+is equal to zero. That means if
+
+00:04:54.333 --> 00:04:56.493
+we have no students. If that's the
+
+00:04:56.493 --> 00:04:58.493
+case, if there's no students, we're going
+
+00:04:58.493 --> 00:05:01.531
+to return zero because otherwise we're
+
+00:05:01.531 --> 00:05:03.451
+going to divide by zero and we'll
+
+00:05:03.451 --> 00:05:06.653
+get an error. else we're
+
+00:05:06.653 --> 00:05:09.933
+going to return an f string.
+
+00:05:09.933 --> 00:05:12.413
+Follow this formula. We're going to take
+
+00:05:12.413 --> 00:05:15.531
+the total GPA of my class. Class
+
+00:05:15.531 --> 00:05:18.573
+dot total GPA divided by
+
+00:05:18.573 --> 00:05:21.131
+class.c count the number of students we
+
+00:05:21.131 --> 00:05:24.291
+have. That's how to calculate the average
+
+00:05:24.291 --> 00:05:26.733
+GPA. After getting the count of the
+
+00:05:26.733 --> 00:05:28.973
+number of students to access a class
+
+00:05:28.973 --> 00:05:30.653
+method, we take the name of the
+
+00:05:30.653 --> 00:05:34.013
+class student call the class method
+
+00:05:34.013 --> 00:05:41.973
+get average GPA. Then I will print
+
+00:05:41.973 --> 00:05:45.131
+it. Total number of students is three.
+
+00:05:45.131 --> 00:05:49.173
+The average GPA is 3.06
+
+00:05:49.173 --> 00:05:51.853
+repeating. After calculating the average, I'm going
+
+00:05:51.853 --> 00:05:55.531
+to add a format specifier of 2F
+
+00:05:55.531 --> 00:05:58.493
+just to round to two decimal places.
+
+00:05:58.493 --> 00:06:01.691
+And I'll add average GPA
+
+00:06:01.691 --> 00:06:06.053
+colon space. Then we'll calculate the
+
+00:06:06.053 --> 00:06:08.773
+average. All right, everybody. Those are class
+
+00:06:08.773 --> 00:06:11.853
+methods. Instance methods are best for
+
+00:06:11.853 --> 00:06:14.893
+operations on instances of the class, any
+
+00:06:14.893 --> 00:06:18.413
+objects. Static methods are best for general
+
+00:06:18.413 --> 00:06:21.131
+utility functions which do not need access
+
+00:06:21.131 --> 00:06:24.253
+to class data. Class methods are best
+
+00:06:24.253 --> 00:06:26.413
+used when we're working with class level
+
+00:06:26.413 --> 00:06:28.893
+data or we require access to the
+
+00:06:28.893 --> 00:06:31.131
+class itself such as when we're working
+
+00:06:31.131 --> 00:06:34.093
+with class variables rather than using self
+
+00:06:34.093 --> 00:06:36.093
+as the first parameter. We're going to
+
+00:06:36.093 --> 00:06:39.211
+use cls meaning class. And well
+
+00:06:39.211 --> 00:06:42.451
+everybody those are class methods in
+
+00:06:42.451 --> 00:06:45.691
+Python. Yo, what's going on people? So
+
+00:06:45.691 --> 00:06:46.800
+today I'm going to explain magic methods
+

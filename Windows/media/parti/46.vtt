@@ -1,0 +1,509 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.395
+today I got to talk about class
+
+00:00:01.395 --> 00:00:04.517
+variables in Python. Class variables are
+
+00:00:04.517 --> 00:00:07.555
+shared among all instances meaning
+
+00:00:07.555 --> 00:00:10.997
+objects created from a class. Instance variables
+
+00:00:10.997 --> 00:00:13.795
+are defined inside of the constructor. Class
+
+00:00:13.795 --> 00:00:17.157
+variables are defined outside of the constructor.
+
+00:00:17.157 --> 00:00:19.395
+With class variables, they allow you to
+
+00:00:19.395 --> 00:00:22.437
+share data among all objects created
+
+00:00:22.437 --> 00:00:25.395
+from the class. With instance variables, each
+
+00:00:25.395 --> 00:00:27.875
+object has their own version. With a
+
+00:00:27.875 --> 00:00:31.077
+class variable, all those objects share one
+
+00:00:31.077 --> 00:00:34.037
+variable. Here's an example. We will create
+
+00:00:34.037 --> 00:00:37.395
+a class of student.
+
+00:00:37.395 --> 00:00:40.117
+We also need a constructor. When we
+
+00:00:40.117 --> 00:00:42.597
+create a student object, this constructor is
+
+00:00:42.597 --> 00:00:44.757
+automatically going to be called, but we
+
+00:00:44.757 --> 00:00:46.917
+need to pass in some arguments. We
+
+00:00:46.917 --> 00:00:49.635
+are provided with self. Self refers to
+
+00:00:49.635 --> 00:00:52.197
+the object we're currently working with. We
+
+00:00:52.197 --> 00:00:54.677
+will set up a name parameter and
+
+00:00:54.677 --> 00:00:58.357
+an age parameter. We will assign self
+
+00:00:58.357 --> 00:01:01.077
+the object we're currently working with. Set
+
+00:01:01.077 --> 00:01:04.117
+the name attribute to equal the
+
+00:01:04.117 --> 00:01:06.037
+data for the name that we receive
+
+00:01:06.037 --> 00:01:09.237
+from this parameter. And self
+
+00:01:09.237 --> 00:01:12.677
+age equals age. Let's construct
+
+00:01:12.677 --> 00:01:15.957
+two student objects. We will have student
+
+00:01:15.957 --> 00:01:19.475
+one equals then call the constructor
+
+00:01:19.475 --> 00:01:22.197
+for student. So type the name of
+
+00:01:22.197 --> 00:01:23.715
+the class followed by a set of
+
+00:01:23.715 --> 00:01:26.357
+parenthesis to invoke it. This will automatically
+
+00:01:26.357 --> 00:01:28.037
+call the constructor. But we have to
+
+00:01:28.037 --> 00:01:29.795
+pass in data for the name and
+
+00:01:29.795 --> 00:01:32.117
+the age. For the name, let's pass
+
+00:01:32.117 --> 00:01:35.157
+in Spongebob because basically everybody in the
+
+00:01:35.157 --> 00:01:37.317
+world knows who Spongebob is. I don't
+
+00:01:37.317 --> 00:01:39.157
+know how old Spongebob is. We'll say
+
+00:01:39.157 --> 00:01:42.517
+he's 30. We'll create another student object
+
+00:01:42.517 --> 00:01:44.677
+which we will refer to as student
+
+00:01:44.677 --> 00:01:47.715
+two. We will call the constructor
+
+00:01:47.715 --> 00:01:50.197
+of our student class. Pass in data
+
+00:01:50.197 --> 00:01:53.157
+for the name and age. Student two
+
+00:01:53.157 --> 00:01:56.475
+will be Patrick. Patrick will be
+
+00:01:56.475 --> 00:02:00.117
+35. Okay, let's make sure this works.
+
+00:02:00.117 --> 00:02:04.237
+Let's print student one's
+
+00:02:04.237 --> 00:02:10.677
+name followed by student one's age.
+
+00:02:10.677 --> 00:02:12.997
+And we should get Spongebob and his
+
+00:02:12.997 --> 00:02:15.475
+age is 30. Let's print student 2's
+
+00:02:15.475 --> 00:02:18.517
+name and student 2's age.
+
+00:02:18.517 --> 00:02:21.475
+Patrick. Patrick is 35. Now we'll create
+
+00:02:21.475 --> 00:02:24.917
+a class variable. Class variables are defined
+
+00:02:24.917 --> 00:02:27.475
+outside the constructor and they are shared
+
+00:02:27.475 --> 00:02:30.677
+among all objects created from that class.
+
+00:02:30.677 --> 00:02:32.997
+Each object has their own name and
+
+00:02:32.997 --> 00:02:36.037
+age property. These are instance variables.
+
+00:02:36.037 --> 00:02:38.555
+But class variables are defined outside the
+
+00:02:38.555 --> 00:02:41.555
+constructor. Each object will share this
+
+00:02:41.555 --> 00:02:44.555
+one variable. So if we're working with
+
+00:02:44.555 --> 00:02:48.875
+students, let's say there is a class
+
+00:02:48.875 --> 00:02:52.197
+variable of class year.
+
+00:02:52.197 --> 00:02:55.277
+What is the graduating year of this
+
+00:02:55.277 --> 00:02:58.757
+class? 2024.
+
+00:02:58.757 --> 00:03:01.795
+Now let's print student one's
+
+00:03:01.795 --> 00:03:05.555
+graduating year. print
+
+00:03:05.555 --> 00:03:13.357
+student one dot class
+
+00:03:13.357 --> 00:03:16.437
+year. Okay, so Spongebob has a
+
+00:03:16.437 --> 00:03:19.437
+class year of 2024. That's when he's
+
+00:03:19.437 --> 00:03:24.555
+graduating. Let's check student
+
+00:03:24.555 --> 00:03:27.957
+two. Patrick, his age is 35.
+
+00:03:27.957 --> 00:03:31.317
+His graduating class year is 2024.
+
+00:03:31.317 --> 00:03:34.437
+Now with class variables, you can access
+
+00:03:34.437 --> 00:03:36.597
+them through any one object such as
+
+00:03:36.597 --> 00:03:38.917
+student one or student two. It's good
+
+00:03:38.917 --> 00:03:41.795
+practice to access a class variable by
+
+00:03:41.795 --> 00:03:43.635
+the name of the class rather than
+
+00:03:43.635 --> 00:03:46.517
+any object created from the class. Since
+
+00:03:46.517 --> 00:03:49.555
+we're accessing class year, we'll access this
+
+00:03:49.555 --> 00:03:51.317
+class variable by the name of the
+
+00:03:51.317 --> 00:03:53.957
+class of student. Make sure the S
+
+00:03:53.957 --> 00:03:57.715
+is capital.
+
+00:03:57.715 --> 00:04:00.517
+This helps with clarity and readability. If
+
+00:04:00.517 --> 00:04:02.357
+I was looking at this print statement,
+
+00:04:02.357 --> 00:04:04.117
+I can tell that class here is
+
+00:04:04.117 --> 00:04:06.597
+a class variable because we're accessing it
+
+00:04:06.597 --> 00:04:09.237
+directly from the class and not any
+
+00:04:09.237 --> 00:04:12.117
+instance from this class. Without looking at
+
+00:04:12.117 --> 00:04:14.677
+this class, I can't tell if class
+
+00:04:14.677 --> 00:04:16.997
+year is an instance variable or a
+
+00:04:16.997 --> 00:04:19.157
+class variable. But if I access it
+
+00:04:19.157 --> 00:04:22.277
+via the class name, it's more explicit.
+
+00:04:22.277 --> 00:04:24.357
+So, it's good practice to access a
+
+00:04:24.357 --> 00:04:26.917
+class variable by the class name itself
+
+00:04:26.917 --> 00:04:29.077
+and not any one instance of this
+
+00:04:29.077 --> 00:04:32.875
+class. Let's create another class
+
+00:04:32.875 --> 00:04:35.715
+variable. We'll create a class variable to
+
+00:04:35.715 --> 00:04:37.237
+keep track of how many students we
+
+00:04:37.237 --> 00:04:40.237
+have created. This class variable will be
+
+00:04:40.237 --> 00:04:44.117
+num students meaning number of students
+
+00:04:44.117 --> 00:04:47.317
+equals zero. So within our constructor we
+
+00:04:47.317 --> 00:04:49.635
+can write any code that we want.
+
+00:04:49.635 --> 00:04:52.037
+This code will always be executed when
+
+00:04:52.037 --> 00:04:54.757
+we instantiate an object. I would like
+
+00:04:54.757 --> 00:04:57.077
+to take our number of students and
+
+00:04:57.077 --> 00:04:59.237
+increment it by one each time we
+
+00:04:59.237 --> 00:05:01.875
+construct a new student object. So instead
+
+00:05:01.875 --> 00:05:04.437
+of using self, self refers to the
+
+00:05:04.437 --> 00:05:06.677
+object we're currently working with. If we're
+
+00:05:06.677 --> 00:05:09.715
+constructing student one, just imagine we're replacing
+
+00:05:09.715 --> 00:05:12.917
+self with student one or student two
+
+00:05:12.917 --> 00:05:15.795
+if we were constructing student two. If
+
+00:05:15.795 --> 00:05:17.517
+we're going to be modifying a class
+
+00:05:17.517 --> 00:05:20.677
+variable, in place of self, we'll use
+
+00:05:20.677 --> 00:05:23.715
+the name of the class student. access
+
+00:05:23.715 --> 00:05:26.517
+our class of student get the class
+
+00:05:26.517 --> 00:05:29.635
+variable of number of students then I
+
+00:05:29.635 --> 00:05:33.597
+will increment it by one plus equals
+
+00:05:33.597 --> 00:05:37.197
+1. We are constructing two student
+
+00:05:37.197 --> 00:05:40.437
+objects. I will print
+
+00:05:40.437 --> 00:05:43.555
+access our class of student get
+
+00:05:43.555 --> 00:05:46.517
+the number of students and print it.
+
+00:05:46.517 --> 00:05:49.395
+We're constructing two student objects. If I
+
+00:05:49.395 --> 00:05:50.997
+print the number of students that we
+
+00:05:50.997 --> 00:05:54.037
+have, it should be two. Then just
+
+00:05:54.037 --> 00:05:55.715
+to be sure that this is working,
+
+00:05:55.715 --> 00:05:58.997
+let's construct a third student object. Student
+
+00:05:58.997 --> 00:06:02.277
+three equals student.
+
+00:06:02.277 --> 00:06:04.555
+This student will have a name of
+
+00:06:04.555 --> 00:06:08.715
+Squidward. Squidward's age will be
+
+00:06:08.715 --> 00:06:12.517
+55. Now we have three students.
+
+00:06:12.517 --> 00:06:14.597
+And for good measure, let's construct one
+
+00:06:14.597 --> 00:06:18.317
+more. Student 4
+
+00:06:18.317 --> 00:06:21.635
+equals we will create a new student
+
+00:06:21.635 --> 00:06:24.677
+with a name of Sandy. Sy's age
+
+00:06:24.677 --> 00:06:27.957
+will be 27. The number of students
+
+00:06:27.957 --> 00:06:31.437
+is now four. Just as an
+
+00:06:31.437 --> 00:06:34.437
+exercise using an fstring let's print
+
+00:06:34.437 --> 00:06:37.157
+the student classes class year as well
+
+00:06:37.157 --> 00:06:40.197
+as the number of students. I will
+
+00:06:40.197 --> 00:06:45.117
+print use an F string my
+
+00:06:45.117 --> 00:06:48.357
+graduating class of
+
+00:06:48.357 --> 00:06:51.555
+let's add a placeholder access the
+
+00:06:51.555 --> 00:06:54.677
+class of student then
+
+00:06:54.677 --> 00:06:57.795
+access the class year my
+
+00:06:57.795 --> 00:07:01.197
+graduating class of
+
+00:07:01.197 --> 00:07:03.875
+2024 has then we need the number
+
+00:07:03.875 --> 00:07:07.157
+of students we'll add a placeholder access
+
+00:07:07.157 --> 00:07:10.357
+the class of student access the
+
+00:07:10.357 --> 00:07:13.757
+number of students has
+
+00:07:13.757 --> 00:07:17.157
+blank students.
+
+00:07:17.157 --> 00:07:20.117
+Let's see if this works. My graduating
+
+00:07:20.117 --> 00:07:23.395
+class of 2024 has four students.
+
+00:07:23.395 --> 00:07:25.317
+Now, if I were to change 2024
+
+00:07:25.317 --> 00:07:28.357
+to 2025, my graduating class
+
+00:07:28.357 --> 00:07:32.117
+of 2025 has four students.
+
+00:07:32.117 --> 00:07:35.317
+Let's print the name of each student.
+
+00:07:35.317 --> 00:07:41.357
+These are instance variables. Student one
+
+00:07:41.357 --> 00:07:44.037
+name. Then we need student two, three,
+
+00:07:44.037 --> 00:07:47.037
+and
+
+00:07:47.037 --> 00:07:50.597
+four. My graduating class of 2025
+
+00:07:50.597 --> 00:07:54.395
+has four students. Spongebob, Patrick, Squidward,
+
+00:07:54.395 --> 00:07:56.917
+Sandy. All right, everybody. So, those are
+
+00:07:56.917 --> 00:08:00.277
+class variables. Class variables are shared among
+
+00:08:00.277 --> 00:08:02.917
+all instances of a class. They are
+
+00:08:02.917 --> 00:08:06.117
+defined outside of the constructor. The benefit
+
+00:08:06.117 --> 00:08:07.635
+is that they allow you to share
+
+00:08:07.635 --> 00:08:10.277
+data among all objects created from that
+
+00:08:10.277 --> 00:08:12.677
+class. And well everybody, those are class
+
+00:08:12.677 --> 00:08:15.715
+variables in Python. What is
+
+00:08:15.715 --> 00:08:15.833
+going on everybody? So today I got
+

@@ -1,0 +1,464 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.853
+Python. Hello friends, it's me again. Today
+
+00:00:01.853 --> 00:00:04.333
+I'm going to explain modules. A module
+
+00:00:04.333 --> 00:00:07.053
+is just a Python file containing code
+
+00:00:07.053 --> 00:00:08.973
+you want to include in your program.
+
+00:00:08.973 --> 00:00:10.893
+You use the import keyword to include
+
+00:00:10.893 --> 00:00:13.371
+a module. You can use built-in modules
+
+00:00:13.371 --> 00:00:15.531
+or create your own. Sometimes it's useful
+
+00:00:15.531 --> 00:00:17.611
+to break up a large program into
+
+00:00:17.611 --> 00:00:19.933
+reusable separate files. For a list of
+
+00:00:19.933 --> 00:00:21.773
+all the modules found within the standard
+
+00:00:21.773 --> 00:00:23.853
+Python library, you can use the help
+
+00:00:23.853 --> 00:00:26.413
+function, pass in the word modules, and
+
+00:00:26.413 --> 00:00:31.493
+then we would need to print
+
+00:00:31.493 --> 00:00:33.611
+this. Here are many of the different
+
+00:00:33.611 --> 00:00:35.853
+modules available to you. A few you
+
+00:00:35.853 --> 00:00:39.133
+may recognize would be math, string, time.
+
+00:00:39.133 --> 00:00:40.413
+One of my favorite names of a
+
+00:00:40.413 --> 00:00:43.053
+module is the pickle module. Unfortunately, it
+
+00:00:43.053 --> 00:00:44.733
+doesn't have anything to do with pickles.
+
+00:00:44.733 --> 00:00:46.973
+It's used for serialization. To list all
+
+00:00:46.973 --> 00:00:48.893
+of the different variables and functions found
+
+00:00:48.893 --> 00:00:50.733
+within a module, you can place that
+
+00:00:50.733 --> 00:00:53.253
+name of the module within the help
+
+00:00:53.253 --> 00:00:56.173
+function. For example, with the math module,
+
+00:00:56.173 --> 00:00:57.933
+here are a few different variables we
+
+00:00:57.933 --> 00:00:59.611
+would have access to and a few
+
+00:00:59.611 --> 00:01:02.653
+different functions. To include
+
+00:01:02.653 --> 00:01:04.973
+a module, we would type import the
+
+00:01:04.973 --> 00:01:07.531
+name of the module, for example, math.
+
+00:01:07.531 --> 00:01:09.133
+I now have access to everything found
+
+00:01:09.133 --> 00:01:11.933
+within the math module, including those variables
+
+00:01:11.933 --> 00:01:14.413
+and functions. To access those variables and
+
+00:01:14.413 --> 00:01:16.573
+functions, I would normally type the name
+
+00:01:16.573 --> 00:01:18.573
+of the module dot the name of
+
+00:01:18.573 --> 00:01:21.371
+the variable or function such as pi.
+
+00:01:21.371 --> 00:01:24.413
+Then let's print this. Pi from the
+
+00:01:24.413 --> 00:01:27.853
+math module is 3.14
+
+00:01:27.853 --> 00:01:30.573
+and some change. Another way to import
+
+00:01:30.573 --> 00:01:33.293
+is to type import the name of
+
+00:01:33.293 --> 00:01:35.773
+the module as. You can give your
+
+00:01:35.773 --> 00:01:38.493
+module a nickname, an alias, whatever you
+
+00:01:38.493 --> 00:01:40.813
+think of such as M. M short
+
+00:01:40.813 --> 00:01:42.493
+for math. We would no longer refer
+
+00:01:42.493 --> 00:01:44.813
+to this module as math. We would
+
+00:01:44.813 --> 00:01:49.253
+refer to it as our alias
+
+00:01:49.253 --> 00:01:51.773
+M. Using an alias would reduce some
+
+00:01:51.773 --> 00:01:53.213
+of the typing you have to use.
+
+00:01:53.213 --> 00:01:54.973
+If you have a very long module
+
+00:01:54.973 --> 00:01:57.213
+name, another way to import is to
+
+00:01:57.213 --> 00:01:59.853
+use from the name of the module.
+
+00:01:59.853 --> 00:02:03.611
+Import something specific. PI for instance,
+
+00:02:03.611 --> 00:02:06.933
+you would no longer need the module
+
+00:02:06.933 --> 00:02:10.013
+name. From math import pi, pi
+
+00:02:10.013 --> 00:02:12.013
+would be included within our name space.
+
+00:02:12.013 --> 00:02:14.013
+However, I tend to not use from
+
+00:02:14.013 --> 00:02:16.173
+import as much just because it's possible
+
+00:02:16.173 --> 00:02:18.253
+there could be name conflicts. Here's an
+
+00:02:18.253 --> 00:02:21.773
+example. Let's say from math import E.
+
+00:02:21.773 --> 00:02:24.773
+E is an exponential
+
+00:02:24.773 --> 00:02:28.653
+constant. E is 2.71.
+
+00:02:28.653 --> 00:02:29.853
+What if I was to create a
+
+00:02:29.853 --> 00:02:32.173
+program where we have four variables named
+
+00:02:32.173 --> 00:02:35.213
+A, B, C, D. A
+
+00:02:35.213 --> 00:02:37.773
+= 1, B = 2, C =
+
+00:02:37.773 --> 00:02:41.013
+3, D= 4. Then I'm going to
+
+00:02:41.013 --> 00:02:44.573
+print E from the math module
+
+00:02:44.573 --> 00:02:47.691
+to the power of A. That would
+
+00:02:47.691 --> 00:02:50.733
+give me 2.71. Then let's do this
+
+00:02:50.733 --> 00:02:53.773
+with B, C, and D.
+
+00:02:53.773 --> 00:02:55.451
+E to the power of B, E
+
+00:02:55.451 --> 00:02:56.973
+to the power of C, E to
+
+00:02:56.973 --> 00:02:59.451
+the power of D. Here are the
+
+00:02:59.451 --> 00:03:01.531
+results. Let's say we have a different
+
+00:03:01.531 --> 00:03:04.773
+variable E. E will be
+
+00:03:04.773 --> 00:03:08.173
+five. Then I will print
+
+00:03:08.173 --> 00:03:11.213
+E to the power of E.
+
+00:03:11.213 --> 00:03:12.973
+We have imported E from the math
+
+00:03:12.973 --> 00:03:14.973
+module. When we have declared all of
+
+00:03:14.973 --> 00:03:17.531
+these variables, technically what we've done is
+
+00:03:17.531 --> 00:03:19.933
+we have created another version of E.
+
+00:03:19.933 --> 00:03:21.611
+We will end up using the second
+
+00:03:21.611 --> 00:03:23.451
+version rather than the version that we
+
+00:03:23.451 --> 00:03:26.333
+have imported from the math module. All
+
+00:03:26.333 --> 00:03:28.333
+my results are now different and it's
+
+00:03:28.333 --> 00:03:30.093
+possible you may not realize it. I
+
+00:03:30.093 --> 00:03:32.173
+like to be more explicit. I'm going
+
+00:03:32.173 --> 00:03:34.733
+to import math. If I'm using a
+
+00:03:34.733 --> 00:03:37.133
+variable or function from a module, I
+
+00:03:37.133 --> 00:03:39.691
+much prefer to prefix that variable name
+
+00:03:39.691 --> 00:03:41.531
+or function with the name of the
+
+00:03:41.531 --> 00:03:44.093
+module in which it's from. math. E
+
+00:03:44.093 --> 00:03:45.853
+to the power of A to the
+
+00:03:45.853 --> 00:03:47.133
+power of B to the power of
+
+00:03:47.133 --> 00:03:49.933
+C to the power of D. Math
+
+00:03:49.933 --> 00:03:53.493
+E to the power of our variable
+
+00:03:53.493 --> 00:03:55.813
+E. And these results are to be
+
+00:03:55.813 --> 00:03:59.053
+expected. Now to create a module,
+
+00:03:59.053 --> 00:04:00.573
+what we're going to do is right
+
+00:04:00.573 --> 00:04:02.493
+click on our project folder, go to
+
+00:04:02.493 --> 00:04:05.451
+new Python file, think of a module
+
+00:04:05.451 --> 00:04:09.573
+name, maybe example, then click Python
+
+00:04:09.573 --> 00:04:13.133
+file. We now have two tabs. main
+
+00:04:13.133 --> 00:04:15.611
+and example. Declare whatever you would like
+
+00:04:15.611 --> 00:04:17.611
+within this module. Let's create our own
+
+00:04:17.611 --> 00:04:20.853
+variable pi. pi=
+
+00:04:20.853 --> 00:04:23.773
+3.14159. Then a few functions. Let's create
+
+00:04:23.773 --> 00:04:26.093
+a function to square an argument that's
+
+00:04:26.093 --> 00:04:29.133
+passed in. Define square.
+
+00:04:29.133 --> 00:04:31.611
+We will accept an argument which we
+
+00:04:31.611 --> 00:04:34.733
+will name x. Then return
+
+00:04:34.733 --> 00:04:37.853
+x to the power of two. Let's
+
+00:04:37.853 --> 00:04:40.653
+define a cube function. We will accept
+
+00:04:40.653 --> 00:04:43.773
+one argument. Then return x to
+
+00:04:43.773 --> 00:04:46.933
+the^ of 3. Maybe a circumference
+
+00:04:46.933 --> 00:04:50.493
+function. Define circumference.
+
+00:04:50.493 --> 00:04:53.653
+We will accept a radius. Then
+
+00:04:53.653 --> 00:04:57.133
+return 2 *
+
+00:04:57.133 --> 00:05:00.253
+* radius. Then an area function to
+
+00:05:00.253 --> 00:05:02.893
+calculate the area of a circle. We
+
+00:05:02.893 --> 00:05:05.773
+will accept a radius as an argument.
+
+00:05:05.773 --> 00:05:09.611
+Then return pi * radius
+
+00:05:09.611 --> 00:05:12.493
+to the power of 2. All right,
+
+00:05:12.493 --> 00:05:15.531
+here is our example module within our
+
+00:05:15.531 --> 00:05:18.093
+main Python program. Let's import the name
+
+00:05:18.093 --> 00:05:20.813
+of our module which we named example.
+
+00:05:20.813 --> 00:05:22.653
+We now have access to everything within
+
+00:05:22.653 --> 00:05:25.691
+this module. I'm going to declare
+
+00:05:25.691 --> 00:05:28.653
+a variable result and set it to
+
+00:05:28.653 --> 00:05:32.173
+the name of my module.py.
+
+00:05:32.173 --> 00:05:35.293
+Then I will print the result
+
+00:05:35.293 --> 00:05:38.573
+which is 3.14159.
+
+00:05:38.573 --> 00:05:41.813
+Let's utilize the square function. result
+
+00:05:41.813 --> 00:05:45.371
+equals example dosquare.
+
+00:05:45.371 --> 00:05:49.253
+Let's square three which is
+
+00:05:49.253 --> 00:05:53.173
+9. Let's use the cube
+
+00:05:53.173 --> 00:06:00.371
+function that would be 27.
+
+00:06:00.371 --> 00:06:03.813
+Circumference that would give me
+
+00:06:03.813 --> 00:06:07.691
+18.8. Then area
+
+00:06:07.691 --> 00:06:10.493
+that would be 28.2. That's how to
+
+00:06:10.493 --> 00:06:12.653
+create your own module. It can be
+
+00:06:12.653 --> 00:06:14.493
+useful at times to separate your program
+
+00:06:14.493 --> 00:06:17.293
+into individual files. All right, everybody. In
+
+00:06:17.293 --> 00:06:19.293
+conclusion, a module is just a file
+
+00:06:19.293 --> 00:06:21.133
+containing code you want to include in
+
+00:06:21.133 --> 00:06:23.451
+your program. You use import to include
+
+00:06:23.451 --> 00:06:26.013
+a module. You can use built-in modules
+
+00:06:26.013 --> 00:06:27.691
+or create your own. If you do
+
+00:06:27.691 --> 00:06:29.053
+need a list of the modules available
+
+00:06:29.053 --> 00:06:30.493
+to you, again, you can use the
+
+00:06:30.493 --> 00:06:32.253
+help function, then pass in the word
+
+00:06:32.253 --> 00:06:34.493
+modules. And well everybody, that's how to
+
+00:06:34.493 --> 00:06:37.853
+get started with modules in Python.
+
+00:06:37.853 --> 00:06:39.773
+Hey friends, it's me again. Today I'm
+
+00:06:39.773 --> 00:06:40.000
+going to explain both variable scope and
+

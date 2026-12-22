@@ -1,0 +1,629 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.193
+we'll discuss variables.
+
+00:00:00.193 --> 00:00:01.793
+All right, everybody. We are moving on
+
+00:00:01.793 --> 00:00:04.913
+to variables. A variable is a container
+
+00:00:04.913 --> 00:00:06.993
+for a value. There's four different data
+
+00:00:06.993 --> 00:00:10.433
+types. We'll discuss strings, integers, floats,
+
+00:00:10.433 --> 00:00:12.833
+and booleans. Yes, I know that's a
+
+00:00:12.833 --> 00:00:15.872
+silly name. A variable behaves as
+
+00:00:15.872 --> 00:00:17.953
+if it was the value it contains.
+
+00:00:17.953 --> 00:00:20.513
+Each variable should have a unique name.
+
+00:00:20.513 --> 00:00:22.513
+Let's say we have a variable of
+
+00:00:22.513 --> 00:00:25.312
+first name. To assign a variable, you
+
+00:00:25.312 --> 00:00:28.353
+use the assignment operator of equals. For
+
+00:00:28.353 --> 00:00:30.513
+text, a string is a series of
+
+00:00:30.513 --> 00:00:33.152
+text. This can be double quotes or
+
+00:00:33.152 --> 00:00:36.233
+single quotes. My own preference is double
+
+00:00:36.233 --> 00:00:38.273
+quotes. Why don't you type in your
+
+00:00:38.273 --> 00:00:41.393
+first name? This variable of first
+
+00:00:41.393 --> 00:00:43.312
+name will behave as if it was
+
+00:00:43.312 --> 00:00:46.752
+this value, this series of characters.
+
+00:00:46.752 --> 00:00:49.032
+So to demonstrate this, I'm going to
+
+00:00:49.032 --> 00:00:52.233
+print my first name
+
+00:00:52.233 --> 00:00:54.513
+variable. So place it within a print
+
+00:00:54.513 --> 00:00:57.633
+statement without quotes. That will print
+
+00:00:57.633 --> 00:01:00.032
+your first name. Now, you don't want
+
+00:01:00.032 --> 00:01:03.393
+this within quotes
+
+00:01:03.393 --> 00:01:05.953
+because then you're literally printing the word
+
+00:01:05.953 --> 00:01:09.073
+first name. You
+
+00:01:09.073 --> 00:01:11.152
+could use your variable along with some
+
+00:01:11.152 --> 00:01:13.233
+text by using what is called an
+
+00:01:13.233 --> 00:01:15.713
+F string. That's the easiest way to
+
+00:01:15.713 --> 00:01:18.353
+display a variable. So, you type F
+
+00:01:18.353 --> 00:01:20.513
+then a set of quotes. The F
+
+00:01:20.513 --> 00:01:23.633
+means format. So, let's say the word
+
+00:01:23.633 --> 00:01:26.752
+hello. Then we will add our variable.
+
+00:01:26.752 --> 00:01:28.993
+We will insert our variable into this
+
+00:01:28.993 --> 00:01:31.312
+text when using an F string. To
+
+00:01:31.312 --> 00:01:32.273
+do that, you need a set of
+
+00:01:32.273 --> 00:01:35.273
+curly braces. Then insert your
+
+00:01:35.273 --> 00:01:39.073
+variable. So the result is hello,
+
+00:01:39.073 --> 00:01:40.913
+whatever your first name is. In my
+
+00:01:40.913 --> 00:01:44.393
+case, bro. Let's create another
+
+00:01:44.393 --> 00:01:47.233
+variable. Let's say we have a variable
+
+00:01:47.233 --> 00:01:50.273
+of food. Food equals think of
+
+00:01:50.273 --> 00:01:52.592
+your favorite food. For me, I will
+
+00:01:52.592 --> 00:01:57.032
+type pizza. Let's print the
+
+00:01:57.032 --> 00:02:00.113
+following. You like add a
+
+00:02:00.113 --> 00:02:03.953
+placeholder. Again, I'm using an F string.
+
+00:02:03.953 --> 00:02:07.152
+Our variable of food. Hello, bro.
+
+00:02:07.152 --> 00:02:10.193
+You like pizza. Let's
+
+00:02:10.193 --> 00:02:13.233
+create an email. Use your own email
+
+00:02:13.233 --> 00:02:15.233
+or make up one. Let's say my
+
+00:02:15.233 --> 00:02:22.513
+email is bro123@fake.com.
+
+00:02:22.513 --> 00:02:26.193
+Then let's print our email.
+
+00:02:26.193 --> 00:02:29.592
+Your email is add a
+
+00:02:29.592 --> 00:02:32.953
+placeholder. Display our email
+
+00:02:32.953 --> 00:02:38.393
+variable. Your email is
+
+00:02:38.393 --> 00:02:41.553
+bro123@fake.com. So these are strings.
+
+00:02:41.553 --> 00:02:43.073
+I'm going to add a comment that
+
+00:02:43.073 --> 00:02:46.112
+these are strings. A string is
+
+00:02:46.112 --> 00:02:48.833
+a series of characters. They can include
+
+00:02:48.833 --> 00:02:52.033
+numbers but we treat them as characters.
+
+00:02:52.033 --> 00:02:55.073
+Now we have integers. An integer
+
+00:02:55.073 --> 00:02:57.313
+is a whole number. An example of
+
+00:02:57.313 --> 00:03:00.033
+this could be somebody's age. How old
+
+00:03:00.033 --> 00:03:02.913
+are they? According to my YouTube statistics,
+
+00:03:02.913 --> 00:03:04.352
+many of you are between the ages
+
+00:03:04.352 --> 00:03:06.672
+of 18 through 24. Let's say that
+
+00:03:06.672 --> 00:03:09.313
+I'm 25. Let me zoom in a
+
+00:03:09.313 --> 00:03:12.473
+little. Your integer should not be within
+
+00:03:12.473 --> 00:03:14.672
+quotes because it would be a string.
+
+00:03:14.672 --> 00:03:17.313
+Then technically if I would like to
+
+00:03:17.313 --> 00:03:19.953
+work with this variable again I'll use
+
+00:03:19.953 --> 00:03:23.232
+an f string. Let's say you are
+
+00:03:23.232 --> 00:03:27.033
+add a placeholder display our age
+
+00:03:27.033 --> 00:03:30.993
+variable years old.
+
+00:03:30.993 --> 00:03:34.112
+You are 25 years old.
+
+00:03:34.112 --> 00:03:36.112
+Another example of an integer could be
+
+00:03:36.112 --> 00:03:39.232
+a quantity. You are
+
+00:03:39.232 --> 00:03:41.873
+buying a certain amount of something. Maybe
+
+00:03:41.873 --> 00:03:44.672
+I am buying three items. I wouldn't
+
+00:03:44.672 --> 00:03:46.672
+have half an item. This would be
+
+00:03:46.672 --> 00:03:49.713
+a float technically rather than an integer.
+
+00:03:49.713 --> 00:03:52.913
+We are buying three of something. So
+
+00:03:52.913 --> 00:03:56.433
+let's print the following. You
+
+00:03:56.433 --> 00:04:00.672
+are buying. Add a placeholder.
+
+00:04:00.672 --> 00:04:04.553
+display our quantity
+
+00:04:04.553 --> 00:04:07.633
+items. You are 25 years old.
+
+00:04:07.633 --> 00:04:10.993
+You are buying three items.
+
+00:04:10.993 --> 00:04:13.232
+Another example of an integer could be
+
+00:04:13.232 --> 00:04:16.913
+an amount of people. Let's say num
+
+00:04:16.913 --> 00:04:20.352
+of students like a classroom.
+
+00:04:20.352 --> 00:04:23.713
+There are 30 students in our class.
+
+00:04:23.713 --> 00:04:27.153
+Then we will print your
+
+00:04:27.153 --> 00:04:31.112
+class has add a placeholder
+
+00:04:31.112 --> 00:04:34.273
+students. We will display the number of
+
+00:04:34.273 --> 00:04:37.873
+students. Num of students.
+
+00:04:37.873 --> 00:04:41.112
+Your class has 30
+
+00:04:41.112 --> 00:04:44.753
+students. Those are integers. They're whole numbers.
+
+00:04:44.753 --> 00:04:46.433
+And again, make sure they're not within
+
+00:04:46.433 --> 00:04:49.073
+quotes because then technically they would be
+
+00:04:49.073 --> 00:04:52.193
+a string. integers we can use in
+
+00:04:52.193 --> 00:04:56.393
+arithmetic expressions. If they were strings, we
+
+00:04:56.393 --> 00:04:59.393
+couldn't. Then we have floats. Float means
+
+00:04:59.393 --> 00:05:02.833
+floatingoint number.
+
+00:05:02.833 --> 00:05:04.433
+A float is a number, but it
+
+00:05:04.433 --> 00:05:07.073
+contains a decimal portion. An example would
+
+00:05:07.073 --> 00:05:08.833
+be a price. What is the price
+
+00:05:08.833 --> 00:05:11.873
+of something? $10.99.
+
+00:05:11.873 --> 00:05:14.433
+Let's print our price. Print. I'll use
+
+00:05:14.433 --> 00:05:17.873
+an F string. The price is
+
+00:05:17.873 --> 00:05:21.112
+add a placeholder. display our
+
+00:05:21.112 --> 00:05:24.672
+price. The price is $10.99.
+
+00:05:24.672 --> 00:05:26.672
+Let's preede our placeholder with a unit
+
+00:05:26.672 --> 00:05:29.232
+of currency. I'll pick American dollars, but
+
+00:05:29.232 --> 00:05:32.033
+feel free to pick something else. The
+
+00:05:32.033 --> 00:05:35.153
+price is $10.99. So,
+
+00:05:35.153 --> 00:05:38.193
+floats contain a decimal portion. What about
+
+00:05:38.193 --> 00:05:41.633
+a grade point average GPA?
+
+00:05:41.633 --> 00:05:47.792
+Let's say my GPA is 3.2.
+
+00:05:47.792 --> 00:05:53.993
+Then I will print your GPA
+
+00:05:53.993 --> 00:05:57.513
+is display our
+
+00:05:57.513 --> 00:06:00.953
+GPA. Your GPA is
+
+00:06:00.953 --> 00:06:04.112
+3.2. What about a distance? A
+
+00:06:04.112 --> 00:06:07.753
+distance can contain a decimal portion.
+
+00:06:07.753 --> 00:06:12.112
+5.5 kilometers maybe.
+
+00:06:12.112 --> 00:06:16.033
+Then I will print you ran.
+
+00:06:16.033 --> 00:06:19.153
+Add a placeholder. Display our distance.
+
+00:06:19.153 --> 00:06:21.873
+Then I'll add km for kilometers. Or
+
+00:06:21.873 --> 00:06:23.953
+you could add mi for miles, but
+
+00:06:23.953 --> 00:06:27.073
+I'll stick with kilome. You
+
+00:06:27.073 --> 00:06:30.833
+rand 5.5 km.
+
+00:06:30.833 --> 00:06:33.713
+Okay. Then we have booleans. A boolean
+
+00:06:33.713 --> 00:06:38.313
+is either true or
+
+00:06:38.313 --> 00:06:42.112
+false. Let's say we're a student. is
+
+00:06:42.112 --> 00:06:45.393
+student equals. If we are a student,
+
+00:06:45.393 --> 00:06:47.713
+we could say that this is true.
+
+00:06:47.713 --> 00:06:50.273
+True starts with a capital T. If
+
+00:06:50.273 --> 00:06:52.313
+we weren't a student, let's say we
+
+00:06:52.313 --> 00:06:54.792
+graduate, we could say that this is
+
+00:06:54.792 --> 00:06:58.193
+false. Again, the first letter is capital.
+
+00:06:58.193 --> 00:07:00.912
+Booleans only have two options, true or
+
+00:07:00.912 --> 00:07:02.753
+false. So, let's say that I am
+
+00:07:02.753 --> 00:07:06.232
+a student. Then I will
+
+00:07:06.232 --> 00:07:10.753
+print are you a student?
+
+00:07:10.753 --> 00:07:13.472
+Then we will display our boolean value
+
+00:07:13.472 --> 00:07:16.912
+of is student. Are you a student?
+
+00:07:16.912 --> 00:07:20.273
+That is true. With boolean values,
+
+00:07:20.273 --> 00:07:22.833
+we really don't output them directly. You're
+
+00:07:22.833 --> 00:07:24.833
+more likely to see them used internally
+
+00:07:24.833 --> 00:07:26.993
+within a program, such as when working
+
+00:07:26.993 --> 00:07:29.232
+with if statements. This is a topic
+
+00:07:29.232 --> 00:07:30.833
+we'll discuss in the future, so don't
+
+00:07:30.833 --> 00:07:34.033
+worry. You may see if
+
+00:07:34.033 --> 00:07:37.873
+is student. If this variable is true,
+
+00:07:37.873 --> 00:07:41.313
+then we will print the following.
+
+00:07:41.313 --> 00:07:42.513
+Now, we don't need to use an
+
+00:07:42.513 --> 00:07:44.553
+string. We're not going to insert any
+
+00:07:44.553 --> 00:07:47.792
+variables. You are a student.
+
+00:07:47.792 --> 00:07:49.873
+If this were false, we can add
+
+00:07:49.873 --> 00:07:53.433
+an else clause where we will
+
+00:07:53.433 --> 00:07:56.753
+print you are not
+
+00:07:56.753 --> 00:07:59.953
+a student. Our variable of is
+
+00:07:59.953 --> 00:08:02.513
+student is true. We will print the
+
+00:08:02.513 --> 00:08:05.633
+if statement. You are a student.
+
+00:08:05.633 --> 00:08:08.193
+If this were false, we will print
+
+00:08:08.193 --> 00:08:11.313
+whatever is within else. You are not
+
+00:08:11.313 --> 00:08:13.633
+a student. Let's think of a few
+
+00:08:13.633 --> 00:08:16.792
+more examples. Is something for
+
+00:08:16.792 --> 00:08:19.313
+sale like a car or a product
+
+00:08:19.313 --> 00:08:22.073
+of some sort? Let's say that is
+
+00:08:22.073 --> 00:08:25.153
+true. I'll write another if statement.
+
+00:08:25.153 --> 00:08:28.273
+If for sale, if this variable
+
+00:08:28.273 --> 00:08:31.953
+contains true, we will do the following.
+
+00:08:31.953 --> 00:08:35.553
+Let's print that item
+
+00:08:35.553 --> 00:08:38.912
+is for sale. Else
+
+00:08:38.912 --> 00:08:42.953
+if it's false, we will print something
+
+00:08:42.953 --> 00:08:46.753
+else. That item is
+
+00:08:46.753 --> 00:08:50.352
+not available.
+
+00:08:50.352 --> 00:08:53.393
+For sale is set to true.
+
+00:08:53.393 --> 00:08:55.713
+This variable is true. We will print
+
+00:08:55.713 --> 00:08:57.713
+that item is for sale. else if
+
+00:08:57.713 --> 00:09:01.232
+it were false we print
+
+00:09:01.232 --> 00:09:04.433
+that item is not available.
+
+00:09:04.433 --> 00:09:06.352
+One more example. Let's say we have
+
+00:09:06.352 --> 00:09:09.472
+a boolean variable of is online. Is
+
+00:09:09.472 --> 00:09:13.672
+somebody online? I will set that to
+
+00:09:13.672 --> 00:09:16.753
+true. If is online.
+
+00:09:16.753 --> 00:09:19.833
+If that's true, we will print you
+
+00:09:19.833 --> 00:09:22.912
+are online. Else we
+
+00:09:22.912 --> 00:09:26.953
+will print you are
+
+00:09:26.953 --> 00:09:30.352
+offline. Is online is set to true.
+
+00:09:30.352 --> 00:09:33.393
+We will print you are online. else
+
+00:09:33.393 --> 00:09:36.953
+if it were false we print you're
+
+00:09:36.953 --> 00:09:39.433
+offline. All right everybody so those are
+
+00:09:39.433 --> 00:09:42.672
+variables. A variable is a reusable container
+
+00:09:42.672 --> 00:09:45.073
+for a value. There's four basic data
+
+00:09:45.073 --> 00:09:47.633
+types for beginners. A string which is
+
+00:09:47.633 --> 00:09:50.433
+a series of text, integers which are
+
+00:09:50.433 --> 00:09:53.633
+whole numbers, floats which are numbers but
+
+00:09:53.633 --> 00:09:56.912
+they contain a decimal portion and booleans
+
+00:09:56.912 --> 00:09:59.713
+which are either true or false. They're
+
+00:09:59.713 --> 00:10:02.993
+binary. Your assignment in the comment section
+
+00:10:02.993 --> 00:10:05.792
+is to post four variables. Post a
+
+00:10:05.792 --> 00:10:08.513
+string, an integer, a float, and a
+
+00:10:08.513 --> 00:10:10.352
+boolean. Try and think of a unique
+
+00:10:10.352 --> 00:10:12.753
+example if you can. And well everybody,
+
+00:10:12.753 --> 00:10:15.912
+those are variables in
+
+00:10:15.912 --> 00:10:18.112
+Python. All right everybody, so we are
+
+00:10:18.112 --> 00:10:20.950
+moving on to type casting. Typ casting
+

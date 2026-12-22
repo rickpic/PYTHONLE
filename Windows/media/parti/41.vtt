@@ -1,0 +1,911 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.927
+everybody? So in this video, we're going
+
+00:00:00.927 --> 00:00:03.407
+to create a very simple banking program
+
+00:00:03.407 --> 00:00:05.007
+using Python. This is meant to be
+
+00:00:05.007 --> 00:00:06.525
+more of an exercise to get us
+
+00:00:06.525 --> 00:00:08.445
+used to working with functions. When creating
+
+00:00:08.445 --> 00:00:10.127
+a project, I like to divide that
+
+00:00:10.127 --> 00:00:12.445
+project into smaller sections, then handle them
+
+00:00:12.445 --> 00:00:13.807
+one at a time. So, we'll do
+
+00:00:13.807 --> 00:00:15.407
+that by declaring all the functions we'll
+
+00:00:15.407 --> 00:00:17.647
+need first. With a banking program, we'll
+
+00:00:17.647 --> 00:00:19.567
+need to show a user their balance.
+
+00:00:19.567 --> 00:00:24.247
+We'll define a function to show
+
+00:00:24.247 --> 00:00:26.525
+balance. For the time being, I'll write
+
+00:00:26.525 --> 00:00:29.487
+pass just as a placeholder. We'll need
+
+00:00:29.487 --> 00:00:34.407
+to make a deposit. Define
+
+00:00:34.407 --> 00:00:38.167
+deposit. Make a withdrawal.
+
+00:00:38.167 --> 00:00:41.967
+define withdraw.
+
+00:00:41.967 --> 00:00:43.487
+Near the end of this project, we
+
+00:00:43.487 --> 00:00:45.007
+will be creating a main function and
+
+00:00:45.007 --> 00:00:46.445
+placing the main body of our code
+
+00:00:46.445 --> 00:00:49.007
+within it. We'll handle that near the
+
+00:00:49.007 --> 00:00:51.167
+end just to contain everything. We have
+
+00:00:51.167 --> 00:00:53.407
+our three functions with our banking program.
+
+00:00:53.407 --> 00:00:55.487
+We'll need to show a balance, make
+
+00:00:55.487 --> 00:00:58.205
+a deposit, or make a withdrawal. What
+
+00:00:58.205 --> 00:01:00.525
+are some variables we'll need? Well, we'll
+
+00:01:00.525 --> 00:01:02.687
+need a balance, which I will set
+
+00:01:02.687 --> 00:01:05.487
+to be zero initially. I will also
+
+00:01:05.487 --> 00:01:08.445
+create a boolean of is running. This
+
+00:01:08.445 --> 00:01:10.847
+will be true. If at any time
+
+00:01:10.847 --> 00:01:13.167
+we set is running to be false,
+
+00:01:13.167 --> 00:01:16.205
+we'll exit the program. So with
+
+00:01:16.205 --> 00:01:18.047
+the majority of our code, we'll place
+
+00:01:18.047 --> 00:01:20.807
+it within a while loop. While is
+
+00:01:20.807 --> 00:01:22.847
+running. You can check to see if
+
+00:01:22.847 --> 00:01:24.687
+this is equal to true, but since
+
+00:01:24.687 --> 00:01:27.807
+this is a boolean, that's not necessary.
+
+00:01:27.807 --> 00:01:30.607
+We will just say while is running.
+
+00:01:30.607 --> 00:01:33.087
+If is running becomes false, we'll exit
+
+00:01:33.087 --> 00:01:35.327
+the while loop. Within our while loop,
+
+00:01:35.327 --> 00:01:38.847
+we'll print some sort of welcome message.
+
+00:01:38.847 --> 00:01:43.687
+Let's print banking
+
+00:01:43.687 --> 00:01:47.567
+program. Then list some options.
+
+00:01:47.567 --> 00:01:51.127
+Let's print one,
+
+00:01:51.127 --> 00:01:57.525
+show balance.
+
+00:01:57.525 --> 00:02:02.727
+Two,
+
+00:02:02.727 --> 00:02:05.807
+deposit. Three will
+
+00:02:05.807 --> 00:02:09.607
+be
+
+00:02:09.607 --> 00:02:16.167
+withdraw. Four will be
+
+00:02:16.167 --> 00:02:19.247
+exit. Afterwards, we will set a choice
+
+00:02:19.247 --> 00:02:24.967
+variable to equal some user input.
+
+00:02:24.967 --> 00:02:28.767
+input. Enter your choice
+
+00:02:28.767 --> 00:02:31.727
+1 through 4. We're encouraging a user
+
+00:02:31.727 --> 00:02:33.247
+to type in a number 1 through
+
+00:02:33.247 --> 00:02:35.087
+4 to select an option. Do they
+
+00:02:35.087 --> 00:02:36.847
+want to show their balance, make a
+
+00:02:36.847 --> 00:02:40.607
+deposit, make a withdrawal, or exit?
+
+00:02:40.607 --> 00:02:41.887
+We'll add a few if and else
+
+00:02:41.887 --> 00:02:44.607
+if statements. Let's check to see if
+
+00:02:44.607 --> 00:02:47.647
+the user's choice is equal
+
+00:02:47.647 --> 00:02:49.727
+to one, and that is a string
+
+00:02:49.727 --> 00:02:51.807
+of one. Our user input is a
+
+00:02:51.807 --> 00:02:53.807
+string data type unless we were to
+
+00:02:53.807 --> 00:02:55.807
+type cast it to something else. If
+
+00:02:55.807 --> 00:02:57.887
+our choice is equal to one, we
+
+00:02:57.887 --> 00:03:01.365
+will call the function to show
+
+00:03:01.365 --> 00:03:04.927
+balance. Else if our choice
+
+00:03:04.927 --> 00:03:07.967
+is equal to two, we
+
+00:03:07.967 --> 00:03:10.525
+will make a deposit by calling the
+
+00:03:10.525 --> 00:03:13.525
+deposit
+
+00:03:13.525 --> 00:03:16.687
+function. Else if choice
+
+00:03:16.687 --> 00:03:19.727
+is equal to three, we will
+
+00:03:19.727 --> 00:03:24.887
+call the withdraw
+
+00:03:24.887 --> 00:03:28.047
+function. Else if choice is equal
+
+00:03:28.047 --> 00:03:29.887
+to four, that means we would like
+
+00:03:29.887 --> 00:03:32.127
+to exit. So we need to exit
+
+00:03:32.127 --> 00:03:33.807
+this while loop. We can do that
+
+00:03:33.807 --> 00:03:36.525
+by setting our variable of is running
+
+00:03:36.525 --> 00:03:38.847
+is this program running equal to be
+
+00:03:38.847 --> 00:03:41.967
+false to exit. If somebody types in
+
+00:03:41.967 --> 00:03:44.445
+some input that's not valid, we can
+
+00:03:44.445 --> 00:03:47.807
+handle that with an else statement. Else,
+
+00:03:47.807 --> 00:03:51.327
+let's print
+
+00:03:51.327 --> 00:03:54.967
+that is not a valid
+
+00:03:54.967 --> 00:03:57.087
+choice. Okay, let's see what we're working
+
+00:03:57.087 --> 00:03:59.407
+with currently to test everything. We haven't
+
+00:03:59.407 --> 00:04:01.407
+written anything within these functions yet. Show
+
+00:04:01.407 --> 00:04:03.967
+balance, deposit, or withdraw. So, we can
+
+00:04:03.967 --> 00:04:07.365
+type one, two,
+
+00:04:07.365 --> 00:04:11.247
+three, and four to exit.
+
+00:04:11.247 --> 00:04:13.807
+processed finished with exit code zero. So
+
+00:04:13.807 --> 00:04:15.487
+we can exit the program. We just
+
+00:04:15.487 --> 00:04:18.445
+have to select option four. With this
+
+00:04:18.445 --> 00:04:20.365
+else statement, this will execute if we
+
+00:04:20.365 --> 00:04:22.285
+type in something besides the numbers 1
+
+00:04:22.285 --> 00:04:24.847
+through 4 because there's no other options
+
+00:04:24.847 --> 00:04:27.887
+left. So to test that, enter your
+
+00:04:27.887 --> 00:04:29.887
+choice 1 through 4. Uh I'm just
+
+00:04:29.887 --> 00:04:32.365
+going to type the word poo. That
+
+00:04:32.365 --> 00:04:35.407
+is not a valid choice. So
+
+00:04:35.407 --> 00:04:36.767
+we know that the else statement is
+
+00:04:36.767 --> 00:04:39.647
+working. Once we exit the while loop,
+
+00:04:39.647 --> 00:04:42.967
+let's print a
+
+00:04:42.967 --> 00:04:46.047
+message that says,
+
+00:04:46.047 --> 00:04:49.125
+"Thank you. Have a
+
+00:04:49.125 --> 00:04:54.087
+nice
+
+00:04:54.087 --> 00:04:56.285
+day." If I was to type four
+
+00:04:56.285 --> 00:04:58.847
+to exit, we should exit the program.
+
+00:04:58.847 --> 00:05:01.327
+Thank you. Have a nice day. Let's
+
+00:05:01.327 --> 00:05:04.525
+make that h capital. Now, we'll
+
+00:05:04.525 --> 00:05:06.285
+work on our functions beginning with show
+
+00:05:06.285 --> 00:05:09.727
+balance. Currently, these two variables are global.
+
+00:05:09.727 --> 00:05:10.927
+We don't need to pass them as
+
+00:05:10.927 --> 00:05:13.407
+a parameter to these functions quite yet.
+
+00:05:13.407 --> 00:05:14.927
+We will be enclosing all of this
+
+00:05:14.927 --> 00:05:17.487
+code within a main function. We'll handle
+
+00:05:17.487 --> 00:05:20.445
+that later, though. So, with show balance,
+
+00:05:20.445 --> 00:05:22.365
+all we're going to do is print.
+
+00:05:22.365 --> 00:05:25.687
+I'll use an fring.
+
+00:05:25.687 --> 00:05:29.007
+Your balance is
+
+00:05:29.007 --> 00:05:30.927
+add a dollar sign or other unit
+
+00:05:30.927 --> 00:05:33.847
+of currency of your choosing. Add a
+
+00:05:33.847 --> 00:05:37.407
+placeholder. our balance variable
+
+00:05:37.407 --> 00:05:41.087
+and let's see what we have.
+
+00:05:41.087 --> 00:05:43.647
+I will type one to show balance.
+
+00:05:43.647 --> 00:05:46.847
+Your balance is $0. I'll
+
+00:05:46.847 --> 00:05:49.285
+display our balance with two decimal places.
+
+00:05:49.285 --> 00:05:52.047
+After I will add a format specifier
+
+00:05:52.047 --> 00:05:55.487
+after balance colon 2f
+
+00:05:55.487 --> 00:05:58.125
+will add two decimal places. We covered
+
+00:05:58.125 --> 00:06:01.647
+format specifiers in a previous topic.
+
+00:06:01.647 --> 00:06:02.767
+So if I were to run this
+
+00:06:02.767 --> 00:06:05.807
+again, type one, we show $0
+
+00:06:05.807 --> 00:06:09.167
+and 0. We're displaying two floatingoint
+
+00:06:09.167 --> 00:06:11.807
+decimal places. Now we need to make
+
+00:06:11.807 --> 00:06:14.567
+a deposit. That will be the next
+
+00:06:14.567 --> 00:06:17.567
+function. We will define a local variable
+
+00:06:17.567 --> 00:06:21.927
+of amount equals accept some user
+
+00:06:21.927 --> 00:06:25.567
+input. Enter an amount
+
+00:06:25.567 --> 00:06:30.807
+to be deposited.
+
+00:06:30.807 --> 00:06:33.487
+Again, when we accept user input, it's
+
+00:06:33.487 --> 00:06:35.887
+a string. We'll type cast it to
+
+00:06:35.887 --> 00:06:38.927
+a number, a floatingoint number, because
+
+00:06:38.927 --> 00:06:42.767
+we have to include dollars and cents.
+
+00:06:42.767 --> 00:06:44.607
+We'll add some checks, though, after accepting
+
+00:06:44.607 --> 00:06:47.807
+some user input. If our amount
+
+00:06:47.807 --> 00:06:49.807
+is greater than zero, we don't want
+
+00:06:49.807 --> 00:06:54.847
+anybody to make a negative deposit.
+
+00:06:54.847 --> 00:06:58.125
+Let's print that's not
+
+00:06:58.125 --> 00:07:02.967
+a valid
+
+00:07:02.967 --> 00:07:07.125
+amount. Else we are going to
+
+00:07:07.125 --> 00:07:10.285
+return our amount. So this function
+
+00:07:10.285 --> 00:07:13.285
+is going to return
+
+00:07:13.285 --> 00:07:17.007
+something. So within our else if statement,
+
+00:07:17.007 --> 00:07:20.607
+we will take our balance
+
+00:07:20.607 --> 00:07:23.807
+plus equals the deposit we're being returned
+
+00:07:23.807 --> 00:07:26.365
+with. This will add our deposit to
+
+00:07:26.365 --> 00:07:29.445
+our balance. balance plus equals
+
+00:07:29.445 --> 00:07:33.047
+deposit. Let's try
+
+00:07:33.047 --> 00:07:36.205
+it. Let's show our balance. Our balance
+
+00:07:36.205 --> 00:07:39.887
+is $0. We'll make a deposit
+
+00:07:39.887 --> 00:07:44.247
+of $100. Exactly.
+
+00:07:44.247 --> 00:07:46.767
+Again, we'll show our balance after making
+
+00:07:46.767 --> 00:07:50.007
+the deposit. Your balance is
+
+00:07:50.007 --> 00:07:53.647
+$100. Let's attempt to deposit negative money.
+
+00:07:53.647 --> 00:07:56.365
+We'll select two to make a deposit.
+
+00:07:56.365 --> 00:08:00.487
+We'll deposit
+
+00:08:00.487 --> 00:08:03.887
+42069. That's not a valid amount.
+
+00:08:03.887 --> 00:08:05.487
+So, we have a problem. We have
+
+00:08:05.487 --> 00:08:08.887
+a type error. Unsupported operand for
+
+00:08:08.887 --> 00:08:12.445
+float and non type. So within
+
+00:08:12.445 --> 00:08:15.567
+this statement, within if within our deposit
+
+00:08:15.567 --> 00:08:18.687
+function, we're not returning anything.
+
+00:08:18.687 --> 00:08:21.567
+Let's just return zero. We have to
+
+00:08:21.567 --> 00:08:24.285
+return something. And within this if statement,
+
+00:08:24.285 --> 00:08:27.407
+we didn't return anything previously. We'll either
+
+00:08:27.407 --> 00:08:30.727
+return zero or return a valid
+
+00:08:30.727 --> 00:08:34.285
+amount. Let's try this again.
+
+00:08:34.285 --> 00:08:36.847
+Let's make a deposit. I will attempt
+
+00:08:36.847 --> 00:08:41.407
+to deposit 42069.
+
+00:08:41.407 --> 00:08:43.727
+That's not a valid amount. Our program's
+
+00:08:43.727 --> 00:08:46.767
+not crashing. That's good. Now we'll
+
+00:08:46.767 --> 00:08:50.967
+attempt to make a valid deposit.
+
+00:08:50.967 --> 00:08:53.887
+$501. Then show my balance. Your balance
+
+00:08:53.887 --> 00:08:57.087
+is $501. Okay, that
+
+00:08:57.087 --> 00:08:59.647
+is the deposit function. We'll work on
+
+00:08:59.647 --> 00:09:03.607
+the withdraw function.
+
+00:09:03.607 --> 00:09:06.445
+Next, we will create a local variable
+
+00:09:06.445 --> 00:09:10.647
+of amount. accept some user
+
+00:09:10.647 --> 00:09:13.727
+input. Enter amount
+
+00:09:13.727 --> 00:09:18.327
+to be
+
+00:09:18.327 --> 00:09:20.525
+withdrawn. Our user input is going to
+
+00:09:20.525 --> 00:09:22.125
+be a string. We will type cast
+
+00:09:22.125 --> 00:09:25.967
+it to be a floatingoint number.
+
+00:09:25.967 --> 00:09:28.365
+We need to check to see if
+
+00:09:28.365 --> 00:09:31.487
+our amount we're trying to withdraw
+
+00:09:31.487 --> 00:09:34.847
+is greater than our balance. Users
+
+00:09:34.847 --> 00:09:36.525
+shouldn't be able to withdraw more money
+
+00:09:36.525 --> 00:09:37.927
+than what they have in their bank
+
+00:09:37.927 --> 00:09:40.365
+account. If the amount is greater than
+
+00:09:40.365 --> 00:09:44.967
+our balance that we have, we will
+
+00:09:44.967 --> 00:09:51.047
+print insufficient
+
+00:09:51.047 --> 00:09:54.125
+funds. Else if the amount somebody's trying
+
+00:09:54.125 --> 00:09:57.285
+to withdraw is less than
+
+00:09:57.285 --> 00:10:02.767
+zero, we will print a different message.
+
+00:10:02.767 --> 00:10:06.047
+amount must be greater
+
+00:10:06.047 --> 00:10:09.365
+than
+
+00:10:09.365 --> 00:10:12.607
+zero else we will return
+
+00:10:12.607 --> 00:10:15.807
+our valid amount. So with
+
+00:10:15.807 --> 00:10:17.327
+our if and else if statements we
+
+00:10:17.327 --> 00:10:19.247
+do need to return something if we
+
+00:10:19.247 --> 00:10:21.967
+take one of these routes we will
+
+00:10:21.967 --> 00:10:25.847
+return
+
+00:10:25.847 --> 00:10:30.007
+zero. We're not making any
+
+00:10:30.007 --> 00:10:32.525
+changes within our else if statement where
+
+00:10:32.525 --> 00:10:34.847
+we select choice three. We're going to
+
+00:10:34.847 --> 00:10:38.445
+take our balance minus equals
+
+00:10:38.445 --> 00:10:43.445
+the withdraw amount. Let's test
+
+00:10:43.445 --> 00:10:46.445
+this banking program. Let's
+
+00:10:46.445 --> 00:10:49.607
+show our balance. Our balance is
+
+00:10:49.607 --> 00:10:53.365
+zero. We'll make a deposit of
+
+00:10:53.365 --> 00:10:56.205
+$100. Show my balance again. Your balance
+
+00:10:56.205 --> 00:10:59.407
+is $100. Let's press three
+
+00:10:59.407 --> 00:11:02.407
+to withdraw money. Enter amount to be
+
+00:11:02.407 --> 00:11:05.525
+withdrawn. One cajillion
+
+00:11:05.525 --> 00:11:09.047
+dollar. Insufficient funds. Yeah, no
+
+00:11:09.047 --> 00:11:13.007
+kidding. Let's attempt to withdraw money again.
+
+00:11:13.007 --> 00:11:14.365
+We shouldn't be able to select a
+
+00:11:14.365 --> 00:11:18.087
+negative amount.
+
+00:11:18.087 --> 00:11:21.285
+42069. Amount must be greater than
+
+00:11:21.285 --> 00:11:23.647
+zero. Let's enter in a valid number.
+
+00:11:23.647 --> 00:11:27.125
+This time I would like to withdraw
+
+00:11:27.125 --> 00:11:29.647
+$49.99. That has appeared to work. We'll
+
+00:11:29.647 --> 00:11:31.887
+show our balance again. Your balance is
+
+00:11:31.887 --> 00:11:35.167
+now $501. Then we can exit
+
+00:11:35.167 --> 00:11:38.205
+by pressing four to exit.
+
+00:11:38.205 --> 00:11:40.927
+Thank you and have a nice day.
+
+00:11:40.927 --> 00:11:42.365
+The last few changes I'm going to
+
+00:11:42.365 --> 00:11:44.205
+make is that I'm going to enclose
+
+00:11:44.205 --> 00:11:46.365
+all of this code, our main portion
+
+00:11:46.365 --> 00:11:48.767
+of code within a main function just
+
+00:11:48.767 --> 00:11:51.007
+to encapsulate all of our variables and
+
+00:11:51.007 --> 00:11:54.125
+help with readability. We will define a
+
+00:11:54.125 --> 00:11:57.167
+function of main. Take all of
+
+00:11:57.167 --> 00:11:58.767
+our code within the main body of
+
+00:11:58.767 --> 00:12:01.007
+our program and place it within the
+
+00:12:01.007 --> 00:12:02.847
+function. I'm just going to select all
+
+00:12:02.847 --> 00:12:05.167
+of it and indent it. At the
+
+00:12:05.167 --> 00:12:06.687
+end of our program, we need to
+
+00:12:06.687 --> 00:12:10.607
+call a main function to run it.
+
+00:12:10.607 --> 00:12:12.607
+If you're familiar with the statement of
+
+00:12:12.607 --> 00:12:15.807
+if dunder name is equal
+
+00:12:15.807 --> 00:12:18.967
+to a string of dunder
+
+00:12:18.967 --> 00:12:21.487
+main that means this program can be
+
+00:12:21.487 --> 00:12:24.607
+imported or run standalone. It is good
+
+00:12:24.607 --> 00:12:26.607
+practice to include this if statement. We
+
+00:12:26.607 --> 00:12:29.247
+discussed this in the previous video. If
+
+00:12:29.247 --> 00:12:31.887
+we're running this program directly execute the
+
+00:12:31.887 --> 00:12:35.247
+main function. However, our variables of balance
+
+00:12:35.247 --> 00:12:37.807
+and is running they're now enclosed within
+
+00:12:37.807 --> 00:12:40.365
+this local scope. These other functions have
+
+00:12:40.365 --> 00:12:42.647
+no idea what these variables are of
+
+00:12:42.647 --> 00:12:44.767
+balance. So we need to pass in
+
+00:12:44.767 --> 00:12:47.647
+our balance to those functions of withdraw
+
+00:12:47.647 --> 00:12:50.647
+and show
+
+00:12:50.647 --> 00:12:52.927
+balance. When we show our balance, we
+
+00:12:52.927 --> 00:12:55.047
+have to pass in our variable of
+
+00:12:55.047 --> 00:12:58.205
+balance. Same thing with withdraw.
+
+00:12:58.205 --> 00:13:01.247
+Then set up those parameters. Within show
+
+00:13:01.247 --> 00:13:03.365
+balance, we will have one parameter of
+
+00:13:03.365 --> 00:13:06.607
+balance. The same thing with withdraw.
+
+00:13:06.607 --> 00:13:07.647
+The last thing I'm going to do
+
+00:13:07.647 --> 00:13:08.927
+is add a little bit of text
+
+00:13:08.927 --> 00:13:10.687
+decoration around my program just to make
+
+00:13:10.687 --> 00:13:14.125
+it look nice.
+
+00:13:14.125 --> 00:13:17.285
+So, I will print a bunch of
+
+00:13:17.285 --> 00:13:19.887
+asterisks. It's not necessary, but I think
+
+00:13:19.887 --> 00:13:29.007
+it'll look nice.
+
+00:13:29.007 --> 00:13:31.327
+Let's add some text decoration before and
+
+00:13:31.327 --> 00:13:34.607
+after the title of banking program. Also
+
+00:13:34.607 --> 00:13:37.967
+before our choice.
+
+00:13:37.967 --> 00:13:40.847
+Basically whenever we print anything we'll add
+
+00:13:40.847 --> 00:13:47.525
+some text
+
+00:13:47.525 --> 00:13:51.125
+decoration. Let's do that with show
+
+00:13:51.125 --> 00:13:58.967
+balance our
+
+00:13:58.967 --> 00:14:09.767
+deposit and within
+
+00:14:09.767 --> 00:14:12.525
+withdraw. Okay, let's run this one last
+
+00:14:12.525 --> 00:14:17.167
+time.
+
+00:14:17.167 --> 00:14:22.167
+banking program. Let's show our
+
+00:14:22.167 --> 00:14:24.927
+balance. Your balance is $0. We'll make
+
+00:14:24.927 --> 00:14:28.087
+a deposit.
+
+00:14:28.087 --> 00:14:31.087
+$1001. Show our balance again. Your balance
+
+00:14:31.087 --> 00:14:34.365
+is $1001.
+
+00:14:34.365 --> 00:14:37.247
+We will withdraw money. Enter an amount
+
+00:14:37.247 --> 00:14:40.607
+to be withdrawn. $1,000.
+
+00:14:40.607 --> 00:14:43.327
+Insufficient funds. Let's try that again. Let's
+
+00:14:43.327 --> 00:14:46.365
+withdraw $50. Show
+
+00:14:46.365 --> 00:14:49.567
+our balance again. $501. Then
+
+00:14:49.567 --> 00:14:51.727
+press four to exit. Thank you and
+
+00:14:51.727 --> 00:14:54.205
+have a nice day. All right, everybody.
+
+00:14:54.205 --> 00:14:56.285
+That is a simple banking program you
+
+00:14:56.285 --> 00:14:59.407
+can write using Python. Hey everybody.
+
+00:14:59.407 --> 00:14:59.417
+In today's video, we're going to create
+

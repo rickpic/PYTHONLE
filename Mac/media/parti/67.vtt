@@ -1,0 +1,1040 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.350
+stylesheet method in PIQT5.
+
+00:00:00.350 --> 00:00:02.030
+All right, everybody. In today's video, we're
+
+00:00:02.030 --> 00:00:04.270
+going to build a digital clock widget
+
+00:00:04.270 --> 00:00:07.546
+using Python's PIQT5 library.
+
+00:00:07.546 --> 00:00:09.226
+At the top of our Python file,
+
+00:00:09.226 --> 00:00:12.070
+we will need the following imports. Import
+
+00:00:12.070 --> 00:00:15.310
+CIS. CIS means system. This module
+
+00:00:15.310 --> 00:00:17.630
+provides variables used and maintained by the
+
+00:00:17.630 --> 00:00:20.430
+Python interpreter. We would also need widgets.
+
+00:00:20.430 --> 00:00:22.030
+Widgets are the building blocks of a
+
+00:00:22.030 --> 00:00:25.070
+guey application. From the package
+
+00:00:25.070 --> 00:00:28.270
+of pi QT5, we
+
+00:00:28.270 --> 00:00:32.070
+need to access the module of QT
+
+00:00:32.070 --> 00:00:35.190
+widgets. Import the following.
+
+00:00:35.190 --> 00:00:38.670
+Q application
+
+00:00:38.670 --> 00:00:42.350
+Q widget. This is a generic widget.
+
+00:00:42.350 --> 00:00:44.190
+We'll turn our digital clock into its
+
+00:00:44.190 --> 00:00:47.470
+own widget. And Q label
+
+00:00:47.470 --> 00:00:49.546
+to work with labels. We will be
+
+00:00:49.546 --> 00:00:53.190
+using a layout manager, more specifically
+
+00:00:53.190 --> 00:00:56.386
+QV box
+
+00:00:56.386 --> 00:00:59.386
+layout. There's another import we'll need too
+
+00:00:59.386 --> 00:01:02.590
+from the package of piqt5.
+
+00:01:02.590 --> 00:01:05.790
+Access the module of QT core. The
+
+00:01:05.790 --> 00:01:08.830
+QT core module, it provides functionality not
+
+00:01:08.830 --> 00:01:11.150
+related to GUI components. This is where
+
+00:01:11.150 --> 00:01:12.830
+we'll get a timer to keep track
+
+00:01:12.830 --> 00:01:15.070
+of the time. From this module, we
+
+00:01:15.070 --> 00:01:18.510
+will import Q timer,
+
+00:01:18.510 --> 00:01:21.866
+Q time, and QT. QT
+
+00:01:21.866 --> 00:01:24.350
+is for alignment. We will create a
+
+00:01:24.350 --> 00:01:28.030
+class of digital clock.
+
+00:01:28.030 --> 00:01:29.950
+Instead of inheriting from the main window
+
+00:01:29.950 --> 00:01:32.030
+widget, we will inherit from the base
+
+00:01:32.030 --> 00:01:34.830
+class of Q widget. Q widget is
+
+00:01:34.830 --> 00:01:36.430
+a base class to create our own
+
+00:01:36.430 --> 00:01:39.030
+widgets. Our digital clock will be a
+
+00:01:39.030 --> 00:01:41.706
+widget. We will need a constructor. So,
+
+00:01:41.706 --> 00:01:45.470
+let's define that. define init
+
+00:01:45.470 --> 00:01:48.030
+pass in self. If there are any
+
+00:01:48.030 --> 00:01:50.110
+arguments to send to the parent, we
+
+00:01:50.110 --> 00:01:52.190
+will call the constructor of the parent
+
+00:01:52.190 --> 00:01:55.310
+the superass super
+
+00:01:55.310 --> 00:01:58.190
+call the init method. At the end
+
+00:01:58.190 --> 00:01:59.470
+of the constructor, what I like to
+
+00:01:59.470 --> 00:02:02.790
+do is call a method of initialize
+
+00:02:02.790 --> 00:02:05.790
+UI. Init UI. This will be
+
+00:02:05.790 --> 00:02:09.310
+a separate method. Define init
+
+00:02:09.310 --> 00:02:12.990
+UI. There are no parameters besides self.
+
+00:02:12.990 --> 00:02:15.310
+And for now, I'll write pass. It's
+
+00:02:15.310 --> 00:02:16.910
+within this method that we will be
+
+00:02:16.910 --> 00:02:19.310
+designing the layout of the digital clock.
+
+00:02:19.310 --> 00:02:21.546
+Within the constructor, that's where we will
+
+00:02:21.546 --> 00:02:23.546
+be constructing all of the different entities
+
+00:02:23.546 --> 00:02:25.470
+for the clock. At the end of
+
+00:02:25.470 --> 00:02:27.070
+my Python file, I will add the
+
+00:02:27.070 --> 00:02:30.190
+following statement. If dunder name
+
+00:02:30.190 --> 00:02:33.990
+is equal to a string of dunder
+
+00:02:33.990 --> 00:02:36.990
+main. This statement will be true if
+
+00:02:36.990 --> 00:02:40.030
+we are running this program directly.
+
+00:02:40.030 --> 00:02:42.030
+To create an application, we will create
+
+00:02:42.030 --> 00:02:45.386
+an app object equals call the constructor
+
+00:02:45.386 --> 00:02:48.670
+within the class Q application. As
+
+00:02:48.670 --> 00:02:50.430
+an argument to the constructor, we will
+
+00:02:50.430 --> 00:02:53.150
+pass in the following argument. Access the
+
+00:02:53.150 --> 00:02:56.630
+module of CIS argv, which means
+
+00:02:56.630 --> 00:02:58.910
+arguments. This would apply if we're running
+
+00:02:58.910 --> 00:03:01.310
+from command prompt or terminal, but we
+
+00:03:01.310 --> 00:03:02.910
+won't be doing that in this video,
+
+00:03:02.910 --> 00:03:04.190
+but it's nice just to set it
+
+00:03:04.190 --> 00:03:05.226
+up in case we do in the
+
+00:03:05.226 --> 00:03:08.270
+future. Now we are going to create
+
+00:03:08.270 --> 00:03:11.950
+a clock object clock equals
+
+00:03:11.950 --> 00:03:13.950
+we will call the constructor of our
+
+00:03:13.950 --> 00:03:17.310
+digital clock class. There are no arguments.
+
+00:03:17.310 --> 00:03:20.430
+Now the window doesn't appear. That's because
+
+00:03:20.430 --> 00:03:21.706
+we have to use the show method
+
+00:03:21.706 --> 00:03:24.350
+of our clock. Take our clock call
+
+00:03:24.350 --> 00:03:26.830
+the show method. Now it's only going
+
+00:03:26.830 --> 00:03:29.790
+to appear for a brief second just
+
+00:03:29.790 --> 00:03:31.150
+momentarily. I don't know if you saw
+
+00:03:31.150 --> 00:03:34.190
+that. To ensure a
+
+00:03:34.190 --> 00:03:36.590
+clean and proper exit of our application,
+
+00:03:36.590 --> 00:03:38.750
+we need to call the following method.
+
+00:03:38.750 --> 00:03:41.470
+Access our module of CIS. Call the
+
+00:03:41.470 --> 00:03:44.750
+exit method. Then pass in the following.
+
+00:03:44.750 --> 00:03:47.866
+We will take our app object. Then
+
+00:03:47.866 --> 00:03:51.510
+call the following method exec
+
+00:03:51.510 --> 00:03:54.350
+underscore and then a set of parenthesis.
+
+00:03:54.350 --> 00:03:57.150
+It's a method. It's the execute method.
+
+00:03:57.150 --> 00:03:58.670
+It starts the main event loop of
+
+00:03:58.670 --> 00:04:01.706
+the application. It also handles events such
+
+00:04:01.706 --> 00:04:03.866
+as key presses, mouse clicks, or other
+
+00:04:03.866 --> 00:04:06.910
+user interactions. So then we should have
+
+00:04:06.910 --> 00:04:09.386
+a window that stays in place until
+
+00:04:09.386 --> 00:04:11.866
+we exit. Okay, now we have the
+
+00:04:11.866 --> 00:04:14.270
+base functionality all set up. We have
+
+00:04:14.270 --> 00:04:17.070
+a class of digital clock that inherits
+
+00:04:17.070 --> 00:04:19.706
+from the Q widget base class. We're
+
+00:04:19.706 --> 00:04:21.070
+not going to be using main window
+
+00:04:21.070 --> 00:04:23.226
+in this video. Within the constructor of
+
+00:04:23.226 --> 00:04:25.630
+my digital clock, I will create a
+
+00:04:25.630 --> 00:04:28.990
+label self dot time
+
+00:04:28.990 --> 00:04:30.910
+label. This will be a label that
+
+00:04:30.910 --> 00:04:33.226
+displays the time. We will call the
+
+00:04:33.226 --> 00:04:36.430
+constructor within the class q label. Then
+
+00:04:36.430 --> 00:04:38.430
+be sure to pass in self. We
+
+00:04:38.430 --> 00:04:40.430
+will be adding this label directly to
+
+00:04:40.430 --> 00:04:43.386
+our widget of clock. We will need
+
+00:04:43.386 --> 00:04:47.226
+a timer self.time timer equals
+
+00:04:47.226 --> 00:04:50.190
+call the constructor of q timer. then
+
+00:04:50.190 --> 00:04:52.910
+pass in self. We are adding the
+
+00:04:52.910 --> 00:04:56.030
+timer to the clock. Now with designing
+
+00:04:56.030 --> 00:04:58.110
+the layout of our clock, I'll handle
+
+00:04:58.110 --> 00:05:01.866
+that within the initialize user interface method.
+
+00:05:01.866 --> 00:05:03.150
+We're going to set a title for
+
+00:05:03.150 --> 00:05:07.190
+the window. self set
+
+00:05:07.190 --> 00:05:10.190
+window title method. Pass in
+
+00:05:10.190 --> 00:05:11.866
+a string that will be used for
+
+00:05:11.866 --> 00:05:14.590
+the title of the window. Let's say
+
+00:05:14.590 --> 00:05:17.750
+digital clock. Then our window should
+
+00:05:17.750 --> 00:05:21.386
+say digital clock.
+
+00:05:21.386 --> 00:05:24.270
+Let's set the geometry of the window.
+
+00:05:24.270 --> 00:05:27.546
+self set geometry.
+
+00:05:27.546 --> 00:05:29.150
+The first two arguments are going to
+
+00:05:29.150 --> 00:05:31.386
+be for the placement of the window.
+
+00:05:31.386 --> 00:05:33.950
+Where will it appear within your screen?
+
+00:05:33.950 --> 00:05:36.030
+So I'll pick something approximately in the
+
+00:05:36.030 --> 00:05:37.470
+middle for me, but feel free to
+
+00:05:37.470 --> 00:05:39.950
+change these values. Then we need a
+
+00:05:39.950 --> 00:05:42.830
+width for the window. Let's say 300.
+
+00:05:42.830 --> 00:05:45.706
+And a height 100 for the height.
+
+00:05:45.706 --> 00:05:48.030
+So my window should appear approximately in
+
+00:05:48.030 --> 00:05:50.110
+the middle of my screen. The base
+
+00:05:50.110 --> 00:05:52.470
+width is 300. The base height is
+
+00:05:52.470 --> 00:05:54.510
+100. Now we're going to need a
+
+00:05:54.510 --> 00:05:57.070
+layout manager. I will name this layout
+
+00:05:57.070 --> 00:06:00.590
+manager VBOX for a vertical box.
+
+00:06:00.590 --> 00:06:03.866
+vbox equals call the constructor within
+
+00:06:03.866 --> 00:06:06.990
+the class QVbox. This
+
+00:06:06.990 --> 00:06:09.706
+will arrange all of our widgets vertically.
+
+00:06:09.706 --> 00:06:11.470
+But we only have one widget, a
+
+00:06:11.470 --> 00:06:14.350
+time label. So we will take our
+
+00:06:14.350 --> 00:06:18.226
+layout manager of vbox add
+
+00:06:18.226 --> 00:06:21.310
+widget that's a method we will pass
+
+00:06:21.310 --> 00:06:24.910
+in selftime label as an argument
+
+00:06:24.910 --> 00:06:26.910
+we're adding our label to this layout
+
+00:06:26.910 --> 00:06:30.030
+manager of vbox then to
+
+00:06:30.030 --> 00:06:32.350
+set the layout we will take self
+
+00:06:32.350 --> 00:06:34.990
+that applies to our clock call the
+
+00:06:34.990 --> 00:06:38.110
+set layout method then pass in
+
+00:06:38.110 --> 00:06:41.150
+our layout manager of vbox.
+
+00:06:41.150 --> 00:06:42.750
+So currently if I run this we
+
+00:06:42.750 --> 00:06:45.790
+don't see anything. Temporarily within our
+
+00:06:45.790 --> 00:06:48.110
+label I will add some text just
+
+00:06:48.110 --> 00:06:49.790
+as a placeholder so we can see
+
+00:06:49.790 --> 00:06:54.630
+what we're working with. Let's say
+
+00:06:54.630 --> 00:06:57.070
+12:00. So then we should see something
+
+00:06:57.070 --> 00:06:59.226
+at least although the font is kind
+
+00:06:59.226 --> 00:07:01.310
+of small. We will be getting rid
+
+00:07:01.310 --> 00:07:03.386
+of this later. We just want to
+
+00:07:03.386 --> 00:07:06.350
+be sure that we can see everything.
+
+00:07:06.350 --> 00:07:09.226
+All right. So after our layout, I
+
+00:07:09.226 --> 00:07:11.310
+would like the label to be center
+
+00:07:11.310 --> 00:07:14.350
+aligned horizontally. Here's how we can set
+
+00:07:14.350 --> 00:07:17.910
+that up. We will take our label
+
+00:07:17.910 --> 00:07:21.030
+self.time label. Call the
+
+00:07:21.030 --> 00:07:25.030
+set alignment
+
+00:07:25.030 --> 00:07:29.350
+method. Access the class of
+
+00:07:29.350 --> 00:07:33.910
+Qot. Access align
+
+00:07:33.910 --> 00:07:37.830
+center. This should center align our
+
+00:07:37.830 --> 00:07:40.590
+time. Now let's work on the font.
+
+00:07:40.590 --> 00:07:43.670
+I can barely read
+
+00:07:43.670 --> 00:07:46.706
+it. We will take our label
+
+00:07:46.706 --> 00:07:50.190
+selftime label set
+
+00:07:50.190 --> 00:07:53.226
+style sheet. We can pass
+
+00:07:53.226 --> 00:07:56.270
+in multiple CSS like properties.
+
+00:07:56.270 --> 00:07:58.750
+Let's set the font size. I'll set
+
+00:07:58.750 --> 00:08:02.350
+it to be 150 pixels.
+
+00:08:02.350 --> 00:08:05.470
+Now we can read it. You could
+
+00:08:05.470 --> 00:08:07.226
+pick a font, but we're going to
+
+00:08:07.226 --> 00:08:08.350
+change that at the end of this
+
+00:08:08.350 --> 00:08:11.546
+video. We'll import a custom font. But
+
+00:08:11.546 --> 00:08:18.226
+temporarily, let's say font family
+
+00:08:18.226 --> 00:08:22.386
+Ariel. You could change the color,
+
+00:08:22.386 --> 00:08:24.510
+too. So, if I set the color
+
+00:08:24.510 --> 00:08:27.790
+to be green, then the font color
+
+00:08:27.790 --> 00:08:29.790
+is going to be green, but I
+
+00:08:29.790 --> 00:08:31.546
+would like a very specific shade of
+
+00:08:31.546 --> 00:08:35.590
+green. You could always Google a color
+
+00:08:35.590 --> 00:08:39.150
+picker, then pick a very specific color.
+
+00:08:39.150 --> 00:08:41.386
+Uh, let's go with that. Something that's
+
+00:08:41.386 --> 00:08:44.110
+bright green. You can copy the hex
+
+00:08:44.110 --> 00:08:47.630
+value, RGB, or HSL.
+
+00:08:47.630 --> 00:08:50.830
+HSL means hue, saturation, and lightness.
+
+00:08:50.830 --> 00:08:54.590
+I'll use HSL values.
+
+00:08:54.590 --> 00:08:57.150
+For the color, we will type HSL.
+
+00:08:57.150 --> 00:08:59.470
+Add a set of parenthesis. Then paste
+
+00:08:59.470 --> 00:09:01.226
+those values. But there is a degree
+
+00:09:01.226 --> 00:09:02.430
+symbol. You do have to get rid
+
+00:09:02.430 --> 00:09:04.510
+of that. Now the font color is
+
+00:09:04.510 --> 00:09:07.226
+going to be bright green. Let's change
+
+00:09:07.226 --> 00:09:10.510
+the background color. Here's how.
+
+00:09:10.510 --> 00:09:12.510
+We will take self that applies to
+
+00:09:12.510 --> 00:09:16.790
+our clock. Then call the set stylesheet
+
+00:09:16.790 --> 00:09:20.150
+method. Pass in a background
+
+00:09:20.150 --> 00:09:22.830
+color. We will set the background color
+
+00:09:22.830 --> 00:09:26.070
+property to be
+
+00:09:26.070 --> 00:09:28.830
+black. I think that looks pretty good,
+
+00:09:28.830 --> 00:09:30.590
+but it doesn't quite do anything quite
+
+00:09:30.590 --> 00:09:33.070
+yet. That's the next step. Let's create
+
+00:09:33.070 --> 00:09:36.706
+a method to update
+
+00:09:36.706 --> 00:09:39.706
+time. No arguments besides self. I
+
+00:09:39.706 --> 00:09:42.310
+will create a local variable of current
+
+00:09:42.310 --> 00:09:45.226
+time equals. Now to get the current
+
+00:09:45.226 --> 00:09:47.790
+time, we can access the class of
+
+00:09:47.790 --> 00:09:50.950
+Q time. Q
+
+00:09:50.950 --> 00:09:53.950
+time dot call the method of
+
+00:09:53.950 --> 00:09:56.750
+current time. We will need to convert
+
+00:09:56.750 --> 00:09:58.630
+it to a string. We will method
+
+00:09:58.630 --> 00:10:02.030
+chain the tworing method.
+
+00:10:02.030 --> 00:10:04.510
+Within the two-string method, we will design
+
+00:10:04.510 --> 00:10:07.070
+the layout of the time. So, I
+
+00:10:07.070 --> 00:10:09.226
+would like hours first. I will type
+
+00:10:09.226 --> 00:10:12.350
+two h's colon minutes. That's 2
+
+00:10:12.350 --> 00:10:15.790
+m's colon 2 s's.
+
+00:10:15.790 --> 00:10:17.386
+To set the text of the label,
+
+00:10:17.386 --> 00:10:20.750
+we will take selftime label.
+
+00:10:20.750 --> 00:10:23.866
+Call the set text method. Then pass
+
+00:10:23.866 --> 00:10:27.226
+in our current time.
+
+00:10:27.226 --> 00:10:29.226
+So if I run this currently, we
+
+00:10:29.226 --> 00:10:32.350
+still have our placeholder time. Let's update
+
+00:10:32.350 --> 00:10:34.590
+it with the current time. We can
+
+00:10:34.590 --> 00:10:36.590
+get rid of our placeholder text of
+
+00:10:36.590 --> 00:10:40.190
+12. We can delete it.
+
+00:10:40.190 --> 00:10:42.430
+After we set the font, let's call
+
+00:10:42.430 --> 00:10:45.510
+the method of update time.
+
+00:10:45.510 --> 00:10:48.990
+self.update time.
+
+00:10:48.990 --> 00:10:51.226
+Now we should display the current time.
+
+00:10:51.226 --> 00:10:53.546
+So me, I'm recording this video at
+
+00:10:53.546 --> 00:10:56.350
+7:44 in the morning. If you would
+
+00:10:56.350 --> 00:10:58.030
+like to add AM or PM after
+
+00:10:58.030 --> 00:11:01.226
+your time, here's how. After
+
+00:11:01.226 --> 00:11:03.790
+our string format specifiers, we will add
+
+00:11:03.790 --> 00:11:07.226
+capital A. A means anteridium
+
+00:11:07.226 --> 00:11:10.270
+and P means post meridian. So
+
+00:11:10.270 --> 00:11:12.910
+then we should display A.M. or P.M.
+
+00:11:12.910 --> 00:11:15.310
+depending on when you're coding this. Currently,
+
+00:11:15.310 --> 00:11:19.070
+the time for me is 7:45 a.m.
+
+00:11:19.070 --> 00:11:21.670
+To get the clock to update every
+
+00:11:21.670 --> 00:11:24.190
+second, we need to connect our timer
+
+00:11:24.190 --> 00:11:27.310
+widget to a slot of update time.
+
+00:11:27.310 --> 00:11:30.590
+We will take our timer self.time timer.
+
+00:11:30.590 --> 00:11:32.270
+This isn't the time label, it's the
+
+00:11:32.270 --> 00:11:34.590
+timer to keep track of the time.
+
+00:11:34.590 --> 00:11:38.350
+During a signal of time out,
+
+00:11:38.350 --> 00:11:41.790
+we will connect the following slot
+
+00:11:41.790 --> 00:11:45.030
+of self.update time
+
+00:11:45.030 --> 00:11:48.510
+self.update time. With our timer,
+
+00:11:48.510 --> 00:11:50.990
+we need to trigger a timeout signal
+
+00:11:50.990 --> 00:11:54.110
+every 1,00 milliseconds. Every second, that
+
+00:11:54.110 --> 00:11:56.190
+is. To handle that, we will take
+
+00:11:56.190 --> 00:11:59.310
+our timer self.time timer, call
+
+00:11:59.310 --> 00:12:02.270
+the start method, then pass in 1,00
+
+00:12:02.270 --> 00:12:05.706
+for 1,00 milliseconds.
+
+00:12:05.706 --> 00:12:08.030
+So then when we run this program,
+
+00:12:08.030 --> 00:12:10.430
+our clock should update every second and
+
+00:12:10.430 --> 00:12:13.630
+display the new current time. As
+
+00:12:13.630 --> 00:12:14.910
+an added bonus, if you would like
+
+00:12:14.910 --> 00:12:18.110
+to download a custom font, here's how.
+
+00:12:18.110 --> 00:12:20.350
+Using Google or another search engine, I
+
+00:12:20.350 --> 00:12:22.190
+would recommend looking up a font of
+
+00:12:22.190 --> 00:12:24.590
+your choosing. So, one font that I
+
+00:12:24.590 --> 00:12:27.150
+like is DS Digital. What we need
+
+00:12:27.150 --> 00:12:30.790
+is a TTF file, meaning true type
+
+00:12:30.790 --> 00:12:34.590
+font. I'll just pick this first link.
+
+00:12:34.590 --> 00:12:37.386
+So, these fonts are pretty good. So,
+
+00:12:37.386 --> 00:12:40.670
+I'm going to download them.
+
+00:12:40.670 --> 00:12:43.706
+I'll pick this specific font, DS Digit.
+
+00:12:43.706 --> 00:12:46.990
+And again, the file extension is TTF.
+
+00:12:46.990 --> 00:12:49.150
+So once you have your font, move
+
+00:12:49.150 --> 00:12:51.470
+it to your project folder. So for
+
+00:12:51.470 --> 00:12:53.866
+convenience, we have that TTF file right
+
+00:12:53.866 --> 00:12:56.750
+next to our main Python file. Okay.
+
+00:12:56.750 --> 00:12:58.510
+To work with specific fonts, we will
+
+00:12:58.510 --> 00:13:01.790
+need the following. Import from
+
+00:13:01.790 --> 00:13:05.190
+piqt5.
+
+00:13:05.190 --> 00:13:08.706
+QT gui
+
+00:13:08.706 --> 00:13:11.910
+import Q
+
+00:13:11.910 --> 00:13:15.990
+font as well as Q font
+
+00:13:15.990 --> 00:13:19.630
+data base.
+
+00:13:19.630 --> 00:13:20.910
+Since we're going to use our own
+
+00:13:20.910 --> 00:13:22.750
+custom font, we can delete that from
+
+00:13:22.750 --> 00:13:24.866
+the set stylesheet method of our time
+
+00:13:24.866 --> 00:13:27.546
+label. So let's set the font right
+
+00:13:27.546 --> 00:13:30.910
+here. We will assign a local variable
+
+00:13:30.910 --> 00:13:34.830
+of font id equals
+
+00:13:34.830 --> 00:13:38.270
+q font database.
+
+00:13:38.270 --> 00:13:40.590
+Q font database is a class for
+
+00:13:40.590 --> 00:13:43.226
+managing and querying fonts available to the
+
+00:13:43.226 --> 00:13:46.110
+application. To add a custom font, we
+
+00:13:46.110 --> 00:13:48.706
+will call the following method within it.
+
+00:13:48.706 --> 00:13:52.630
+Add application
+
+00:13:52.630 --> 00:13:55.070
+font. Within the set of quotes, we're
+
+00:13:55.070 --> 00:13:56.910
+going to pass in a file path.
+
+00:13:56.910 --> 00:13:58.590
+This can be a relative file path
+
+00:13:58.590 --> 00:14:01.470
+or an absolute file path. This TTF
+
+00:14:01.470 --> 00:14:03.070
+file is right next to my main
+
+00:14:03.070 --> 00:14:05.310
+Python file. I only need the file
+
+00:14:05.310 --> 00:14:08.630
+name. My font file is named
+
+00:14:08.630 --> 00:14:11.630
+DS digit and get the
+
+00:14:11.630 --> 00:14:14.830
+file extension of TTF.
+
+00:14:14.830 --> 00:14:16.910
+We will create a local variable of
+
+00:14:16.910 --> 00:14:20.030
+font family. We will
+
+00:14:20.030 --> 00:14:22.430
+retrieve the name of the font family
+
+00:14:22.430 --> 00:14:25.790
+from this ID. Again we will access
+
+00:14:25.790 --> 00:14:29.350
+Q font database dot call
+
+00:14:29.350 --> 00:14:33.070
+the application font
+
+00:14:33.070 --> 00:14:36.270
+families method. So this method returns a
+
+00:14:36.270 --> 00:14:38.510
+list of font names. We will pass
+
+00:14:38.510 --> 00:14:41.830
+in our font
+
+00:14:41.830 --> 00:14:44.750
+ID. But there's another step. We're going
+
+00:14:44.750 --> 00:14:47.070
+to use the index of operator and
+
+00:14:47.070 --> 00:14:49.630
+get the index of zero. This will
+
+00:14:49.630 --> 00:14:51.470
+retrieve the first element of the font
+
+00:14:51.470 --> 00:14:53.950
+family. That's because we're working with a
+
+00:14:53.950 --> 00:14:55.866
+list. We will need just the first
+
+00:14:55.866 --> 00:14:58.750
+element at index zero. Now we'll have
+
+00:14:58.750 --> 00:15:01.226
+a font family to work with. Now
+
+00:15:01.226 --> 00:15:03.386
+to set the font, we will create
+
+00:15:03.386 --> 00:15:06.546
+a local variable of my font
+
+00:15:06.546 --> 00:15:09.630
+equals call the class. Call the constructor
+
+00:15:09.630 --> 00:15:13.910
+within the class Q
+
+00:15:13.910 --> 00:15:17.226
+font. Pass in the following arguments.
+
+00:15:17.226 --> 00:15:21.070
+our font family, that's the first argument,
+
+00:15:21.070 --> 00:15:23.270
+and then a font size, let's say
+
+00:15:23.270 --> 00:15:25.470
+150. To set the font, we will
+
+00:15:25.470 --> 00:15:28.706
+take our time label, self dot
+
+00:15:28.706 --> 00:15:31.866
+time label, call the
+
+00:15:31.866 --> 00:15:35.070
+set font method, then pass
+
+00:15:35.070 --> 00:15:38.150
+in my font, our custom
+
+00:15:38.150 --> 00:15:40.430
+font. So then we should have our
+
+00:15:40.430 --> 00:15:43.430
+custom font, that digital font that we've
+
+00:15:43.430 --> 00:15:45.546
+downloaded. All right, everybody. So that is
+
+00:15:45.546 --> 00:15:47.630
+how to create a digital clock widget
+
+00:15:47.630 --> 00:15:50.500
+using PIQT5. Hey
+

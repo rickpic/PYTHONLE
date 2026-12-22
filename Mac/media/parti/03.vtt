@@ -1,0 +1,740 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.717
+Python. All right everybody, in this topic
+
+00:00:01.717 --> 00:00:02.757
+I'm going to show you how we
+
+00:00:02.757 --> 00:00:04.917
+can accept user input in Python. We
+
+00:00:04.917 --> 00:00:07.157
+use the input function. It's a function
+
+00:00:07.157 --> 00:00:09.237
+that prompts the user to enter in
+
+00:00:09.237 --> 00:00:11.957
+data and it returns the enter data
+
+00:00:11.957 --> 00:00:14.196
+as a string. Here's an example. To
+
+00:00:14.196 --> 00:00:16.196
+accept user input, we will call the
+
+00:00:16.196 --> 00:00:19.797
+input function. When I run this program,
+
+00:00:19.797 --> 00:00:21.316
+we need to enter in data to
+
+00:00:21.316 --> 00:00:24.676
+our console window like so,
+
+00:00:24.676 --> 00:00:27.757
+then hit enter. However, we need a
+
+00:00:27.757 --> 00:00:30.037
+prompt. We need to tell the user
+
+00:00:30.037 --> 00:00:32.357
+what we want them to type in.
+
+00:00:32.357 --> 00:00:34.757
+So, let's ask a question. Our prompt
+
+00:00:34.757 --> 00:00:37.797
+will be within quotes. Let's say,
+
+00:00:37.797 --> 00:00:41.597
+"What is your
+
+00:00:41.597 --> 00:00:44.277
+name?" Let's try this again. What is
+
+00:00:44.277 --> 00:00:46.597
+your name? I can type in something.
+
+00:00:46.597 --> 00:00:47.717
+Why don't you go ahead and type
+
+00:00:47.717 --> 00:00:51.277
+in your full name, then hit
+
+00:00:51.277 --> 00:00:53.957
+enter. Now, with this input, we're not
+
+00:00:53.957 --> 00:00:56.436
+quite doing anything with it. The input
+
+00:00:56.436 --> 00:00:58.517
+function is going to return some data
+
+00:00:58.517 --> 00:01:00.676
+as a string. We can assign it
+
+00:01:00.676 --> 00:01:02.757
+to a variable if we would like.
+
+00:01:02.757 --> 00:01:06.196
+Let's create a variable of name. Name
+
+00:01:06.196 --> 00:01:09.397
+equals our user input. Then
+
+00:01:09.397 --> 00:01:12.117
+once we have our name, let's print
+
+00:01:12.117 --> 00:01:14.997
+a message. I'll use an fstring. We
+
+00:01:14.997 --> 00:01:18.597
+will print hello. Add a placeholder.
+
+00:01:18.597 --> 00:01:21.357
+Then insert our name variable within that
+
+00:01:21.357 --> 00:01:24.436
+placeholder. Let's try this.
+
+00:01:24.436 --> 00:01:26.277
+What is your name? Type in your
+
+00:01:26.277 --> 00:01:29.316
+name. Hit enter. Hello. Whatever
+
+00:01:29.316 --> 00:01:31.717
+your name is. Let's try a different
+
+00:01:31.717 --> 00:01:34.676
+name. I will pick Spongebob. Many people
+
+00:01:34.676 --> 00:01:37.676
+are familiar with Spongebob. Hello,
+
+00:01:37.676 --> 00:01:40.117
+Spongebob. This time we will ask a
+
+00:01:40.117 --> 00:01:43.316
+user how old they are. Let's assign
+
+00:01:43.316 --> 00:01:46.436
+a variable of age equals accept
+
+00:01:46.436 --> 00:01:48.757
+some user input. We need a prompt
+
+00:01:48.757 --> 00:01:51.797
+within quotes. How
+
+00:01:51.797 --> 00:01:55.237
+old are you?
+
+00:01:55.237 --> 00:01:58.076
+Once we have our age variable, let's
+
+00:01:58.076 --> 00:02:01.316
+print I'll use an f string.
+
+00:02:01.316 --> 00:02:04.357
+You are add a placeholder our
+
+00:02:04.357 --> 00:02:09.196
+variable age years
+
+00:02:09.196 --> 00:02:11.397
+old. What is your name? Type in
+
+00:02:11.397 --> 00:02:15.237
+your name. How old are you?
+
+00:02:15.237 --> 00:02:19.076
+Let's say that I'm 25. Hello.
+
+00:02:19.076 --> 00:02:21.556
+Whatever your name is, you are whatever
+
+00:02:21.556 --> 00:02:25.237
+your age is. Years old.
+
+00:02:25.237 --> 00:02:26.917
+All right. So, let's say that it's
+
+00:02:26.917 --> 00:02:29.717
+our birthday. Before we print our age
+
+00:02:29.717 --> 00:02:34.877
+variable, let's say happy
+
+00:02:34.877 --> 00:02:38.117
+birthday. Since I'm not inserting any variables
+
+00:02:38.117 --> 00:02:40.597
+within this print statement, this doesn't need
+
+00:02:40.597 --> 00:02:42.837
+to be an F string. You'll want
+
+00:02:42.837 --> 00:02:43.957
+to use an F string if you
+
+00:02:43.957 --> 00:02:46.436
+want to insert variables. Before we display
+
+00:02:46.436 --> 00:02:49.477
+the user's age, let's take the
+
+00:02:49.477 --> 00:02:52.277
+user's age and increase it by one.
+
+00:02:52.277 --> 00:02:55.917
+We could say age equals age +
+
+00:02:55.917 --> 00:02:59.637
+one. But there's one problem with this.
+
+00:02:59.637 --> 00:03:02.757
+Type in a name. How old
+
+00:03:02.757 --> 00:03:06.117
+are you? Type in an age.
+
+00:03:06.117 --> 00:03:07.877
+And we have a problem. We have
+
+00:03:07.877 --> 00:03:11.717
+a type error. Can only concatenate strings,
+
+00:03:11.717 --> 00:03:14.837
+not integers, to strings. When
+
+00:03:14.837 --> 00:03:17.316
+we accept user input, we store that
+
+00:03:17.316 --> 00:03:20.436
+input as a string. Before we increment
+
+00:03:20.436 --> 00:03:22.517
+our age by one, we'll need to
+
+00:03:22.517 --> 00:03:24.436
+convert it to an integer. We can't
+
+00:03:24.436 --> 00:03:27.957
+normally use strings within arithmetic expressions.
+
+00:03:27.957 --> 00:03:29.316
+But we can do that with integers
+
+00:03:29.316 --> 00:03:32.196
+and floats, though. After we accept some
+
+00:03:32.196 --> 00:03:35.157
+user input for our age variable, we
+
+00:03:35.157 --> 00:03:38.196
+could take our age variable and type
+
+00:03:38.196 --> 00:03:40.837
+cast it as an integer, which we
+
+00:03:40.837 --> 00:03:43.316
+talked about in the previous lesson. So
+
+00:03:43.316 --> 00:03:46.517
+let's say age equals our age
+
+00:03:46.517 --> 00:03:49.076
+after we type cast it then increment
+
+00:03:49.076 --> 00:03:52.957
+it by one. So type in your
+
+00:03:52.957 --> 00:03:56.597
+name type in an age
+
+00:03:56.597 --> 00:03:59.076
+and we get this message hello your
+
+00:03:59.076 --> 00:04:02.277
+name happy birthday you are whatever
+
+00:04:02.277 --> 00:04:05.477
+your age is years old. So
+
+00:04:05.477 --> 00:04:08.076
+strings we can't normally use with arithmetic
+
+00:04:08.076 --> 00:04:10.196
+expressions. We would have to type cast
+
+00:04:10.196 --> 00:04:12.597
+it to an integer or a float.
+
+00:04:12.597 --> 00:04:14.556
+However, we could condense some of these
+
+00:04:14.556 --> 00:04:17.076
+steps. We're taking up an extra line
+
+00:04:17.076 --> 00:04:18.757
+to type cast our age as an
+
+00:04:18.757 --> 00:04:21.796
+integer. What we could do instead is
+
+00:04:21.796 --> 00:04:24.196
+that when we accept our user input,
+
+00:04:24.196 --> 00:04:26.597
+we can enclose the input function within
+
+00:04:26.597 --> 00:04:29.076
+a type cast to int. And that
+
+00:04:29.076 --> 00:04:32.556
+would work the same. Type in your
+
+00:04:32.556 --> 00:04:35.556
+name, type in an age,
+
+00:04:35.556 --> 00:04:38.037
+and this works the same. And it
+
+00:04:38.037 --> 00:04:40.196
+takes less lines of code and is
+
+00:04:40.196 --> 00:04:42.357
+more readable. I would say when we
+
+00:04:42.357 --> 00:04:44.997
+accept user input, it returns that input
+
+00:04:44.997 --> 00:04:47.237
+as a string data type. Then we
+
+00:04:47.237 --> 00:04:48.436
+just have to type cast it to
+
+00:04:48.436 --> 00:04:50.357
+another data type if we need to.
+
+00:04:50.357 --> 00:04:52.076
+And in this case for age, we
+
+00:04:52.076 --> 00:04:54.316
+do. Now, we'll go over a couple
+
+00:04:54.316 --> 00:04:56.917
+exercises because it's important to practice what
+
+00:04:56.917 --> 00:05:00.117
+you've learned. In this first exercise,
+
+00:05:00.117 --> 00:05:01.796
+we're going to calculate the area of
+
+00:05:01.796 --> 00:05:03.957
+a rectangle. We need to prompt the
+
+00:05:03.957 --> 00:05:05.717
+user to enter in a length and
+
+00:05:05.717 --> 00:05:08.517
+the width of a rectangle. So we
+
+00:05:08.517 --> 00:05:11.556
+will create a variable of length. We
+
+00:05:11.556 --> 00:05:13.316
+will accept some user input using the
+
+00:05:13.316 --> 00:05:16.837
+input function. What is our prompt?
+
+00:05:16.837 --> 00:05:20.316
+Let's say enter the
+
+00:05:20.316 --> 00:05:23.076
+length. Let's do this with width. I'll
+
+00:05:23.076 --> 00:05:25.477
+just copy and paste what we have.
+
+00:05:25.477 --> 00:05:29.676
+Width equals enter the
+
+00:05:29.676 --> 00:05:31.877
+width. So we have the length and
+
+00:05:31.877 --> 00:05:33.637
+the width. To get the area of
+
+00:05:33.637 --> 00:05:35.637
+a rectangle, we have to multiply the
+
+00:05:35.637 --> 00:05:38.397
+length by the width. So let's say
+
+00:05:38.397 --> 00:05:42.117
+area equals our length variable.
+
+00:05:42.117 --> 00:05:44.117
+Now to use multiplication you use an
+
+00:05:44.117 --> 00:05:47.157
+asterisk. We'll discuss different arithmetic operators in
+
+00:05:47.157 --> 00:05:49.796
+the next lesson. So we have length
+
+00:05:49.796 --> 00:05:53.717
+time width. That is the area.
+
+00:05:53.717 --> 00:05:56.837
+I'm going to print our area
+
+00:05:56.837 --> 00:05:59.637
+because I need to test something. Enter
+
+00:05:59.637 --> 00:06:02.676
+the length. Let's say five 5 in
+
+00:06:02.676 --> 00:06:05.717
+5 cm. Doesn't matter. Enter the
+
+00:06:05.717 --> 00:06:08.997
+width. six, we get a type error.
+
+00:06:08.997 --> 00:06:12.037
+Can't multiply sequence by non-int
+
+00:06:12.037 --> 00:06:15.076
+non- integer of type string. When
+
+00:06:15.076 --> 00:06:17.477
+we accept user input, it returns a
+
+00:06:17.477 --> 00:06:19.717
+value of the string data type. We
+
+00:06:19.717 --> 00:06:22.837
+can't use those strings in arithmetic expressions.
+
+00:06:22.837 --> 00:06:25.717
+We're multiplying the length times the width.
+
+00:06:25.717 --> 00:06:27.316
+We would need to type cast them
+
+00:06:27.316 --> 00:06:29.717
+as an integer or a float. Since
+
+00:06:29.717 --> 00:06:32.037
+we're working with basic geometry such as
+
+00:06:32.037 --> 00:06:35.237
+calculating the area, let's do float.
+
+00:06:35.237 --> 00:06:37.477
+So let's type cast our user input
+
+00:06:37.477 --> 00:06:43.837
+as a float for both length and
+
+00:06:43.837 --> 00:06:47.556
+width. Okay, let's try this again.
+
+00:06:47.556 --> 00:06:50.676
+Let's say 5 * 6. The area
+
+00:06:50.676 --> 00:06:54.277
+that's returned to us is 30. 30.0.
+
+00:06:54.277 --> 00:06:56.436
+This result contains a decimal. It's a
+
+00:06:56.436 --> 00:06:59.637
+floating point number, a float.
+
+00:06:59.637 --> 00:07:01.877
+So when we print the area, I'll
+
+00:07:01.877 --> 00:07:04.436
+use an f string this time. The
+
+00:07:04.436 --> 00:07:08.277
+area is I'll add a placeholder.
+
+00:07:08.277 --> 00:07:11.477
+Display our area variable.
+
+00:07:11.477 --> 00:07:13.477
+Let's add a unit of measurement afterwards.
+
+00:07:13.477 --> 00:07:16.117
+I'll pick centimeters. Now, since we're working
+
+00:07:16.117 --> 00:07:18.436
+with areas, if we would like to
+
+00:07:18.436 --> 00:07:20.676
+technically be accurate. So, we could say
+
+00:07:20.676 --> 00:07:23.157
+to the power of two or we
+
+00:07:23.157 --> 00:07:25.237
+could add a superscript. So, if you
+
+00:07:25.237 --> 00:07:27.076
+would like superscript 2 and you're on
+
+00:07:27.076 --> 00:07:29.796
+Windows, make sure num lock is on,
+
+00:07:29.796 --> 00:07:34.316
+hold alt, then type on the numpad
+
+00:07:34.316 --> 00:07:37.117
+0178. So, we have a superscript of
+
+00:07:37.117 --> 00:07:40.037
+two. Again, it's not really necessary for
+
+00:07:40.037 --> 00:07:41.637
+this lesson. I just think it'd be
+
+00:07:41.637 --> 00:07:43.397
+cool to include it because then it's
+
+00:07:43.397 --> 00:07:46.517
+technically accurate. All right, let's say
+
+00:07:46.517 --> 00:07:49.637
+that the length is 6.1 and the
+
+00:07:49.637 --> 00:07:53.477
+width is 7.2.
+
+00:07:53.477 --> 00:07:57.237
+The area is 43.92
+
+00:07:57.237 --> 00:08:00.757
+cm squared because we're working with areas.
+
+00:08:00.757 --> 00:08:03.076
+Let's cover a second exercise. This time
+
+00:08:03.076 --> 00:08:05.796
+we will create a shopping cart program.
+
+00:08:05.796 --> 00:08:07.796
+Exercise two, we're going to create a
+
+00:08:07.796 --> 00:08:10.676
+shopping cart program. We need three variables.
+
+00:08:10.676 --> 00:08:13.637
+An item, a price, and a quantity
+
+00:08:13.637 --> 00:08:16.517
+of those items. We will create a
+
+00:08:16.517 --> 00:08:19.477
+variable of item. We will accept some
+
+00:08:19.477 --> 00:08:23.237
+user input. What
+
+00:08:23.237 --> 00:08:27.357
+item would you like to
+
+00:08:27.357 --> 00:08:30.117
+buy? What are we trying to purchase?
+
+00:08:30.117 --> 00:08:31.477
+We'll keep the data type of the
+
+00:08:31.477 --> 00:08:34.517
+user input as a string. Then
+
+00:08:34.517 --> 00:08:36.037
+we need a price. What is the
+
+00:08:36.037 --> 00:08:38.436
+price of each item we're buying? Use
+
+00:08:38.436 --> 00:08:41.717
+the input function. What
+
+00:08:41.717 --> 00:08:44.796
+is the
+
+00:08:44.796 --> 00:08:47.637
+price? A price should be a floatingoint
+
+00:08:47.637 --> 00:08:50.357
+number. For example, we might have dollars
+
+00:08:50.357 --> 00:08:52.997
+and cents. We need a decimal. So
+
+00:08:52.997 --> 00:08:55.357
+let's type cast our input as a
+
+00:08:55.357 --> 00:08:58.477
+float. Then a
+
+00:08:58.477 --> 00:09:02.436
+quantity. We will accept some user input.
+
+00:09:02.436 --> 00:09:05.997
+Our prompt will be how
+
+00:09:05.997 --> 00:09:10.076
+many would you
+
+00:09:10.076 --> 00:09:13.157
+like? Quantities. They should be whole
+
+00:09:13.157 --> 00:09:15.957
+numbers. Let's type cast our input as
+
+00:09:15.957 --> 00:09:18.916
+an integer. Then we will have a
+
+00:09:18.916 --> 00:09:21.316
+total. What's the total that we have
+
+00:09:21.316 --> 00:09:24.117
+to pay? So, let's take the price
+
+00:09:24.117 --> 00:09:27.117
+of each item. Use an asterisk for
+
+00:09:27.117 --> 00:09:30.196
+multiply our quantity.
+
+00:09:30.196 --> 00:09:32.837
+Then, let's do a test run. Let's
+
+00:09:32.837 --> 00:09:35.877
+print our total.
+
+00:09:35.877 --> 00:09:37.157
+What item would you like to buy?
+
+00:09:37.157 --> 00:09:40.037
+Let's say a pizza. What is the
+
+00:09:40.037 --> 00:09:43.157
+price? $10.99.
+
+00:09:43.157 --> 00:09:44.916
+How many would you like? I would
+
+00:09:44.916 --> 00:09:48.037
+like five pizzas. and
+
+00:09:48.037 --> 00:09:51.517
+our total is
+
+00:09:51.517 --> 00:09:54.037
+54.95. Let's say that before we display
+
+00:09:54.037 --> 00:09:57.237
+the total, let's print the following. I'll
+
+00:09:57.237 --> 00:10:00.717
+use an F string. You have
+
+00:10:00.717 --> 00:10:03.796
+bought insert a placeholder. Display
+
+00:10:03.796 --> 00:10:07.757
+our quantity
+
+00:10:07.757 --> 00:10:10.837
+X item or items. I'll
+
+00:10:10.837 --> 00:10:14.117
+add slash S.
+
+00:10:14.117 --> 00:10:15.877
+Then we will print I'll use an
+
+00:10:15.877 --> 00:10:20.637
+F string again. Your total
+
+00:10:20.637 --> 00:10:24.397
+is display our
+
+00:10:24.397 --> 00:10:26.517
+total. What item would you like to
+
+00:10:26.517 --> 00:10:28.397
+buy? I would like to buy a
+
+00:10:28.397 --> 00:10:31.517
+pizza. What is the price?
+
+00:10:31.517 --> 00:10:34.196
+$10.99. How many would you like? I
+
+00:10:34.196 --> 00:10:36.676
+would like nine pizzas. They're all for
+
+00:10:36.676 --> 00:10:38.796
+me. I'm going to eat all of
+
+00:10:38.796 --> 00:10:41.877
+them. You have bought 9 x
+
+00:10:41.877 --> 00:10:45.877
+pizzas. Your total is 98.91.
+
+00:10:45.877 --> 00:10:47.597
+Let's add a unit of currency before
+
+00:10:47.597 --> 00:10:50.357
+this. Pick unit of currency before displaying
+
+00:10:50.357 --> 00:10:53.676
+the total. I'll pick American
+
+00:10:53.676 --> 00:10:56.916
+dollars. I would like to buy pizza.
+
+00:10:56.916 --> 00:11:00.076
+What is the price?
+
+00:11:00.076 --> 00:11:02.517
+$9.99. How many would you like? I
+
+00:11:02.517 --> 00:11:06.436
+would like a dozen pizzas. 12.
+
+00:11:06.436 --> 00:11:09.556
+You have bought 12 x pizzas. Your
+
+00:11:09.556 --> 00:11:12.877
+total is
+
+00:11:12.877 --> 00:11:15.237
+$119.88. All right, everybody. That is how
+
+00:11:15.237 --> 00:11:17.477
+to accept user input in Python. And
+
+00:11:17.477 --> 00:11:19.796
+we've covered a few exercises. In the
+
+00:11:19.796 --> 00:11:21.157
+next topic, we're going to create a
+
+00:11:21.157 --> 00:11:22.633
+Mad Libs game. And that is how
+

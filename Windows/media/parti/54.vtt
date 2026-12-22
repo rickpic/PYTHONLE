@@ -1,0 +1,809 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.973
+today I'm going to explain magic methods
+
+00:00:00.973 --> 00:00:03.693
+in Python. Magic methods are also known
+
+00:00:03.693 --> 00:00:06.891
+as dunder methods meaning double underscore. You
+
+00:00:06.891 --> 00:00:09.213
+typically find these within classes. We're already
+
+00:00:09.213 --> 00:00:11.373
+familiar with one of them. Our dunder
+
+00:00:11.373 --> 00:00:13.853
+init method. We have double underscores on
+
+00:00:13.853 --> 00:00:15.693
+the left and double underscores on the
+
+00:00:15.693 --> 00:00:18.013
+right, but there are others. I'll cover
+
+00:00:18.013 --> 00:00:19.453
+a few of the more beginner friendly
+
+00:00:19.453 --> 00:00:22.253
+ones. So, what these methods do is
+
+00:00:22.253 --> 00:00:24.973
+that they're automatically called by using some
+
+00:00:24.973 --> 00:00:28.173
+of Python's built-in operations such as printing
+
+00:00:28.173 --> 00:00:30.571
+an object, seeing if two objects are
+
+00:00:30.571 --> 00:00:33.613
+equal, greater than, or less than. When
+
+00:00:33.613 --> 00:00:36.173
+we use many of Python's built-in operations
+
+00:00:36.173 --> 00:00:38.973
+with objects, we can define and customize
+
+00:00:38.973 --> 00:00:41.533
+the behavior of those objects. So, in
+
+00:00:41.533 --> 00:00:43.293
+this demonstration, I'm going to create a
+
+00:00:43.293 --> 00:00:46.491
+class of book. We will construct some
+
+00:00:46.491 --> 00:00:49.613
+book objects. We will define a magic
+
+00:00:49.613 --> 00:00:52.651
+method, a dunder method of init.
+
+00:00:52.651 --> 00:00:55.613
+To initialize these objects for a book,
+
+00:00:55.613 --> 00:00:59.133
+we need a title, an author,
+
+00:00:59.133 --> 00:01:01.853
+and the number of pages. We'll say
+
+00:01:01.853 --> 00:01:05.891
+num pages.
+
+00:01:05.891 --> 00:01:10.613
+self.title equals title.
+
+00:01:10.613 --> 00:01:14.331
+Self.author equals author.
+
+00:01:14.331 --> 00:01:17.453
+self dot number of pages
+
+00:01:17.453 --> 00:01:20.173
+equals number of pages. When we call
+
+00:01:20.173 --> 00:01:22.411
+the class of book, we are automatically
+
+00:01:22.411 --> 00:01:24.811
+calling done a nit. So let's create
+
+00:01:24.811 --> 00:01:28.533
+a book object. Book one equals
+
+00:01:28.533 --> 00:01:31.133
+book. We need a title, an author,
+
+00:01:31.133 --> 00:01:33.533
+and number of pages. So since we're
+
+00:01:33.533 --> 00:01:35.613
+dealing with this topic of magic methods,
+
+00:01:35.613 --> 00:01:38.331
+I'll pick some fantasy related books. For
+
+00:01:38.331 --> 00:01:40.973
+my first book, I'll pick The Hobbit.
+
+00:01:40.973 --> 00:01:45.411
+That's the title. The author is
+
+00:01:45.411 --> 00:01:48.973
+JRR Tolken. The number of pages
+
+00:01:48.973 --> 00:01:52.453
+is 310. So for my next
+
+00:01:52.453 --> 00:01:55.613
+book, book two, I
+
+00:01:55.613 --> 00:01:59.491
+will pick Harry
+
+00:01:59.491 --> 00:02:06.613
+Potter and the Philosopher
+
+00:02:06.613 --> 00:02:11.453
+Stone. The author is JK Rowling.
+
+00:02:11.453 --> 00:02:14.453
+The number of pages is
+
+00:02:14.453 --> 00:02:19.013
+223. Then we have book
+
+00:02:19.013 --> 00:02:21.373
+three. For my third book, I will
+
+00:02:21.373 --> 00:02:24.853
+pick The Lion, The
+
+00:02:24.853 --> 00:02:29.331
+Witch, and The
+
+00:02:29.331 --> 00:02:33.173
+Wardrobe. The author is CS
+
+00:02:33.173 --> 00:02:36.853
+Lewis. The number of pages is
+
+00:02:36.853 --> 00:02:39.133
+172. Okay, here are my three book
+
+00:02:39.133 --> 00:02:41.693
+objects. When we call the class of
+
+00:02:41.693 --> 00:02:43.933
+book and pass in arguments, we will
+
+00:02:43.933 --> 00:02:46.331
+call the dunder init method. It's a
+
+00:02:46.331 --> 00:02:49.213
+magic method. It's automatically called behind the
+
+00:02:49.213 --> 00:02:52.093
+scenes. Within this magic method, we can
+
+00:02:52.093 --> 00:02:55.213
+define and customize the behavior of objects.
+
+00:02:55.213 --> 00:02:57.053
+And in this example, we're just assigning
+
+00:02:57.053 --> 00:03:00.093
+the attributes of title, author, and number
+
+00:03:00.093 --> 00:03:02.891
+of pages. That is one built-in operation
+
+00:03:02.891 --> 00:03:05.533
+of Python. What would happen if I
+
+00:03:05.533 --> 00:03:07.933
+was to print book one directly to
+
+00:03:07.933 --> 00:03:11.533
+the console? Here's what happens.
+
+00:03:11.533 --> 00:03:14.491
+Well, we're given a memory address. Here's
+
+00:03:14.491 --> 00:03:18.013
+book two and book three.
+
+00:03:18.013 --> 00:03:21.491
+Well, we can customize this
+
+00:03:21.491 --> 00:03:26.133
+behavior. We will use the dunder string
+
+00:03:26.133 --> 00:03:29.293
+method. Double underscore str meaning
+
+00:03:29.293 --> 00:03:32.331
+string double underscore. Again, we have one
+
+00:03:32.331 --> 00:03:34.973
+parameter of self. Instead of returning a
+
+00:03:34.973 --> 00:03:39.133
+memory address, we can customize this behavior.
+
+00:03:39.133 --> 00:03:42.651
+Let's instead return an fstring.
+
+00:03:42.651 --> 00:03:45.731
+I'll add two placeholders. We will display
+
+00:03:45.731 --> 00:03:51.253
+self.title, the title of the book by
+
+00:03:51.253 --> 00:03:53.853
+self.author. And I'll place the title within
+
+00:03:53.853 --> 00:03:56.973
+single quotes. Now, let's print
+
+00:03:56.973 --> 00:03:59.933
+book one. We have The Hobbit by
+
+00:03:59.933 --> 00:04:03.053
+JRR Tolken. Let's print book
+
+00:04:03.053 --> 00:04:06.411
+two. Harry Potter and the Philosopher
+
+00:04:06.411 --> 00:04:09.933
+Stone by JK Rowling and book three,
+
+00:04:09.933 --> 00:04:11.533
+The Lion, the Witch, and the Wardrobe
+
+00:04:11.533 --> 00:04:14.731
+by CS Lewis. So that is dunder
+
+00:04:14.731 --> 00:04:17.453
+string. We can return a string representation
+
+00:04:17.453 --> 00:04:19.453
+of the object when we print it
+
+00:04:19.453 --> 00:04:22.651
+directly to the console. Here's another
+
+00:04:22.651 --> 00:04:24.491
+dunder method. We can check to see
+
+00:04:24.491 --> 00:04:28.053
+if two objects are equal. I will
+
+00:04:28.053 --> 00:04:31.133
+print is book one equal
+
+00:04:31.133 --> 00:04:34.253
+to book two.
+
+00:04:34.253 --> 00:04:37.053
+That gives me false. If they were
+
+00:04:37.053 --> 00:04:40.491
+to have the same title,
+
+00:04:40.491 --> 00:04:43.613
+the same author, and the same number
+
+00:04:43.613 --> 00:04:46.731
+of pages, then Python
+
+00:04:46.731 --> 00:04:49.053
+would say they're not equal still. So,
+
+00:04:49.053 --> 00:04:53.651
+let's customize this
+
+00:04:53.651 --> 00:04:56.651
+behavior. We will define a method of
+
+00:04:56.651 --> 00:05:00.491
+dunder equals, which is just EQ.
+
+00:05:00.491 --> 00:05:02.411
+For parameters, we have self, the first
+
+00:05:02.411 --> 00:05:04.613
+book we're examining. In this case, book
+
+00:05:04.613 --> 00:05:07.693
+one and other. Other means the
+
+00:05:07.693 --> 00:05:11.093
+other book. We're examining two objects for
+
+00:05:11.093 --> 00:05:13.453
+equality. To do that, we'll see if
+
+00:05:13.453 --> 00:05:15.933
+the title of two books and the
+
+00:05:15.933 --> 00:05:19.453
+author is the same. We'll disregard
+
+00:05:19.453 --> 00:05:21.773
+the number of pages. You can have
+
+00:05:21.773 --> 00:05:23.693
+two different versions of the same book.
+
+00:05:23.693 --> 00:05:26.013
+They might have different font sizes or
+
+00:05:26.013 --> 00:05:28.253
+the dimensions of the physical pages might
+
+00:05:28.253 --> 00:05:31.293
+be different. So, we will return a
+
+00:05:31.293 --> 00:05:34.491
+boolean value. We will examine if
+
+00:05:34.491 --> 00:05:36.973
+self that's the first book is the
+
+00:05:36.973 --> 00:05:40.253
+title attribute equal to
+
+00:05:40.253 --> 00:05:44.173
+our other book's title and
+
+00:05:44.173 --> 00:05:46.533
+is the author of the first book
+
+00:05:46.533 --> 00:05:50.373
+self.author equal to our other book's
+
+00:05:50.373 --> 00:05:52.571
+author. If I were to run this
+
+00:05:52.571 --> 00:05:55.453
+we get false. Book one does not
+
+00:05:55.453 --> 00:05:57.453
+equal book two. But if they have
+
+00:05:57.453 --> 00:05:59.933
+the same title, I'm going to replace
+
+00:05:59.933 --> 00:06:03.411
+these and the same
+
+00:06:03.411 --> 00:06:06.571
+author, then they would be equal. And
+
+00:06:06.571 --> 00:06:09.373
+we'll disregard the number of pages. Let's
+
+00:06:09.373 --> 00:06:10.651
+say that with this version of The
+
+00:06:10.651 --> 00:06:13.293
+Hobbit, they're using a smaller font size,
+
+00:06:13.293 --> 00:06:16.331
+so there's less pages.
+
+00:06:16.331 --> 00:06:18.651
+We're using dunder equals to compare if
+
+00:06:18.651 --> 00:06:21.693
+two objects are equal. What if I
+
+00:06:21.693 --> 00:06:24.973
+was to print book two is
+
+00:06:24.973 --> 00:06:27.933
+less than book three? Like what does
+
+00:06:27.933 --> 00:06:29.933
+that even mean? And I'm just going
+
+00:06:29.933 --> 00:06:33.093
+to get rid of these two
+
+00:06:33.093 --> 00:06:35.853
+lines. Type error less than is not
+
+00:06:35.853 --> 00:06:38.933
+supported between instances of book and
+
+00:06:38.933 --> 00:06:41.213
+book. So we can't use less than
+
+00:06:41.213 --> 00:06:43.773
+on two objects. But we can customize
+
+00:06:43.773 --> 00:06:47.133
+that behavior by using dunder less than
+
+00:06:47.133 --> 00:06:50.013
+which is just lt. We're examining one
+
+00:06:50.013 --> 00:06:53.453
+book and the other book
+
+00:06:53.453 --> 00:06:56.571
+self and other. Let's
+
+00:06:56.571 --> 00:06:59.453
+compare the number of pages. We'll compare
+
+00:06:59.453 --> 00:07:01.693
+if the pages of book two is
+
+00:07:01.693 --> 00:07:04.411
+less than book three. We will return
+
+00:07:04.411 --> 00:07:08.093
+a boolean value is self
+
+00:07:08.093 --> 00:07:11.373
+dot number of pages
+
+00:07:11.373 --> 00:07:14.853
+less than other number of
+
+00:07:14.853 --> 00:07:17.853
+pages. So now this should not give
+
+00:07:17.853 --> 00:07:20.571
+us an error. Book two does not
+
+00:07:20.571 --> 00:07:23.693
+have less pages than book three.
+
+00:07:23.693 --> 00:07:26.253
+Another would be greater than. I'll just
+
+00:07:26.253 --> 00:07:29.373
+copy what we have. Dunder GT
+
+00:07:29.373 --> 00:07:31.853
+for greater than for our first book
+
+00:07:31.853 --> 00:07:33.933
+of self. Is it greater than the
+
+00:07:33.933 --> 00:07:40.053
+number of pages of the other
+
+00:07:40.053 --> 00:07:42.891
+book? Well, that's true. The number of
+
+00:07:42.891 --> 00:07:44.731
+pages of book two is greater than
+
+00:07:44.731 --> 00:07:47.933
+book three. Let's use dunder
+
+00:07:47.933 --> 00:07:49.533
+add to add the pages of two
+
+00:07:49.533 --> 00:07:51.373
+books together. What would happen if I
+
+00:07:51.373 --> 00:07:53.613
+were to add two books together? Book
+
+00:07:53.613 --> 00:07:56.651
+two plus book three. Well, we
+
+00:07:56.651 --> 00:07:59.373
+get a type error. Unsupported operand for
+
+00:07:59.373 --> 00:08:02.731
+book and book. Well, to customize
+
+00:08:02.731 --> 00:08:06.253
+the behavior of addition, we will define
+
+00:08:06.253 --> 00:08:09.693
+dunder add. We have self
+
+00:08:09.693 --> 00:08:12.731
+and other for the other object. Let's
+
+00:08:12.731 --> 00:08:15.213
+add the pages together of two books.
+
+00:08:15.213 --> 00:08:16.891
+Maybe we need a summer reading list
+
+00:08:16.891 --> 00:08:18.093
+and we would like to see what
+
+00:08:18.093 --> 00:08:20.811
+the total number of pages is. I
+
+00:08:20.811 --> 00:08:24.571
+will return self dot number
+
+00:08:24.571 --> 00:08:27.693
+of pages attribute plus our other
+
+00:08:27.693 --> 00:08:31.491
+books number of
+
+00:08:31.491 --> 00:08:35.293
+pages. That would give me 395.
+
+00:08:35.293 --> 00:08:38.331
+That's 223 + 172. Heck,
+
+00:08:38.331 --> 00:08:39.811
+I'll even put this within an F
+
+00:08:39.811 --> 00:08:46.293
+string cuz why
+
+00:08:46.293 --> 00:08:49.331
+not? Then I will add the word
+
+00:08:49.331 --> 00:08:53.173
+pages 395
+
+00:08:53.173 --> 00:08:56.093
+pages. Within an object, we can search
+
+00:08:56.093 --> 00:08:58.453
+for a keyword within one of the
+
+00:08:58.453 --> 00:09:01.293
+attributes. So let's find the word lion
+
+00:09:01.293 --> 00:09:03.693
+within book three. To do that, I
+
+00:09:03.693 --> 00:09:07.293
+would write a statement like this. Lion
+
+00:09:07.293 --> 00:09:10.731
+in book three
+
+00:09:10.731 --> 00:09:13.853
+type error argument of type book is
+
+00:09:13.853 --> 00:09:17.093
+not iterable. We will
+
+00:09:17.093 --> 00:09:20.853
+define dunder
+
+00:09:20.853 --> 00:09:24.013
+contains besides self we will pass in
+
+00:09:24.013 --> 00:09:26.491
+a keyword a keyword that we're searching
+
+00:09:26.491 --> 00:09:30.173
+for. I will return.
+
+00:09:30.173 --> 00:09:33.053
+Then we'll use the in membership operator
+
+00:09:33.053 --> 00:09:36.373
+is our keyword in
+
+00:09:36.373 --> 00:09:39.293
+self.title. I'm looking for the word lion.
+
+00:09:39.293 --> 00:09:41.853
+That's going to return true. If lion
+
+00:09:41.853 --> 00:09:44.491
+is in the title of this book
+
+00:09:44.491 --> 00:09:48.133
+or is our keyword in
+
+00:09:48.133 --> 00:09:51.533
+self.author, maybe we're searching for an author.
+
+00:09:51.533 --> 00:09:54.811
+Let's try that again.
+
+00:09:54.811 --> 00:09:57.731
+That returns true. Lion is in book
+
+00:09:57.731 --> 00:10:00.853
+three. However, Lion is not within book
+
+00:10:00.853 --> 00:10:04.173
+one. That's false.
+
+00:10:04.173 --> 00:10:07.373
+Is Rolling in book two?
+
+00:10:07.373 --> 00:10:10.491
+That's the author. That is true.
+
+00:10:10.491 --> 00:10:13.693
+Is rolling in book three?
+
+00:10:13.693 --> 00:10:17.453
+That is false. That is dunder contains.
+
+00:10:17.453 --> 00:10:20.173
+We are searching for a keyword in
+
+00:10:20.173 --> 00:10:23.213
+an object. Now, we could
+
+00:10:23.213 --> 00:10:25.453
+search for a key given an object.
+
+00:10:25.453 --> 00:10:27.933
+For book one, we'll use the index
+
+00:10:27.933 --> 00:10:31.133
+operator and look up an attribute.
+
+00:10:31.133 --> 00:10:35.053
+Let's get the title of book one.
+
+00:10:35.053 --> 00:10:37.613
+The default behavior is that we get
+
+00:10:37.613 --> 00:10:41.571
+a type error. Book object is not
+
+00:10:41.571 --> 00:10:44.973
+subscriptable. So to customize this behavior,
+
+00:10:44.973 --> 00:10:49.491
+we will use dunder get
+
+00:10:49.491 --> 00:10:52.571
+item. Besides self, we have one parameter
+
+00:10:52.571 --> 00:10:56.173
+of key. We're accessing book attributes
+
+00:10:56.173 --> 00:10:59.213
+by indexing. With this object,
+
+00:10:59.213 --> 00:11:01.933
+return the value at this key. What's
+
+00:11:01.933 --> 00:11:05.053
+that attribute? We will check
+
+00:11:05.053 --> 00:11:08.173
+if our key that we receive
+
+00:11:08.173 --> 00:11:11.293
+is equal to title, which it
+
+00:11:11.293 --> 00:11:14.693
+is in this case. We will return
+
+00:11:14.693 --> 00:11:18.973
+self.title. What's the title of the book?
+
+00:11:18.973 --> 00:11:21.293
+So that would give me the Hobbit.
+
+00:11:21.293 --> 00:11:25.173
+Here's book two and book
+
+00:11:25.173 --> 00:11:29.651
+three. What if the key is
+
+00:11:29.651 --> 00:11:33.411
+author? None. We didn't set that up
+
+00:11:33.411 --> 00:11:38.133
+yet. If key is equal to
+
+00:11:38.133 --> 00:11:42.853
+author, then return
+
+00:11:42.853 --> 00:11:46.093
+self.author. The author of book three
+
+00:11:46.093 --> 00:11:49.213
+is CS Lewis. Two
+
+00:11:49.213 --> 00:11:52.731
+is JK Rowling. Book one
+
+00:11:52.731 --> 00:11:55.773
+is JRR Tolken. What
+
+00:11:55.773 --> 00:11:59.331
+about number of pages? Num
+
+00:11:59.331 --> 00:12:01.373
+pages. Well, we're not set up for
+
+00:12:01.373 --> 00:12:03.933
+that yet. I'm going to turn this
+
+00:12:03.933 --> 00:12:07.373
+into an else- if statement.
+
+00:12:07.373 --> 00:12:10.491
+Else if key is equal
+
+00:12:10.491 --> 00:12:13.491
+to num
+
+00:12:13.491 --> 00:12:18.053
+pages then we will return
+
+00:12:18.053 --> 00:12:21.133
+self.num pages. The number
+
+00:12:21.133 --> 00:12:24.213
+of pages in book one is
+
+00:12:24.213 --> 00:12:27.651
+310. Book two is
+
+00:12:27.651 --> 00:12:30.693
+223. Book three is
+
+00:12:30.693 --> 00:12:33.213
+172. What if there is no key?
+
+00:12:33.213 --> 00:12:35.773
+Otherwise, if there is no matching key,
+
+00:12:35.773 --> 00:12:38.853
+I'll add an else statement. Let's
+
+00:12:38.853 --> 00:12:42.053
+return an fstring
+
+00:12:42.053 --> 00:12:45.053
+key placeholder. Our
+
+00:12:45.053 --> 00:12:46.693
+key that we pass in as an
+
+00:12:46.693 --> 00:12:50.411
+argument was not found.
+
+00:12:50.411 --> 00:12:53.213
+What do books not have? Well, they
+
+00:12:53.213 --> 00:12:55.213
+don't have audio, I guess, unless it's
+
+00:12:55.213 --> 00:12:57.853
+an audio book. Is there a key
+
+00:12:57.853 --> 00:13:00.891
+of audio in book three? There is
+
+00:13:00.891 --> 00:13:04.253
+not. key audio was not found.
+
+00:13:04.253 --> 00:13:08.173
+And I'll place that within single quotes.
+
+00:13:08.173 --> 00:13:10.731
+Much better. All right, everybody. So, those
+
+00:13:10.731 --> 00:13:13.453
+are magic methods, also known as dunder
+
+00:13:13.453 --> 00:13:16.891
+methods, meaning double underscore. They are automatically
+
+00:13:16.891 --> 00:13:19.933
+called by many of Python's built-in operations.
+
+00:13:19.933 --> 00:13:23.053
+They allow developers to define or customize
+
+00:13:23.053 --> 00:13:25.373
+the behavior of objects when we use
+
+00:13:25.373 --> 00:13:28.491
+those built-in operations. And well, everybody,
+
+00:13:28.491 --> 00:13:31.533
+those are magic methods in Python.
+
+00:13:31.533 --> 00:13:33.293
+Hey everybody. So in today's video, I
+
+00:13:33.293 --> 00:13:33.967
+got to talk about the property decorator
+

@@ -1,0 +1,332 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.893
+well everybody, those are logical operators in
+
+00:00:00.893 --> 00:00:03.493
+Python. Hey everybody. So today I got
+
+00:00:03.493 --> 00:00:06.533
+to explain conditional expressions in Python.
+
+00:00:06.533 --> 00:00:10.132
+A conditional expression is a oneline shortcut
+
+00:00:10.132 --> 00:00:12.213
+for using an if else statement. If
+
+00:00:12.213 --> 00:00:14.453
+you're familiar with other programming languages, this
+
+00:00:14.453 --> 00:00:16.933
+is also known as the trinary operator.
+
+00:00:16.933 --> 00:00:20.533
+It behaves similarly. Using conditional expressions,
+
+00:00:20.533 --> 00:00:22.373
+we can print or assign one of
+
+00:00:22.373 --> 00:00:25.013
+two values based on a condition. Here's
+
+00:00:25.013 --> 00:00:28.213
+the formula. Return X if our condition
+
+00:00:28.213 --> 00:00:31.013
+is true. Else return Y. Here's a
+
+00:00:31.013 --> 00:00:33.652
+basic example. We will create a variable
+
+00:00:33.652 --> 00:00:36.612
+for number just num. Let's say our
+
+00:00:36.612 --> 00:00:39.893
+number is five. I'm going to print.
+
+00:00:39.893 --> 00:00:41.572
+Then within our print statement, I will
+
+00:00:41.572 --> 00:00:44.773
+write a conditional expression following this formula.
+
+00:00:44.773 --> 00:00:47.253
+I'll just copy and paste it. Let's
+
+00:00:47.253 --> 00:00:49.533
+check to see if our number is
+
+00:00:49.533 --> 00:00:53.333
+positive. Let's print the text positive
+
+00:00:53.333 --> 00:00:56.293
+if our condition. What are we checking?
+
+00:00:56.293 --> 00:00:59.092
+Let's check to see if num is
+
+00:00:59.092 --> 00:01:02.533
+greater than zero. That means it's positive.
+
+00:01:02.533 --> 00:01:04.453
+If this condition is false, we will
+
+00:01:04.453 --> 00:01:08.413
+instead print whatever comes after else.
+
+00:01:08.413 --> 00:01:11.493
+Else negative number is five,
+
+00:01:11.493 --> 00:01:14.053
+that will print positive. If our number
+
+00:01:14.053 --> 00:01:16.293
+was neg 5, well, this condition would
+
+00:01:16.293 --> 00:01:20.053
+be false. We would instead print negative.
+
+00:01:20.053 --> 00:01:22.853
+Let's go over another. Let's check to
+
+00:01:22.853 --> 00:01:24.893
+see if our number is even or
+
+00:01:24.893 --> 00:01:28.092
+odd. Let's set num to be
+
+00:01:28.092 --> 00:01:30.373
+six. This time I will assign the
+
+00:01:30.373 --> 00:01:34.092
+result to a variable. Our result
+
+00:01:34.092 --> 00:01:38.132
+equals take our formula.
+
+00:01:38.132 --> 00:01:42.493
+Let's assign even
+
+00:01:42.493 --> 00:01:45.572
+if our num
+
+00:01:45.572 --> 00:01:48.853
+modulus 2 is our number divisible
+
+00:01:48.853 --> 00:01:52.053
+by two. Does that equal zero?
+
+00:01:52.053 --> 00:01:55.092
+Else return odd. Then
+
+00:01:55.092 --> 00:02:00.172
+let's print our result. R
+
+00:02:00.172 --> 00:02:02.933
+result number is six that is even.
+
+00:02:02.933 --> 00:02:06.693
+If it's five then it's odd.
+
+00:02:06.693 --> 00:02:09.493
+assign even if our number is divisible
+
+00:02:09.493 --> 00:02:13.213
+by two. Else return
+
+00:02:13.213 --> 00:02:16.693
+odd. Let's create variables A
+
+00:02:16.693 --> 00:02:20.053
+and B. A will equal
+
+00:02:20.053 --> 00:02:23.693
+6. B will equal
+
+00:02:23.693 --> 00:02:27.213
+7. Let's create a variable of max
+
+00:02:27.213 --> 00:02:30.373
+num equals. Follow our formula
+
+00:02:30.373 --> 00:02:33.493
+again.
+
+00:02:33.493 --> 00:02:36.612
+return variable a if a
+
+00:02:36.612 --> 00:02:39.973
+is greater than b else return b
+
+00:02:39.973 --> 00:02:41.813
+between a and b which is the
+
+00:02:41.813 --> 00:02:45.172
+maximum number that would be b
+
+00:02:45.172 --> 00:02:48.973
+of seven let's find the minimum this
+
+00:02:48.973 --> 00:02:52.773
+time min num
+
+00:02:52.773 --> 00:02:55.572
+a if a is less than b
+
+00:02:55.572 --> 00:02:58.773
+else return b the minimum number between
+
+00:02:58.773 --> 00:03:04.053
+6 and 7 is
+
+00:03:04.053 --> 00:03:05.973
+This time we'll take an age. Age
+
+00:03:05.973 --> 00:03:09.413
+equals 25. We will create a variable
+
+00:03:09.413 --> 00:03:13.853
+of status equals. Use our formula
+
+00:03:13.853 --> 00:03:17.293
+again. Return a string of
+
+00:03:17.293 --> 00:03:20.453
+adult. If our age is greater than
+
+00:03:20.453 --> 00:03:23.493
+or equal to 18. Else return a
+
+00:03:23.493 --> 00:03:26.533
+string of child. Then we will print
+
+00:03:26.533 --> 00:03:29.733
+our status. Our age is 25. that's
+
+00:03:29.733 --> 00:03:31.413
+greater than or equal to 18, we
+
+00:03:31.413 --> 00:03:34.413
+will print adult. If our age was
+
+00:03:34.413 --> 00:03:36.853
+13, then we are a child. We
+
+00:03:36.853 --> 00:03:40.293
+will instead return child.
+
+00:03:40.293 --> 00:03:43.733
+Let's work with the temperature. Temperature
+
+00:03:43.733 --> 00:03:47.172
+equals 30° C.
+
+00:03:47.172 --> 00:03:50.293
+So that's hot. Let's create a
+
+00:03:50.293 --> 00:03:53.693
+variable of weather. assign a string of
+
+00:03:53.693 --> 00:03:57.333
+hot if our temperature
+
+00:03:57.333 --> 00:04:00.453
+is greater than 20. Else we will
+
+00:04:00.453 --> 00:04:03.652
+return a string of cold. What's
+
+00:04:03.652 --> 00:04:05.333
+the weather outside today? Based on the
+
+00:04:05.333 --> 00:04:08.893
+temperature it is hot. If our temperature
+
+00:04:08.893 --> 00:04:11.893
+was 20 then
+
+00:04:11.893 --> 00:04:15.773
+the weather is cold. Okay, last
+
+00:04:15.773 --> 00:04:18.733
+example. We will work with a user
+
+00:04:18.733 --> 00:04:20.773
+role. I will set this to be
+
+00:04:20.773 --> 00:04:24.053
+admin.
+
+00:04:24.053 --> 00:04:26.893
+We will define a variable of access
+
+00:04:26.893 --> 00:04:30.053
+level equals again follow
+
+00:04:30.053 --> 00:04:33.132
+our
+
+00:04:33.132 --> 00:04:37.293
+formula return the text of full
+
+00:04:37.293 --> 00:04:40.493
+access if our condition of
+
+00:04:40.493 --> 00:04:43.572
+user ro is equal
+
+00:04:43.572 --> 00:04:47.172
+to a string of admin
+
+00:04:47.172 --> 00:04:51.933
+else we will return limited
+
+00:04:51.933 --> 00:04:55.092
+access. Our user role is an admin.
+
+00:04:55.092 --> 00:04:57.733
+Let's print our access level and we
+
+00:04:57.733 --> 00:04:59.733
+have full access. But what if we
+
+00:04:59.733 --> 00:05:02.612
+were a guest? Well, then we have
+
+00:05:02.612 --> 00:05:05.493
+limited access. All right, everybody. Those are
+
+00:05:05.493 --> 00:05:08.533
+conditional expressions. They're a oneline
+
+00:05:08.533 --> 00:05:11.172
+shortcut for the if else statement. It's
+
+00:05:11.172 --> 00:05:13.172
+similar to the turnary operator in other
+
+00:05:13.172 --> 00:05:16.612
+programming languages. Using conditional expressions,
+
+00:05:16.612 --> 00:05:18.773
+we can print or assign one of
+
+00:05:18.773 --> 00:05:21.413
+two values. based on a condition, you
+
+00:05:21.413 --> 00:05:24.612
+follow the formula of return x if
+
+00:05:24.612 --> 00:05:27.413
+our condition is true, else return y
+
+00:05:27.413 --> 00:05:30.053
+if it's false. And well everybody, those
+
+00:05:30.053 --> 00:05:32.293
+are a few examples of conditional expressions
+
+00:05:32.293 --> 00:05:36.017
+in Python.
+

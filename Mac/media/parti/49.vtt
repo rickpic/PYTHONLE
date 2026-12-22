@@ -1,0 +1,833 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.443
+talk about the super function in Python.
+
+00:00:02.443 --> 00:00:05.323
+Super is a function. It's used within
+
+00:00:05.323 --> 00:00:08.041
+a child class to call methods from
+
+00:00:08.041 --> 00:00:10.363
+a parent class. The child class is
+
+00:00:10.363 --> 00:00:12.923
+the subclass. The parent class is the
+
+00:00:12.923 --> 00:00:15.243
+superass. Hence why this function is named
+
+00:00:15.243 --> 00:00:17.961
+the super function. Using the super function,
+
+00:00:17.961 --> 00:00:20.603
+it allows you to extend the functionality
+
+00:00:20.603 --> 00:00:23.403
+of the inherited methods. Here's an example.
+
+00:00:23.403 --> 00:00:25.483
+We'll create a few shape objects. We'll
+
+00:00:25.483 --> 00:00:27.323
+need to set up the classes though.
+
+00:00:27.323 --> 00:00:30.523
+We'll have class circle. For
+
+00:00:30.523 --> 00:00:32.123
+the time being, I'll just write pass.
+
+00:00:32.123 --> 00:00:37.283
+We'll fill it in later. Class
+
+00:00:37.283 --> 00:00:42.721
+square and class
+
+00:00:42.721 --> 00:00:45.163
+triangle. For each of these classes, in
+
+00:00:45.163 --> 00:00:47.083
+order to instantiate objects, we'll need a
+
+00:00:47.083 --> 00:00:50.443
+constructor. We will define our constructor,
+
+00:00:50.443 --> 00:00:53.641
+our innit method. When
+
+00:00:53.641 --> 00:00:56.123
+creating circles, what sorts of attributes should
+
+00:00:56.123 --> 00:00:58.843
+a circle have? Let's say a color.
+
+00:00:58.843 --> 00:01:01.881
+What's the color of the circle?
+
+00:01:01.881 --> 00:01:04.843
+Is it filled or not? Filt will
+
+00:01:04.843 --> 00:01:08.443
+be another attribute and a radius.
+
+00:01:08.443 --> 00:01:11.721
+Then let's assign these. Self
+
+00:01:11.721 --> 00:01:14.641
+doc color equals the color that we
+
+00:01:14.641 --> 00:01:18.443
+receive. self do.filled
+
+00:01:18.443 --> 00:01:21.881
+equals filled. Self do.t
+
+00:01:21.881 --> 00:01:25.641
+radius equals radius.
+
+00:01:25.641 --> 00:01:27.163
+Let's do this with the square and
+
+00:01:27.163 --> 00:01:29.801
+triangle. Really, I'll just copy our constructor
+
+00:01:29.801 --> 00:01:32.843
+and paste it. Squares don't have
+
+00:01:32.843 --> 00:01:35.323
+a radius. With a square, the width
+
+00:01:35.323 --> 00:01:37.163
+and the height are the same. Let's
+
+00:01:37.163 --> 00:01:40.203
+replace radius with width. We'll also keep
+
+00:01:40.203 --> 00:01:43.561
+the color and field attributes. Self
+
+00:01:43.561 --> 00:01:46.683
+do width equals width. Now,
+
+00:01:46.683 --> 00:01:50.763
+with triangles again, let's copy our constructor.
+
+00:01:50.763 --> 00:01:54.801
+We'll need a width and a
+
+00:01:54.801 --> 00:01:58.641
+height. self.height equals
+
+00:01:58.641 --> 00:02:01.483
+height. So with programming, we try not
+
+00:02:01.483 --> 00:02:03.083
+to repeat ourselves if we don't have
+
+00:02:03.083 --> 00:02:04.923
+to. What do all of these classes
+
+00:02:04.923 --> 00:02:07.163
+have in common? They all share the
+
+00:02:07.163 --> 00:02:11.283
+attributes of color and
+
+00:02:11.283 --> 00:02:13.483
+filled. The ways in which they are
+
+00:02:13.483 --> 00:02:15.561
+different is that circle has a radius
+
+00:02:15.561 --> 00:02:18.443
+attribute, square has a width, triangle has
+
+00:02:18.443 --> 00:02:20.283
+a width and a height. If we
+
+00:02:20.283 --> 00:02:21.561
+have to make any changes to one
+
+00:02:21.561 --> 00:02:23.561
+of these attributes, we would have to
+
+00:02:23.561 --> 00:02:26.363
+do so manually. For example, let's replace
+
+00:02:26.363 --> 00:02:28.843
+filled with is filled. Now, I need
+
+00:02:28.843 --> 00:02:30.443
+to look throughout my code for any
+
+00:02:30.443 --> 00:02:32.603
+instance of filled and replace it with
+
+00:02:32.603 --> 00:02:35.881
+is filled. It's a lot of work
+
+00:02:35.881 --> 00:02:39.083
+and I might make a mistake such
+
+00:02:39.083 --> 00:02:41.801
+as here and here. It's better to
+
+00:02:41.801 --> 00:02:43.561
+write your code once and try and
+
+00:02:43.561 --> 00:02:45.961
+reuse it. So, that's where inheritance and
+
+00:02:45.961 --> 00:02:47.801
+the super function can come in handy.
+
+00:02:47.801 --> 00:02:49.163
+We're going to take the attributes of
+
+00:02:49.163 --> 00:02:50.923
+color and is filled and place it
+
+00:02:50.923 --> 00:02:53.721
+within a parent class. These children classes
+
+00:02:53.721 --> 00:02:56.843
+will inherit those attributes.
+
+00:02:56.843 --> 00:02:58.523
+So class, what do they all have
+
+00:02:58.523 --> 00:03:02.443
+in common? They're all shapes. Class shape.
+
+00:03:02.443 --> 00:03:05.163
+And for now, I'll write pass. Circle
+
+00:03:05.163 --> 00:03:07.163
+is going to inherit from its parent
+
+00:03:07.163 --> 00:03:10.363
+of shape. That also applies with square
+
+00:03:10.363 --> 00:03:13.483
+and triangle. We'll set up a constructor
+
+00:03:13.483 --> 00:03:18.243
+for shape. define
+
+00:03:18.243 --> 00:03:21.721
+init. We will pass in the color
+
+00:03:21.721 --> 00:03:25.443
+and is
+
+00:03:25.443 --> 00:03:28.721
+filled. Then we will assign these
+
+00:03:28.721 --> 00:03:32.403
+attributes self.c color equals
+
+00:03:32.403 --> 00:03:36.283
+color self.isfilled
+
+00:03:36.283 --> 00:03:39.403
+equals is filled. We
+
+00:03:39.403 --> 00:03:41.323
+don't need to manually assign these attributes
+
+00:03:41.323 --> 00:03:43.083
+within each of these constructors for the
+
+00:03:43.083 --> 00:03:46.123
+children. Instead what we have to
+
+00:03:46.123 --> 00:03:48.443
+do is within the constructor for each
+
+00:03:48.443 --> 00:03:50.603
+of these children classes we have to
+
+00:03:50.603 --> 00:03:53.243
+call the constructor for the parent also
+
+00:03:53.243 --> 00:03:56.443
+known as the superass of shape.
+
+00:03:56.443 --> 00:03:58.283
+So we will eliminate these two lines
+
+00:03:58.283 --> 00:04:02.721
+of code. Use the super
+
+00:04:02.721 --> 00:04:05.603
+function dot call the constructor of the
+
+00:04:05.603 --> 00:04:08.641
+parent that is the dunder init
+
+00:04:08.641 --> 00:04:10.843
+method. But we need to pass in
+
+00:04:10.843 --> 00:04:13.961
+the color that we receive and
+
+00:04:13.961 --> 00:04:17.561
+is filled. This will be a boolean.
+
+00:04:17.561 --> 00:04:20.403
+And let's do this with the square
+
+00:04:20.403 --> 00:04:24.283
+class and the triangle class.
+
+00:04:24.283 --> 00:04:26.603
+We still need radius for the circle,
+
+00:04:26.603 --> 00:04:28.763
+width for the square, width and height
+
+00:04:28.763 --> 00:04:30.363
+for the triangle. We're going to call
+
+00:04:30.363 --> 00:04:32.363
+the super function to take care of
+
+00:04:32.363 --> 00:04:34.683
+whatever attributes all these types of shapes
+
+00:04:34.683 --> 00:04:37.083
+have in common such as color and
+
+00:04:37.083 --> 00:04:39.243
+is filled. Now let's see if this
+
+00:04:39.243 --> 00:04:41.403
+works. Let's construct a few objects. We
+
+00:04:41.403 --> 00:04:44.603
+will create a circle named circle
+
+00:04:44.603 --> 00:04:46.763
+called a constructor for circle. We have
+
+00:04:46.763 --> 00:04:49.163
+to pass in a color, a boolean
+
+00:04:49.163 --> 00:04:50.801
+if it's filled or not, and a
+
+00:04:50.801 --> 00:04:52.923
+radius. So for the color of the
+
+00:04:52.923 --> 00:04:56.203
+circle, let's say red
+
+00:04:56.203 --> 00:04:59.403
+is filled. Let's say that is true.
+
+00:04:59.403 --> 00:05:02.203
+And a radius of five. You could
+
+00:05:02.203 --> 00:05:04.923
+even use keyword arguments for better readability.
+
+00:05:04.923 --> 00:05:07.483
+Although not necessary, but for clarity, let's
+
+00:05:07.483 --> 00:05:10.683
+say color equals red is
+
+00:05:10.683 --> 00:05:13.721
+filled equals true
+
+00:05:13.721 --> 00:05:16.763
+radius equals 5.
+
+00:05:16.763 --> 00:05:19.443
+Let's see if this works. I will
+
+00:05:19.443 --> 00:05:25.123
+print our circles
+
+00:05:25.123 --> 00:05:28.323
+color. It is
+
+00:05:28.323 --> 00:05:31.323
+red. Print our colors
+
+00:05:31.323 --> 00:05:34.363
+is filled attribute. The circle is
+
+00:05:34.363 --> 00:05:37.683
+filled. That is true. And the
+
+00:05:37.683 --> 00:05:40.683
+radius print circle
+
+00:05:40.683 --> 00:05:43.801
+dot radius. The radius of the circle
+
+00:05:43.801 --> 00:05:46.123
+is five. We could even convert this
+
+00:05:46.123 --> 00:05:52.163
+to an string. I'll add a
+
+00:05:52.163 --> 00:05:56.641
+placeholder. Then add
+
+00:05:56.641 --> 00:05:59.881
+centimeters 5 cm. Let's construct
+
+00:05:59.881 --> 00:06:03.323
+a square object. Square
+
+00:06:03.323 --> 00:06:06.363
+equals square. We'll need a
+
+00:06:06.363 --> 00:06:08.843
+color is filled and a width. I'll
+
+00:06:08.843 --> 00:06:09.881
+just copy what we have and make
+
+00:06:09.881 --> 00:06:14.203
+a few changes. Replace radius with width.
+
+00:06:14.203 --> 00:06:17.243
+The color will be blue. Is filled
+
+00:06:17.243 --> 00:06:19.801
+will be false. The width will be
+
+00:06:19.801 --> 00:06:21.961
+six. We don't need a height because
+
+00:06:21.961 --> 00:06:24.203
+squares have an even width and height.
+
+00:06:24.203 --> 00:06:25.641
+If we ever need the height, we
+
+00:06:25.641 --> 00:06:26.923
+can assume it's the same as the
+
+00:06:26.923 --> 00:06:29.881
+width. In this case, six. Let's check
+
+00:06:29.881 --> 00:06:33.123
+out our square. Square.color
+
+00:06:33.123 --> 00:06:37.523
+square.filled
+
+00:06:37.523 --> 00:06:40.363
+square.idth. Our square is blue. It's not
+
+00:06:40.363 --> 00:06:44.123
+filled in. The width is 6 cm.
+
+00:06:44.123 --> 00:06:47.603
+Let's create a triangle object. Triangle
+
+00:06:47.603 --> 00:06:50.683
+equals triangle.
+
+00:06:50.683 --> 00:06:53.881
+Pass in our arguments. The
+
+00:06:53.881 --> 00:06:56.683
+color will be yellow. Is filled will
+
+00:06:56.683 --> 00:07:00.523
+be true. The width will be seven.
+
+00:07:00.523 --> 00:07:03.523
+And the height will be
+
+00:07:03.523 --> 00:07:06.843
+eight. Let's print our triangle's color.
+
+00:07:06.843 --> 00:07:10.483
+Is it filled? Its width and its
+
+00:07:10.483 --> 00:07:14.641
+height.
+
+00:07:14.641 --> 00:07:18.123
+Our triangle is yellow. It's filled in.
+
+00:07:18.123 --> 00:07:20.923
+The width is 7 cm. The height
+
+00:07:20.923 --> 00:07:23.561
+is 8 cm. So that's how you
+
+00:07:23.561 --> 00:07:25.961
+can use the super function to reuse
+
+00:07:25.961 --> 00:07:28.123
+the constructor of a parent class. We
+
+00:07:28.123 --> 00:07:29.881
+don't need to manually assign each of
+
+00:07:29.881 --> 00:07:32.041
+these attributes within each of the children
+
+00:07:32.041 --> 00:07:33.961
+classes. We can do that in just
+
+00:07:33.961 --> 00:07:36.923
+one place. When we refer to super,
+
+00:07:36.923 --> 00:07:39.323
+imagine that we're replacing this with the
+
+00:07:39.323 --> 00:07:43.003
+parent class name such as shape.
+
+00:07:43.003 --> 00:07:44.041
+That might be a good way to
+
+00:07:44.041 --> 00:07:47.801
+think of it. Use the constructor
+
+00:07:47.801 --> 00:07:50.041
+of the parent class of shape and
+
+00:07:50.041 --> 00:07:53.163
+pass these arguments in. What you
+
+00:07:53.163 --> 00:07:54.843
+could do as well is extend the
+
+00:07:54.843 --> 00:07:57.083
+functionality of a method. So within our
+
+00:07:57.083 --> 00:08:00.123
+shape class, let's create a method
+
+00:08:00.123 --> 00:08:03.163
+of describe. We will describe
+
+00:08:03.163 --> 00:08:07.123
+the attributes of this shape. We will
+
+00:08:07.123 --> 00:08:10.203
+print use an fstring. When
+
+00:08:10.203 --> 00:08:11.961
+we want to describe our shape, let's
+
+00:08:11.961 --> 00:08:14.961
+say it is at a placeholder
+
+00:08:14.961 --> 00:08:17.721
+self doc color. What is the color
+
+00:08:17.721 --> 00:08:19.961
+of this shape? And is it filled
+
+00:08:19.961 --> 00:08:23.323
+or not? And add a placeholder.
+
+00:08:23.323 --> 00:08:27.603
+We'll use a turnary operator. Print
+
+00:08:27.603 --> 00:08:31.041
+filled. If self is
+
+00:08:31.041 --> 00:08:34.123
+filled is true else we
+
+00:08:34.123 --> 00:08:38.961
+will print not
+
+00:08:38.961 --> 00:08:41.801
+filled. Each of these types of shapes
+
+00:08:41.801 --> 00:08:44.443
+circle square and triangle will have access
+
+00:08:44.443 --> 00:08:47.561
+to a describe method. Let's attempt to
+
+00:08:47.561 --> 00:08:50.923
+use it. Take our circle.
+
+00:08:50.923 --> 00:08:54.683
+Use the describe method that's inherited.
+
+00:08:54.683 --> 00:08:58.603
+It is red and filled square.
+
+00:08:58.603 --> 00:09:02.523
+It is blue and not filled triangle.
+
+00:09:02.523 --> 00:09:05.721
+It is yellow and filled. So then
+
+00:09:05.721 --> 00:09:08.363
+we also have method overwriting. What if
+
+00:09:08.363 --> 00:09:10.843
+we create a similar method of describe
+
+00:09:10.843 --> 00:09:15.041
+within circle, square, and triangle? Let's do
+
+00:09:15.041 --> 00:09:18.123
+that. Define a
+
+00:09:18.123 --> 00:09:21.881
+describe method
+
+00:09:21.881 --> 00:09:25.163
+within our circle. Let's calculate the area.
+
+00:09:25.163 --> 00:09:27.083
+What's the area of the circle? I'll
+
+00:09:27.083 --> 00:09:30.483
+use an F string. It is a
+
+00:09:30.483 --> 00:09:33.483
+circle with an
+
+00:09:33.483 --> 00:09:36.443
+area of then we'll calculate the area
+
+00:09:36.443 --> 00:09:39.641
+given the radius. To calculate the
+
+00:09:39.641 --> 00:09:41.243
+area of a circle, we can take
+
+00:09:41.243 --> 00:09:43.561
+pi, I'll just say 3.14 just to
+
+00:09:43.561 --> 00:09:48.003
+keep it simple, times the radius squared
+
+00:09:48.003 --> 00:09:52.203
+self. Time self.raius.
+
+00:09:52.203 --> 00:09:53.561
+If I were to call the describe
+
+00:09:53.561 --> 00:09:56.203
+method, will we use the parents version
+
+00:09:56.203 --> 00:09:59.283
+of describe or the
+
+00:09:59.283 --> 00:10:02.683
+child? So let's take our circle
+
+00:10:02.683 --> 00:10:06.041
+use the describe method.
+
+00:10:06.041 --> 00:10:09.003
+The result it is a circle with
+
+00:10:09.003 --> 00:10:11.961
+an area of 78.5. I should really
+
+00:10:11.961 --> 00:10:15.403
+add centime squared after that.
+
+00:10:15.403 --> 00:10:18.443
+Cime squared. This
+
+00:10:18.443 --> 00:10:21.163
+is called method overwriting. If a child
+
+00:10:21.163 --> 00:10:24.203
+shares a similar method with a parent,
+
+00:10:24.203 --> 00:10:26.363
+you'll use the child's version and not
+
+00:10:26.363 --> 00:10:29.403
+the parents. This is method overriding. If
+
+00:10:29.403 --> 00:10:31.561
+you would like to extend the functionality
+
+00:10:31.561 --> 00:10:33.801
+of a method from a parent, you
+
+00:10:33.801 --> 00:10:36.283
+can use the super function. Not only
+
+00:10:36.283 --> 00:10:37.561
+do I want to use the describe
+
+00:10:37.561 --> 00:10:39.403
+method of the child, I would also
+
+00:10:39.403 --> 00:10:41.163
+like to use the describe method of
+
+00:10:41.163 --> 00:10:43.801
+the parent. So within this function we
+
+00:10:43.801 --> 00:10:47.163
+will use the super function access
+
+00:10:47.163 --> 00:10:50.283
+the describe method of the parent.
+
+00:10:50.283 --> 00:10:53.243
+What we're doing is extending the functionality
+
+00:10:53.243 --> 00:10:57.003
+of the describe method.
+
+00:10:57.003 --> 00:10:58.603
+It is a circle with an area
+
+00:10:58.603 --> 00:11:01.881
+of 78.5 cm squared. The circle
+
+00:11:01.881 --> 00:11:05.003
+is red and it's filled. Or you
+
+00:11:05.003 --> 00:11:09.003
+could change up the order.
+
+00:11:09.003 --> 00:11:11.483
+Let's use the parent classes describe method
+
+00:11:11.483 --> 00:11:13.483
+and extend the functionality with our own
+
+00:11:13.483 --> 00:11:16.603
+print statement. It is read
+
+00:11:16.603 --> 00:11:18.443
+and filled. It is a circle with
+
+00:11:18.443 --> 00:11:21.641
+an area of 78.5 cm squared. Let's
+
+00:11:21.641 --> 00:11:23.961
+finish this with the square and triangle
+
+00:11:23.961 --> 00:11:25.961
+classes. I'll copy what we have for
+
+00:11:25.961 --> 00:11:29.003
+the describe method within the circle class,
+
+00:11:29.003 --> 00:11:32.561
+but we'll make a different
+
+00:11:32.561 --> 00:11:35.561
+calculation. Describe the square. It is a
+
+00:11:35.561 --> 00:11:38.603
+square with an area of take
+
+00:11:38.603 --> 00:11:43.203
+self dowidth times
+
+00:11:43.203 --> 00:11:45.243
+self.width. The height and the width are
+
+00:11:45.243 --> 00:11:46.203
+going to be the same if it's
+
+00:11:46.203 --> 00:11:53.923
+a square. Then describe our
+
+00:11:53.923 --> 00:11:57.323
+triangle. It is a triangle
+
+00:11:57.323 --> 00:12:00.041
+with an area of width time height.
+
+00:12:00.041 --> 00:12:01.961
+We have a height in this case
+
+00:12:01.961 --> 00:12:04.763
+divided by two. We've already described our
+
+00:12:04.763 --> 00:12:08.363
+circle. Let's describe our square.
+
+00:12:08.363 --> 00:12:09.961
+It is a square with an area
+
+00:12:09.961 --> 00:12:12.683
+of 36 cm squared. It is blue
+
+00:12:12.683 --> 00:12:16.003
+and not filled. Let's describe our
+
+00:12:16.003 --> 00:12:18.283
+triangle. It is a triangle with an
+
+00:12:18.283 --> 00:12:21.323
+area of 28.0 cm squared. It is
+
+00:12:21.323 --> 00:12:24.363
+yellow and filled. All right, everybody.
+
+00:12:24.363 --> 00:12:26.283
+That is the super function. It's used
+
+00:12:26.283 --> 00:12:28.203
+in a child class to call the
+
+00:12:28.203 --> 00:12:30.683
+methods from a parent class, also known
+
+00:12:30.683 --> 00:12:33.003
+as the superass. It allows you to
+
+00:12:33.003 --> 00:12:36.443
+extend the functionality of the inherited methods
+
+00:12:36.443 --> 00:12:38.443
+within a child class. You could use
+
+00:12:38.443 --> 00:12:40.843
+it within a constructor to assign any
+
+00:12:40.843 --> 00:12:43.163
+attributes that all of its siblings have
+
+00:12:43.163 --> 00:12:45.801
+in common, such as color or if
+
+00:12:45.801 --> 00:12:48.041
+that shape is filled. When used within
+
+00:12:48.041 --> 00:12:50.523
+any other method, you can extend the
+
+00:12:50.523 --> 00:12:53.483
+functionality of that method. Not only are
+
+00:12:53.483 --> 00:12:55.483
+we printing this message from the parent,
+
+00:12:55.483 --> 00:12:57.881
+we're tacking on another print statement before
+
+00:12:57.881 --> 00:13:00.603
+that. And well everybody that is the
+
+00:13:00.603 --> 00:13:03.801
+super function in Python. What is
+
+00:13:03.801 --> 00:13:05.483
+going on everybody? So today I got
+
+00:13:05.483 --> 00:13:07.083
+to talk about polymorphism in Python. Polymorphism
+

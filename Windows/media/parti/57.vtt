@@ -1,0 +1,404 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.878
+about exception handling in Python. An exception
+
+00:00:00.878 --> 00:00:03.118
+is an event that interrupts the normal
+
+00:00:03.118 --> 00:00:04.958
+flow of a program. There are many
+
+00:00:04.958 --> 00:00:07.198
+different types of exceptions which include but
+
+00:00:07.198 --> 00:00:09.840
+are not limited to zero division error
+
+00:00:09.840 --> 00:00:11.760
+exceptions when you attempt to divide a
+
+00:00:11.760 --> 00:00:14.640
+number by zero. For example, 1 divided
+
+00:00:14.640 --> 00:00:17.358
+by 0. That would interrupt our program.
+
+00:00:17.358 --> 00:00:19.760
+We have a zero division error. Another
+
+00:00:19.760 --> 00:00:21.600
+is a type error. That's if we
+
+00:00:21.600 --> 00:00:23.680
+attempt to perform an operation of a
+
+00:00:23.680 --> 00:00:25.760
+value that's of the wrong data type.
+
+00:00:25.760 --> 00:00:28.600
+For example, one plus a string of
+
+00:00:28.600 --> 00:00:31.038
+one. That would give us a type
+
+00:00:31.038 --> 00:00:34.080
+error. unsupported operand for int and
+
+00:00:34.080 --> 00:00:36.720
+string. Value errors tend to happen when
+
+00:00:36.720 --> 00:00:38.320
+you attempt to type cast a value
+
+00:00:38.320 --> 00:00:40.320
+of the wrong data type. So let's
+
+00:00:40.320 --> 00:00:42.798
+say we attempt to type cast the
+
+00:00:42.798 --> 00:00:46.400
+word pizza as an integer.
+
+00:00:46.400 --> 00:00:48.400
+Well, pizza isn't a number. We have
+
+00:00:48.400 --> 00:00:51.358
+a value error invalid literal for int
+
+00:00:51.358 --> 00:00:54.480
+base with 10. Pizza. So exceptions
+
+00:00:54.480 --> 00:00:56.640
+will interrupt our program if they're not
+
+00:00:56.640 --> 00:00:58.798
+handled gracefully. And here's how we can
+
+00:00:58.798 --> 00:01:01.840
+do that. There's three steps. We can
+
+00:01:01.840 --> 00:01:04.878
+write a try, accept, and finally
+
+00:01:04.878 --> 00:01:07.840
+block. Any code that's dangerous where it
+
+00:01:07.840 --> 00:01:09.760
+could cause an error, you'll place within
+
+00:01:09.760 --> 00:01:12.400
+a try block. For example, anytime we
+
+00:01:12.400 --> 00:01:15.198
+accept user input, that is considered dangerous
+
+00:01:15.198 --> 00:01:16.878
+code because a user can type in
+
+00:01:16.878 --> 00:01:19.160
+anything. So, let's say we have a
+
+00:01:19.160 --> 00:01:22.160
+number. Number equals we
+
+00:01:22.160 --> 00:01:24.798
+will accept some user input. We will
+
+00:01:24.798 --> 00:01:28.640
+tell a user to enter a number.
+
+00:01:28.640 --> 00:01:30.160
+Then we're going to type cast it
+
+00:01:30.160 --> 00:01:34.000
+as an integer.
+
+00:01:34.000 --> 00:01:37.038
+Then I'm going to print 1
+
+00:01:37.038 --> 00:01:40.560
+/ whatever the user types in.
+
+00:01:40.560 --> 00:01:42.640
+If I were to type in zero,
+
+00:01:42.640 --> 00:01:45.600
+we get a zero division error. If
+
+00:01:45.600 --> 00:01:47.680
+I type in the word pizza, we
+
+00:01:47.680 --> 00:01:49.920
+get a value error. We would like
+
+00:01:49.920 --> 00:01:52.640
+to prevent our program from stopping. This
+
+00:01:52.640 --> 00:01:55.198
+code is considered dangerous. A user can
+
+00:01:55.198 --> 00:01:57.600
+really type in anything. So, we're going
+
+00:01:57.600 --> 00:02:00.198
+to surround this code within a try
+
+00:02:00.198 --> 00:02:03.840
+block. We'll type try colon
+
+00:02:03.840 --> 00:02:06.480
+and then indent any code underneath it.
+
+00:02:06.480 --> 00:02:08.720
+We're going to try this code. If
+
+00:02:08.720 --> 00:02:10.720
+an exception happens, we will move on
+
+00:02:10.720 --> 00:02:13.760
+to step two. Subsequently, following the try
+
+00:02:13.760 --> 00:02:16.840
+block, we will add an accept
+
+00:02:16.840 --> 00:02:18.958
+block. If we run into one of
+
+00:02:18.958 --> 00:02:22.160
+these exceptions, we can execute some alternative
+
+00:02:22.160 --> 00:02:25.680
+code. For example, a zero division error.
+
+00:02:25.680 --> 00:02:27.440
+If somebody attempts to divide a number
+
+00:02:27.440 --> 00:02:29.600
+by zero, we can take a different
+
+00:02:29.600 --> 00:02:32.000
+course of action. Instead of our program
+
+00:02:32.000 --> 00:02:36.038
+crashing and coming to a halt, let's
+
+00:02:36.038 --> 00:02:39.440
+print you can't
+
+00:02:39.440 --> 00:02:43.000
+divide by zero.
+
+00:02:43.000 --> 00:02:46.240
+Idiot. Let's attempt to divide by zero.
+
+00:02:46.240 --> 00:02:49.358
+Enter a number zero. You can't
+
+00:02:49.358 --> 00:02:52.480
+divide by zero, idiot. We have gracefully
+
+00:02:52.480 --> 00:02:55.600
+handled this exception. So now let's say
+
+00:02:55.600 --> 00:02:57.680
+somebody types in the word pizza when
+
+00:02:57.680 --> 00:03:00.000
+we're asking for a number. Well, we
+
+00:03:00.000 --> 00:03:02.320
+have a value error. Well, we can
+
+00:03:02.320 --> 00:03:05.038
+chain accept blocks. If we encounter a
+
+00:03:05.038 --> 00:03:08.320
+value error, let's add an accept
+
+00:03:08.320 --> 00:03:11.878
+block for that. Accept value
+
+00:03:11.878 --> 00:03:15.320
+error. We're going to
+
+00:03:15.320 --> 00:03:20.680
+print enter only numbers.
+
+00:03:20.680 --> 00:03:23.118
+Please enter a number. I'll type in
+
+00:03:23.118 --> 00:03:26.118
+the word pizza. Enter only numbers,
+
+00:03:26.118 --> 00:03:29.038
+please. That's good. We're not interrupting our
+
+00:03:29.038 --> 00:03:31.198
+program. Now, what you may see some
+
+00:03:31.198 --> 00:03:32.958
+people do is they will just catch
+
+00:03:32.958 --> 00:03:37.320
+all exceptions. Except
+
+00:03:37.320 --> 00:03:40.198
+exception. Now, this is actually considered bad
+
+00:03:40.198 --> 00:03:43.680
+practice. Exception will catch all exceptions.
+
+00:03:43.680 --> 00:03:46.640
+However, it's too broad of a clause.
+
+00:03:46.640 --> 00:03:48.480
+It's good practice to tell the user
+
+00:03:48.480 --> 00:03:51.278
+what went wrong exactly. If we resort
+
+00:03:51.278 --> 00:03:53.920
+to just catching all exceptions, you may
+
+00:03:53.920 --> 00:03:57.118
+see an error message such as something
+
+00:03:57.118 --> 00:04:00.198
+went wrong. I'm looking at you,
+
+00:04:00.198 --> 00:04:02.480
+Microsoft. We want to tell the user
+
+00:04:02.480 --> 00:04:05.038
+what went wrong exactly. I would only
+
+00:04:05.038 --> 00:04:07.520
+catch all exceptions as a last resort.
+
+00:04:07.520 --> 00:04:09.358
+First, let's try and tell the user
+
+00:04:09.358 --> 00:04:12.560
+what went wrong exactly. So, I'm
+
+00:04:12.560 --> 00:04:16.240
+going to undo all this code.
+
+00:04:16.240 --> 00:04:18.560
+If there's an exception that occurs, it's
+
+00:04:18.560 --> 00:04:20.240
+not a zero division error and it's
+
+00:04:20.240 --> 00:04:22.480
+not a value error, then we can
+
+00:04:22.480 --> 00:04:24.320
+add that catch all where we catch
+
+00:04:24.320 --> 00:04:27.520
+any unseen exceptions. Now, lastly,
+
+00:04:27.520 --> 00:04:29.920
+we have the finally block. The finally
+
+00:04:29.920 --> 00:04:32.958
+block always executes regardless if there's
+
+00:04:32.958 --> 00:04:35.600
+an exception or not. It's usually used
+
+00:04:35.600 --> 00:04:37.038
+for any sort of cleanup that you
+
+00:04:37.038 --> 00:04:38.878
+need to do, such as if you're
+
+00:04:38.878 --> 00:04:41.278
+handling files. You may try and open
+
+00:04:41.278 --> 00:04:43.198
+a file and then you want to
+
+00:04:43.198 --> 00:04:44.640
+be sure to close that file when
+
+00:04:44.640 --> 00:04:46.160
+you're done with it. that would be
+
+00:04:46.160 --> 00:04:48.798
+handled within the finally block. But we'll
+
+00:04:48.798 --> 00:04:50.400
+get to file handling pretty soon in
+
+00:04:50.400 --> 00:04:52.720
+the next topic. So just for the
+
+00:04:52.720 --> 00:04:56.160
+time being, I'm going to print do
+
+00:04:56.160 --> 00:04:59.520
+some cleanup here.
+
+00:04:59.520 --> 00:05:02.160
+All right, let's test this. Enter a
+
+00:05:02.160 --> 00:05:05.680
+number. I'm going to divide by zero.
+
+00:05:05.680 --> 00:05:07.920
+You can't divide by zero. And we
+
+00:05:07.920 --> 00:05:10.958
+still execute the finally block.
+
+00:05:10.958 --> 00:05:14.080
+Enter a number. I'll enter in one.
+
+00:05:14.080 --> 00:05:17.118
+1 / 1 is 1 and we
+
+00:05:17.118 --> 00:05:20.160
+still execute that finally block. The finally
+
+00:05:20.160 --> 00:05:21.760
+block will be more useful in future
+
+00:05:21.760 --> 00:05:23.600
+videos. All you need to know is
+
+00:05:23.600 --> 00:05:26.240
+that it always executes regardless if there's
+
+00:05:26.240 --> 00:05:28.560
+an exception or not. All right, everybody.
+
+00:05:28.560 --> 00:05:31.038
+So, that's exception handling. An exception is
+
+00:05:31.038 --> 00:05:32.958
+an event that interrupts the normal flow
+
+00:05:32.958 --> 00:05:34.640
+of a program. There are many different
+
+00:05:34.640 --> 00:05:36.958
+types of exceptions. You can always look
+
+00:05:36.958 --> 00:05:39.278
+under the official Python documentation for an
+
+00:05:39.278 --> 00:05:42.320
+extensive list. And well everybody that's exception
+
+00:05:42.320 --> 00:05:45.440
+handling in Python. Hey, what's going
+
+00:05:45.440 --> 00:05:46.958
+on everybody? Today I'm going to show
+
+00:05:46.958 --> 00:05:48.667
+you how we can handle basic file
+

@@ -1,0 +1,458 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.053
+you how we can handle basic file
+
+00:00:00.053 --> 00:00:02.691
+detection using Python. This topic is the
+
+00:00:02.691 --> 00:00:04.853
+first of many involving a minieries on
+
+00:00:04.853 --> 00:00:07.413
+file handling using Python. First we'll need
+
+00:00:07.413 --> 00:00:09.493
+to cover file detection. Before we read
+
+00:00:09.493 --> 00:00:11.733
+and write files to work with files
+
+00:00:11.733 --> 00:00:14.611
+using Python, we will import the OS
+
+00:00:14.611 --> 00:00:17.653
+module. OS means operating system.
+
+00:00:17.653 --> 00:00:19.573
+This module provides a way for Python
+
+00:00:19.573 --> 00:00:22.451
+programs to interact with the operating system.
+
+00:00:22.451 --> 00:00:24.371
+Be sure to import the OS module
+
+00:00:24.371 --> 00:00:27.413
+at the top. For my demonstration, within
+
+00:00:27.413 --> 00:00:29.573
+my project folder, I'm going to create
+
+00:00:29.573 --> 00:00:32.691
+a new file, new file.
+
+00:00:32.691 --> 00:00:34.853
+I will name this file test. And
+
+00:00:34.853 --> 00:00:36.933
+this will be a plain text file.
+
+00:00:36.933 --> 00:00:39.933
+It will have the file extension of
+
+00:00:39.933 --> 00:00:42.371
+.txt. This file really doesn't need to
+
+00:00:42.371 --> 00:00:43.893
+say anything. I'm just going to type
+
+00:00:43.893 --> 00:00:47.333
+I like pizza because I do.
+
+00:00:47.333 --> 00:00:49.413
+The context doesn't matter. We're not going
+
+00:00:49.413 --> 00:00:51.813
+to be reading files in this video.
+
+00:00:51.813 --> 00:00:53.733
+For convenience, I'm going to assign a
+
+00:00:53.733 --> 00:00:56.773
+variable of file path. This
+
+00:00:56.773 --> 00:00:59.493
+will be a string. For file detection,
+
+00:00:59.493 --> 00:01:01.413
+we can either use a relative file
+
+00:01:01.413 --> 00:01:04.053
+path or an absolute file path. We'll
+
+00:01:04.053 --> 00:01:07.093
+cover relative file paths first. These two
+
+00:01:07.093 --> 00:01:09.093
+files are right next to each other.
+
+00:01:09.093 --> 00:01:11.413
+My main Python file and my test
+
+00:01:11.413 --> 00:01:13.893
+file. If we're using a relative file
+
+00:01:13.893 --> 00:01:15.733
+path, I only need the file name,
+
+00:01:15.733 --> 00:01:19.291
+including the extension
+
+00:01:19.291 --> 00:01:21.893
+test.txt. We'll be passing in the string
+
+00:01:21.893 --> 00:01:24.531
+of file path as an argument. To
+
+00:01:24.531 --> 00:01:26.211
+check to see if this file exists,
+
+00:01:26.211 --> 00:01:28.853
+I will use an if statement. If
+
+00:01:28.853 --> 00:01:32.131
+access the OS module access
+
+00:01:32.131 --> 00:01:35.413
+the path, there is a built-in method
+
+00:01:35.413 --> 00:01:38.531
+of exists. We'll pass in
+
+00:01:38.531 --> 00:01:41.333
+our file path as the argument. This
+
+00:01:41.333 --> 00:01:44.211
+method returns a boolean value of true
+
+00:01:44.211 --> 00:01:47.653
+or false if this file exists.
+
+00:01:47.653 --> 00:01:51.573
+So if this file does exist, test.txt,
+
+00:01:51.573 --> 00:01:54.691
+let's print the following. I'll use
+
+00:01:54.691 --> 00:01:57.773
+an fstring. The
+
+00:01:57.773 --> 00:02:01.013
+location I'll add a placeholder
+
+00:02:01.013 --> 00:02:04.131
+exists. I
+
+00:02:04.131 --> 00:02:06.573
+will place my file path within that
+
+00:02:06.573 --> 00:02:09.413
+placeholder and I'll surround it with single
+
+00:02:09.413 --> 00:02:12.291
+quotes to make it look nice. If
+
+00:02:12.291 --> 00:02:15.291
+this method returns true, do
+
+00:02:15.291 --> 00:02:18.531
+this else we'll do something else.
+
+00:02:18.531 --> 00:02:22.493
+I will print that
+
+00:02:22.493 --> 00:02:26.291
+location doesn't exist.
+
+00:02:26.291 --> 00:02:30.211
+All right, let's see what happens.
+
+00:02:30.211 --> 00:02:34.131
+The location test.txt txt exists.
+
+00:02:34.131 --> 00:02:35.493
+Now, what if I get the extension
+
+00:02:35.493 --> 00:02:37.973
+wrong? Let's say that I'm looking for
+
+00:02:37.973 --> 00:02:41.053
+a PDF, but it's really a txt
+
+00:02:41.053 --> 00:02:44.933
+file. Well, that location doesn't exist.
+
+00:02:44.933 --> 00:02:45.813
+You do have to be sure to
+
+00:02:45.813 --> 00:02:49.493
+get the file extension correct.
+
+00:02:49.493 --> 00:02:51.371
+What if this file was in a
+
+00:02:51.371 --> 00:02:54.131
+folder within my Python project? I will
+
+00:02:54.131 --> 00:02:57.253
+create a new directory. I
+
+00:02:57.253 --> 00:03:00.291
+will name this directory stuff.
+
+00:03:00.291 --> 00:03:02.053
+Then I will place my test file
+
+00:03:02.053 --> 00:03:05.173
+within the stuff folder. PyCharm
+
+00:03:05.173 --> 00:03:07.253
+wants me to refactor my code because
+
+00:03:07.253 --> 00:03:09.333
+the location changed. I'm not going to
+
+00:03:09.333 --> 00:03:11.173
+do that. I'm going to be sure
+
+00:03:11.173 --> 00:03:14.013
+that this box is unchecked and press
+
+00:03:14.013 --> 00:03:16.853
+refactor. We're using a relative file path.
+
+00:03:16.853 --> 00:03:18.611
+That test file is no longer next
+
+00:03:18.611 --> 00:03:20.813
+to my main Python file. Here's what
+
+00:03:20.813 --> 00:03:24.253
+happens. That location doesn't
+
+00:03:24.253 --> 00:03:27.173
+exist. With our relative file path, we'll
+
+00:03:27.173 --> 00:03:29.493
+have to navigate to our stuff folder.
+
+00:03:29.493 --> 00:03:32.531
+then find the test file. So preceding
+
+00:03:32.531 --> 00:03:35.013
+this file name, I will access the
+
+00:03:35.013 --> 00:03:38.053
+stuff folder stuff/ the name of
+
+00:03:38.053 --> 00:03:41.093
+the file test.txt.
+
+00:03:41.093 --> 00:03:43.173
+And now we can locate that file.
+
+00:03:43.173 --> 00:03:46.493
+The location stuff/est
+
+00:03:46.493 --> 00:03:49.653
+exists. When working with relative file paths,
+
+00:03:49.653 --> 00:03:50.773
+you may need to open up a
+
+00:03:50.773 --> 00:03:53.973
+folder, then find your file.
+
+00:03:53.973 --> 00:03:56.173
+You also could work with absolute file
+
+00:03:56.173 --> 00:03:59.253
+paths. So for this demonstration on
+
+00:03:59.253 --> 00:04:01.093
+my desktop I'm going to create a
+
+00:04:01.093 --> 00:04:05.053
+new file new text
+
+00:04:05.053 --> 00:04:08.853
+document test.
+
+00:04:08.853 --> 00:04:10.013
+If I were to look at the
+
+00:04:10.013 --> 00:04:13.253
+properties this is a txt file a
+
+00:04:13.253 --> 00:04:16.531
+text document. I'm going to copy
+
+00:04:16.531 --> 00:04:20.053
+the location
+
+00:04:20.053 --> 00:04:22.053
+within my file path. I will paste
+
+00:04:22.053 --> 00:04:23.813
+it. Then list the name of the
+
+00:04:23.813 --> 00:04:27.573
+file test.txt.
+
+00:04:27.573 --> 00:04:30.053
+This is an absolute file path. One
+
+00:04:30.053 --> 00:04:32.611
+problem we're running into when working with
+
+00:04:32.611 --> 00:04:35.493
+strings, a backslash does serve as an
+
+00:04:35.493 --> 00:04:37.973
+escape sequence. Python thinks we're trying to
+
+00:04:37.973 --> 00:04:40.611
+print a tab character. We can solve
+
+00:04:40.611 --> 00:04:43.973
+this with double backslashes
+
+00:04:43.973 --> 00:04:47.451
+or we could use a forward
+
+00:04:47.451 --> 00:04:50.451
+slash. Either one works. All right, let's
+
+00:04:50.451 --> 00:04:53.773
+see if that file exists. That
+
+00:04:53.773 --> 00:04:56.773
+does. the location of that absolute file
+
+00:04:56.773 --> 00:04:59.653
+path does exist. If I were to
+
+00:04:59.653 --> 00:05:01.973
+get the extension wrong, let's say this
+
+00:05:01.973 --> 00:05:05.093
+is a PDF,
+
+00:05:05.093 --> 00:05:08.773
+well, that location doesn't exist.
+
+00:05:08.773 --> 00:05:10.371
+There is a built-in method of is
+
+00:05:10.371 --> 00:05:11.733
+file to check to see if that
+
+00:05:11.733 --> 00:05:13.493
+file is in fact a file and
+
+00:05:13.493 --> 00:05:17.051
+not a directory. Let's add the
+
+00:05:17.051 --> 00:05:20.211
+following. After we detect this file, we'll
+
+00:05:20.211 --> 00:05:24.333
+write a nested if statement. If
+
+00:05:24.333 --> 00:05:28.413
+Oos.path dot is
+
+00:05:28.413 --> 00:05:30.853
+file then pass in our file path
+
+00:05:30.853 --> 00:05:33.893
+as an argument. If this file is
+
+00:05:33.893 --> 00:05:35.773
+in fact a file and not a
+
+00:05:35.773 --> 00:05:38.933
+directory, I will print
+
+00:05:38.933 --> 00:05:42.333
+that is a
+
+00:05:42.333 --> 00:05:45.493
+file. The location of that absolute file
+
+00:05:45.493 --> 00:05:48.611
+path does exist. That is a file.
+
+00:05:48.611 --> 00:05:50.371
+What if it was a directory, a
+
+00:05:50.371 --> 00:05:53.573
+folder? I'm going to delete this. Go
+
+00:05:53.573 --> 00:05:57.013
+to new folder.
+
+00:05:57.013 --> 00:06:00.253
+I will name this folder
+
+00:06:00.253 --> 00:06:02.291
+test. To check to see if a
+
+00:06:02.291 --> 00:06:04.451
+location is a directory, let's add an
+
+00:06:04.451 --> 00:06:09.371
+else- if statement. Else if
+
+00:06:09.371 --> 00:06:12.451
+ospath dot is dur
+
+00:06:12.451 --> 00:06:15.813
+meaning is directory. This is a method.
+
+00:06:15.813 --> 00:06:18.531
+We'll pass in our file path. If
+
+00:06:18.531 --> 00:06:21.573
+this is a directory, a folder,
+
+00:06:21.573 --> 00:06:24.573
+I will print that is
+
+00:06:24.573 --> 00:06:27.573
+a directory. Let's
+
+00:06:27.573 --> 00:06:31.013
+run this again. That location doesn't exist.
+
+00:06:31.013 --> 00:06:31.893
+Oh, we have to get rid of
+
+00:06:31.893 --> 00:06:35.013
+the file extension. It is not
+
+00:06:35.013 --> 00:06:38.013
+a plain text
+
+00:06:38.013 --> 00:06:41.093
+file. The location of that absolute file
+
+00:06:41.093 --> 00:06:44.211
+path exists. That is a directory,
+
+00:06:44.211 --> 00:06:47.573
+a folder. All right, everybody.
+
+00:06:47.573 --> 00:06:50.051
+That's basic file detection. In the next
+
+00:06:50.051 --> 00:06:51.653
+few videos, we're going to be reading
+
+00:06:51.653 --> 00:06:54.051
+and writing files. And well everybody, that
+
+00:06:54.051 --> 00:06:54.300
+is basic file detection using Python.
+

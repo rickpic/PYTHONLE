@@ -1,0 +1,353 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.807
+Python. Hey everybody. So today I'm going
+
+00:00:01.807 --> 00:00:04.767
+to explain match case statements in Python.
+
+00:00:04.767 --> 00:00:07.167
+If you're familiar with other programming languages,
+
+00:00:07.167 --> 00:00:09.327
+this is also known as a switch.
+
+00:00:09.327 --> 00:00:12.127
+Match case statements are alternatives to using
+
+00:00:12.127 --> 00:00:15.485
+many else if statements.
+
+00:00:15.485 --> 00:00:18.447
+We execute some code if a value
+
+00:00:18.447 --> 00:00:20.767
+matches a case. The benefits of using
+
+00:00:20.767 --> 00:00:22.767
+a match case statement is that they're
+
+00:00:22.767 --> 00:00:25.327
+cleaner and the syntax is more readable.
+
+00:00:25.327 --> 00:00:27.327
+In this sample program, I have a
+
+00:00:27.327 --> 00:00:30.447
+function. There is one parameter, a day.
+
+00:00:30.447 --> 00:00:32.687
+Day will be a number, ideally a
+
+00:00:32.687 --> 00:00:35.087
+number 1 through 7. Depending on this
+
+00:00:35.087 --> 00:00:37.645
+number, we'll return a string corresponding to
+
+00:00:37.645 --> 00:00:40.127
+the day of the week. If day
+
+00:00:40.127 --> 00:00:45.725
+equals 1, then it is Sunday.
+
+00:00:45.725 --> 00:00:47.967
+two, it is Monday all the way
+
+00:00:47.967 --> 00:00:51.367
+up to 7 where it will be
+
+00:00:51.367 --> 00:00:53.967
+Saturday. I do have an else clause
+
+00:00:53.967 --> 00:00:55.767
+if we pass in something that's not
+
+00:00:55.767 --> 00:00:59.327
+valid like pizza.
+
+00:00:59.327 --> 00:01:01.167
+Pizza is not a day, but it
+
+00:01:01.167 --> 00:01:03.565
+really should be not a valid day.
+
+00:01:03.565 --> 00:01:06.127
+A cleaner and more readable alternative is
+
+00:01:06.127 --> 00:01:08.767
+to use a match case statement instead
+
+00:01:08.767 --> 00:01:12.287
+of many else if statements. Here's how.
+
+00:01:12.287 --> 00:01:13.807
+I'm going to take my if and
+
+00:01:13.807 --> 00:01:16.767
+many else if statements and enclose them
+
+00:01:16.767 --> 00:01:20.087
+within a match case.
+
+00:01:20.087 --> 00:01:23.247
+Match case. The case is
+
+00:01:23.247 --> 00:01:25.405
+going to be the value we're examining.
+
+00:01:25.405 --> 00:01:28.405
+The case will be day
+
+00:01:28.405 --> 00:01:31.327
+colon. We're going to examine our value
+
+00:01:31.327 --> 00:01:35.087
+of day against matching cases.
+
+00:01:35.087 --> 00:01:38.767
+We're going to replace if day equals
+
+00:01:38.767 --> 00:01:41.847
+with the following. just simply
+
+00:01:41.847 --> 00:01:44.047
+case. So let's do that with each
+
+00:01:44.047 --> 00:01:55.207
+of these
+
+00:01:55.207 --> 00:01:57.967
+statements. If you have an else clause,
+
+00:01:57.967 --> 00:01:59.967
+you're instead going to have a case
+
+00:01:59.967 --> 00:02:03.087
+of underscore. An underscore in
+
+00:02:03.087 --> 00:02:04.967
+a match case statement is a wild
+
+00:02:04.967 --> 00:02:07.967
+card. We will perform this case if
+
+00:02:07.967 --> 00:02:10.607
+there are no matching cases. This case
+
+00:02:10.607 --> 00:02:13.485
+would function as the else statement. Here's
+
+00:02:13.485 --> 00:02:15.807
+what we're working with. Now, if I
+
+00:02:15.807 --> 00:02:17.645
+pass in one and return the day
+
+00:02:17.645 --> 00:02:20.807
+of the week, we would get
+
+00:02:20.807 --> 00:02:24.405
+Sunday. 2 would be Monday.
+
+00:02:24.405 --> 00:02:27.847
+3 Tuesday.
+
+00:02:27.847 --> 00:02:31.007
+7 is Saturday. And then let's try
+
+00:02:31.007 --> 00:02:34.127
+that day of pizza.
+
+00:02:34.127 --> 00:02:36.207
+That is not a valid day. A
+
+00:02:36.207 --> 00:02:38.927
+match case statement is an alternative to
+
+00:02:38.927 --> 00:02:41.247
+using many else if statements. I find
+
+00:02:41.247 --> 00:02:42.847
+this much easier to read than the
+
+00:02:42.847 --> 00:02:45.607
+many else if statements. Both would technically
+
+00:02:45.607 --> 00:02:49.007
+function. Let's go over a second example.
+
+00:02:49.007 --> 00:02:52.565
+We will create a function of is
+
+00:02:52.565 --> 00:02:54.687
+weekend. We have to pass in a
+
+00:02:54.687 --> 00:02:56.927
+day. This time our day is going
+
+00:02:56.927 --> 00:03:00.527
+to be a string such as Monday.
+
+00:03:00.527 --> 00:03:02.527
+The value for each case instead of
+
+00:03:02.527 --> 00:03:03.725
+a number is going to be a
+
+00:03:03.725 --> 00:03:07.167
+string. If our day
+
+00:03:07.167 --> 00:03:10.927
+matches a case of Sunday, let's return
+
+00:03:10.927 --> 00:03:13.807
+how about a boolean of true. We're
+
+00:03:13.807 --> 00:03:16.447
+checking to see if it's the weekend.
+
+00:03:16.447 --> 00:03:18.767
+If our day is equal to a
+
+00:03:18.767 --> 00:03:21.807
+case of Monday, then we
+
+00:03:21.807 --> 00:03:24.847
+will return false. Let's do this with
+
+00:03:24.847 --> 00:03:26.927
+the other days. I'm going to fast
+
+00:03:26.927 --> 00:03:46.047
+forward the video.
+
+00:03:46.047 --> 00:03:47.887
+We will call the function of is
+
+00:03:47.887 --> 00:03:49.807
+weekend then pass in a day of
+
+00:03:49.807 --> 00:03:52.927
+the week such as Monday. So
+
+00:03:52.927 --> 00:03:56.047
+is Sunday the weekend? That
+
+00:03:56.047 --> 00:03:59.405
+is true. Monday
+
+00:03:59.405 --> 00:04:02.887
+that is false.
+
+00:04:02.887 --> 00:04:05.725
+Saturday. That is true. And we do
+
+00:04:05.725 --> 00:04:07.247
+have a wild card case. If there
+
+00:04:07.247 --> 00:04:10.527
+are no matches, is pizza a
+
+00:04:10.527 --> 00:04:13.405
+day of the weekend? That is false.
+
+00:04:13.405 --> 00:04:14.687
+There is a way we can modify
+
+00:04:14.687 --> 00:04:16.767
+this match case, too. We tend to
+
+00:04:16.767 --> 00:04:18.927
+be repeating ourselves a lot. The days
+
+00:04:18.927 --> 00:04:22.047
+Monday through Friday all return false.
+
+00:04:22.047 --> 00:04:23.725
+We're going to use the or logical
+
+00:04:23.725 --> 00:04:26.367
+operator, which is represented with a vertical
+
+00:04:26.367 --> 00:04:29.405
+bar. If the case
+
+00:04:29.405 --> 00:04:32.485
+of Saturday or
+
+00:04:32.485 --> 00:04:35.565
+Sunday return true.
+
+00:04:35.565 --> 00:04:40.725
+If the case is Monday or
+
+00:04:40.725 --> 00:04:43.967
+Tuesday, we can get rid of that.
+
+00:04:43.967 --> 00:04:48.645
+or
+
+00:04:48.645 --> 00:04:54.807
+Wednesday or
+
+00:04:54.807 --> 00:05:00.007
+Thursday or
+
+00:05:00.007 --> 00:05:03.047
+Friday then we will return
+
+00:05:03.047 --> 00:05:05.927
+false. We can keep our wild card
+
+00:05:05.927 --> 00:05:09.207
+case. So is
+
+00:05:09.207 --> 00:05:12.207
+Saturday part of the weekend that is
+
+00:05:12.207 --> 00:05:15.927
+true. is Monday
+
+00:05:15.927 --> 00:05:20.007
+false Sunday
+
+00:05:20.007 --> 00:05:24.405
+true Friday
+
+00:05:24.405 --> 00:05:28.047
+false and pizza
+
+00:05:28.047 --> 00:05:29.967
+we have our wild card case that
+
+00:05:29.967 --> 00:05:32.607
+gives us false. All right everybody so
+
+00:05:32.607 --> 00:05:35.087
+those are match case statements. They're similar
+
+00:05:35.087 --> 00:05:37.887
+to switches in other programming languages. They're
+
+00:05:37.887 --> 00:05:40.047
+an alternative to using many else if
+
+00:05:40.047 --> 00:05:43.167
+statements. We execute some code if a
+
+00:05:43.167 --> 00:05:46.207
+value matches a case. The benefits
+
+00:05:46.207 --> 00:05:47.887
+is that the code is cleaner and
+
+00:05:47.887 --> 00:05:50.287
+the syntax is more readable. And well
+
+00:05:50.287 --> 00:05:55.127
+everybody, those are match case statements in
+
+00:05:55.127 --> 00:05:56.033
+Python. Hello friends, it's me again. Today
+

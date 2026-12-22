@@ -1,0 +1,503 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.087
+got to talk about the property decorator
+
+00:00:01.087 --> 00:00:03.887
+in Python. The property decorator allows us
+
+00:00:03.887 --> 00:00:06.287
+to define a method as a property.
+
+00:00:06.287 --> 00:00:07.887
+We can access it like it's an
+
+00:00:07.887 --> 00:00:10.127
+attribute. One of the benefits is that
+
+00:00:10.127 --> 00:00:13.087
+when reading, writing, or deleting attributes, we
+
+00:00:13.087 --> 00:00:16.047
+can add additional logic. The property decorator
+
+00:00:16.047 --> 00:00:18.287
+gives us a getter method to read,
+
+00:00:18.287 --> 00:00:20.127
+a setter method to write, and a
+
+00:00:20.127 --> 00:00:22.525
+deleter method to delete when working with
+
+00:00:22.525 --> 00:00:24.845
+attributes. In this example, we'll create a
+
+00:00:24.845 --> 00:00:27.887
+class of rectangle. We
+
+00:00:27.887 --> 00:00:31.327
+need a constructor. Let's define that.
+
+00:00:31.327 --> 00:00:33.967
+When constructing a rectangle object, we will
+
+00:00:33.967 --> 00:00:37.327
+need a width and a height.
+
+00:00:37.327 --> 00:00:40.605
+We will assign the attribute of width
+
+00:00:40.605 --> 00:00:42.685
+equal to the width that we receive
+
+00:00:42.685 --> 00:00:45.925
+when constructing this object.
+
+00:00:45.925 --> 00:00:49.087
+Self.height equals height.
+
+00:00:49.087 --> 00:00:52.287
+Let's construct a rectangle object. rectangle
+
+00:00:52.287 --> 00:00:55.967
+equals rectangle.
+
+00:00:55.967 --> 00:00:57.407
+We need to pass in a width
+
+00:00:57.407 --> 00:01:00.685
+and a height. Then I will print
+
+00:01:00.685 --> 00:01:04.047
+my rectangle's width rectangle.width
+
+00:01:04.047 --> 00:01:08.487
+and the height.
+
+00:01:08.487 --> 00:01:11.087
+Rectangle.height. With my rectangle, the width is
+
+00:01:11.087 --> 00:01:13.407
+three, the height is four. Using the
+
+00:01:13.407 --> 00:01:16.207
+property decorator, when reading these attributes of
+
+00:01:16.207 --> 00:01:18.365
+width or height, I can write some
+
+00:01:18.365 --> 00:01:21.007
+additional logic. Let's say that when accessing
+
+00:01:21.007 --> 00:01:22.685
+the width or the height, I would
+
+00:01:22.685 --> 00:01:24.845
+like to display one digit after the
+
+00:01:24.845 --> 00:01:27.887
+decimal, then add centimeters. Here's one
+
+00:01:27.887 --> 00:01:29.807
+way in which I can do that.
+
+00:01:29.807 --> 00:01:31.647
+For each of these attributes, I'm going
+
+00:01:31.647 --> 00:01:33.647
+to create a method. We will define
+
+00:01:33.647 --> 00:01:36.887
+a method of width, no parameters besides
+
+00:01:36.887 --> 00:01:40.685
+self. For now, I'll write pass
+
+00:01:40.685 --> 00:01:43.967
+and define height.
+
+00:01:43.967 --> 00:01:46.207
+Preceding each of these methods, I will
+
+00:01:46.207 --> 00:01:49.327
+use the property decorator. So
+
+00:01:49.327 --> 00:01:52.365
+at property now
+
+00:01:52.365 --> 00:01:54.525
+when accessing the width or the height
+
+00:01:54.525 --> 00:01:56.445
+we'll be returned with whatever is within
+
+00:01:56.445 --> 00:01:59.487
+these methods of width and height. But
+
+00:01:59.487 --> 00:02:00.685
+there's one change we're going to make
+
+00:02:00.685 --> 00:02:03.247
+to these attributes. We'll set these attributes
+
+00:02:03.247 --> 00:02:05.407
+to be private. Prefix each of these
+
+00:02:05.407 --> 00:02:08.925
+attributes with an underscore.
+
+00:02:08.925 --> 00:02:11.167
+This tells you and other developers that
+
+00:02:11.167 --> 00:02:14.047
+these attributes, they're meant to be protected.
+
+00:02:14.047 --> 00:02:16.287
+They're internal. We shouldn't access the width
+
+00:02:16.287 --> 00:02:18.727
+or the height directly outside of this
+
+00:02:18.727 --> 00:02:21.887
+class. Technically, we could. I will access
+
+00:02:21.887 --> 00:02:25.407
+the internal version of width and height.
+
+00:02:25.407 --> 00:02:26.925
+We get three and four, but we
+
+00:02:26.925 --> 00:02:28.845
+do have a warning. Access to a
+
+00:02:28.845 --> 00:02:31.647
+protected member width of a class. That
+
+00:02:31.647 --> 00:02:33.887
+applies to height as well. Our width
+
+00:02:33.887 --> 00:02:35.407
+and our height are only meant to
+
+00:02:35.407 --> 00:02:37.567
+be used inside of this class. If
+
+00:02:37.567 --> 00:02:38.685
+we need to get the width and
+
+00:02:38.685 --> 00:02:40.845
+the height, we will do so through
+
+00:02:40.845 --> 00:02:43.567
+these getter methods provided by the property
+
+00:02:43.567 --> 00:02:46.845
+decorator. So when accessing the width, let's
+
+00:02:46.845 --> 00:02:49.925
+return an
+
+00:02:49.925 --> 00:02:53.807
+fstring I will access self dot
+
+00:02:53.807 --> 00:02:56.967
+private width add a format
+
+00:02:56.967 --> 00:03:00.647
+specifier to display one digit after the
+
+00:03:00.647 --> 00:03:03.967
+decimal.1f followed by centimeters.
+
+00:03:03.967 --> 00:03:05.845
+We'll do this with the height as
+
+00:03:05.845 --> 00:03:11.765
+well. We will return self.private
+
+00:03:11.765 --> 00:03:14.365
+height. So now when we access the
+
+00:03:14.365 --> 00:03:17.407
+width or the height we will
+
+00:03:17.407 --> 00:03:19.887
+do so using these getter methods. If
+
+00:03:19.887 --> 00:03:21.647
+I access these private width and height
+
+00:03:21.647 --> 00:03:24.647
+attributes
+
+00:03:24.647 --> 00:03:27.487
+instead again they will be three and
+
+00:03:27.487 --> 00:03:29.807
+four. It's kind of like they're raw.
+
+00:03:29.807 --> 00:03:31.407
+These attributes are meant to be used
+
+00:03:31.407 --> 00:03:33.887
+internally inside of the class. So that's
+
+00:03:33.887 --> 00:03:35.807
+the point of a getter method. We
+
+00:03:35.807 --> 00:03:38.207
+can add additional logic when reading one
+
+00:03:38.207 --> 00:03:40.365
+of these attributes when we try to
+
+00:03:40.365 --> 00:03:42.845
+get them. We can also add setter
+
+00:03:42.845 --> 00:03:44.525
+methods if we would like to set
+
+00:03:44.525 --> 00:03:48.127
+or write these attributes. Here's how.
+
+00:03:48.127 --> 00:03:49.727
+Let's take our width. We will create
+
+00:03:49.727 --> 00:03:53.525
+a decorator of at width
+
+00:03:53.525 --> 00:03:56.207
+setter. When attempting to set the width,
+
+00:03:56.207 --> 00:03:57.967
+we will do so using this method.
+
+00:03:57.967 --> 00:03:59.845
+We will define our method name of
+
+00:03:59.845 --> 00:04:02.925
+width. We will have one parameter, a
+
+00:04:02.925 --> 00:04:05.807
+new width. We don't want the parameter
+
+00:04:05.807 --> 00:04:07.247
+name to be the same as the
+
+00:04:07.247 --> 00:04:09.087
+method name. That's why we're naming it
+
+00:04:09.087 --> 00:04:12.127
+something different. When setting
+
+00:04:12.127 --> 00:04:14.365
+the width, let's check to see if
+
+00:04:14.365 --> 00:04:17.925
+the new width is greater than
+
+00:04:17.925 --> 00:04:21.887
+zero. If so, we will take self.private
+
+00:04:21.887 --> 00:04:25.287
+width equals our new
+
+00:04:25.287 --> 00:04:28.925
+width. Else, let's print something.
+
+00:04:28.925 --> 00:04:32.445
+Let's print width
+
+00:04:32.445 --> 00:04:36.887
+must be greater than
+
+00:04:36.887 --> 00:04:42.407
+zero. And let's do this with the
+
+00:04:42.407 --> 00:04:46.567
+height. Heights setter define
+
+00:04:46.567 --> 00:04:50.087
+height. Pass in a new
+
+00:04:50.087 --> 00:04:52.845
+height. If our new height is greater
+
+00:04:52.845 --> 00:04:56.407
+than zero, assign self.private
+
+00:04:56.407 --> 00:04:59.567
+height equals the new height.
+
+00:04:59.567 --> 00:05:04.087
+Else print height must be greater than
+
+00:05:04.087 --> 00:05:06.525
+zero. Before printing the width and the
+
+00:05:06.525 --> 00:05:09.887
+height, let's take our rectangles
+
+00:05:09.887 --> 00:05:11.807
+width, set it to be zero. Then
+
+00:05:11.807 --> 00:05:14.845
+see what happens. Well, we get
+
+00:05:14.845 --> 00:05:17.685
+that message width must be greater than
+
+00:05:17.685 --> 00:05:19.967
+zero. If I were to set width
+
+00:05:19.967 --> 00:05:23.167
+to be five. Well, that does work.
+
+00:05:23.167 --> 00:05:25.567
+Our width is now five. Let's change
+
+00:05:25.567 --> 00:05:29.525
+the height.
+
+00:05:29.525 --> 00:05:31.647
+Rectangle. I will set this to be
+
+00:05:31.647 --> 00:05:34.765
+-1. height must be greater
+
+00:05:34.765 --> 00:05:37.487
+than zero and the height hasn't changed.
+
+00:05:37.487 --> 00:05:40.567
+What about six? Six does
+
+00:05:40.567 --> 00:05:43.487
+work. When using these setter methods, we
+
+00:05:43.487 --> 00:05:46.445
+can add additional logic when writing or
+
+00:05:46.445 --> 00:05:49.087
+changing one of these attributes. These are
+
+00:05:49.087 --> 00:05:51.807
+setter methods. Now, if you need to
+
+00:05:51.807 --> 00:05:54.967
+delete an attribute, here's
+
+00:05:54.967 --> 00:05:57.967
+how. There is a delete keyword. We
+
+00:05:57.967 --> 00:06:01.007
+will delete our rectangle's width
+
+00:06:01.007 --> 00:06:03.647
+and delete our rectangle's height. In this
+
+00:06:03.647 --> 00:06:05.247
+series, we really won't be using the
+
+00:06:05.247 --> 00:06:07.087
+delete keyword, but you should still know
+
+00:06:07.087 --> 00:06:09.887
+that it exists. So, we will create
+
+00:06:09.887 --> 00:06:13.327
+a deleter method at
+
+00:06:13.327 --> 00:06:15.167
+take one of the attributes. In this
+
+00:06:15.167 --> 00:06:18.247
+example, width. We will create a deleter
+
+00:06:18.247 --> 00:06:21.887
+method. The method name will be width.
+
+00:06:21.887 --> 00:06:24.845
+The name of the attribute. There will
+
+00:06:24.845 --> 00:06:28.207
+be no parameters besides self.
+
+00:06:28.207 --> 00:06:31.647
+We will delete self.private
+
+00:06:31.647 --> 00:06:34.925
+private width. Then let's print something
+
+00:06:34.925 --> 00:06:38.845
+just to confirm that this was deleted.
+
+00:06:38.845 --> 00:06:41.967
+Width has been deleted.
+
+00:06:41.967 --> 00:06:45.727
+Same thing applies to height.
+
+00:06:45.727 --> 00:06:49.287
+Take the attribute of height.
+
+00:06:49.287 --> 00:06:52.525
+Define height. Delete
+
+00:06:52.525 --> 00:06:55.605
+private
+
+00:06:55.605 --> 00:07:01.567
+height. Height has been deleted.
+
+00:07:01.567 --> 00:07:03.727
+When deleting our width or our height,
+
+00:07:03.727 --> 00:07:06.365
+we get that confirmation message. Width has
+
+00:07:06.365 --> 00:07:09.727
+been deleted and height has been deleted.
+
+00:07:09.727 --> 00:07:11.007
+All right, everybody. So that is the
+
+00:07:11.007 --> 00:07:13.807
+property decorator. We can define a method
+
+00:07:13.807 --> 00:07:16.207
+as a property. Meaning it can be
+
+00:07:16.207 --> 00:07:18.525
+accessed as if it was an attribute.
+
+00:07:18.525 --> 00:07:19.967
+One of the benefits is that we
+
+00:07:19.967 --> 00:07:22.685
+can add additional logic when we read,
+
+00:07:22.685 --> 00:07:26.127
+write, or delete attributes. The property decorator
+
+00:07:26.127 --> 00:07:28.127
+gives us a getter, setter, and deleter
+
+00:07:28.127 --> 00:07:31.327
+method. Getter methods to read, setter
+
+00:07:31.327 --> 00:07:34.525
+methods to write and deleter methods to
+
+00:07:34.525 --> 00:07:36.765
+delete. And well everybody that is the
+
+00:07:36.765 --> 00:07:39.967
+property decorator in Python.
+
+00:07:39.967 --> 00:07:41.887
+What is going on everybody? So today
+
+00:07:41.887 --> 00:07:42.217
+I got to talk about decorators in
+

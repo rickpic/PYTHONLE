@@ -1,0 +1,401 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.837
+using Python. We will import the
+
+00:00:01.837 --> 00:00:04.475
+date time module. This allows us to
+
+00:00:04.475 --> 00:00:06.395
+work with dates and times using our
+
+00:00:06.395 --> 00:00:09.277
+system clock, our computer's clock. This video
+
+00:00:09.277 --> 00:00:11.677
+serves as more of an introduction. To
+
+00:00:11.677 --> 00:00:13.757
+create a date object, we will assign
+
+00:00:13.757 --> 00:00:15.757
+an object of date. Let me zoom
+
+00:00:15.757 --> 00:00:18.715
+in a little bit. We will access
+
+00:00:18.715 --> 00:00:22.475
+the datetime module. Call the date method.
+
+00:00:22.475 --> 00:00:24.157
+Within the date method, we will pass
+
+00:00:24.157 --> 00:00:26.795
+in the following arguments. A year of
+
+00:00:26.795 --> 00:00:29.235
+our choosing. So for me, I'll say
+
+00:00:29.235 --> 00:00:32.315
+2025, a month, one corresponds
+
+00:00:32.315 --> 00:00:35.437
+to January. These are numeric months. And
+
+00:00:35.437 --> 00:00:37.517
+a day, a day of the month.
+
+00:00:37.517 --> 00:00:40.555
+I will say the second. If
+
+00:00:40.555 --> 00:00:43.437
+I was to print the state object,
+
+00:00:43.437 --> 00:00:46.437
+here's what it outputs. The year is
+
+00:00:46.437 --> 00:00:50.077
+2025, January 2nd.
+
+00:00:50.077 --> 00:00:52.555
+to get the date right now. Let's
+
+00:00:52.555 --> 00:00:55.277
+say today. This will return a date
+
+00:00:55.277 --> 00:00:58.395
+object that represents today.
+
+00:00:58.395 --> 00:01:01.757
+Access the date time module. Access
+
+00:01:01.757 --> 00:01:04.875
+the class of date. Then call the
+
+00:01:04.875 --> 00:01:07.795
+today method to return the date of
+
+00:01:07.795 --> 00:01:11.037
+today. Let's print today. Currently,
+
+00:01:11.037 --> 00:01:14.517
+I'm recording this video July 14th,
+
+00:01:14.517 --> 00:01:16.715
+2024. For me, that is the result
+
+00:01:16.715 --> 00:01:18.555
+of my today object when I print
+
+00:01:18.555 --> 00:01:21.597
+it. Now we'll work with time. I
+
+00:01:21.597 --> 00:01:24.157
+will create a time object. Access the
+
+00:01:24.157 --> 00:01:27.475
+datetime module. Call the time
+
+00:01:27.475 --> 00:01:30.157
+method. We have to pass in hours,
+
+00:01:30.157 --> 00:01:32.795
+minutes, and then seconds. So for the
+
+00:01:32.795 --> 00:01:35.917
+hour, let's say 12, 30,
+
+00:01:35.917 --> 00:01:38.795
+and 0 seconds. I will print the
+
+00:01:38.795 --> 00:01:43.357
+current time. It is 12:30.
+
+00:01:43.357 --> 00:01:45.517
+Now to get the time right now
+
+00:01:45.517 --> 00:01:48.315
+on our system clock I will create
+
+00:01:48.315 --> 00:01:51.315
+a datetime object of now
+
+00:01:51.315 --> 00:01:54.395
+equals access the datetime module
+
+00:01:54.395 --> 00:01:56.635
+now within the datetime module there is
+
+00:01:56.635 --> 00:01:59.437
+a datetime class we have to access
+
+00:01:59.437 --> 00:02:01.757
+we will access that I know it
+
+00:02:01.757 --> 00:02:05.437
+looks kind of silly datetimed datetime
+
+00:02:05.437 --> 00:02:08.315
+dot the now method so we're accessing
+
+00:02:08.315 --> 00:02:11.037
+the datetime module there is a built-in
+
+00:02:11.037 --> 00:02:13.997
+datetime class we have access. Then within
+
+00:02:13.997 --> 00:02:17.277
+that class, there's a now method.
+
+00:02:17.277 --> 00:02:19.757
+What is the time right now according
+
+00:02:19.757 --> 00:02:22.957
+to my system clock? This returns a
+
+00:02:22.957 --> 00:02:26.117
+date and a time. July 14th,
+
+00:02:26.117 --> 00:02:29.157
+2024. It is just after 9:00
+
+00:02:29.157 --> 00:02:31.677
+a.m. We can format the appearance of
+
+00:02:31.677 --> 00:02:34.957
+the string. Here's how.
+
+00:02:34.957 --> 00:02:37.757
+I'm going to reassign our datetime object
+
+00:02:37.757 --> 00:02:40.795
+of now. Our
+
+00:02:40.795 --> 00:02:43.837
+datetime object has a string format
+
+00:02:43.837 --> 00:02:46.997
+time method strf
+
+00:02:46.997 --> 00:02:49.475
+time. We're going to pass in a
+
+00:02:49.475 --> 00:02:52.875
+string and include some format specifiers.
+
+00:02:52.875 --> 00:02:54.157
+Let's say I would like to display
+
+00:02:54.157 --> 00:02:56.315
+the hour first. I'm going to add
+
+00:02:56.315 --> 00:02:59.437
+a percent. These format specifiers you
+
+00:02:59.437 --> 00:03:02.357
+can find according to the datetime documentation
+
+00:03:02.357 --> 00:03:05.757
+online. So I will display the hours.
+
+00:03:05.757 --> 00:03:08.757
+That would be percent
+
+00:03:08.757 --> 00:03:12.437
+H, percent M for
+
+00:03:12.437 --> 00:03:15.757
+minutes, percent S for seconds.
+
+00:03:15.757 --> 00:03:18.875
+Let's see what we're working with.
+
+00:03:18.875 --> 00:03:21.037
+We have the hours, the minutes, and
+
+00:03:21.037 --> 00:03:23.277
+the seconds. I will separate each of
+
+00:03:23.277 --> 00:03:26.677
+these with a
+
+00:03:26.677 --> 00:03:29.757
+colon. That's better.
+
+00:03:29.757 --> 00:03:31.757
+Now I'll add the date. I'll start
+
+00:03:31.757 --> 00:03:33.677
+with the month. I will add a
+
+00:03:33.677 --> 00:03:37.157
+format specifier of lowercase
+
+00:03:37.157 --> 00:03:40.795
+M then the day a format specifier
+
+00:03:40.795 --> 00:03:44.715
+of D then the year format specifier
+
+00:03:44.715 --> 00:03:48.277
+capital Y here's the
+
+00:03:48.277 --> 00:03:50.795
+result we have the month the day
+
+00:03:50.795 --> 00:03:53.437
+and the year I'll add a dash
+
+00:03:53.437 --> 00:03:57.635
+to separate
+
+00:03:57.635 --> 00:04:00.635
+these better or if you prefer the
+
+00:04:00.635 --> 00:04:02.715
+day first rather than the We can
+
+00:04:02.715 --> 00:04:05.757
+switch this around. It
+
+00:04:05.757 --> 00:04:07.117
+depends on how you read dates in
+
+00:04:07.117 --> 00:04:09.037
+your country. Now, we're going to cover
+
+00:04:09.037 --> 00:04:11.197
+an exercise. We're going to see if
+
+00:04:11.197 --> 00:04:13.677
+the current date and time has passed
+
+00:04:13.677 --> 00:04:16.395
+a target date and time. So, we
+
+00:04:16.395 --> 00:04:18.997
+are going to create a target date
+
+00:04:18.997 --> 00:04:22.157
+time equals
+
+00:04:22.157 --> 00:04:25.277
+access the datetime module. We
+
+00:04:25.277 --> 00:04:28.475
+will create a new date time.
+
+00:04:28.475 --> 00:04:29.757
+So now we have to pass in
+
+00:04:29.757 --> 00:04:32.957
+a date and a time.
+
+00:04:32.957 --> 00:04:34.795
+For my date time, let's say it's
+
+00:04:34.795 --> 00:04:36.395
+something far into the future like the
+
+00:04:36.395 --> 00:04:39.475
+year 2030, January
+
+00:04:39.475 --> 00:04:42.117
+2nd. For the hour, it will be
+
+00:04:42.117 --> 00:04:45.117
+12 30 and 1
+
+00:04:45.117 --> 00:04:47.437
+second. I'm going to get the time
+
+00:04:47.437 --> 00:04:50.437
+right now which I will name
+
+00:04:50.437 --> 00:04:53.957
+current datetime
+
+00:04:53.957 --> 00:04:57.757
+equals access the datetime module
+
+00:04:57.757 --> 00:05:00.957
+access the datetime class call the now
+
+00:05:00.957 --> 00:05:02.875
+method to return the current date and
+
+00:05:02.875 --> 00:05:06.157
+time right now
+
+00:05:06.157 --> 00:05:07.917
+using an if statement I will see
+
+00:05:07.917 --> 00:05:11.677
+if our target date time
+
+00:05:11.677 --> 00:05:15.395
+is less than the current date
+
+00:05:15.395 --> 00:05:18.715
+time. Have we already passed this date?
+
+00:05:18.715 --> 00:05:21.037
+If our target date is less than
+
+00:05:21.037 --> 00:05:23.517
+the current date, that means this date
+
+00:05:23.517 --> 00:05:26.475
+and time has already passed. I will
+
+00:05:26.475 --> 00:05:29.555
+print the following if that's the case.
+
+00:05:29.555 --> 00:05:34.957
+Target date has passed.
+
+00:05:34.957 --> 00:05:39.235
+else I will
+
+00:05:39.235 --> 00:05:42.957
+print target date
+
+00:05:42.957 --> 00:05:46.077
+has not passed.
+
+00:05:46.077 --> 00:05:49.277
+Here's the result. Target date
+
+00:05:49.277 --> 00:05:51.677
+has not passed. What if I set
+
+00:05:51.677 --> 00:05:54.837
+the target date to the year
+
+00:05:54.837 --> 00:05:57.715
+2020? Well, then the target date has
+
+00:05:57.715 --> 00:05:59.677
+passed. So, that's how we can check
+
+00:05:59.677 --> 00:06:01.277
+to see if a date and time
+
+00:06:01.277 --> 00:06:04.635
+has already passed. Has it elapsed?
+
+00:06:04.635 --> 00:06:05.997
+All right, everybody. So, that is an
+
+00:06:05.997 --> 00:06:08.715
+introduction to working with dates and times
+
+00:06:08.715 --> 00:06:11.837
+using Python. All right, everybody. So,
+
+00:06:11.837 --> 00:06:13.517
+in today's video, we're going to create
+
+00:06:13.517 --> 00:06:13.617
+a working alarm clock using [Music]
+

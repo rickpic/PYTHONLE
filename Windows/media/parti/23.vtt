@@ -1,0 +1,521 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.012
+there you have it, everybody. Those are
+
+00:00:01.012 --> 00:00:05.813
+2D collections in Python.
+
+00:00:05.813 --> 00:00:07.893
+Hello again everybody. So today we're going
+
+00:00:07.893 --> 00:00:10.293
+to create a quiz game in Python.
+
+00:00:10.293 --> 00:00:12.293
+Let's declare all of the different collections
+
+00:00:12.293 --> 00:00:14.613
+and variables that we'll need. First we
+
+00:00:14.613 --> 00:00:18.533
+will need a tuple of questions,
+
+00:00:18.533 --> 00:00:21.813
+a 2D tuple of options.
+
+00:00:21.813 --> 00:00:24.052
+My quiz will have five questions, but
+
+00:00:24.052 --> 00:00:29.132
+you can add more or less
+
+00:00:29.132 --> 00:00:34.293
+questions. Then a tuple of answers.
+
+00:00:34.293 --> 00:00:37.413
+A list of guesses. We will
+
+00:00:37.413 --> 00:00:39.813
+be appending guesses to our list. That's
+
+00:00:39.813 --> 00:00:41.493
+why we're using a list rather than
+
+00:00:41.493 --> 00:00:44.613
+a tpple. A score variable, which
+
+00:00:44.613 --> 00:00:46.933
+I will set to be zero. Then
+
+00:00:46.933 --> 00:00:50.052
+question number. This variable will keep
+
+00:00:50.052 --> 00:00:52.373
+track of what number question we're on.
+
+00:00:52.373 --> 00:00:54.293
+All right, let's begin with our questions.
+
+00:00:54.293 --> 00:00:57.933
+I have
+
+00:00:57.933 --> 00:01:19.853
+five.
+
+00:01:19.853 --> 00:01:23.012
+Here are my questions. They're all science
+
+00:01:23.012 --> 00:01:25.493
+related. Feel free to choose your own.
+
+00:01:25.493 --> 00:01:27.333
+This is what I have. How many
+
+00:01:27.333 --> 00:01:30.052
+elements are in the periodic table? Which
+
+00:01:30.052 --> 00:01:32.373
+animal lays the largest eggs? What is
+
+00:01:32.373 --> 00:01:35.092
+the most abundant gas in Earth's atmosphere?
+
+00:01:35.092 --> 00:01:36.453
+How many bones are in the human
+
+00:01:36.453 --> 00:01:38.853
+body? Which planet in the solar system
+
+00:01:38.853 --> 00:01:41.413
+is the hottest? These are the questions,
+
+00:01:41.413 --> 00:01:44.373
+but we'll need options. Let's add four
+
+00:01:44.373 --> 00:01:46.773
+options for every question. That's why we're
+
+00:01:46.773 --> 00:01:50.453
+using a two-dimensional tpple. Each inner tpple
+
+00:01:50.453 --> 00:02:00.132
+will consist of four elements.
+
+00:02:00.132 --> 00:02:03.853
+They will be options A,
+
+00:02:03.853 --> 00:02:07.132
+B, C or
+
+00:02:07.132 --> 00:02:10.212
+D. Let's copy these elements then paste
+
+00:02:10.212 --> 00:02:13.853
+them within each
+
+00:02:13.853 --> 00:02:16.853
+tpple. This first element corresponds
+
+00:02:16.853 --> 00:02:19.253
+to my first question. How many elements
+
+00:02:19.253 --> 00:02:21.333
+are in the periodic table? I'll come
+
+00:02:21.333 --> 00:02:26.533
+up with some answers.
+
+00:02:26.533 --> 00:02:28.132
+I'll add some answers for the rest
+
+00:02:28.132 --> 00:02:56.613
+of these tpples, too.
+
+00:02:56.613 --> 00:03:00.132
+We have a tuple of correct answers.
+
+00:03:00.132 --> 00:03:03.693
+The orders are C,
+
+00:03:03.693 --> 00:03:07.533
+D, A,
+
+00:03:07.533 --> 00:03:10.533
+A, B. If you come up
+
+00:03:10.533 --> 00:03:12.773
+with your own options, your answers may
+
+00:03:12.773 --> 00:03:14.613
+be different. Now that we have all
+
+00:03:14.613 --> 00:03:16.773
+of our different collections and variables taken
+
+00:03:16.773 --> 00:03:20.293
+care of, let's display each question.
+
+00:03:20.293 --> 00:03:22.453
+I will iterate over our tpple of
+
+00:03:22.453 --> 00:03:26.293
+questions. They are iterable. For every question
+
+00:03:26.293 --> 00:03:29.413
+in questions,
+
+00:03:29.413 --> 00:03:32.973
+I'm going to print some decorative
+
+00:03:32.973 --> 00:03:36.693
+text. I think that's probably good.
+
+00:03:36.693 --> 00:03:39.893
+Then I will print each question we're
+
+00:03:39.893 --> 00:03:42.212
+iterating over. So let's see what we
+
+00:03:42.212 --> 00:03:45.573
+have so far.
+
+00:03:45.573 --> 00:03:48.853
+There's all five questions. After we display
+
+00:03:48.853 --> 00:03:51.453
+every question, I need to display every
+
+00:03:51.453 --> 00:03:55.092
+option for every option
+
+00:03:55.092 --> 00:03:58.853
+in options. Our options
+
+00:03:58.853 --> 00:04:02.293
+options is a 2D tuple.
+
+00:04:02.293 --> 00:04:05.573
+Let's add the index operator. The index
+
+00:04:05.573 --> 00:04:07.613
+is going to be our question number
+
+00:04:07.613 --> 00:04:10.853
+variable. It's a number. So at first
+
+00:04:10.853 --> 00:04:13.973
+we're accessing options at index of zero.
+
+00:04:13.973 --> 00:04:17.052
+Then 1 2 3 4
+
+00:04:17.052 --> 00:04:20.333
+5. We will print every
+
+00:04:20.333 --> 00:04:23.493
+option in options. Add a given
+
+00:04:23.493 --> 00:04:26.853
+row number. Let's test this.
+
+00:04:26.853 --> 00:04:29.413
+Okay, we have some options. But all
+
+00:04:29.413 --> 00:04:31.212
+of these options are for the first
+
+00:04:31.212 --> 00:04:33.813
+question. We will need to increment our
+
+00:04:33.813 --> 00:04:37.092
+question number. So let's do that.
+
+00:04:37.092 --> 00:04:40.092
+Maybe here.
+
+00:04:40.092 --> 00:04:46.493
+question number plus equals
+
+00:04:46.493 --> 00:04:49.813
+1. That is much better. Before
+
+00:04:49.813 --> 00:04:51.973
+iterating the question number, we will ask
+
+00:04:51.973 --> 00:04:55.293
+the user for a guess. Guess
+
+00:04:55.293 --> 00:04:58.813
+equals
+
+00:04:58.813 --> 00:05:02.172
+input
+
+00:05:02.172 --> 00:05:05.333
+enter A B
+
+00:05:05.333 --> 00:05:08.773
+C D.
+
+00:05:08.773 --> 00:05:10.373
+In case the user types in something
+
+00:05:10.373 --> 00:05:13.012
+that's lowercase, I will follow this input
+
+00:05:13.012 --> 00:05:15.012
+with the upper method to make the
+
+00:05:15.012 --> 00:05:18.132
+user input uppercase. We will take
+
+00:05:18.132 --> 00:05:21.132
+our list of
+
+00:05:21.132 --> 00:05:24.293
+guesses, use the append method,
+
+00:05:24.293 --> 00:05:27.293
+add our guess to that
+
+00:05:27.293 --> 00:05:30.293
+list. If our guess is
+
+00:05:30.293 --> 00:05:33.333
+equal to the answers
+
+00:05:33.333 --> 00:05:36.573
+tpple at index of question
+
+00:05:36.573 --> 00:05:38.853
+number that means the user guessed the
+
+00:05:38.853 --> 00:05:41.493
+right answer. Let's increase the user score.
+
+00:05:41.493 --> 00:05:44.613
+Sc score score plus equals 1. Then
+
+00:05:44.613 --> 00:05:48.893
+print the word correct.
+
+00:05:48.893 --> 00:05:52.893
+Correct. Else we will
+
+00:05:52.893 --> 00:05:57.333
+print incorrect.
+
+00:05:57.333 --> 00:06:01.693
+I'll use an
+
+00:06:01.693 --> 00:06:04.973
+fstring. Our answers at
+
+00:06:04.973 --> 00:06:08.493
+index of question
+
+00:06:08.493 --> 00:06:11.613
+number is the
+
+00:06:11.613 --> 00:06:14.693
+correct answer. All right, let's answer
+
+00:06:14.693 --> 00:06:18.653
+some of these
+
+00:06:18.653 --> 00:06:21.813
+questions. C. Correct. Which
+
+00:06:21.813 --> 00:06:25.333
+animal lays the largest eggs? Um, definitely
+
+00:06:25.333 --> 00:06:26.853
+the whale because the whale is the
+
+00:06:26.853 --> 00:06:30.212
+largest creature, right? Incorrect.
+
+00:06:30.212 --> 00:06:32.293
+D is the correct answer. What is
+
+00:06:32.293 --> 00:06:34.333
+the most abundant gas in Earth's atmosphere?
+
+00:06:34.333 --> 00:06:36.933
+Nitrogen. Correct. How many bones are in
+
+00:06:36.933 --> 00:06:39.893
+the human body? D. That is incorrect.
+
+00:06:39.893 --> 00:06:42.052
+A is the right answer. Which planet
+
+00:06:42.052 --> 00:06:44.132
+in the solar system is the hottest?
+
+00:06:44.132 --> 00:06:46.573
+Mercury, because it's closest to the sun,
+
+00:06:46.573 --> 00:06:49.733
+right? Wrong. Incorrect. B is the correct
+
+00:06:49.733 --> 00:06:52.253
+answer. We're keeping track of our answers
+
+00:06:52.253 --> 00:06:55.413
+successfully. Once we complete all the questions,
+
+00:06:55.413 --> 00:06:58.613
+let's print the results. I'm going to
+
+00:06:58.613 --> 00:07:01.813
+add some decorative text. Not necessary,
+
+00:07:01.813 --> 00:07:05.293
+but I think it would look
+
+00:07:05.293 --> 00:07:11.293
+cool. I will display the
+
+00:07:11.293 --> 00:07:13.813
+results. We will iterate over all of
+
+00:07:13.813 --> 00:07:17.613
+the answers and the
+
+00:07:17.613 --> 00:07:22.813
+guesses. Print
+
+00:07:22.813 --> 00:07:25.533
+answers. I'm going to set the ending
+
+00:07:25.533 --> 00:07:29.533
+character to be an empty
+
+00:07:29.533 --> 00:07:33.853
+string for every answer
+
+00:07:33.853 --> 00:07:38.333
+in answers.
+
+00:07:38.333 --> 00:07:41.573
+Print each answer. I
+
+00:07:41.573 --> 00:07:43.653
+will set the ending character to be
+
+00:07:43.653 --> 00:07:47.092
+a space to separate each answer.
+
+00:07:47.092 --> 00:07:50.052
+Then I'll add a new print line.
+
+00:07:50.052 --> 00:07:53.413
+Let's do this with guesses.
+
+00:07:53.413 --> 00:07:57.533
+Change answers to guesses for every
+
+00:07:57.533 --> 00:08:00.533
+guess. In guesses,
+
+00:08:00.533 --> 00:08:03.413
+print each guess. Okay, I'm going to
+
+00:08:03.413 --> 00:08:05.733
+run this again. I'm just going to
+
+00:08:05.733 --> 00:08:09.413
+make up some answers. A B C
+
+00:08:09.413 --> 00:08:12.853
+D A. Here are the correct answers.
+
+00:08:12.853 --> 00:08:15.012
+Here are the guesses. I guess none
+
+00:08:15.012 --> 00:08:16.933
+of them right. Then we will print
+
+00:08:16.933 --> 00:08:20.333
+a score. Score
+
+00:08:20.333 --> 00:08:23.853
+equals take our score divided
+
+00:08:23.853 --> 00:08:26.132
+by I'm going to use the length
+
+00:08:26.132 --> 00:08:29.653
+function. Then pass in our questions.
+
+00:08:29.653 --> 00:08:32.453
+How many elements are within our questions
+
+00:08:32.453 --> 00:08:34.933
+tuple then I will multiply all of
+
+00:08:34.933 --> 00:08:36.853
+this by 100 to give us a
+
+00:08:36.853 --> 00:08:40.453
+percentage. Then type cast this whole formula
+
+00:08:40.453 --> 00:08:43.573
+as an integer. So, we're basically
+
+00:08:43.573 --> 00:08:47.253
+just reassigning our score variable.
+
+00:08:47.253 --> 00:08:50.373
+Then, let's print using an fring,
+
+00:08:50.373 --> 00:08:54.052
+your score is
+
+00:08:54.052 --> 00:08:57.212
+our score variable. Then add
+
+00:08:57.212 --> 00:08:59.973
+percent. I'm going to intentionally get all
+
+00:08:59.973 --> 00:09:03.012
+the answers right. C
+
+00:09:03.012 --> 00:09:06.813
+D A
+
+00:09:06.813 --> 00:09:09.333
+B. Here are the answers. Here are
+
+00:09:09.333 --> 00:09:11.893
+your guesses. Your score is 100%. This
+
+00:09:11.893 --> 00:09:12.853
+time I'll try and get a few
+
+00:09:12.853 --> 00:09:18.012
+incorrect intentionally. C
+
+00:09:18.012 --> 00:09:21.333
+C. Your score is 20%.
+
+00:09:21.333 --> 00:09:23.012
+All right, everybody. Well, that is a
+
+00:09:23.012 --> 00:09:25.092
+quiz game. Feel free to add more
+
+00:09:25.092 --> 00:09:27.012
+or less questions or come up with
+
+00:09:27.012 --> 00:09:29.253
+your own questions. And that is a
+
+00:09:29.253 --> 00:09:32.733
+quiz game written in
+
+00:09:32.733 --> 00:09:33.750
+Python. Hey everybody. In today's video, I'm
+

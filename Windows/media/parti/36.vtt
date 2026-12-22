@@ -1,0 +1,647 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.315
+comprehensions in Python. A list comprehension is
+
+00:00:02.315 --> 00:00:04.877
+a concise way to create lists in
+
+00:00:04.877 --> 00:00:07.597
+Python. They're compact and easier to read
+
+00:00:07.597 --> 00:00:10.155
+than traditional loops. Basically, you have to
+
+00:00:10.155 --> 00:00:13.357
+follow this formula. For every value
+
+00:00:13.357 --> 00:00:15.437
+in something that's iterable, meaning you can
+
+00:00:15.437 --> 00:00:18.315
+loop through it, check some condition, then
+
+00:00:18.315 --> 00:00:20.315
+do this expression. So, let me give
+
+00:00:20.315 --> 00:00:22.475
+you an example with using a traditional
+
+00:00:22.475 --> 00:00:23.917
+loop. then you'll be able to see
+
+00:00:23.917 --> 00:00:26.155
+why a list comprehension is useful. We're
+
+00:00:26.155 --> 00:00:27.837
+going to create a list and double
+
+00:00:27.837 --> 00:00:30.877
+the numbers 1 through 10.
+
+00:00:30.877 --> 00:00:33.917
+Doubles equals an empty list.
+
+00:00:33.917 --> 00:00:36.797
+Using a traditional for loop, we will
+
+00:00:36.797 --> 00:00:39.877
+say for every value, let's say
+
+00:00:39.877 --> 00:00:43.037
+x in range 1
+
+00:00:43.037 --> 00:00:45.357
+through 11. Remember that in the range
+
+00:00:45.357 --> 00:00:48.077
+function, the second number is exclusive. This
+
+00:00:48.077 --> 00:00:49.917
+will give you the numbers 1 through
+
+00:00:49.917 --> 00:00:52.557
+10. For the first iteration, x is
+
+00:00:52.557 --> 00:00:54.957
+going to be 1, then two, 3,
+
+00:00:54.957 --> 00:00:56.637
+all the way up until 10. So,
+
+00:00:56.637 --> 00:01:00.077
+we'll iterate 10 times. During each iteration,
+
+00:01:00.077 --> 00:01:02.277
+I'm going to take my list of
+
+00:01:02.277 --> 00:01:05.517
+doubles, use the built-in append method,
+
+00:01:05.517 --> 00:01:09.277
+we will append x. During each iteration,
+
+00:01:09.277 --> 00:01:11.797
+that's going to be the value times
+
+00:01:11.797 --> 00:01:14.395
+two. So, if I were to print
+
+00:01:14.395 --> 00:01:18.637
+my list of doubles, here's the result.
+
+00:01:18.637 --> 00:01:20.957
+We have the numbers 1 through 10
+
+00:01:20.957 --> 00:01:23.597
+all doubled. 2 4 6 8 10
+
+00:01:23.597 --> 00:01:26.557
+12 14 16 18 20. So this
+
+00:01:26.557 --> 00:01:28.235
+is a lot to write. We can
+
+00:01:28.235 --> 00:01:30.637
+use a list comprehension to make this
+
+00:01:30.637 --> 00:01:33.277
+code more compact and easier to read.
+
+00:01:33.277 --> 00:01:35.677
+Here's how. We need a name for
+
+00:01:35.677 --> 00:01:38.475
+this list. Let's say doubles equals an
+
+00:01:38.475 --> 00:01:41.517
+empty list. Within our list, we'll follow
+
+00:01:41.517 --> 00:01:45.277
+this formula.
+
+00:01:45.277 --> 00:01:48.517
+We have an expression for value in
+
+00:01:48.517 --> 00:01:51.197
+iterable and optionally we can check a
+
+00:01:51.197 --> 00:01:53.517
+condition. We'll do this in exercises later
+
+00:01:53.517 --> 00:01:55.757
+on in this topic. We'll begin with
+
+00:01:55.757 --> 00:01:59.357
+for every value let's say x
+
+00:01:59.357 --> 00:02:02.395
+in our iterable. Our iterable is
+
+00:02:02.395 --> 00:02:05.437
+going to be a range 1
+
+00:02:05.437 --> 00:02:08.717
+through 10. Again for the first iteration
+
+00:02:08.717 --> 00:02:10.717
+x will be 1. Then the second
+
+00:02:10.717 --> 00:02:12.797
+iteration x will be two all the
+
+00:02:12.797 --> 00:02:15.437
+way up until 10. During each iteration,
+
+00:02:15.437 --> 00:02:16.877
+what would we like to do with
+
+00:02:16.877 --> 00:02:20.077
+x, our value? Let's take x,
+
+00:02:20.077 --> 00:02:23.597
+multiply it by two, and return it.
+
+00:02:23.597 --> 00:02:25.437
+Then, if I was to print my
+
+00:02:25.437 --> 00:02:28.557
+list of doubles, we have the
+
+00:02:28.557 --> 00:02:30.637
+numbers 2 4 6 8 10 12
+
+00:02:30.637 --> 00:02:33.757
+14 16 18 20. For every value
+
+00:02:33.757 --> 00:02:36.717
+in this iterable, do this. Multiply it
+
+00:02:36.717 --> 00:02:39.517
+by two. This is a list comprehension.
+
+00:02:39.517 --> 00:02:41.277
+It's a concise way to create lists
+
+00:02:41.277 --> 00:02:43.957
+in Python. We'll go over a few
+
+00:02:43.957 --> 00:02:46.797
+exercises. So this time we will triple
+
+00:02:46.797 --> 00:02:49.957
+each number. We'll create a list of
+
+00:02:49.957 --> 00:02:53.037
+triples equals let's say this time
+
+00:02:53.037 --> 00:02:56.117
+for every y in
+
+00:02:56.117 --> 00:02:58.957
+range 1 through 10. So we have
+
+00:02:58.957 --> 00:03:02.395
+to write 11 take y
+
+00:03:02.395 --> 00:03:05.517
+and multiply it by three. Then
+
+00:03:05.517 --> 00:03:08.557
+we will print our list of triples
+
+00:03:08.557 --> 00:03:10.877
+3 6 9 12 15 18 so
+
+00:03:10.877 --> 00:03:13.797
+on and so forth. Let's square each
+
+00:03:13.797 --> 00:03:17.197
+number. We'll create a list of squares
+
+00:03:17.197 --> 00:03:20.315
+for every Z in range
+
+00:03:20.315 --> 00:03:23.597
+1 through 10.
+
+00:03:23.597 --> 00:03:25.395
+To square a number, we take that
+
+00:03:25.395 --> 00:03:30.475
+number, multiply it by itself.
+
+00:03:30.475 --> 00:03:34.235
+So the numbers 1 through 10 squared
+
+00:03:34.235 --> 00:03:37.277
+is 1 4 9 16 15 36
+
+00:03:37.277 --> 00:03:40.557
+49 64 81 100. So 10
+
+00:03:40.557 --> 00:03:43.117
+* 10 is 100. Now we're going
+
+00:03:43.117 --> 00:03:46.077
+to work with strings. We'll create a
+
+00:03:46.077 --> 00:03:49.197
+list of fruits. Equals. Let's
+
+00:03:49.197 --> 00:03:50.557
+think of some fruit. These are all
+
+00:03:50.557 --> 00:03:53.717
+going to be strings. Apple,
+
+00:03:53.717 --> 00:03:56.957
+orange, banana,
+
+00:03:56.957 --> 00:03:59.837
+coconut. I'm going to take each string
+
+00:03:59.837 --> 00:04:02.797
+in this list and make it uppercase.
+
+00:04:02.797 --> 00:04:04.235
+We could assign this to a new
+
+00:04:04.235 --> 00:04:08.077
+list such as uppercase fruits
+
+00:04:08.077 --> 00:04:10.235
+or we can simply just reassign it.
+
+00:04:10.235 --> 00:04:12.757
+Just to keep it simple, I'll reassign
+
+00:04:12.757 --> 00:04:16.235
+it. So again, we're following this formula.
+
+00:04:16.235 --> 00:04:17.837
+I like to begin with the four
+
+00:04:17.837 --> 00:04:20.877
+value in iterable portion. For
+
+00:04:20.877 --> 00:04:23.997
+every fruit in our iterable
+
+00:04:23.997 --> 00:04:26.475
+of fruits, what do we want to
+
+00:04:26.475 --> 00:04:29.517
+do? Well, let's take each fruit.
+
+00:04:29.517 --> 00:04:31.677
+Take each fruit. Use the built-in upper
+
+00:04:31.677 --> 00:04:34.877
+method to make it uppercase. Then
+
+00:04:34.877 --> 00:04:38.235
+I'm going to print my list
+
+00:04:38.235 --> 00:04:41.277
+of fruits. Each string
+
+00:04:41.277 --> 00:04:44.235
+in this list is now all uppercase.
+
+00:04:44.235 --> 00:04:45.677
+You could even cut down on one
+
+00:04:45.677 --> 00:04:47.917
+of the steps. With our iterable of
+
+00:04:47.917 --> 00:04:54.117
+fruits, I will place this
+
+00:04:54.117 --> 00:04:57.117
+list. And this does work too. Although
+
+00:04:57.117 --> 00:04:58.475
+I do find this a little more
+
+00:04:58.475 --> 00:05:00.475
+difficult to read, but you can take
+
+00:05:00.475 --> 00:05:03.437
+either option. How about instead of making
+
+00:05:03.437 --> 00:05:06.315
+each string uppercase, we'll take the first
+
+00:05:06.315 --> 00:05:08.315
+letter of each string, then put it
+
+00:05:08.315 --> 00:05:11.597
+within a new list. So let's take
+
+00:05:11.597 --> 00:05:14.235
+each fruit at index of zero. That
+
+00:05:14.235 --> 00:05:16.395
+will give us the first letter. We'll
+
+00:05:16.395 --> 00:05:19.517
+place it within a new list of
+
+00:05:19.517 --> 00:05:22.597
+fruit chars, meaning
+
+00:05:22.597 --> 00:05:25.757
+characters. Here's the result. A O B
+
+00:05:25.757 --> 00:05:28.637
+C. For every fruit in our list
+
+00:05:28.637 --> 00:05:31.837
+of fruits, return the first character
+
+00:05:31.837 --> 00:05:35.475
+of each string. A O B
+
+00:05:35.475 --> 00:05:40.197
+C. Now we'll work with
+
+00:05:40.197 --> 00:05:42.637
+conditions. We'll create a list of numbers
+
+00:05:42.637 --> 00:05:45.837
+both negative and positive. numbers
+
+00:05:45.837 --> 00:05:49.437
+equals let's say 1 -2
+
+00:05:49.437 --> 00:05:53.475
+3 -4 5
+
+00:05:53.475 --> 00:05:56.475
+-6. We'll create a list comprehension to
+
+00:05:56.475 --> 00:05:58.235
+create a new list where all of
+
+00:05:58.235 --> 00:06:00.717
+the numbers are positive. Our new list
+
+00:06:00.717 --> 00:06:04.475
+will be positive nums equals
+
+00:06:04.475 --> 00:06:07.837
+we'll write a list comprehension for every
+
+00:06:07.837 --> 00:06:12.197
+let's say num in
+
+00:06:12.197 --> 00:06:15.517
+numbers we'll write a condition
+
+00:06:15.517 --> 00:06:18.677
+return this number if our
+
+00:06:18.677 --> 00:06:21.395
+num is greater than or equal to
+
+00:06:21.395 --> 00:06:24.395
+zero. We do need an expression
+
+00:06:24.395 --> 00:06:27.357
+if we're not modifying each value. we
+
+00:06:27.357 --> 00:06:30.517
+can just return the value of
+
+00:06:30.517 --> 00:06:33.517
+num. During this exercise, we're more focused
+
+00:06:33.517 --> 00:06:35.837
+on the if condition rather than the
+
+00:06:35.837 --> 00:06:39.037
+expression. If our value of num meets
+
+00:06:39.037 --> 00:06:41.597
+this condition, simply return it and place
+
+00:06:41.597 --> 00:06:45.037
+it within this new list. Let's print
+
+00:06:45.037 --> 00:06:48.475
+our list of positive numbers.
+
+00:06:48.475 --> 00:06:51.517
+And we have 135.
+
+00:06:51.517 --> 00:06:53.277
+Let's do this with negative numbers. I'll
+
+00:06:53.277 --> 00:06:54.957
+just copy what we have and change
+
+00:06:54.957 --> 00:06:57.357
+a few things around. This list will
+
+00:06:57.357 --> 00:07:00.437
+be negative numbers. Negative
+
+00:07:00.437 --> 00:07:03.677
+nums. For every num in numbers,
+
+00:07:03.677 --> 00:07:05.917
+check this condition. Check to see if
+
+00:07:05.917 --> 00:07:08.637
+num is less than zero. If so,
+
+00:07:08.637 --> 00:07:11.517
+return that number. Let's print our list
+
+00:07:11.517 --> 00:07:15.957
+of negative numbers. -2, -4,
+
+00:07:15.957 --> 00:07:18.077
+-6. Let's check to see if there's
+
+00:07:18.077 --> 00:07:21.637
+any even numbers. Even
+
+00:07:21.637 --> 00:07:24.757
+nums equals for every
+
+00:07:24.757 --> 00:07:27.757
+num in numbers check to
+
+00:07:27.757 --> 00:07:30.797
+see if our num is
+
+00:07:30.797 --> 00:07:32.475
+divisible by two. And we can do
+
+00:07:32.475 --> 00:07:35.197
+that with the modulus operator followed by
+
+00:07:35.197 --> 00:07:37.677
+two. The modulus operator will give you
+
+00:07:37.677 --> 00:07:39.997
+the remainder of any division. If our
+
+00:07:39.997 --> 00:07:43.117
+number is even, number modulus 2 will
+
+00:07:43.117 --> 00:07:45.997
+equal zero. If it's even, this is
+
+00:07:45.997 --> 00:07:47.917
+going to equal zero. If it's odd,
+
+00:07:47.917 --> 00:07:49.917
+it's going to be one. We're not
+
+00:07:49.917 --> 00:07:52.077
+modifying our value. We're just going to
+
+00:07:52.077 --> 00:07:55.517
+return our number.
+
+00:07:55.517 --> 00:07:58.395
+Our list of even numbers should be
+
+00:07:58.395 --> 00:08:01.437
+-2, -4, -6.
+
+00:08:01.437 --> 00:08:03.557
+Let me add one more value. Let's
+
+00:08:03.557 --> 00:08:06.917
+add positive 8
+
+00:08:06.917 --> 00:08:10.637
+-24 -6 pos 8.
+
+00:08:10.637 --> 00:08:14.117
+Maybe we'll add one more.
+
+00:08:14.117 --> 00:08:17.597
+-7. Okay, let's find any odd numbers.
+
+00:08:17.597 --> 00:08:19.917
+Let's copy this line of code. Replace
+
+00:08:19.917 --> 00:08:23.517
+even numbers with odd numbers.
+
+00:08:23.517 --> 00:08:26.717
+If num modulus 2 is equal
+
+00:08:26.717 --> 00:08:29.917
+to 1, that means that number doesn't
+
+00:08:29.917 --> 00:08:32.315
+divide by two evenly, then we'll print
+
+00:08:32.315 --> 00:08:35.837
+our odd numbers. 1
+
+00:08:35.837 --> 00:08:38.637
+3 5 - 7. All these numbers
+
+00:08:38.637 --> 00:08:42.597
+are odd. Here's the last
+
+00:08:42.597 --> 00:08:48.235
+exercise. We'll create a list of grades.
+
+00:08:48.235 --> 00:08:49.917
+We'll create a new list of any
+
+00:08:49.917 --> 00:08:52.475
+grades that are considered passing, meaning they
+
+00:08:52.475 --> 00:08:55.117
+scored 60 or above. So, let's say
+
+00:08:55.117 --> 00:08:58.077
+one student has a grade of 85,
+
+00:08:58.077 --> 00:09:01.395
+another with a 42,
+
+00:09:01.395 --> 00:09:05.797
+79, 90,
+
+00:09:05.797 --> 00:09:09.517
+56, 61,
+
+00:09:09.517 --> 00:09:12.637
+let's say 30. I will create
+
+00:09:12.637 --> 00:09:16.917
+a new list of passing grades.
+
+00:09:16.917 --> 00:09:20.475
+Equals again follow this formula
+
+00:09:20.475 --> 00:09:23.557
+for every grade in
+
+00:09:23.557 --> 00:09:26.877
+grades. Check our condition. If
+
+00:09:26.877 --> 00:09:29.997
+our grade is greater than or equal
+
+00:09:29.997 --> 00:09:33.037
+to 60, we will return
+
+00:09:33.037 --> 00:09:36.717
+the current grade.
+
+00:09:36.717 --> 00:09:39.917
+Then let's print our list of passing
+
+00:09:39.917 --> 00:09:43.277
+grades. That will give us 85,
+
+00:09:43.277 --> 00:09:46.315
+79, 90, and 61. All
+
+00:09:46.315 --> 00:09:48.797
+of these grades are greater than or
+
+00:09:48.797 --> 00:09:51.437
+equal to 60. All right, everybody. So,
+
+00:09:51.437 --> 00:09:53.757
+that is a list comprehension. It's a
+
+00:09:53.757 --> 00:09:56.475
+concise way to create lists in Python.
+
+00:09:56.475 --> 00:09:58.717
+They're compact and easier to read than
+
+00:09:58.717 --> 00:10:02.077
+traditional loops. Remember, for every value
+
+00:10:02.077 --> 00:10:04.637
+in your iterable, optionally, you can check
+
+00:10:04.637 --> 00:10:06.797
+a condition. You can write an expression
+
+00:10:06.797 --> 00:10:09.277
+to modify that value if you choose
+
+00:10:09.277 --> 00:10:11.997
+and return something. All right everybody. So
+
+00:10:11.997 --> 00:10:15.797
+those are list comprehensions in
+
+00:10:15.797 --> 00:10:16.750
+Python. Hey everybody. So today I'm going
+

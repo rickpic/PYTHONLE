@@ -1,0 +1,398 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.253
+going to explain both variable scope and
+
+00:00:02.253 --> 00:00:05.133
+scope resolution. Variable scope is where a
+
+00:00:05.133 --> 00:00:08.013
+variable is both visible and accessible. With
+
+00:00:08.013 --> 00:00:11.053
+scope resolution, when we're using a variable,
+
+00:00:11.053 --> 00:00:12.653
+there is a certain order known as
+
+00:00:12.653 --> 00:00:15.293
+the LEGB rule in which we locate
+
+00:00:15.293 --> 00:00:18.493
+that variable. Local, enclosed, global,
+
+00:00:18.493 --> 00:00:21.133
+built-in. We'll get to this momentarily. Let's
+
+00:00:21.133 --> 00:00:23.531
+begin with variable scope. I have two
+
+00:00:23.531 --> 00:00:26.573
+functions, function one, function two.
+
+00:00:26.573 --> 00:00:29.053
+within function one a equals 1 then
+
+00:00:29.053 --> 00:00:31.853
+we print a within function two b
+
+00:00:31.853 --> 00:00:34.253
+equals 2 then we print b. If
+
+00:00:34.253 --> 00:00:36.333
+I were to invoke these functions let's
+
+00:00:36.333 --> 00:00:39.893
+invoke function one then function
+
+00:00:39.893 --> 00:00:43.371
+two. We would print 1 then two.
+
+00:00:43.371 --> 00:00:46.013
+Variables declared within a function have a
+
+00:00:46.013 --> 00:00:48.813
+local scope. Variable a is local to
+
+00:00:48.813 --> 00:00:51.213
+function one. Variable b is local to
+
+00:00:51.213 --> 00:00:53.451
+function two. within function one. If I
+
+00:00:53.451 --> 00:00:55.611
+were to print B and function two,
+
+00:00:55.611 --> 00:00:58.013
+if I were to print A, we
+
+00:00:58.013 --> 00:01:00.173
+would run into a name error. Name
+
+00:01:00.173 --> 00:01:02.333
+B is not defined. And the same
+
+00:01:02.333 --> 00:01:04.733
+thing would apply with A. Functions can't
+
+00:01:04.733 --> 00:01:07.531
+see inside of other functions. Imagine that
+
+00:01:07.531 --> 00:01:10.093
+we're function one. This is our house.
+
+00:01:10.093 --> 00:01:11.773
+We can see everything that's going on
+
+00:01:11.773 --> 00:01:14.173
+inside of our house, but function two
+
+00:01:14.173 --> 00:01:16.333
+is our neighbor's house. We can't see
+
+00:01:16.333 --> 00:01:17.933
+what's going on inside of our neighbor's
+
+00:01:17.933 --> 00:01:20.173
+house. We have no idea what B
+
+00:01:20.173 --> 00:01:22.733
+is with function 2. Function 2 has
+
+00:01:22.733 --> 00:01:24.733
+no idea what A is. That's where
+
+00:01:24.733 --> 00:01:26.973
+variable scope comes in. It's where a
+
+00:01:26.973 --> 00:01:30.173
+variable is visible and accessible. Functions can't
+
+00:01:30.173 --> 00:01:32.173
+see inside of other functions, but they
+
+00:01:32.173 --> 00:01:34.173
+can see inside of their own function.
+
+00:01:34.173 --> 00:01:36.733
+That's why we sometimes pass arguments to
+
+00:01:36.733 --> 00:01:38.973
+functions so that our functions are aware
+
+00:01:38.973 --> 00:01:41.531
+of them. Using this concept, we could
+
+00:01:41.531 --> 00:01:44.093
+create different versions of the same variable.
+
+00:01:44.093 --> 00:01:46.333
+Let's rename a to be X and
+
+00:01:46.333 --> 00:01:48.893
+B to be X as well. Then
+
+00:01:48.893 --> 00:01:52.493
+I will print x.
+
+00:01:52.493 --> 00:01:54.813
+We have two different versions of x.
+
+00:01:54.813 --> 00:01:56.733
+A local version of x found within
+
+00:01:56.733 --> 00:01:58.573
+function one and a local version of
+
+00:01:58.573 --> 00:02:01.371
+x found within function two. Whenever we
+
+00:02:01.371 --> 00:02:03.611
+utilize a variable, we will first look
+
+00:02:03.611 --> 00:02:05.611
+to see if there's any local instance
+
+00:02:05.611 --> 00:02:08.093
+of that variable. If there isn't, we
+
+00:02:08.093 --> 00:02:10.333
+would move to the enclosed scope. With
+
+00:02:10.333 --> 00:02:12.653
+an enclosed scope, one example is when
+
+00:02:12.653 --> 00:02:14.893
+you have a function declared within another
+
+00:02:14.893 --> 00:02:17.853
+function. I'm going to place function two
+
+00:02:17.853 --> 00:02:20.333
+within function one. This is allowed in
+
+00:02:20.333 --> 00:02:22.813
+Python. This is a more advanced concept.
+
+00:02:22.813 --> 00:02:24.733
+We'll cover this more in the future.
+
+00:02:24.733 --> 00:02:26.531
+So, I'm going to eliminate this print
+
+00:02:26.531 --> 00:02:30.173
+statement. Let's get rid of function two.
+
+00:02:30.173 --> 00:02:31.773
+At the end of function one, we
+
+00:02:31.773 --> 00:02:34.973
+will invoke function two. Like I said,
+
+00:02:34.973 --> 00:02:37.133
+it's pretty complex. We won't be using
+
+00:02:37.133 --> 00:02:39.773
+this until much later. Within function two,
+
+00:02:39.773 --> 00:02:41.691
+if I was to print x, we
+
+00:02:41.691 --> 00:02:43.853
+would use the local version where x
+
+00:02:43.853 --> 00:02:46.893
+equals 2. If I
+
+00:02:46.893 --> 00:02:50.173
+was to eliminate this variable declaration,
+
+00:02:50.173 --> 00:02:52.733
+we would use the enclosed version instead
+
+00:02:52.733 --> 00:02:55.053
+where x equals 1. There's an order
+
+00:02:55.053 --> 00:02:58.253
+of operations. Use any local variables first,
+
+00:02:58.253 --> 00:03:01.691
+then enclosed variables. We're printing x within
+
+00:03:01.691 --> 00:03:04.333
+function 2. Since x wasn't found within
+
+00:03:04.333 --> 00:03:06.253
+the local scope, we would use x
+
+00:03:06.253 --> 00:03:08.813
+within the enclosed scope. But like I
+
+00:03:08.813 --> 00:03:10.653
+said, that's a more advanced topic. You
+
+00:03:10.653 --> 00:03:12.493
+should at least be aware of it.
+
+00:03:12.493 --> 00:03:14.173
+Let's move on to the global scope.
+
+00:03:14.173 --> 00:03:17.293
+global meaning outside of any functions. I
+
+00:03:17.293 --> 00:03:21.133
+will eliminate these variable declarations.
+
+00:03:21.133 --> 00:03:23.133
+Within function one, we're printing X and
+
+00:03:23.133 --> 00:03:25.611
+within function two, we're also printing X.
+
+00:03:25.611 --> 00:03:28.013
+I will declare a global version of
+
+00:03:28.013 --> 00:03:31.053
+X where X equals 3.
+
+00:03:31.053 --> 00:03:33.853
+X is outside of any functions. When
+
+00:03:33.853 --> 00:03:36.493
+I run this program, we're printing three
+
+00:03:36.493 --> 00:03:39.531
+twice. Once for function one and once
+
+00:03:39.531 --> 00:03:41.933
+for function two. There's no longer a
+
+00:03:41.933 --> 00:03:43.371
+local version of X for both of
+
+00:03:43.371 --> 00:03:45.853
+these functions. If there were, we would
+
+00:03:45.853 --> 00:03:48.253
+end up using these local versions instead.
+
+00:03:48.253 --> 00:03:50.573
+Function one prints one, function two prints
+
+00:03:50.573 --> 00:03:53.691
+2. If there's no local version as
+
+00:03:53.691 --> 00:03:55.853
+well as no enclosed version, we would
+
+00:03:55.853 --> 00:03:58.093
+move on to the global version where
+
+00:03:58.093 --> 00:04:00.653
+X equals 3. Last in our order
+
+00:04:00.653 --> 00:04:02.333
+is built in. I think what we'll
+
+00:04:02.333 --> 00:04:05.451
+do though is from math import
+
+00:04:05.451 --> 00:04:08.733
+E. E is an exponential constant.
+
+00:04:08.733 --> 00:04:11.611
+I'm going to print what E is.
+
+00:04:11.611 --> 00:04:14.893
+E is 2.71. E is built
+
+00:04:14.893 --> 00:04:16.973
+in. I will create a function to
+
+00:04:16.973 --> 00:04:19.973
+print E. Define function
+
+00:04:19.973 --> 00:04:23.371
+one. All I'm doing is printing E.
+
+00:04:23.371 --> 00:04:27.173
+Then we should invoke it. Invoke function
+
+00:04:27.173 --> 00:04:29.371
+one. If I was to set E
+
+00:04:29.371 --> 00:04:32.253
+to be a different value like three,
+
+00:04:32.253 --> 00:04:34.493
+what we're doing technically is creating two
+
+00:04:34.493 --> 00:04:37.293
+different versions of E. Variables can share
+
+00:04:37.293 --> 00:04:38.813
+the same name as long as they're
+
+00:04:38.813 --> 00:04:40.973
+within a different scope. We have a
+
+00:04:40.973 --> 00:04:43.371
+built-in version of E and a global
+
+00:04:43.371 --> 00:04:45.053
+version of E. If I was to
+
+00:04:45.053 --> 00:04:47.371
+print E now, it would print my
+
+00:04:47.371 --> 00:04:51.053
+global version because using the leggb order,
+
+00:04:51.053 --> 00:04:52.893
+we would first look for any local
+
+00:04:52.893 --> 00:04:55.853
+version of E, then enclosed version, then
+
+00:04:55.853 --> 00:04:58.173
+global, which we do have one of,
+
+00:04:58.173 --> 00:05:01.133
+then lastly builtin. All right, everybody. So
+
+00:05:01.133 --> 00:05:03.531
+in conclusion, variable scope is just where
+
+00:05:03.531 --> 00:05:06.253
+a variable is both visible and accessible.
+
+00:05:06.253 --> 00:05:10.013
+Python has a scope resolution order levb.
+
+00:05:10.013 --> 00:05:12.013
+If we're using a variable, we will
+
+00:05:12.013 --> 00:05:13.611
+first look in the local scope for
+
+00:05:13.611 --> 00:05:15.371
+that variable. If we don't find that
+
+00:05:15.371 --> 00:05:17.053
+variable in the local scope, we will
+
+00:05:17.053 --> 00:05:19.371
+move over to an enclosed scope, then
+
+00:05:19.371 --> 00:05:22.333
+global, then built-in. We will have more
+
+00:05:22.333 --> 00:05:24.173
+practice with this in the future. And
+
+00:05:24.173 --> 00:05:26.333
+well everybody, that is both variable scope
+
+00:05:26.333 --> 00:05:29.167
+and scope resolution in Python.
+

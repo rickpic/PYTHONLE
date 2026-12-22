@@ -1,0 +1,1037 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.063
+Python. Well, hello everybody. Today I will
+
+00:00:02.063 --> 00:00:03.903
+be explaining a few different types of
+
+00:00:03.903 --> 00:00:07.182
+collections in Python. There's four general purpose
+
+00:00:07.182 --> 00:00:10.303
+collections. Three of them are lists, sets,
+
+00:00:10.303 --> 00:00:12.943
+and tpples. There are also dictionaries, but
+
+00:00:12.943 --> 00:00:14.463
+I'll save that for the next topic
+
+00:00:14.463 --> 00:00:16.063
+because they can be kind of tricky.
+
+00:00:16.063 --> 00:00:17.903
+A collection I would think of them
+
+00:00:17.903 --> 00:00:20.383
+as a single variable and I'm saying
+
+00:00:20.383 --> 00:00:22.703
+that within quotes that is used to
+
+00:00:22.703 --> 00:00:25.343
+store multiple values. That's how I would
+
+00:00:25.343 --> 00:00:27.262
+explain a collection to a beginner. For
+
+00:00:27.262 --> 00:00:29.222
+example, let's say we have a variable
+
+00:00:29.222 --> 00:00:32.383
+variable fruit. Fruit equals some
+
+00:00:32.383 --> 00:00:35.423
+value like apple. And then I can
+
+00:00:35.423 --> 00:00:38.783
+print this fruit which is apple.
+
+00:00:38.783 --> 00:00:40.783
+I could turn this variable into a
+
+00:00:40.783 --> 00:00:44.063
+collection by surrounding my values with either
+
+00:00:44.063 --> 00:00:45.903
+a set of square brackets for a
+
+00:00:45.903 --> 00:00:48.222
+list, curly braces for a set, or
+
+00:00:48.222 --> 00:00:50.303
+parenthesis for a tuple. Let's begin with
+
+00:00:50.303 --> 00:00:52.063
+a list. If I would like to
+
+00:00:52.063 --> 00:00:53.983
+store more than one value in this
+
+00:00:53.983 --> 00:00:56.543
+variable, I will surround my values with
+
+00:00:56.543 --> 00:00:59.182
+a set of square brackets. This variable
+
+00:00:59.182 --> 00:01:01.262
+is now a list. I can store
+
+00:01:01.262 --> 00:01:04.303
+multiple values separated with a comma. Not
+
+00:01:04.303 --> 00:01:05.343
+only do we have an apple in
+
+00:01:05.343 --> 00:01:08.703
+this variable, but we have an orange
+
+00:01:08.703 --> 00:01:12.663
+a banana and
+
+00:01:12.663 --> 00:01:15.262
+coconut. One naming convention that I like
+
+00:01:15.262 --> 00:01:17.503
+to use, if I declare a collection
+
+00:01:17.503 --> 00:01:19.423
+such as a list, set or tpple,
+
+00:01:19.423 --> 00:01:20.863
+I like to take the variable name
+
+00:01:20.863 --> 00:01:22.703
+and make it plural just so that
+
+00:01:22.703 --> 00:01:24.303
+it's more obvious that this is a
+
+00:01:24.303 --> 00:01:27.182
+collection of values. Technically, in the English
+
+00:01:27.182 --> 00:01:29.903
+language, fruit would still be plural. English
+
+00:01:29.903 --> 00:01:31.903
+is a weird language. We now have
+
+00:01:31.903 --> 00:01:35.503
+a list of fruit named fruits.
+
+00:01:35.503 --> 00:01:37.983
+If I were to print my list,
+
+00:01:37.983 --> 00:01:40.303
+this is the result. We have all
+
+00:01:40.303 --> 00:01:42.463
+of our values enclosed with a set
+
+00:01:42.463 --> 00:01:45.023
+of square brackets. To access one of
+
+00:01:45.023 --> 00:01:47.423
+these elements found within your list, you
+
+00:01:47.423 --> 00:01:49.663
+can use the index operator, much like
+
+00:01:49.663 --> 00:01:51.743
+what we can do with strings. The
+
+00:01:51.743 --> 00:01:53.383
+first element would have an index of
+
+00:01:53.383 --> 00:01:56.663
+zero. That would print my value
+
+00:01:56.663 --> 00:01:59.703
+apple. Index of one would be my
+
+00:01:59.703 --> 00:02:03.182
+orange. Two is banana. Three
+
+00:02:03.182 --> 00:02:06.222
+coconut. What about four? We don't have
+
+00:02:06.222 --> 00:02:09.262
+a value there.
+
+00:02:09.262 --> 00:02:11.903
+List index out of range. Each value
+
+00:02:11.903 --> 00:02:14.222
+in a collection is also known as
+
+00:02:14.222 --> 00:02:16.303
+an element. If we attempt to access
+
+00:02:16.303 --> 00:02:18.222
+an element that's not found within our
+
+00:02:18.222 --> 00:02:21.182
+collection, you'll run into an index error.
+
+00:02:21.182 --> 00:02:23.743
+With the index operator, you could set
+
+00:02:23.743 --> 00:02:26.463
+a beginning index, an ending index, and
+
+00:02:26.463 --> 00:02:28.383
+a step. I would like the first
+
+00:02:28.383 --> 00:02:32.023
+three elements. You could say zero
+
+00:02:32.023 --> 00:02:35.102
+colon three. That would give
+
+00:02:35.102 --> 00:02:37.743
+me apple, orange, banana. Technically, you don't
+
+00:02:37.743 --> 00:02:38.943
+even need the zero. You need that
+
+00:02:38.943 --> 00:02:40.623
+colon, though. We can even use a
+
+00:02:40.623 --> 00:02:44.543
+step. I would like every second element,
+
+00:02:44.543 --> 00:02:47.423
+apple, banana. It's every second element beginning
+
+00:02:47.423 --> 00:02:49.503
+from index zero. Maybe I would like
+
+00:02:49.503 --> 00:02:51.583
+my fruit backwards. I'll set the step
+
+00:02:51.583 --> 00:02:54.303
+to be negative 1. Coconut, banana, orange,
+
+00:02:54.303 --> 00:02:56.623
+apple. You can use the index operator
+
+00:02:56.623 --> 00:02:58.623
+with collections much like you can use
+
+00:02:58.623 --> 00:03:01.023
+with strings. Another cool thing you can
+
+00:03:01.023 --> 00:03:02.783
+do too with collections is that you
+
+00:03:02.783 --> 00:03:04.423
+can iterate over them with the for
+
+00:03:04.423 --> 00:03:07.503
+loop for x in
+
+00:03:07.503 --> 00:03:10.703
+my collection fruits. What
+
+00:03:10.703 --> 00:03:12.303
+would we like to do? I will
+
+00:03:12.303 --> 00:03:15.503
+print whatever x is. So
+
+00:03:15.503 --> 00:03:18.222
+we have iterated over our list. Apple,
+
+00:03:18.222 --> 00:03:21.182
+orange, banana, coconut. Now x isn't really
+
+00:03:21.182 --> 00:03:23.262
+too descriptive. What you'll see some people
+
+00:03:23.262 --> 00:03:25.343
+do is that with their collection name,
+
+00:03:25.343 --> 00:03:27.743
+it's plural, their counter will be the
+
+00:03:27.743 --> 00:03:29.743
+singular version of that word. If our
+
+00:03:29.743 --> 00:03:32.303
+collection name is fruits, let's rename x
+
+00:03:32.303 --> 00:03:36.222
+as fruit. Singular.
+
+00:03:36.222 --> 00:03:38.142
+It's not mandatory, but that's a common
+
+00:03:38.142 --> 00:03:40.783
+convention. It's more readable that way. For
+
+00:03:40.783 --> 00:03:43.983
+every fruit in fruits. If this were
+
+00:03:43.983 --> 00:03:46.383
+cars, you could say for car in
+
+00:03:46.383 --> 00:03:49.262
+cars. Our counter is storing whatever value
+
+00:03:49.262 --> 00:03:51.503
+is within our collection. So what are
+
+00:03:51.503 --> 00:03:52.943
+all the different methods that we can
+
+00:03:52.943 --> 00:03:55.903
+use with collections? To list the different
+
+00:03:55.903 --> 00:03:58.303
+methods that are available to a collection,
+
+00:03:58.303 --> 00:04:01.663
+you can use the dur function. Within
+
+00:04:01.663 --> 00:04:05.503
+this function, add your collection fruits.
+
+00:04:05.503 --> 00:04:06.943
+But we would need to print this.
+
+00:04:06.943 --> 00:04:11.222
+Let's surround this function with a print
+
+00:04:11.222 --> 00:04:14.142
+statement. These are all in alphabetical order.
+
+00:04:14.142 --> 00:04:15.983
+We have attributes, which I have not
+
+00:04:15.983 --> 00:04:17.423
+explained yet, but I will in a
+
+00:04:17.423 --> 00:04:19.583
+future topic. But if we scroll to
+
+00:04:19.583 --> 00:04:21.743
+the end, we have a bunch of
+
+00:04:21.743 --> 00:04:23.983
+different methods that this list can perform.
+
+00:04:23.983 --> 00:04:27.262
+Append, clear, copy, count, extend, index, insert,
+
+00:04:27.262 --> 00:04:29.983
+pop, remove, reverse, and sort. If you
+
+00:04:29.983 --> 00:04:31.262
+would like a description of each of
+
+00:04:31.262 --> 00:04:34.222
+these methods, there is a help function.
+
+00:04:34.222 --> 00:04:37.262
+Help. Add your collection to the parenthesis.
+
+00:04:37.262 --> 00:04:43.543
+Then we would need to print
+
+00:04:43.543 --> 00:04:45.823
+this. Here's the description of all the
+
+00:04:45.823 --> 00:04:48.463
+methods and attributes. For example, we have
+
+00:04:48.463 --> 00:04:51.343
+our sort method. And here's a description.
+
+00:04:51.343 --> 00:04:53.262
+Sort the list in ascending order and
+
+00:04:53.262 --> 00:04:55.182
+return none. And then a bunch of
+
+00:04:55.182 --> 00:04:56.783
+other stuff. If you ever forget what
+
+00:04:56.783 --> 00:04:58.142
+you're capable of with a list or
+
+00:04:58.142 --> 00:05:00.303
+other collection, you can always use the
+
+00:05:00.303 --> 00:05:02.543
+help function to print a description of
+
+00:05:02.543 --> 00:05:05.102
+the attributes and methods available. If you
+
+00:05:05.102 --> 00:05:07.102
+need the length of how many elements
+
+00:05:07.102 --> 00:05:09.503
+are within a collection, there is the
+
+00:05:09.503 --> 00:05:12.783
+length function. Return the
+
+00:05:12.783 --> 00:05:15.903
+length of my list fruits.
+
+00:05:15.903 --> 00:05:18.863
+Then let's print it. There's four elements
+
+00:05:18.863 --> 00:05:21.943
+within my list. The length function returns
+
+00:05:21.943 --> 00:05:23.903
+four. If I were to add an
+
+00:05:23.903 --> 00:05:27.583
+extra element like a pineapple,
+
+00:05:27.583 --> 00:05:30.783
+then that number would be five. Let's
+
+00:05:30.783 --> 00:05:33.903
+remove that. Using the in operator, we
+
+00:05:33.903 --> 00:05:35.663
+can find if a value is within
+
+00:05:35.663 --> 00:05:39.063
+a collection. Is our value
+
+00:05:39.063 --> 00:05:43.023
+apple in fruits?
+
+00:05:43.023 --> 00:05:44.303
+But then we would need to print
+
+00:05:44.303 --> 00:05:47.102
+this. This operator will return a boolean.
+
+00:05:47.102 --> 00:05:50.303
+So let's print whatever that is. Is
+
+00:05:50.303 --> 00:05:53.983
+apple in fruits? That is true.
+
+00:05:53.983 --> 00:05:57.262
+But is pineapple?
+
+00:05:57.262 --> 00:05:59.583
+Pineapple is not. It's false. You can
+
+00:05:59.583 --> 00:06:01.182
+use the in operator to find if
+
+00:06:01.182 --> 00:06:02.943
+a value is within a list. And
+
+00:06:02.943 --> 00:06:06.142
+that applies for your other collections, too.
+
+00:06:06.142 --> 00:06:09.423
+With lists, they're ordered and changeable. Duplicates
+
+00:06:09.423 --> 00:06:11.663
+are okay. We can change one of
+
+00:06:11.663 --> 00:06:14.623
+these values after we create our list.
+
+00:06:14.623 --> 00:06:17.943
+Let's take fruits at index of
+
+00:06:17.943 --> 00:06:20.063
+zero. I will set this equal to
+
+00:06:20.063 --> 00:06:23.262
+be a pineapple. Then let's iterate
+
+00:06:23.262 --> 00:06:26.783
+over our fruit.
+
+00:06:26.783 --> 00:06:29.903
+Using a for loop. Okay,
+
+00:06:29.903 --> 00:06:31.503
+the first element is no longer an
+
+00:06:31.503 --> 00:06:34.142
+apple. It's a pineapple. Then orange, banana,
+
+00:06:34.142 --> 00:06:36.863
+coconut. Using an index, you can reassign
+
+00:06:36.863 --> 00:06:38.543
+one of the values. If I were
+
+00:06:38.543 --> 00:06:41.182
+to change zero to one, well, now
+
+00:06:41.182 --> 00:06:44.663
+we have an apple, pineapple, banana,
+
+00:06:44.663 --> 00:06:46.863
+coconut. Let's cover some of the methods
+
+00:06:46.863 --> 00:06:48.703
+that are found within a list. We
+
+00:06:48.703 --> 00:06:51.583
+can append an element. Type the name
+
+00:06:51.583 --> 00:06:54.703
+of the list dot append. What
+
+00:06:54.703 --> 00:06:56.142
+would we like to append to the
+
+00:06:56.142 --> 00:07:00.023
+end of this list? Let's append a
+
+00:07:00.023 --> 00:07:01.663
+pineapple. I'm going to get rid of
+
+00:07:01.663 --> 00:07:02.943
+this for loop. I'm just going to
+
+00:07:02.943 --> 00:07:04.943
+display my list. There we have an
+
+00:07:04.943 --> 00:07:07.903
+apple, an orange, banana, coconut, pineapple. To
+
+00:07:07.903 --> 00:07:09.102
+add an element to the end of
+
+00:07:09.102 --> 00:07:12.543
+a list, use the append method.
+
+00:07:12.543 --> 00:07:14.142
+To remove an element, you can use
+
+00:07:14.142 --> 00:07:17.663
+the remove method. Fruits.
+
+00:07:17.663 --> 00:07:20.703
+Let's remove our apple. Our
+
+00:07:20.703 --> 00:07:21.983
+apple is no longer there. We have
+
+00:07:21.983 --> 00:07:25.262
+an orange, banana, coconut. Using the insert
+
+00:07:25.262 --> 00:07:27.343
+method, we can insert a value at
+
+00:07:27.343 --> 00:07:31.383
+a given index. Fruits
+
+00:07:31.383 --> 00:07:34.303
+do.insert list an index. Zero would be
+
+00:07:34.303 --> 00:07:39.623
+the beginning. Then a value.
+
+00:07:39.623 --> 00:07:42.303
+pineapple. Now we have a pineapple, apple,
+
+00:07:42.303 --> 00:07:45.503
+orange, banana, coconut. The sort method will
+
+00:07:45.503 --> 00:07:48.583
+sort a list. Fruits
+
+00:07:48.583 --> 00:07:51.343
+do.sort. These are all in alphabetical order
+
+00:07:51.343 --> 00:07:54.423
+now. Apple, banana, coconut,
+
+00:07:54.423 --> 00:07:56.783
+orange. To reverse a list, you would
+
+00:07:56.783 --> 00:08:01.543
+use the reverse method.
+
+00:08:01.543 --> 00:08:04.863
+Fruits.reverse coconut, banana, orange, apple.
+
+00:08:04.863 --> 00:08:07.023
+However, these are not in reverse alphabetical
+
+00:08:07.023 --> 00:08:09.503
+order. These elements are reversed based on
+
+00:08:09.503 --> 00:08:11.503
+the order in which we place them.
+
+00:08:11.503 --> 00:08:14.063
+If you would like reverse alphabetical order,
+
+00:08:14.063 --> 00:08:17.303
+you can first sort and then
+
+00:08:17.303 --> 00:08:20.663
+reverse. Now we have orange, coconut, banana,
+
+00:08:20.663 --> 00:08:23.423
+apple. To clear a list, use the
+
+00:08:23.423 --> 00:08:26.623
+clear method. Fruits. All
+
+00:08:26.623 --> 00:08:30.463
+of the elements are gone.
+
+00:08:30.463 --> 00:08:32.463
+We can return the index of a
+
+00:08:32.463 --> 00:08:35.463
+value. Let's return the index of
+
+00:08:35.463 --> 00:08:39.423
+apple. Fruits do index
+
+00:08:39.423 --> 00:08:42.463
+list an element. Then we will
+
+00:08:42.463 --> 00:08:45.903
+need to print this. Let's print
+
+00:08:45.903 --> 00:08:48.903
+the index that is
+
+00:08:48.903 --> 00:08:52.503
+returned. The index of apple is
+
+00:08:52.503 --> 00:08:55.663
+zero. Coconut that
+
+00:08:55.663 --> 00:08:57.823
+would be three. What if we don't
+
+00:08:57.823 --> 00:09:02.383
+find a value like a pineapple?
+
+00:09:02.383 --> 00:09:04.222
+Well, we have an error. Pineapple is
+
+00:09:04.222 --> 00:09:06.783
+not in list. You could count the
+
+00:09:06.783 --> 00:09:08.383
+amount of times that a value is
+
+00:09:08.383 --> 00:09:11.463
+found within a list because duplicates are
+
+00:09:11.463 --> 00:09:14.463
+okay. Fruits doc count. Let's
+
+00:09:14.463 --> 00:09:16.182
+count how many bananas are in this
+
+00:09:16.182 --> 00:09:22.903
+list. Banana. Then print
+
+00:09:22.903 --> 00:09:25.943
+it. One banana is found within this
+
+00:09:25.943 --> 00:09:30.063
+list. How about pineapples?
+
+00:09:30.063 --> 00:09:33.423
+There are zero. Now those are lists.
+
+00:09:33.423 --> 00:09:35.023
+Surround your values with a set of
+
+00:09:35.023 --> 00:09:38.102
+square brackets. These values are ordered and
+
+00:09:38.102 --> 00:09:41.182
+changeable. Duplicates are okay. Now let's
+
+00:09:41.182 --> 00:09:42.703
+talk about the next collection which is
+
+00:09:42.703 --> 00:09:45.262
+a set. To create a set, surround
+
+00:09:45.262 --> 00:09:47.023
+your values instead with a set of
+
+00:09:47.023 --> 00:09:50.063
+curly braces. Our collection of fruits
+
+00:09:50.063 --> 00:09:52.142
+is now a set. A set has
+
+00:09:52.142 --> 00:09:55.343
+different benefits. The values are unordered and
+
+00:09:55.343 --> 00:09:58.623
+immutable, meaning we can't alter these values.
+
+00:09:58.623 --> 00:10:01.182
+However, we can add and remove elements.
+
+00:10:01.182 --> 00:10:03.423
+A set does not include any duplicates.
+
+00:10:03.423 --> 00:10:06.222
+I'm going to delete these methods, then
+
+00:10:06.222 --> 00:10:09.423
+print fruits. We have all of the
+
+00:10:09.423 --> 00:10:11.743
+same values, but they're not in the
+
+00:10:11.743 --> 00:10:14.063
+same order as they were originally. A
+
+00:10:14.063 --> 00:10:16.222
+set is unordered. If I were to
+
+00:10:16.222 --> 00:10:18.063
+run this again, they will likely be
+
+00:10:18.063 --> 00:10:19.663
+in a different order. See, now we
+
+00:10:19.663 --> 00:10:22.703
+have a banana, apple, coconut, orange. To
+
+00:10:22.703 --> 00:10:24.623
+display all of the different attributes and
+
+00:10:24.623 --> 00:10:27.343
+methods of a set, you can use
+
+00:10:27.343 --> 00:10:31.182
+the dur function.
+
+00:10:31.182 --> 00:10:32.863
+And here's all of them. Some of
+
+00:10:32.863 --> 00:10:34.543
+these methods are a little more advanced,
+
+00:10:34.543 --> 00:10:36.303
+but there's a few we might recognize,
+
+00:10:36.303 --> 00:10:39.343
+like add, clear, copy. For an in-depth
+
+00:10:39.343 --> 00:10:41.182
+description of these methods, you can use
+
+00:10:41.182 --> 00:10:44.383
+the help function. Much
+
+00:10:44.383 --> 00:10:46.383
+like what we did before, to find
+
+00:10:46.383 --> 00:10:47.823
+the length of our set, we can
+
+00:10:47.823 --> 00:10:51.383
+use the length function, which is
+
+00:10:51.383 --> 00:10:53.903
+four. We can use the in operator
+
+00:10:53.903 --> 00:10:55.583
+to find if a value is found
+
+00:10:55.583 --> 00:10:58.943
+within this set. Unfortunately, pineapples
+
+00:10:58.943 --> 00:11:01.182
+are not within our set. Now, if
+
+00:11:01.182 --> 00:11:03.262
+I was to use the index operator
+
+00:11:03.262 --> 00:11:06.903
+of my set, this is what would
+
+00:11:06.903 --> 00:11:09.823
+happen. We have an error. Set object
+
+00:11:09.823 --> 00:11:12.063
+is not subscriptable. We're not able to
+
+00:11:12.063 --> 00:11:13.983
+use indexing on a set because they're
+
+00:11:13.983 --> 00:11:15.743
+unordered, much like what we can do
+
+00:11:15.743 --> 00:11:18.303
+with a list or a string. We
+
+00:11:18.303 --> 00:11:20.142
+can't change the values of a set,
+
+00:11:20.142 --> 00:11:23.102
+but we could add or remove elements.
+
+00:11:23.102 --> 00:11:25.983
+Let's use the add method to add
+
+00:11:25.983 --> 00:11:29.222
+guess what? A
+
+00:11:29.222 --> 00:11:32.543
+pineapple. That is okay. Orange, apple, pineapple,
+
+00:11:32.543 --> 00:11:35.583
+coconut, banana.
+
+00:11:35.583 --> 00:11:39.503
+We can remove an element fruits.
+
+00:11:39.503 --> 00:11:42.783
+Let's remove our apple. Our
+
+00:11:42.783 --> 00:11:46.182
+apple is gone. Coconut, orange,
+
+00:11:46.182 --> 00:11:50.102
+banana. We can
+
+00:11:50.102 --> 00:11:53.023
+pop. The pop method will remove whatever
+
+00:11:53.023 --> 00:11:54.863
+element is first. But it's going to
+
+00:11:54.863 --> 00:11:58.262
+be random though. Orange, coconut,
+
+00:11:58.262 --> 00:12:01.983
+banana, apple, coconut, banana,
+
+00:12:01.983 --> 00:12:05.182
+apple, banana, coconut. You
+
+00:12:05.182 --> 00:12:08.783
+can clear fruit.
+
+00:12:08.783 --> 00:12:11.182
+The elements of our set are gone.
+
+00:12:11.182 --> 00:12:12.222
+Those are a few of the more
+
+00:12:12.222 --> 00:12:14.943
+useful methods for beginners. As a summary,
+
+00:12:14.943 --> 00:12:17.182
+a set is a collection that is
+
+00:12:17.182 --> 00:12:19.983
+unordered and immutable. You can't change the
+
+00:12:19.983 --> 00:12:22.142
+values, but adding and removing elements is
+
+00:12:22.142 --> 00:12:24.943
+okay. No duplicates are allowed. Let's try
+
+00:12:24.943 --> 00:12:26.383
+that real quick. I'm going to add
+
+00:12:26.383 --> 00:12:29.383
+a second
+
+00:12:29.383 --> 00:12:31.583
+coconut. Yeah, see, we only still have
+
+00:12:31.583 --> 00:12:34.063
+one coconut. Sets may work well if
+
+00:12:34.063 --> 00:12:37.023
+you're working with constants. Maybe colors for
+
+00:12:37.023 --> 00:12:38.623
+example. You need to find if a
+
+00:12:38.623 --> 00:12:40.863
+color is within a set. All right.
+
+00:12:40.863 --> 00:12:43.262
+Now lastly, let's talk about tpples. A
+
+00:12:43.262 --> 00:12:45.023
+tpple is a collection that is surrounded
+
+00:12:45.023 --> 00:12:48.063
+with a set of parenthesis. Tpples are
+
+00:12:48.063 --> 00:12:51.262
+ordered and unchangeable. Duplicates
+
+00:12:51.262 --> 00:12:53.743
+are okay. One benefit of a tpple
+
+00:12:53.743 --> 00:12:55.583
+over a list is that tpples are
+
+00:12:55.583 --> 00:12:57.823
+faster than lists. If you're working with
+
+00:12:57.823 --> 00:12:59.743
+a collection, and it's okay if the
+
+00:12:59.743 --> 00:13:01.903
+collection is ordered and unchangeable, you might
+
+00:13:01.903 --> 00:13:03.262
+as well use a tpple because it's
+
+00:13:03.262 --> 00:13:05.503
+faster. When I print our tpple, all
+
+00:13:05.503 --> 00:13:07.262
+of these values are surrounded with a
+
+00:13:07.262 --> 00:13:09.823
+set of parenthesis. Again, we have the
+
+00:13:09.823 --> 00:13:11.983
+dur function to display the attributes and
+
+00:13:11.983 --> 00:13:13.903
+methods. There's not as many for a
+
+00:13:13.903 --> 00:13:16.222
+tpple. For methods, we only have count
+
+00:13:16.222 --> 00:13:19.543
+and index. Again, there's also
+
+00:13:19.543 --> 00:13:22.142
+help to display a description of these
+
+00:13:22.142 --> 00:13:25.102
+attributes and methods. You can find the
+
+00:13:25.102 --> 00:13:26.623
+length of a tpple with the length
+
+00:13:26.623 --> 00:13:29.823
+function. We have five elements within here.
+
+00:13:29.823 --> 00:13:31.503
+Using the in operator, we can find
+
+00:13:31.503 --> 00:13:34.023
+if a value is found within our
+
+00:13:34.023 --> 00:13:37.142
+tpple. Our pineapple is not within our
+
+00:13:37.142 --> 00:13:39.503
+fruits. So there's only two methods we
+
+00:13:39.503 --> 00:13:41.903
+have access to. Let's find the index
+
+00:13:41.903 --> 00:13:45.743
+of apple. Fruits.index
+
+00:13:45.743 --> 00:13:50.102
+apple. Then I will print whatever is
+
+00:13:50.102 --> 00:13:53.423
+returned. Apple is found at index zero.
+
+00:13:53.423 --> 00:13:56.503
+There is also count
+
+00:13:56.503 --> 00:13:59.423
+fruits.ount how many coconuts are found within
+
+00:13:59.423 --> 00:14:02.783
+our tpple fruits. Count
+
+00:14:02.783 --> 00:14:06.343
+the coconuts. Then print
+
+00:14:06.343 --> 00:14:09.343
+this. How many coconuts? We have
+
+00:14:09.343 --> 00:14:11.983
+two coconuts. And then again with any
+
+00:14:11.983 --> 00:14:14.222
+of these collections, they're iterable. So you
+
+00:14:14.222 --> 00:14:15.823
+can iterate over them using a for
+
+00:14:15.823 --> 00:14:19.142
+loop. Four fruit and
+
+00:14:19.142 --> 00:14:22.423
+fruits. Yep. Apple, orange, banana, coconut,
+
+00:14:22.423 --> 00:14:24.943
+coconut. All right, everybody. So, those are
+
+00:14:24.943 --> 00:14:27.423
+collections. Think of them as a single
+
+00:14:27.423 --> 00:14:30.623
+variable used to store multiple values.
+
+00:14:30.623 --> 00:14:33.503
+There's four general purpose collections for beginners.
+
+00:14:33.503 --> 00:14:36.943
+Lists, sets, tpples, and then dictionaries,
+
+00:14:36.943 --> 00:14:39.023
+which we'll talk about next. Each of
+
+00:14:39.023 --> 00:14:41.663
+them has unique benefits. Lists are ordered
+
+00:14:41.663 --> 00:14:44.703
+and changeable. Duplicates are okay. A
+
+00:14:44.703 --> 00:14:47.823
+set is unordered and immutable, but adding
+
+00:14:47.823 --> 00:14:50.463
+and removing elements is okay. No duplicates
+
+00:14:50.463 --> 00:14:54.303
+allowed. A tpple is ordered and unchangeable.
+
+00:14:54.303 --> 00:14:57.023
+Duplicates are okay and they are faster
+
+00:14:57.023 --> 00:14:59.182
+than lists. Use tpples if you can
+
+00:14:59.182 --> 00:15:01.102
+over a list. But yeah, those are
+
+00:15:01.102 --> 00:15:04.583
+a few collections in
+
+00:15:04.583 --> 00:15:05.350
+Python. Hello everybody. Today we will
+

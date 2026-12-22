@@ -1,0 +1,632 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.160
+rock, paper, scissors.
+
+00:00:00.160 --> 00:00:02.320
+Hello everybody. Today, we will be creating
+
+00:00:02.320 --> 00:00:05.040
+a dice roller program in Python. We
+
+00:00:05.040 --> 00:00:07.439
+will be utilizing some ASI art. I'll
+
+00:00:07.439 --> 00:00:08.880
+post all of the ASI art that
+
+00:00:08.880 --> 00:00:10.559
+we'll need in the description of this
+
+00:00:10.559 --> 00:00:12.400
+video. You can copy and paste it
+
+00:00:12.400 --> 00:00:14.240
+to save time if you'd like. All
+
+00:00:14.240 --> 00:00:16.559
+right, let's get started, everybody. We will
+
+00:00:16.559 --> 00:00:19.280
+begin by importing the random module because
+
+00:00:19.280 --> 00:00:21.120
+we will be rolling some random numbers
+
+00:00:21.120 --> 00:00:23.360
+between 1 through six. If we're going
+
+00:00:23.360 --> 00:00:25.280
+to create some ASI art, we'll be
+
+00:00:25.280 --> 00:00:27.840
+utilizing Unicode characters. To enter in a
+
+00:00:27.840 --> 00:00:30.320
+Unicode character, it really varies depending on
+
+00:00:30.320 --> 00:00:32.559
+your operating system. I think the easiest
+
+00:00:32.559 --> 00:00:34.479
+way would just be to use Python.
+
+00:00:34.479 --> 00:00:36.639
+To enter a Unicode character, type a
+
+00:00:36.639 --> 00:00:38.960
+forward slash, then a given code for
+
+00:00:38.960 --> 00:00:40.800
+each character. Here are all of the
+
+00:00:40.800 --> 00:00:52.160
+codes that we'll need.
+
+00:00:52.160 --> 00:00:54.800
+After writing these seven unic code characters,
+
+00:00:54.800 --> 00:00:57.120
+let's run this program. These symbols that
+
+00:00:57.120 --> 00:01:00.240
+are output, let's copy them. I'll add
+
+00:01:00.240 --> 00:01:02.400
+them to a comment. Then we can
+
+00:01:02.400 --> 00:01:04.880
+delete this line. These are the unic
+
+00:01:04.880 --> 00:01:06.720
+code characters we'll need to build some
+
+00:01:06.720 --> 00:01:09.840
+ASI art, some dice. Each die will
+
+00:01:09.840 --> 00:01:14.240
+be made out of five lines.
+
+00:01:14.240 --> 00:01:16.080
+Let's begin with the first. We'll need
+
+00:01:16.080 --> 00:01:20.840
+a left corner, nine
+
+00:01:20.840 --> 00:01:24.479
+dashes, then the right corner.
+
+00:01:24.479 --> 00:01:27.599
+For the second line, copy this vertical
+
+00:01:27.599 --> 00:01:31.479
+bar. Add nine
+
+00:01:31.479 --> 00:01:34.479
+spaces. Then a vertical bar.
+
+00:01:34.479 --> 00:01:37.040
+We can copy this whole line. Paste
+
+00:01:37.040 --> 00:01:40.240
+it two times. Let's use the
+
+00:01:40.240 --> 00:01:42.960
+left bottom corner. Add a nine of
+
+00:01:42.960 --> 00:01:46.720
+these dashes.
+
+00:01:46.720 --> 00:01:49.760
+Then the bottom right corner. And here's
+
+00:01:49.760 --> 00:01:52.000
+a basic box shape. Depending on what
+
+00:01:52.000 --> 00:01:53.679
+the number die is, we can add
+
+00:01:53.679 --> 00:01:55.519
+one of these bullet points. For a
+
+00:01:55.519 --> 00:01:56.800
+one, we can add that right to
+
+00:01:56.800 --> 00:01:58.960
+the middle. So that's good for now.
+
+00:01:58.960 --> 00:02:01.120
+We'll delete this later. Let's create a
+
+00:02:01.120 --> 00:02:04.320
+dictionary. I will name this dictionary
+
+00:02:04.320 --> 00:02:07.840
+dice art. Our
+
+00:02:07.840 --> 00:02:09.519
+dictionary is made out of key value
+
+00:02:09.519 --> 00:02:11.679
+pairs. So the keys will be the
+
+00:02:11.679 --> 00:02:15.599
+numbers 1 through six beginning with one.
+
+00:02:15.599 --> 00:02:18.479
+The value will be a tpple. It's
+
+00:02:18.479 --> 00:02:20.960
+a dictionary made out of key value
+
+00:02:20.960 --> 00:02:24.080
+pairs where the value is a tpple.
+
+00:02:24.080 --> 00:02:27.679
+Within the tpple, let's add these lines
+
+00:02:27.679 --> 00:02:40.639
+each separated with a comma.
+
+00:02:40.639 --> 00:02:42.240
+I'm going to format these so they
+
+00:02:42.240 --> 00:02:45.479
+form a box
+
+00:02:45.479 --> 00:02:48.800
+shape. Let's take our bullet point,
+
+00:02:48.800 --> 00:02:50.880
+place it right in the middle, then
+
+00:02:50.880 --> 00:02:52.080
+add a comma to the end of
+
+00:02:52.080 --> 00:02:54.479
+this key value pair. That is the
+
+00:02:54.479 --> 00:02:56.800
+first key value pair. Let's copy all
+
+00:02:56.800 --> 00:03:00.160
+of this. Paste it again. Change
+
+00:03:00.160 --> 00:03:02.639
+one to two. Let's move this bullet
+
+00:03:02.639 --> 00:03:05.920
+point. We need two bullet points about
+
+00:03:05.920 --> 00:03:09.200
+right here and here. Let's
+
+00:03:09.200 --> 00:03:11.519
+repeat this process for keys three through
+
+00:03:11.519 --> 00:03:36.240
+six.
+
+00:03:36.240 --> 00:03:37.200
+Be sure to get rid of the
+
+00:03:37.200 --> 00:03:40.240
+comma at the end. And here is
+
+00:03:40.240 --> 00:03:43.200
+our dictionary of dice art. Each key
+
+00:03:43.200 --> 00:03:45.679
+is a number. Each value is a
+
+00:03:45.679 --> 00:03:49.040
+tuple made of strings. Let's
+
+00:03:49.040 --> 00:03:52.320
+create a list of dice. Our dice
+
+00:03:52.320 --> 00:03:55.360
+will be numbers randomly generated between
+
+00:03:55.360 --> 00:03:58.559
+1 and six. a total to calculate
+
+00:03:58.559 --> 00:04:00.679
+the total. I'll set that to be
+
+00:04:00.679 --> 00:04:03.120
+zero. Then we will ask a user
+
+00:04:03.120 --> 00:04:06.840
+for a number of
+
+00:04:06.840 --> 00:04:09.960
+dice. This will be some
+
+00:04:09.960 --> 00:04:13.479
+input. How many
+
+00:04:13.479 --> 00:04:16.320
+dice? Then type cast the input as
+
+00:04:16.320 --> 00:04:19.040
+an integer. We don't want somebody to
+
+00:04:19.040 --> 00:04:21.360
+write, you know, 2.5 dice. You can't
+
+00:04:21.360 --> 00:04:23.360
+roll half a dice. To generate a
+
+00:04:23.360 --> 00:04:25.040
+random number, you can use the rand
+
+00:04:25.040 --> 00:04:28.639
+int method of the random module.
+
+00:04:28.639 --> 00:04:30.639
+We need a random number between one
+
+00:04:30.639 --> 00:04:33.679
+and six. Then we need to append
+
+00:04:33.679 --> 00:04:38.599
+this number to our list of dice.
+
+00:04:38.599 --> 00:04:40.960
+dice.append. Then we can move this line
+
+00:04:40.960 --> 00:04:44.720
+to within the append method.
+
+00:04:44.720 --> 00:04:45.920
+We need to do this a number
+
+00:04:45.920 --> 00:04:47.840
+of times depending on how many dice
+
+00:04:47.840 --> 00:04:50.559
+the user enters in. We can place
+
+00:04:50.559 --> 00:04:54.360
+this line within a for loop for
+
+00:04:54.360 --> 00:04:58.200
+every die in our
+
+00:04:58.200 --> 00:05:00.880
+range number of dice. This will be
+
+00:05:00.880 --> 00:05:03.920
+a number. Let's print our list
+
+00:05:03.920 --> 00:05:05.679
+of dice to see what numbers we
+
+00:05:05.679 --> 00:05:08.080
+have in here. How many dice? I
+
+00:05:08.080 --> 00:05:10.479
+would like five dice. 5 3 3
+
+00:05:10.479 --> 00:05:13.280
+4 6. Okay, we know that that
+
+00:05:13.280 --> 00:05:16.320
+works. Let's calculate a total. We'll
+
+00:05:16.320 --> 00:05:18.639
+need to iterate and sum all of
+
+00:05:18.639 --> 00:05:20.880
+the elements within our list. We can
+
+00:05:20.880 --> 00:05:24.240
+do that with the for loop. For
+
+00:05:24.240 --> 00:05:27.720
+every die in our list
+
+00:05:27.720 --> 00:05:31.200
+dice, take our total variable
+
+00:05:31.200 --> 00:05:34.320
+plus equals the current value
+
+00:05:34.320 --> 00:05:37.439
+within our dice. Then we will
+
+00:05:37.439 --> 00:05:41.040
+print a total. I'll use an fstring
+
+00:05:41.040 --> 00:05:45.880
+total colon space. Our total
+
+00:05:45.880 --> 00:05:49.399
+variable. Let's see what we have so
+
+00:05:49.399 --> 00:05:51.519
+far. How many dice? I would like
+
+00:05:51.519 --> 00:05:55.040
+five dice. Our total is 19.
+
+00:05:55.040 --> 00:05:57.200
+Now between these two for loops, we
+
+00:05:57.200 --> 00:06:00.000
+will display our ASI art. The easiest
+
+00:06:00.000 --> 00:06:01.840
+way would be to create some nested
+
+00:06:01.840 --> 00:06:04.559
+for loops. The outer for loop will
+
+00:06:04.559 --> 00:06:06.519
+be in charge of the number of
+
+00:06:06.519 --> 00:06:10.399
+dice for every die
+
+00:06:10.399 --> 00:06:13.599
+in our range number of
+
+00:06:13.599 --> 00:06:17.519
+dice.
+
+00:06:17.519 --> 00:06:20.080
+The inner for loop will be in
+
+00:06:20.080 --> 00:06:23.800
+charge of printing every
+
+00:06:23.800 --> 00:06:27.320
+tpple. For every line
+
+00:06:27.320 --> 00:06:29.679
+in then to get a value in
+
+00:06:29.679 --> 00:06:31.439
+our dictionary, we would type the name
+
+00:06:31.439 --> 00:06:34.479
+of the dictionary dice art
+
+00:06:34.479 --> 00:06:37.360
+then use the get method. What are
+
+00:06:37.360 --> 00:06:39.840
+we getting? We're getting a value at
+
+00:06:39.840 --> 00:06:42.559
+a given key. Let's take our list
+
+00:06:42.559 --> 00:06:46.120
+of numbers dice at
+
+00:06:46.120 --> 00:06:49.840
+index of die our counter.
+
+00:06:49.840 --> 00:06:51.360
+Depending on what the user types in
+
+00:06:51.360 --> 00:06:52.960
+for the number of dice, die will
+
+00:06:52.960 --> 00:06:56.080
+begin at one then increment
+
+00:06:56.080 --> 00:06:58.720
+within the inner for loop. We will
+
+00:06:58.720 --> 00:07:01.760
+print the line. So let's
+
+00:07:01.760 --> 00:07:04.320
+take a look. How many dice I
+
+00:07:04.320 --> 00:07:06.960
+would like? Three dice. And here's our
+
+00:07:06.960 --> 00:07:09.840
+asky art. 6 + 2 + 4
+
+00:07:09.840 --> 00:07:13.360
+that equals 12. If you would prefer,
+
+00:07:13.360 --> 00:07:15.519
+we can display all of these dice
+
+00:07:15.519 --> 00:07:18.399
+on a single horizontal line instead of
+
+00:07:18.399 --> 00:07:20.479
+one vertical line. It's a little more
+
+00:07:20.479 --> 00:07:22.559
+tricky though. If you would prefer that
+
+00:07:22.559 --> 00:07:24.960
+approach, let's turn this chunk of code
+
+00:07:24.960 --> 00:07:28.080
+into comments. We
+
+00:07:28.080 --> 00:07:30.519
+will write this nested loop a little
+
+00:07:30.519 --> 00:07:33.519
+different. So each tpple is made up
+
+00:07:33.519 --> 00:07:36.639
+of five elements, right?
+
+00:07:36.639 --> 00:07:40.000
+So, if we're printing a horizontal line,
+
+00:07:40.000 --> 00:07:41.599
+let's say we roll the numbers 1
+
+00:07:41.599 --> 00:07:43.840
+through three, we would first need to
+
+00:07:43.840 --> 00:07:47.200
+display this line of the first dice,
+
+00:07:47.200 --> 00:07:49.000
+then the first line of the second
+
+00:07:49.000 --> 00:07:51.599
+dice, then the first line of the
+
+00:07:51.599 --> 00:07:54.240
+third dice. During the next iteration of
+
+00:07:54.240 --> 00:07:56.399
+the outer loop, we would display the
+
+00:07:56.399 --> 00:07:58.720
+second line of the first dice, the
+
+00:07:58.720 --> 00:08:00.880
+second line of the second dice, the
+
+00:08:00.880 --> 00:08:03.519
+second line of the third dice. So,
+
+00:08:03.519 --> 00:08:06.240
+it's a little more complex. Let's create
+
+00:08:06.240 --> 00:08:08.160
+an outer loop that will iterate five
+
+00:08:08.160 --> 00:08:11.559
+times. For every line in
+
+00:08:11.559 --> 00:08:15.200
+range five,
+
+00:08:15.200 --> 00:08:17.120
+then the nested loop will be for
+
+00:08:17.120 --> 00:08:21.240
+every die in
+
+00:08:21.240 --> 00:08:23.439
+dice. How many dice do we have
+
+00:08:23.439 --> 00:08:27.360
+within our list?
+
+00:08:27.360 --> 00:08:29.679
+We will print. We're going to get
+
+00:08:29.679 --> 00:08:31.840
+one of the values found at one
+
+00:08:31.840 --> 00:08:35.840
+of the numbers that we roll.
+
+00:08:35.840 --> 00:08:39.360
+take our dictionary of dice art.
+
+00:08:39.360 --> 00:08:42.360
+Get then a number 1 through
+
+00:08:42.360 --> 00:08:45.200
+six. That will be the value found
+
+00:08:45.200 --> 00:08:48.000
+within our list of dice. Get the
+
+00:08:48.000 --> 00:08:50.399
+current die. Remember that this is a
+
+00:08:50.399 --> 00:08:53.040
+number 1 through six. We would then
+
+00:08:53.040 --> 00:08:55.040
+need one of the elements found within
+
+00:08:55.040 --> 00:08:58.240
+our tpple. So get the first line,
+
+00:08:58.240 --> 00:09:04.240
+then the second line, third, fourth, fifth.
+
+00:09:04.240 --> 00:09:07.760
+So let's add the index operator.
+
+00:09:07.760 --> 00:09:09.840
+Place our counter of line within the
+
+00:09:09.840 --> 00:09:12.160
+index operator. Let's see what we have
+
+00:09:12.160 --> 00:09:14.880
+so far. We need to add one
+
+00:09:14.880 --> 00:09:17.880
+more thing. How many dice?
+
+00:09:17.880 --> 00:09:20.880
+Three. This is an abomination. There's
+
+00:09:20.880 --> 00:09:24.399
+one more change we need to make.
+
+00:09:24.399 --> 00:09:25.920
+At the end of our print statement,
+
+00:09:25.920 --> 00:09:28.880
+let's set the ending character to be
+
+00:09:28.880 --> 00:09:31.599
+an empty string. And that should fix
+
+00:09:31.599 --> 00:09:34.639
+that. How many dice? Three. Okay,
+
+00:09:34.639 --> 00:09:37.439
+we're getting better results. Then when we
+
+00:09:37.439 --> 00:09:39.439
+escape the inner loop, we will print
+
+00:09:39.439 --> 00:09:43.080
+a new line. How many dice?
+
+00:09:43.080 --> 00:09:45.920
+Three. And there we are. 3 +
+
+00:09:45.920 --> 00:09:48.639
+6 + 1 is 10. All right,
+
+00:09:48.639 --> 00:09:51.040
+everybody. So, that is a dice roller
+
+00:09:51.040 --> 00:09:53.360
+program. It is kind of complex, but
+
+00:09:53.360 --> 00:09:54.479
+I thought this might be a good
+
+00:09:54.479 --> 00:09:56.240
+exercise. If you would like a copy
+
+00:09:56.240 --> 00:09:57.679
+of this code, I will post all
+
+00:09:57.679 --> 00:09:59.120
+of this in the comment section down
+
+00:09:59.120 --> 00:10:01.280
+below. And well, yeah, that's a dice
+
+00:10:01.280 --> 00:10:04.760
+roller program in
+
+00:10:04.760 --> 00:10:05.750
+Python. Hey everybody, today I need to
+

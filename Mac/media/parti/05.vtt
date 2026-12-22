@@ -1,0 +1,857 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.100
+math that we'll need throughout the rest
+
+00:00:01.100 --> 00:00:02.620
+of the series. I have a lot
+
+00:00:02.620 --> 00:00:04.220
+to cover and I'll split this video
+
+00:00:04.220 --> 00:00:06.940
+into different sections. We'll cover some basic
+
+00:00:06.940 --> 00:00:10.620
+arithmetic operators, built-in math functions,
+
+00:00:10.620 --> 00:00:12.780
+a few functions from the math module,
+
+00:00:12.780 --> 00:00:14.860
+and then a few exercises. Be sure
+
+00:00:14.860 --> 00:00:16.220
+to look at the timestamps if you
+
+00:00:16.220 --> 00:00:17.499
+would like to skip ahead to another
+
+00:00:17.499 --> 00:00:19.820
+section. Let's begin with some really easy
+
+00:00:19.820 --> 00:00:21.499
+stuff. We're going to cover some basic
+
+00:00:21.499 --> 00:00:24.100
+arithmetic operators. Let's say we have a
+
+00:00:24.100 --> 00:00:27.180
+variable friends.
+
+00:00:27.180 --> 00:00:30.140
+Currently, you have zero friends. If you
+
+00:00:30.140 --> 00:00:32.300
+need to increment a variable by one,
+
+00:00:32.300 --> 00:00:35.340
+you could say friends, the name
+
+00:00:35.340 --> 00:00:37.580
+of the variable equals the name of
+
+00:00:37.580 --> 00:00:40.620
+the variable again + 1. So, the
+
+00:00:40.620 --> 00:00:43.340
+plus sign is the addition operator. And
+
+00:00:43.340 --> 00:00:44.220
+I think we do have a little
+
+00:00:44.220 --> 00:00:46.140
+bit of experience with that already. So
+
+00:00:46.140 --> 00:00:49.860
+if I were to print my variable
+
+00:00:49.860 --> 00:00:52.460
+friends, guess what? You now have one
+
+00:00:52.460 --> 00:00:54.780
+friend. We could also shorten this line
+
+00:00:54.780 --> 00:00:58.540
+of code. You could say
+
+00:00:58.540 --> 00:01:01.580
+friends plus equals 1. That would do
+
+00:01:01.580 --> 00:01:03.979
+the same thing. This is known as
+
+00:01:03.979 --> 00:01:07.420
+an augmented assignment operator.
+
+00:01:07.420 --> 00:01:09.019
+That will give you the same result.
+
+00:01:09.019 --> 00:01:11.660
+I prefer to use augmented assignment operators
+
+00:01:11.660 --> 00:01:13.739
+just because they take less text and
+
+00:01:13.739 --> 00:01:15.660
+I think they're easier to read. Now
+
+00:01:15.660 --> 00:01:20.019
+let's use subtraction. Friends equals
+
+00:01:20.019 --> 00:01:23.100
+friends minus 2. So of course minus
+
+00:01:23.100 --> 00:01:25.900
+is the subtraction operator. Uh you have
+
+00:01:25.900 --> 00:01:28.540
+-2 friends. I guess if you were
+
+00:01:28.540 --> 00:01:30.860
+to use the augmented assignment operator that
+
+00:01:30.860 --> 00:01:34.420
+would be friends minus equals
+
+00:01:34.420 --> 00:01:38.140
+2. There you still have -2 friends.
+
+00:01:38.140 --> 00:01:41.220
+Okay. Multiplication. Let's change friends
+
+00:01:41.220 --> 00:01:44.220
+to how about five.
+
+00:01:44.220 --> 00:01:48.739
+Friends equals friends time
+
+00:01:48.739 --> 00:01:52.060
+3. You now have 15 friends.
+
+00:01:52.060 --> 00:01:54.460
+Then the augmented assignment operator version of
+
+00:01:54.460 --> 00:02:01.620
+this would be friends time=
+
+00:02:01.620 --> 00:02:05.019
+3. So again you have 15 friends.
+
+00:02:05.019 --> 00:02:08.580
+Let's cover division.
+
+00:02:08.580 --> 00:02:12.060
+Friends equals friends
+
+00:02:12.060 --> 00:02:15.580
+divided by two.
+
+00:02:15.580 --> 00:02:18.380
+So we have 2.5 friends. Somebody was
+
+00:02:18.380 --> 00:02:19.979
+cut in half. We have half a
+
+00:02:19.979 --> 00:02:21.979
+friend. Maybe it's just their legs or
+
+00:02:21.979 --> 00:02:24.620
+torso or something. Then the augmented assignment
+
+00:02:24.620 --> 00:02:28.460
+operator would be friends /
+
+00:02:28.460 --> 00:02:31.660
+equals 2. And the result is still
+
+00:02:31.660 --> 00:02:35.300
+the same. Now
+
+00:02:35.300 --> 00:02:38.340
+exponents friends equals
+
+00:02:38.340 --> 00:02:41.580
+friends to the power of two. So
+
+00:02:41.580 --> 00:02:44.540
+friends is currently five. Friends to the
+
+00:02:44.540 --> 00:02:46.380
+power of two would be 5 *
+
+00:02:46.380 --> 00:02:51.259
+5 which is 25.
+
+00:02:51.259 --> 00:02:53.739
+The augmented assignment operator version of this
+
+00:02:53.739 --> 00:02:57.300
+equation would be friends
+
+00:02:57.300 --> 00:03:00.940
+exponent equals 2
+
+00:03:00.940 --> 00:03:04.140
+and again friends is 25.
+
+00:03:04.140 --> 00:03:06.540
+Then we have modulus. Modulus gives you
+
+00:03:06.540 --> 00:03:08.940
+the remainder of any division. Suppose we
+
+00:03:08.940 --> 00:03:11.180
+have 10 friends instead of five. I
+
+00:03:11.180 --> 00:03:14.420
+will assign a new variable
+
+00:03:14.420 --> 00:03:18.140
+remainder. Remainder equals friends.
+
+00:03:18.140 --> 00:03:20.060
+The percent sign is known as the
+
+00:03:20.060 --> 00:03:22.620
+modulus operator. It will give us the
+
+00:03:22.620 --> 00:03:24.700
+remainder of any division. If I were
+
+00:03:24.700 --> 00:03:26.700
+to divide my group of friends by
+
+00:03:26.700 --> 00:03:29.259
+three, we will have one remaining. I'll
+
+00:03:29.259 --> 00:03:31.499
+store the remainder within a separate variable.
+
+00:03:31.499 --> 00:03:33.259
+We would have a remainder of one.
+
+00:03:33.259 --> 00:03:34.780
+It's kind of like in class when
+
+00:03:34.780 --> 00:03:36.380
+the teacher says for everybody in the
+
+00:03:36.380 --> 00:03:38.140
+class to go into groups of three,
+
+00:03:38.140 --> 00:03:39.660
+then there's always that one kid that's
+
+00:03:39.660 --> 00:03:41.820
+by themselves. That's kind of the same
+
+00:03:41.820 --> 00:03:44.940
+concept. We're dividing our friends into groups
+
+00:03:44.940 --> 00:03:47.019
+of three. then the modulus will give
+
+00:03:47.019 --> 00:03:49.180
+you the remainder. If we divided our
+
+00:03:49.180 --> 00:03:51.499
+group of friends into groups of two,
+
+00:03:51.499 --> 00:03:53.820
+well 10 divides by two evenly, so
+
+00:03:53.820 --> 00:03:56.300
+there is no remainder. So that is
+
+00:03:56.300 --> 00:03:58.780
+the modulus operator. It's fairly popular to
+
+00:03:58.780 --> 00:04:00.700
+use this operator to find if a
+
+00:04:00.700 --> 00:04:02.620
+number is even or odd because it
+
+00:04:02.620 --> 00:04:04.380
+will divide by two evenly if that
+
+00:04:04.380 --> 00:04:06.380
+number is even. If the remainder is
+
+00:04:06.380 --> 00:04:08.300
+one, that means that the original number
+
+00:04:08.300 --> 00:04:10.219
+is odd. Okay, so yeah, those are
+
+00:04:10.219 --> 00:04:13.660
+some basic arithmetic operators. addition, subtraction,
+
+00:04:13.660 --> 00:04:17.180
+multiplication, division, exponentiation,
+
+00:04:17.180 --> 00:04:19.900
+then modulus. Now what we're going to
+
+00:04:19.900 --> 00:04:22.100
+do is cover some built-in math related
+
+00:04:22.100 --> 00:04:26.900
+functions. Suppose we have three variables x=
+
+00:04:26.900 --> 00:04:30.420
+3.14, y =
+
+00:04:30.420 --> 00:04:33.499
+4, z = 5. It doesn't
+
+00:04:33.499 --> 00:04:35.259
+matter if these are floating point numbers
+
+00:04:35.259 --> 00:04:38.219
+or whole integers. The first is the
+
+00:04:38.219 --> 00:04:40.700
+round function. We have a variable named
+
+00:04:40.700 --> 00:04:43.940
+result. I'm going to round
+
+00:04:43.940 --> 00:04:46.580
+x. So there is a built-in round
+
+00:04:46.580 --> 00:04:49.660
+function. After the set of parenthesis,
+
+00:04:49.660 --> 00:04:51.739
+we can add some value or variable
+
+00:04:51.739 --> 00:04:54.620
+to be rounded. So we will round
+
+00:04:54.620 --> 00:04:57.820
+x to the nearest whole integer. Then
+
+00:04:57.820 --> 00:05:01.660
+print the result. So our result
+
+00:05:01.660 --> 00:05:05.460
+is three. So that's the round
+
+00:05:05.460 --> 00:05:08.380
+function. With the absolute value function, we
+
+00:05:08.380 --> 00:05:10.219
+can find the absolute value of a
+
+00:05:10.219 --> 00:05:12.940
+number. Uh let's change y to be
+
+00:05:12.940 --> 00:05:16.060
+-4 instead of four. We'll
+
+00:05:16.060 --> 00:05:19.180
+take result equals abs which
+
+00:05:19.180 --> 00:05:22.620
+means absolute value of y. The absolute
+
+00:05:22.620 --> 00:05:24.860
+value is the distance away from zero
+
+00:05:24.860 --> 00:05:27.900
+as a whole number. The absolute
+
+00:05:27.900 --> 00:05:31.219
+value of -4 is
+
+00:05:31.219 --> 00:05:36.259
+4. Let's change y back to
+
+00:05:36.259 --> 00:05:40.219
+four. There's a built-in power function.
+
+00:05:40.219 --> 00:05:43.900
+result equals pow.
+
+00:05:43.900 --> 00:05:45.940
+Then we'll need a base and an
+
+00:05:45.940 --> 00:05:51.300
+exponent. What's y to the power of
+
+00:05:51.300 --> 00:05:53.979
+3? That would be 4 * 4
+
+00:05:53.979 --> 00:05:57.100
+* 4, which is 64. That's
+
+00:05:57.100 --> 00:05:59.499
+the power function. You can raise a
+
+00:05:59.499 --> 00:06:02.380
+base to a given power. The next
+
+00:06:02.380 --> 00:06:05.340
+two are really useful. Using the max
+
+00:06:05.340 --> 00:06:08.780
+function, we can find the maximum value
+
+00:06:08.780 --> 00:06:12.060
+of various values. What's the maximum value
+
+00:06:12.060 --> 00:06:15.259
+between x, y, and z? Then
+
+00:06:15.259 --> 00:06:17.420
+I'll just need to store this value.
+
+00:06:17.420 --> 00:06:20.700
+Uh results equals the max
+
+00:06:20.700 --> 00:06:22.940
+between x, y, and z. Well, the
+
+00:06:22.940 --> 00:06:26.860
+maximum value is five.
+
+00:06:26.860 --> 00:06:31.060
+Otherwise, there's
+
+00:06:31.060 --> 00:06:34.219
+min. What's the minimum value between X,
+
+00:06:34.219 --> 00:06:38.180
+Y, and Z? That would be
+
+00:06:38.180 --> 00:06:40.540
+3.14. Now, in this next section, we
+
+00:06:40.540 --> 00:06:42.700
+do have some very useful constants and
+
+00:06:42.700 --> 00:06:45.019
+functions from the math class, but we'll
+
+00:06:45.019 --> 00:06:47.340
+need to import the math module at
+
+00:06:47.340 --> 00:06:49.979
+the top of our text editor. So,
+
+00:06:49.979 --> 00:06:52.620
+import math. If you need the value
+
+00:06:52.620 --> 00:06:55.019
+of pi, you'll type the name of
+
+00:06:55.019 --> 00:06:58.540
+the math module.py.
+
+00:06:58.540 --> 00:07:01.019
+And I'm just going to print this.
+
+00:07:01.019 --> 00:07:04.060
+print math.py. The value
+
+00:07:04.060 --> 00:07:07.499
+of pi is 3.14159
+
+00:07:07.499 --> 00:07:09.140
+and a bunch of digits that come
+
+00:07:09.140 --> 00:07:11.739
+after. If you're working with physics, I
+
+00:07:11.739 --> 00:07:13.739
+do know that people use the constant
+
+00:07:13.739 --> 00:07:16.140
+e a lot. We won't be using
+
+00:07:16.140 --> 00:07:17.979
+e in this video series, but if
+
+00:07:17.979 --> 00:07:19.340
+you ever need access to it, just
+
+00:07:19.340 --> 00:07:22.460
+type math. E, and that will
+
+00:07:22.460 --> 00:07:25.420
+give you e, which is 2.71 something
+
+00:07:25.420 --> 00:07:27.739
+something something. I believe e is known
+
+00:07:27.739 --> 00:07:30.700
+as the exponential constant. If you need
+
+00:07:30.700 --> 00:07:33.420
+the square root of a number, let's
+
+00:07:33.420 --> 00:07:36.660
+say result equals
+
+00:07:36.660 --> 00:07:39.900
+math. SQRT, we
+
+00:07:39.900 --> 00:07:41.900
+can place a variable or a value
+
+00:07:41.900 --> 00:07:44.060
+within the square root function. Uh let's
+
+00:07:44.060 --> 00:07:47.860
+say we have x again. x=
+
+00:07:47.860 --> 00:07:50.259
+9. What is the square root of
+
+00:07:50.259 --> 00:07:52.860
+x? Then I will print whatever the
+
+00:07:52.860 --> 00:07:56.060
+result is. The square root of
+
+00:07:56.060 --> 00:07:59.019
+9 is three. That is the square
+
+00:07:59.019 --> 00:08:02.700
+root function.
+
+00:08:02.700 --> 00:08:06.739
+There's a ceiling function. Result equals
+
+00:08:06.739 --> 00:08:09.820
+math dot seal. Seal
+
+00:08:09.820 --> 00:08:13.100
+will always round a floatingoint number up.
+
+00:08:13.100 --> 00:08:16.100
+Suppose x is
+
+00:08:16.100 --> 00:08:19.739
+9.1. So 9.1 rounded up
+
+00:08:19.739 --> 00:08:23.580
+is 10. Otherwise there's floor
+
+00:08:23.580 --> 00:08:26.140
+which will always round a number down.
+
+00:08:26.140 --> 00:08:29.180
+result equals math.f floor.
+
+00:08:29.180 --> 00:08:32.979
+Let's change x to 9.9.
+
+00:08:32.979 --> 00:08:36.540
+9.9 rounded down is 9.
+
+00:08:36.540 --> 00:08:38.700
+Those are some useful math functions. Let's
+
+00:08:38.700 --> 00:08:41.900
+go over some exercises. Okay, this first
+
+00:08:41.900 --> 00:08:44.219
+exercise we are going to calculate the
+
+00:08:44.219 --> 00:08:46.780
+circumference of a circle. We'll need the
+
+00:08:46.780 --> 00:08:49.180
+help of the math module because there's
+
+00:08:49.180 --> 00:08:51.259
+some good functions in there. To calculate
+
+00:08:51.259 --> 00:08:54.219
+the circumference of a circle, the formula
+
+00:08:54.219 --> 00:08:57.340
+is 2 * * r.
+
+00:08:57.340 --> 00:09:00.140
+Let's ask a user for a radius
+
+00:09:00.140 --> 00:09:02.620
+because that's what r is. We'll accept
+
+00:09:02.620 --> 00:09:05.820
+some user input. Enter
+
+00:09:05.820 --> 00:09:10.820
+the radius of a
+
+00:09:10.820 --> 00:09:13.660
+circle. We will type cast the input
+
+00:09:13.660 --> 00:09:16.660
+as a floatingoint
+
+00:09:16.660 --> 00:09:21.540
+number to calculate the circumference.
+
+00:09:21.540 --> 00:09:24.860
+Again the equation is 2
+
+00:09:24.860 --> 00:09:27.259
+* pi. We can get that from
+
+00:09:27.259 --> 00:09:30.499
+the math module times whatever the radius
+
+00:09:30.499 --> 00:09:32.460
+is. And the user is going to
+
+00:09:32.460 --> 00:09:34.380
+type that in. Then we will print
+
+00:09:34.380 --> 00:09:37.900
+whatever the circumference is. Print.
+
+00:09:37.900 --> 00:09:42.180
+We'll use an fstring the
+
+00:09:42.180 --> 00:09:45.820
+circumference is our variable
+
+00:09:45.820 --> 00:09:48.940
+circumference. Enter
+
+00:09:48.940 --> 00:09:51.420
+the radius of a circle. I'll enter
+
+00:09:51.420 --> 00:09:54.620
+10, actually 10.5.
+
+00:09:54.620 --> 00:09:58.219
+Their circumference is 65.97.
+
+00:09:58.219 --> 00:09:59.660
+If you want to round and truncate
+
+00:09:59.660 --> 00:10:01.900
+some of these numbers, we can use
+
+00:10:01.900 --> 00:10:05.420
+the round function. Round circumference,
+
+00:10:05.420 --> 00:10:07.259
+then round to a given decimal place.
+
+00:10:07.259 --> 00:10:10.460
+I'll round to two digits.
+
+00:10:10.460 --> 00:10:14.340
+Again, 10.5 rounded is
+
+00:10:14.340 --> 00:10:16.380
+65.97. You could add a unit of
+
+00:10:16.380 --> 00:10:20.060
+measurement, too. Let's say centimeters 10.5
+
+00:10:20.060 --> 00:10:23.100
+is 65.97 cm.
+
+00:10:23.100 --> 00:10:26.219
+All right, that is the first exercise.
+
+00:10:26.219 --> 00:10:28.780
+For this next exercise, let's calculate the
+
+00:10:28.780 --> 00:10:31.259
+area of a circle. We'll import the
+
+00:10:31.259 --> 00:10:34.380
+math module. We'll ask for a
+
+00:10:34.380 --> 00:10:37.860
+radius. Much like before, radius
+
+00:10:37.860 --> 00:10:41.660
+equals input.
+
+00:10:41.660 --> 00:10:46.060
+Enter the radius of a circle.
+
+00:10:46.060 --> 00:10:50.900
+We'll cast our input as a floatingoint
+
+00:10:50.900 --> 00:10:53.259
+number. The equation for the area of
+
+00:10:53.259 --> 00:10:57.620
+a circle is
+
+00:10:57.620 --> 00:11:01.019
+pi time radius squared.
+
+00:11:01.019 --> 00:11:02.940
+We could easily use the built-in power
+
+00:11:02.940 --> 00:11:05.499
+function to raise our radius to the
+
+00:11:05.499 --> 00:11:08.140
+power of two. Then we will display
+
+00:11:08.140 --> 00:11:11.620
+the area. print. I'm using an F
+
+00:11:11.620 --> 00:11:14.940
+string. The area
+
+00:11:14.940 --> 00:11:17.940
+of the circle
+
+00:11:17.940 --> 00:11:21.019
+is our area to some
+
+00:11:21.019 --> 00:11:25.620
+unit of measurement. Let's say centime
+
+00:11:25.620 --> 00:11:29.540
+squared. Enter the radius of a circle
+
+00:11:29.540 --> 00:11:33.140
+10.5. The area of the circle is
+
+00:11:33.140 --> 00:11:35.340
+346.36. But I would like to round
+
+00:11:35.340 --> 00:11:38.380
+this number to two decimal places. I'll
+
+00:11:38.380 --> 00:11:41.499
+use that round function and I'll
+
+00:11:41.499 --> 00:11:44.140
+place area and the number of digits
+
+00:11:44.140 --> 00:11:46.060
+to round to within this function. Let's
+
+00:11:46.060 --> 00:11:49.580
+try that again. 10.5.
+
+00:11:49.580 --> 00:11:53.340
+The area of the circle is 346.36
+
+00:11:53.340 --> 00:11:56.420
+cm squared. That is the second
+
+00:11:56.420 --> 00:11:58.860
+exercise. For this last program, we're going
+
+00:11:58.860 --> 00:12:01.300
+to find the hypotenuse of a right
+
+00:12:01.300 --> 00:12:04.620
+triangle. The formula to calculate the hypotenuse
+
+00:12:04.620 --> 00:12:07.979
+of a right angle triangle is C
+
+00:12:07.979 --> 00:12:11.900
+equ= the square of A^2 + B^2.
+
+00:12:11.900 --> 00:12:15.019
+We'll begin by importing the math module.
+
+00:12:15.019 --> 00:12:17.100
+We'll ask the user for the lengths
+
+00:12:17.100 --> 00:12:21.540
+of side A and B. A
+
+00:12:21.540 --> 00:12:24.940
+equals input.
+
+00:12:24.940 --> 00:12:28.860
+Enter side A.
+
+00:12:28.860 --> 00:12:32.019
+We'll cast the input as a floatingoint
+
+00:12:32.019 --> 00:12:34.380
+number. We'll do the same thing with
+
+00:12:34.380 --> 00:12:40.180
+side B. B
+
+00:12:40.180 --> 00:12:44.180
+equals enter side
+
+00:12:44.180 --> 00:12:46.140
+B. Now this part's going to be
+
+00:12:46.140 --> 00:12:49.420
+confusing. We'll calculate C. We'll need A^2
+
+00:12:49.420 --> 00:12:52.459
++ B ^ 2. We'll take
+
+00:12:52.459 --> 00:12:56.180
+A to the^ of 2
+
+00:12:56.180 --> 00:12:59.620
+plus B to the^ of
+
+00:12:59.620 --> 00:13:01.979
+2. Then we'll need the square root
+
+00:13:01.979 --> 00:13:03.860
+of all of this. Whatever the result
+
+00:13:03.860 --> 00:13:07.420
+is, I will surround this equation
+
+00:13:07.420 --> 00:13:10.420
+with math. Square
+
+00:13:10.420 --> 00:13:13.459
+root and that should give us our
+
+00:13:13.459 --> 00:13:17.180
+answer. Let's print
+
+00:13:17.180 --> 00:13:21.140
+using an F string. Side
+
+00:13:21.140 --> 00:13:24.219
+C equals whatever
+
+00:13:24.219 --> 00:13:27.340
+C is. So, enter
+
+00:13:27.340 --> 00:13:29.979
+side A three. Side B will be
+
+00:13:29.979 --> 00:13:33.340
+four. side C is five.
+
+00:13:33.340 --> 00:13:35.180
+All right, everybody. So, that was everything
+
+00:13:35.180 --> 00:13:37.979
+related to some arithmetic operators and math
+
+00:13:37.979 --> 00:13:40.700
+related functions in Python. And in the
+
+00:13:40.700 --> 00:13:42.060
+next video, we're going to cover a
+
+00:13:42.060 --> 00:13:45.300
+few things involving string [Music]
+
+00:13:45.300 --> 00:13:46.217
+formatting. Hey everybody, in this topic I'm
+

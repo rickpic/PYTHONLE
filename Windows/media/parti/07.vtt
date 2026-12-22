@@ -1,0 +1,356 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.679
+Python. Hey everybody, this is a remake
+
+00:00:01.679 --> 00:00:04.320
+of my Python calculator program for absolute
+
+00:00:04.320 --> 00:00:05.919
+beginners. All you need to know to
+
+00:00:05.919 --> 00:00:08.240
+complete this exercise is just if statements
+
+00:00:08.240 --> 00:00:09.840
+and how they work. So let's get
+
+00:00:09.840 --> 00:00:12.320
+started. For this exercise, a user is
+
+00:00:12.320 --> 00:00:15.919
+going to select an arithmetic operator. Operator
+
+00:00:15.919 --> 00:00:18.959
+equals input. We will ask the
+
+00:00:18.959 --> 00:00:22.199
+user to enter an
+
+00:00:22.199 --> 00:00:25.120
+operator. This will be plus for addition,
+
+00:00:25.120 --> 00:00:28.560
+minus for subtraction, asterisk for multiplication,
+
+00:00:28.560 --> 00:00:30.959
+and a forward slash for division. You
+
+00:00:30.959 --> 00:00:32.560
+could enter more than this, but I
+
+00:00:32.560 --> 00:00:34.159
+don't want to make this exercise too
+
+00:00:34.159 --> 00:00:37.120
+complicated. We will create a variable of
+
+00:00:37.120 --> 00:00:39.760
+num one to contain our first number.
+
+00:00:39.760 --> 00:00:40.959
+Let's say we would like to add
+
+00:00:40.959 --> 00:00:43.439
+two numbers together. What is the first
+
+00:00:43.439 --> 00:00:46.640
+number going to be? Enter
+
+00:00:46.640 --> 00:00:50.159
+the first number.
+
+00:00:50.159 --> 00:00:52.760
+And let's do this with the second
+
+00:00:52.760 --> 00:00:55.919
+number. Num two. Enter
+
+00:00:55.919 --> 00:00:58.959
+the second number. Let
+
+00:00:58.959 --> 00:01:01.199
+me show you something. I'm going to
+
+00:01:01.199 --> 00:01:04.240
+add num one and num two together.
+
+00:01:04.240 --> 00:01:06.959
+Num one plus num two. We'll do
+
+00:01:06.959 --> 00:01:10.080
+a test run. Enter an operator.
+
+00:01:10.080 --> 00:01:12.640
+I would like to use addition. Enter
+
+00:01:12.640 --> 00:01:15.959
+the first number 10 and
+
+00:01:15.959 --> 00:01:19.159
+11. Well, the result is
+
+00:01:19.159 --> 00:01:22.159
+1,1. When we accept user input, they
+
+00:01:22.159 --> 00:01:24.399
+are string data types. What we've ended
+
+00:01:24.399 --> 00:01:27.840
+up doing is string concatenation. We've concatenated
+
+00:01:27.840 --> 00:01:30.159
+the string of 11 to 10. That's
+
+00:01:30.159 --> 00:01:32.959
+why we ended up with 1,1. We'll
+
+00:01:32.959 --> 00:01:35.199
+have to convert these two strings to
+
+00:01:35.199 --> 00:01:37.600
+be floating point numbers by type casting
+
+00:01:37.600 --> 00:01:43.080
+them as a
+
+00:01:43.080 --> 00:01:46.080
+float. So enclose your input functions
+
+00:01:46.080 --> 00:01:48.959
+with a type cast a float. And
+
+00:01:48.959 --> 00:01:50.000
+now we should be able to add
+
+00:01:50.000 --> 00:01:52.800
+those two numbers together. So let's add
+
+00:01:52.800 --> 00:01:56.399
+10 and 11 and we get 21.0.
+
+00:01:56.399 --> 00:01:58.480
+0. Depending on the operator that the
+
+00:01:58.480 --> 00:02:00.800
+user selects, we'll use some if statements
+
+00:02:00.800 --> 00:02:03.520
+to determine that. We will check if
+
+00:02:03.520 --> 00:02:07.360
+our operator variable is equal to
+
+00:02:07.360 --> 00:02:10.800
+a character of plus.
+
+00:02:10.800 --> 00:02:12.480
+And for now, I'll write pass as
+
+00:02:12.480 --> 00:02:14.520
+a placeholder. We'll get back to this
+
+00:02:14.520 --> 00:02:18.159
+later. Else if our operator
+
+00:02:18.159 --> 00:02:21.199
+is equal to minus, we will
+
+00:02:21.199 --> 00:02:24.159
+use subtraction. And for now, I'll write
+
+00:02:24.159 --> 00:02:27.280
+pass. Else if operator is
+
+00:02:27.280 --> 00:02:30.280
+equal to an asterisk for
+
+00:02:30.280 --> 00:02:33.679
+multiplication, we will multiply.
+
+00:02:33.679 --> 00:02:36.000
+Else if our operator is equal to
+
+00:02:36.000 --> 00:02:39.560
+a forward slash for division, we will
+
+00:02:39.560 --> 00:02:43.280
+divide. If our operator is addition,
+
+00:02:43.280 --> 00:02:46.959
+let's create a variable of result.
+
+00:02:46.959 --> 00:02:51.159
+Result equals num 1 + num
+
+00:02:51.159 --> 00:02:54.640
+2. For subtraction,
+
+00:02:54.640 --> 00:02:56.640
+it's going to be num 1 minus
+
+00:02:56.640 --> 00:02:59.760
+num 2. Multiplication would
+
+00:02:59.760 --> 00:03:03.480
+be num 1 * num
+
+00:03:03.480 --> 00:03:06.399
+2. Then division would be num 1
+
+00:03:06.399 --> 00:03:09.520
+/ num 2. Then we just have
+
+00:03:09.520 --> 00:03:13.399
+to print the result. Print our
+
+00:03:13.399 --> 00:03:15.360
+result. Be sure to do this with
+
+00:03:15.360 --> 00:03:17.959
+each of the else if statements as
+
+00:03:17.959 --> 00:03:21.360
+well. And let's see what we have.
+
+00:03:21.360 --> 00:03:24.399
+Let's add 5.5
+
+00:03:24.399 --> 00:03:27.600
++ 6.9.
+
+00:03:27.600 --> 00:03:31.159
+That gives us 12.4. Let's
+
+00:03:31.159 --> 00:03:35.240
+subtract 420 minus
+
+00:03:35.240 --> 00:03:38.600
+0.69. That gives us
+
+00:03:38.600 --> 00:03:41.919
+419.31. Let's test multiplication.
+
+00:03:41.919 --> 00:03:45.199
+Multiply 3.14
+
+00:03:45.199 --> 00:03:48.320
+times 3.14, which gives us
+
+00:03:48.320 --> 00:03:52.760
+9.8596. 8596. Then
+
+00:03:52.760 --> 00:03:55.760
+division. Let's divide
+
+00:03:55.760 --> 00:03:59.600
+69 by 13.
+
+00:03:59.600 --> 00:04:01.399
+And that gives us a really long
+
+00:04:01.399 --> 00:04:03.840
+number. So you could round a number
+
+00:04:03.840 --> 00:04:05.679
+if you would like. We would enclose
+
+00:04:05.679 --> 00:04:10.439
+our result within the round
+
+00:04:10.439 --> 00:04:12.719
+function. And we'll just update each of
+
+00:04:12.719 --> 00:04:15.840
+these print statements. This
+
+00:04:15.840 --> 00:04:18.480
+will round to the nearest whole integer.
+
+00:04:18.480 --> 00:04:22.120
+So let's divide 420 by
+
+00:04:22.120 --> 00:04:24.719
+13. Let's say that we would like
+
+00:04:24.719 --> 00:04:27.679
+three digits after the decimal. Within the
+
+00:04:27.679 --> 00:04:29.840
+round function, we could add comma 3
+
+00:04:29.840 --> 00:04:33.159
+for three decimal
+
+00:04:33.159 --> 00:04:36.840
+places. Enter operator. Let's use
+
+00:04:36.840 --> 00:04:41.320
+division. Divide 420 by
+
+00:04:41.320 --> 00:04:44.520
+69. So that gives me
+
+00:04:44.520 --> 00:04:47.120
+6.087. So, we can round to a
+
+00:04:47.120 --> 00:04:49.600
+given digit after a decimal. In this
+
+00:04:49.600 --> 00:04:52.639
+case, three places. What if somebody
+
+00:04:52.639 --> 00:04:54.719
+types in an operator that doesn't exist,
+
+00:04:54.719 --> 00:04:57.600
+like the word pizza? Then I will
+
+00:04:57.600 --> 00:05:00.639
+divide two numbers. Well, let's
+
+00:05:00.639 --> 00:05:03.520
+add an else statement. If somebody selects
+
+00:05:03.520 --> 00:05:05.919
+some input that is invalid, let's let
+
+00:05:05.919 --> 00:05:09.679
+them know. I'll use an fring.
+
+00:05:09.679 --> 00:05:11.840
+Let's say that the operator that the
+
+00:05:11.840 --> 00:05:15.280
+user has selected is
+
+00:05:15.280 --> 00:05:18.880
+not valid. And let's try this again.
+
+00:05:18.880 --> 00:05:21.919
+Enter an operator pizza. Enter the
+
+00:05:21.919 --> 00:05:25.760
+first number 420 and 69.
+
+00:05:25.760 --> 00:05:28.080
+Pizza is not valid. Let's say is
+
+00:05:28.080 --> 00:05:31.360
+not a valid operator instead.
+
+00:05:31.360 --> 00:05:34.399
+That makes more sense.
+
+00:05:34.399 --> 00:05:37.840
+Pizza will be my operator.
+
+00:05:37.840 --> 00:05:40.919
+First number is 420. Second number is
+
+00:05:40.919 --> 00:05:44.800
+69. Pizza is not a valid operator.
+
+00:05:44.800 --> 00:05:44.833
+All right everybody. So that is a
+

@@ -1,0 +1,761 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.047
+in Python.
+
+00:00:00.047 --> 00:00:01.886
+Hey everybody, in this topic I need
+
+00:00:01.886 --> 00:00:04.207
+to explain for loops. A for loop
+
+00:00:04.207 --> 00:00:06.687
+will execute a block of code a
+
+00:00:06.687 --> 00:00:09.087
+fixed number of times. You can iterate
+
+00:00:09.087 --> 00:00:12.366
+over a range, a string, a sequence,
+
+00:00:12.366 --> 00:00:14.766
+anything that is considered iterable. I'll have
+
+00:00:14.766 --> 00:00:17.007
+more examples for you in future topics.
+
+00:00:17.007 --> 00:00:18.607
+There is a lot of overlap where
+
+00:00:18.607 --> 00:00:20.207
+you could use either a while loop
+
+00:00:20.207 --> 00:00:21.967
+or a for loop, but for loops
+
+00:00:21.967 --> 00:00:23.567
+tend to be better in situations where
+
+00:00:23.567 --> 00:00:25.007
+you have to do something only a
+
+00:00:25.007 --> 00:00:27.326
+fixed number of times. Here's an example.
+
+00:00:27.326 --> 00:00:29.246
+Suppose we need to count to 10.
+
+00:00:29.246 --> 00:00:30.447
+If we were to use a for
+
+00:00:30.447 --> 00:00:32.207
+loop, we could write something like this.
+
+00:00:32.207 --> 00:00:34.766
+We would type four, then we would
+
+00:00:34.766 --> 00:00:37.087
+need some sort of counter. Typically, you
+
+00:00:37.087 --> 00:00:40.886
+see people write x. 4 x
+
+00:00:40.886 --> 00:00:43.766
+in, then we will use the range
+
+00:00:43.766 --> 00:00:45.967
+function. What number would we like to
+
+00:00:45.967 --> 00:00:47.886
+start at? I would like to start
+
+00:00:47.886 --> 00:00:51.326
+at 1, then count to 10.
+
+00:00:51.326 --> 00:00:53.727
+But the second number is exclusive. So
+
+00:00:53.727 --> 00:00:55.406
+really, we're going to write 11 if
+
+00:00:55.406 --> 00:00:57.727
+we want to count to 10. So
+
+00:00:57.727 --> 00:01:00.607
+then colon then hit enter. Whatever code
+
+00:01:00.607 --> 00:01:01.806
+you would like to repeat a certain
+
+00:01:01.806 --> 00:01:03.806
+number of times you will list underneath
+
+00:01:03.806 --> 00:01:05.246
+the for loop and make sure the
+
+00:01:05.246 --> 00:01:07.806
+code is indented too. I will print
+
+00:01:07.806 --> 00:01:10.687
+whatever our counter x is. When I
+
+00:01:10.687 --> 00:01:12.207
+run this code we will begin at
+
+00:01:12.207 --> 00:01:15.687
+1 then stop once we reach
+
+00:01:15.687 --> 00:01:17.806
+11. So yeah there we are. We
+
+00:01:17.806 --> 00:01:19.246
+have begun at one and we have
+
+00:01:19.246 --> 00:01:21.246
+counted all the way to 10. So
+
+00:01:21.246 --> 00:01:22.927
+that's the basic syntax for a for
+
+00:01:22.927 --> 00:01:25.647
+loop for some counter. Really, you can
+
+00:01:25.647 --> 00:01:27.406
+name this anything. Sometimes you'll see people
+
+00:01:27.406 --> 00:01:30.527
+name this as counter and that
+
+00:01:30.527 --> 00:01:32.647
+would work too, but let's stick with
+
+00:01:32.647 --> 00:01:35.967
+X in some range.
+
+00:01:35.967 --> 00:01:38.047
+Where would we like to begin? Where
+
+00:01:38.047 --> 00:01:40.286
+do we stop? Okay, now let's count
+
+00:01:40.286 --> 00:01:42.927
+backwards. Let's start at 10, then count
+
+00:01:42.927 --> 00:01:45.007
+down to zero. When we escape the
+
+00:01:45.007 --> 00:01:48.127
+for loop, let's print happy
+
+00:01:48.127 --> 00:01:51.326
+new year.
+
+00:01:51.326 --> 00:01:53.246
+When we print happy new year, we
+
+00:01:53.246 --> 00:01:55.087
+are outside of the for loop. To
+
+00:01:55.087 --> 00:01:57.167
+count backwards, you can enclose your range
+
+00:01:57.167 --> 00:02:04.647
+function within the reversed function
+
+00:02:04.647 --> 00:02:07.567
+reversed. So we begin at 10, count
+
+00:02:07.567 --> 00:02:09.806
+down to one, then print happy new
+
+00:02:09.806 --> 00:02:12.286
+year. In this case, to count backwards,
+
+00:02:12.286 --> 00:02:14.447
+you would enclose the range function within
+
+00:02:14.447 --> 00:02:17.007
+the reversed function. There is an additional
+
+00:02:17.007 --> 00:02:18.927
+parameter too you could add. That is
+
+00:02:18.927 --> 00:02:20.607
+the step. If you would like to
+
+00:02:20.607 --> 00:02:23.527
+count by twos, you would add comma
+
+00:02:23.527 --> 00:02:25.487
+2. So I'm going to get rid
+
+00:02:25.487 --> 00:02:28.286
+of happy new year. Let's print the
+
+00:02:28.286 --> 00:02:30.527
+numbers 1 through 10, but we will
+
+00:02:30.527 --> 00:02:33.647
+count by twos. And this does begin
+
+00:02:33.647 --> 00:02:36.366
+at 1, though. So 1 3 5
+
+00:02:36.366 --> 00:02:38.366
+7 9. If you were to change
+
+00:02:38.366 --> 00:02:39.886
+the step to three, you would count
+
+00:02:39.886 --> 00:02:43.246
+by threes beginning at 1 4
+
+00:02:43.246 --> 00:02:46.286
+7 10. So the range function isn't
+
+00:02:46.286 --> 00:02:47.806
+the only thing you can iterate over.
+
+00:02:47.806 --> 00:02:49.967
+You can iterate over a string. Let's
+
+00:02:49.967 --> 00:02:52.047
+say we have a credit card number.
+
+00:02:52.047 --> 00:02:55.087
+Credit card equals I'll make up some
+
+00:02:55.087 --> 00:02:59.766
+credit card number with
+
+00:02:59.766 --> 00:03:02.766
+dashes. That is good enough.
+
+00:03:02.766 --> 00:03:06.326
+For x in credit card print
+
+00:03:06.326 --> 00:03:09.406
+x will hold our current position.
+
+00:03:09.406 --> 00:03:11.326
+At first it'll be one then 2
+
+00:03:11.326 --> 00:03:13.326
+3 4 dash. So on and so
+
+00:03:13.326 --> 00:03:15.487
+forth. So here's our credit card number.
+
+00:03:15.487 --> 00:03:18.687
+1 2 3 4 dash 5 6
+
+00:03:18.687 --> 00:03:20.207
+7 8. I think you get the
+
+00:03:20.207 --> 00:03:22.207
+idea. So you can iterate over a
+
+00:03:22.207 --> 00:03:24.047
+string with a for loop as well.
+
+00:03:24.047 --> 00:03:26.366
+We'll have a few projects involving that.
+
+00:03:26.366 --> 00:03:28.447
+There are two useful keywords as well.
+
+00:03:28.447 --> 00:03:30.286
+These aren't exclusive to for loops. You
+
+00:03:30.286 --> 00:03:31.727
+can use these within while loops as
+
+00:03:31.727 --> 00:03:35.007
+well. They are continue and break. Suppose
+
+00:03:35.007 --> 00:03:37.326
+we going to count to 20. For
+
+00:03:37.326 --> 00:03:40.567
+x in range, we will begin at
+
+00:03:40.567 --> 00:03:43.727
+one, stop at 21. I
+
+00:03:43.727 --> 00:03:44.766
+think this is kind of a dumb
+
+00:03:44.766 --> 00:03:46.766
+example, but it gets the point across.
+
+00:03:46.766 --> 00:03:49.246
+13 is considered an unlucky number, right?
+
+00:03:49.246 --> 00:03:51.567
+What if our counter reaches 13? I
+
+00:03:51.567 --> 00:03:53.246
+would like to skip over it. Well,
+
+00:03:53.246 --> 00:03:55.286
+we can do that with the continue
+
+00:03:55.286 --> 00:03:59.246
+keyword. If x is equal to 13,
+
+00:03:59.246 --> 00:04:02.487
+we will continue and skip over that
+
+00:04:02.487 --> 00:04:05.487
+iteration. Else, we will print whatever our
+
+00:04:05.487 --> 00:04:10.207
+counter is. So, let's take a look.
+
+00:04:10.207 --> 00:04:12.527
+Yeah, we have the numbers 1 through
+
+00:04:12.527 --> 00:04:14.967
+20, but we have skipped the number
+
+00:04:14.967 --> 00:04:17.967
+13. To skip over an iteration, you
+
+00:04:17.967 --> 00:04:20.687
+can use the continue keyword. Whereas the
+
+00:04:20.687 --> 00:04:22.607
+break keyword, we will break out of
+
+00:04:22.607 --> 00:04:25.406
+this loop entirely. If x is equal
+
+00:04:25.406 --> 00:04:28.647
+to 13, then
+
+00:04:28.647 --> 00:04:31.007
+break. So yeah, we have only counted
+
+00:04:31.007 --> 00:04:33.567
+to 12. Once we reach 13, we
+
+00:04:33.567 --> 00:04:36.447
+have escaped the loop. So yeah, everybody,
+
+00:04:36.447 --> 00:04:38.846
+those are four loops. You can execute
+
+00:04:38.846 --> 00:04:40.846
+a block of code a fixed number
+
+00:04:40.846 --> 00:04:43.007
+of times. You can iterate over a
+
+00:04:43.007 --> 00:04:46.047
+range, a string, a sequence, anything that
+
+00:04:46.047 --> 00:04:48.207
+is considered iterable. There is a lot
+
+00:04:48.207 --> 00:04:49.886
+of overlap where you could use either
+
+00:04:49.886 --> 00:04:51.487
+a while loop or a for loop.
+
+00:04:51.487 --> 00:04:52.927
+While loops tend to be better if
+
+00:04:52.927 --> 00:04:55.886
+you need to execute something possibly infinite
+
+00:04:55.886 --> 00:04:57.727
+amount of times, such as when you're
+
+00:04:57.727 --> 00:05:00.127
+accepting user input, for example. But yeah,
+
+00:05:00.127 --> 00:05:04.487
+everybody, those are for loops in
+
+00:05:04.487 --> 00:05:07.246
+Python. What is going on everybody? In
+
+00:05:07.246 --> 00:05:09.087
+today's topic, we're going to be creating
+
+00:05:09.087 --> 00:05:11.567
+a countdown timer in Python. We'll be
+
+00:05:11.567 --> 00:05:13.167
+using what we learned in the previous
+
+00:05:13.167 --> 00:05:16.127
+topics. Let's begin. We'll need to import
+
+00:05:16.127 --> 00:05:18.927
+the time module. There's a pretty cool
+
+00:05:18.927 --> 00:05:21.087
+function within the time module. That is
+
+00:05:21.087 --> 00:05:24.286
+the sleep function. Type time do
+
+00:05:24.286 --> 00:05:27.246
+sleep. Add a set of parenthesis. Within
+
+00:05:27.246 --> 00:05:30.447
+the set of parenthesis, our program will
+
+00:05:30.447 --> 00:05:32.607
+essentially sleep for a given amount of
+
+00:05:32.607 --> 00:05:35.727
+seconds, like three. After three
+
+00:05:35.727 --> 00:05:38.047
+seconds, let's print something. This is just
+
+00:05:38.047 --> 00:05:43.207
+a demonstration. Times
+
+00:05:43.207 --> 00:05:46.366
+up. When I execute this code, nothing
+
+00:05:46.366 --> 00:05:48.766
+happens for 3 seconds, but after 3
+
+00:05:48.766 --> 00:05:51.487
+seconds passes, it displays our message times
+
+00:05:51.487 --> 00:05:53.647
+up. So, you can use the sleep
+
+00:05:53.647 --> 00:05:55.567
+function of the time module to sleep
+
+00:05:55.567 --> 00:05:57.967
+for a given amount of time. We
+
+00:05:57.967 --> 00:05:59.886
+will ask the user how long would
+
+00:05:59.886 --> 00:06:02.127
+they like to set the timer for.
+
+00:06:02.127 --> 00:06:05.007
+We will create a variable. Let's say
+
+00:06:05.007 --> 00:06:09.127
+my time my time will be in
+
+00:06:09.127 --> 00:06:12.366
+seconds. We will create a prompt.
+
+00:06:12.366 --> 00:06:15.687
+Enter the time in
+
+00:06:15.687 --> 00:06:18.047
+seconds. Then we should type cast our
+
+00:06:18.047 --> 00:06:21.607
+input as an
+
+00:06:21.607 --> 00:06:24.047
+integer. We'll need to create a loop.
+
+00:06:24.047 --> 00:06:25.647
+We could use either a while loop
+
+00:06:25.647 --> 00:06:27.246
+or a for loop. There's a lot
+
+00:06:27.246 --> 00:06:28.846
+of overlap where you could use either
+
+00:06:28.846 --> 00:06:30.366
+one. I'll use a for loop in
+
+00:06:30.366 --> 00:06:32.846
+this case. Four. We'll need some sort
+
+00:06:32.846 --> 00:06:36.286
+of counter X in
+
+00:06:36.286 --> 00:06:39.927
+our range zero
+
+00:06:39.927 --> 00:06:43.447
+through my
+
+00:06:43.447 --> 00:06:46.447
+time. After each iteration,
+
+00:06:46.447 --> 00:06:49.246
+we will sleep for 1 second. Let's
+
+00:06:49.246 --> 00:06:51.727
+test what we have so far. I
+
+00:06:51.727 --> 00:06:56.007
+would like to sleep for 3
+
+00:06:56.007 --> 00:06:59.167
+seconds. I think that's approximately three. But
+
+00:06:59.167 --> 00:07:00.927
+now we are going to print whatever
+
+00:07:00.927 --> 00:07:04.127
+x is. Print x. x
+
+00:07:04.127 --> 00:07:07.886
+is our counter.
+
+00:07:07.886 --> 00:07:11.007
+0 1 2
+
+00:07:11.007 --> 00:07:13.967
+times up. We're getting somewhere. But I
+
+00:07:13.967 --> 00:07:16.527
+would like to count backwards. What we
+
+00:07:16.527 --> 00:07:18.927
+could do is enclose our range function
+
+00:07:18.927 --> 00:07:22.567
+within the reversed
+
+00:07:22.567 --> 00:07:25.007
+function. But another technique that we can
+
+00:07:25.007 --> 00:07:28.286
+use is by using a step. Let's
+
+00:07:28.286 --> 00:07:32.127
+replace zero with my time.
+
+00:07:32.127 --> 00:07:34.687
+Then end at zero. But we will
+
+00:07:34.687 --> 00:07:37.167
+set the step to be - 1.
+
+00:07:37.167 --> 00:07:39.846
+Then we can increment backwards using this
+
+00:07:39.846 --> 00:07:42.447
+function. That's another technique too to count
+
+00:07:42.447 --> 00:07:45.406
+backwards. So let's wait for 3 seconds.
+
+00:07:45.406 --> 00:07:48.567
+3 2 1. Times
+
+00:07:48.567 --> 00:07:51.567
+up. Now let's display a digital
+
+00:07:51.567 --> 00:07:53.567
+clock of some sort. But we would
+
+00:07:53.567 --> 00:07:55.647
+have to calculate how many hours, minutes,
+
+00:07:55.647 --> 00:07:58.647
+and seconds there are. So let's calculate
+
+00:07:58.647 --> 00:08:01.806
+seconds. Seconds equals
+
+00:08:01.806 --> 00:08:04.967
+x. X is our counter. Remember
+
+00:08:04.967 --> 00:08:07.967
+modulus 60. Within our
+
+00:08:07.967 --> 00:08:10.447
+print statement, we'll use an f string.
+
+00:08:10.447 --> 00:08:14.366
+We are displaying hours, minutes, and seconds.
+
+00:08:14.366 --> 00:08:15.967
+I'll add some placeholders for each of
+
+00:08:15.967 --> 00:08:19.087
+these fields. We have seconds. With
+
+00:08:19.087 --> 00:08:21.487
+our digital clock, we can't go above
+
+00:08:21.487 --> 00:08:24.207
+60 for either seconds or minutes. That's
+
+00:08:24.207 --> 00:08:26.846
+why I'm using modulus 60. The modulus
+
+00:08:26.846 --> 00:08:28.527
+operator gives you the remainder of any
+
+00:08:28.527 --> 00:08:31.806
+division. Let's begin at 11.
+
+00:08:31.806 --> 00:08:34.927
+So 11 10 9. So
+
+00:08:34.927 --> 00:08:36.687
+it is counting down, but I would
+
+00:08:36.687 --> 00:08:38.846
+like to add some zero padding and
+
+00:08:38.846 --> 00:08:41.207
+we can do that with the format
+
+00:08:41.207 --> 00:08:45.087
+specifier. After seconds, I will add colon.
+
+00:08:45.087 --> 00:08:47.727
+I need to display two digits. Then
+
+00:08:47.727 --> 00:08:49.886
+zero pad those digits. Let's try that
+
+00:08:49.886 --> 00:08:52.846
+again. I will wait for 11 seconds.
+
+00:08:52.846 --> 00:08:55.886
+11 10 9. Yeah. And
+
+00:08:55.886 --> 00:08:58.047
+we do have some zero padding. So
+
+00:08:58.047 --> 00:08:59.487
+that's looking more and more like a
+
+00:08:59.487 --> 00:09:02.846
+digital clock. Let's add minutes then.
+
+00:09:02.846 --> 00:09:06.886
+So to calculate minutes, let's assign variable
+
+00:09:06.886 --> 00:09:10.366
+minutes equal to x
+
+00:09:10.366 --> 00:09:13.567
+/ 60 because there's 60 seconds within
+
+00:09:13.567 --> 00:09:15.326
+a minute. But then I'm going to
+
+00:09:15.326 --> 00:09:19.527
+type cast the result as an
+
+00:09:19.527 --> 00:09:22.607
+integer modulus 60.
+
+00:09:22.607 --> 00:09:24.286
+We would not like this field of
+
+00:09:24.286 --> 00:09:27.326
+minutes to go above 60. So let's
+
+00:09:27.326 --> 00:09:31.167
+add a placeholder. We're displaying minutes.
+
+00:09:31.167 --> 00:09:34.366
+Format specifier 02.
+
+00:09:34.366 --> 00:09:37.167
+Now I'm going to wait for 65
+
+00:09:37.167 --> 00:09:39.687
+seconds. That is 1 minute and 5
+
+00:09:39.687 --> 00:09:41.647
+seconds. Then I just want to be
+
+00:09:41.647 --> 00:09:45.007
+sure that we go below a minute.
+
+00:09:45.007 --> 00:09:48.447
+Yep, it's working. Then let's calculate hours.
+
+00:09:48.447 --> 00:09:49.567
+Oh, by the way, to stop your
+
+00:09:49.567 --> 00:09:51.727
+program from running, hit this red square
+
+00:09:51.727 --> 00:09:55.007
+up in the corner. Let's calculate hours.
+
+00:09:55.007 --> 00:09:59.527
+Hours equals x /
+
+00:09:59.527 --> 00:10:02.527
+3,600. There's 3,600 seconds
+
+00:10:02.527 --> 00:10:05.486
+in an hour. Then we will type
+
+00:10:05.486 --> 00:10:11.407
+cast the result as an integer.
+
+00:10:11.407 --> 00:10:14.846
+within our fing we will display
+
+00:10:14.846 --> 00:10:18.646
+ours format specifier
+
+00:10:18.646 --> 00:10:21.407
+02. Then I will run this program.
+
+00:10:21.407 --> 00:10:24.927
+Let's wait for 3,65 seconds.
+
+00:10:24.927 --> 00:10:28.606
+That is 1 hour and 5 seconds.
+
+00:10:28.606 --> 00:10:29.886
+And I just want to be sure
+
+00:10:29.886 --> 00:10:32.606
+that we go below 1 hour. Yeah.
+
+00:10:32.606 --> 00:10:35.806
+All right. So that works. So the
+
+00:10:35.806 --> 00:10:38.927
+reason that I didn't add modulus 24,
+
+00:10:38.927 --> 00:10:41.806
+I don't have days within my fing.
+
+00:10:41.806 --> 00:10:44.047
+We can display any amount of hours.
+
+00:10:44.047 --> 00:10:47.327
+I will exclude modulus 24.
+
+00:10:47.327 --> 00:10:48.846
+All right, everybody. Well, I thought that'd
+
+00:10:48.846 --> 00:10:50.686
+be some good practice with working with
+
+00:10:50.686 --> 00:10:52.287
+loops. We should try and do as
+
+00:10:52.287 --> 00:10:54.526
+many exercises as we can. And yeah,
+
+00:10:54.526 --> 00:10:59.207
+that is a countdown timer program in
+
+00:10:59.207 --> 00:11:00.183
+Python. Hey everybody. So I guess in
+

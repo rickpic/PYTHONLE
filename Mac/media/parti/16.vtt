@@ -1,0 +1,458 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.293
+will execute some code while some condition
+
+00:00:03.293 --> 00:00:05.532
+remains true. Here's an example. We'll use
+
+00:00:05.532 --> 00:00:07.532
+an if statement first. We will ask
+
+00:00:07.532 --> 00:00:10.853
+a user for their name. name equals
+
+00:00:10.853 --> 00:00:14.373
+input. Enter your
+
+00:00:14.373 --> 00:00:17.373
+name. If our name is
+
+00:00:17.373 --> 00:00:19.853
+equal to an empty string, that means
+
+00:00:19.853 --> 00:00:22.652
+the user didn't type in anything. Let's
+
+00:00:22.652 --> 00:00:25.693
+print a message. You did
+
+00:00:25.693 --> 00:00:29.493
+not enter your name.
+
+00:00:29.493 --> 00:00:32.652
+Else, we will print
+
+00:00:32.652 --> 00:00:35.933
+using an string, hello,
+
+00:00:35.933 --> 00:00:39.052
+our user's name.
+
+00:00:39.052 --> 00:00:42.172
+If I were to skip this prompt,
+
+00:00:42.172 --> 00:00:44.333
+we would execute this if statement. Then
+
+00:00:44.333 --> 00:00:45.693
+we continue with the rest of the
+
+00:00:45.693 --> 00:00:47.853
+program. What if I would like to
+
+00:00:47.853 --> 00:00:50.092
+continually prompt the user to type in
+
+00:00:50.092 --> 00:00:52.013
+their name? We can't continue until they
+
+00:00:52.013 --> 00:00:54.413
+type in something. Well, we could replace
+
+00:00:54.413 --> 00:00:57.853
+this if statement with a while loop.
+
+00:00:57.853 --> 00:01:00.893
+While this condition is true, continue
+
+00:01:00.893 --> 00:01:03.453
+to execute this code. within the while
+
+00:01:03.453 --> 00:01:05.693
+loop. I'm going to reprompt the user
+
+00:01:05.693 --> 00:01:08.813
+to type in a name. Then if
+
+00:01:08.813 --> 00:01:11.213
+we were to exit the while loop,
+
+00:01:11.213 --> 00:01:13.293
+then we will print hello. Whatever your
+
+00:01:13.293 --> 00:01:16.652
+name is. So let's run this.
+
+00:01:16.652 --> 00:01:18.013
+Enter your name. I'm going to hit
+
+00:01:18.013 --> 00:01:20.013
+enter. You did not enter your name.
+
+00:01:20.013 --> 00:01:23.213
+Enter your name. No. No. No. Okay,
+
+00:01:23.213 --> 00:01:24.572
+I give up. I'll type in my
+
+00:01:24.572 --> 00:01:26.973
+first name. Hit enter. Hello. Whatever your
+
+00:01:26.973 --> 00:01:30.253
+first name is. while this condition remains
+
+00:01:30.253 --> 00:01:33.773
+true, execute this code potentially
+
+00:01:33.773 --> 00:01:36.253
+forever until this condition is no longer
+
+00:01:36.253 --> 00:01:37.933
+true. So that's one of the main
+
+00:01:37.933 --> 00:01:39.853
+benefits of a while loop. If it's
+
+00:01:39.853 --> 00:01:41.532
+not true, then you exit out of
+
+00:01:41.532 --> 00:01:43.293
+the while loop. And that's why we're
+
+00:01:43.293 --> 00:01:45.373
+able to continue then print our name.
+
+00:01:45.373 --> 00:01:47.612
+Hello name. You do want some way
+
+00:01:47.612 --> 00:01:49.293
+to escape out of the while loop.
+
+00:01:49.293 --> 00:01:50.973
+Otherwise, you'll run into what's known as
+
+00:01:50.973 --> 00:01:54.013
+an infinite loop. So let's say while
+
+00:01:54.013 --> 00:01:57.213
+name is equal to an empty string,
+
+00:01:57.213 --> 00:01:58.973
+we will print you did not enter
+
+00:01:58.973 --> 00:02:01.612
+your name. So I'm going to hit
+
+00:02:01.612 --> 00:02:03.693
+enter. So we are stuck in an
+
+00:02:03.693 --> 00:02:06.172
+infinite loop. We can't actually escape this
+
+00:02:06.172 --> 00:02:09.092
+loop. We didn't give ourselves an exit
+
+00:02:09.092 --> 00:02:12.253
+strategy. That's why previously we reprompted
+
+00:02:12.253 --> 00:02:13.933
+the user to type in something. We're
+
+00:02:13.933 --> 00:02:15.773
+giving them a chance to escape. In
+
+00:02:15.773 --> 00:02:17.052
+a way, it kind of works like
+
+00:02:17.052 --> 00:02:18.973
+an if statement, but instead of executing
+
+00:02:18.973 --> 00:02:22.493
+some code once, it's potentially infinite. Here's
+
+00:02:22.493 --> 00:02:25.052
+another example. This time, let's ask for
+
+00:02:25.052 --> 00:02:28.333
+a user's age. Age equals,
+
+00:02:28.333 --> 00:02:30.333
+and I will convert the input to
+
+00:02:30.333 --> 00:02:33.532
+an integer. Enter
+
+00:02:33.532 --> 00:02:36.652
+your age. We'll need the user
+
+00:02:36.652 --> 00:02:40.612
+to type in a positive number. While
+
+00:02:40.612 --> 00:02:44.532
+age is less than
+
+00:02:44.532 --> 00:02:46.973
+zero, let's print a message to let
+
+00:02:46.973 --> 00:02:48.493
+the user know that they can't do
+
+00:02:48.493 --> 00:02:51.693
+that. age
+
+00:02:51.693 --> 00:02:54.813
+can't be negative. Then
+
+00:02:54.813 --> 00:02:57.853
+we need some strategy to escape. Let's
+
+00:02:57.853 --> 00:03:01.172
+reprompt the user to enter in their
+
+00:03:01.172 --> 00:03:03.693
+age. Once they type in something that's
+
+00:03:03.693 --> 00:03:05.612
+valid, we can escape out of the
+
+00:03:05.612 --> 00:03:08.733
+while loop. So let's print using
+
+00:03:08.733 --> 00:03:12.532
+an fstring you are
+
+00:03:12.532 --> 00:03:16.172
+age years old.
+
+00:03:16.172 --> 00:03:17.853
+So enter your age. I'm going to
+
+00:03:17.853 --> 00:03:22.933
+say negative one. Age can't be negative.
+
+00:03:22.933 --> 00:03:25.933
+-21 million. Okay, I give up. How
+
+00:03:25.933 --> 00:03:28.973
+about 21? You are 21 years old.
+
+00:03:28.973 --> 00:03:31.693
+So, that was another example. While our
+
+00:03:31.693 --> 00:03:34.172
+age variable is less than zero, repeat
+
+00:03:34.172 --> 00:03:37.652
+this code forever. Let's go over example
+
+00:03:37.652 --> 00:03:40.293
+three. I'm going to introduce some logical
+
+00:03:40.293 --> 00:03:42.413
+operators. We will have the user type
+
+00:03:42.413 --> 00:03:46.933
+in a food they like. food equals
+
+00:03:46.933 --> 00:03:50.493
+input enter a food you like.
+
+00:03:50.493 --> 00:03:52.572
+But in order to escape, they need
+
+00:03:52.572 --> 00:03:55.733
+to press Q to
+
+00:03:55.733 --> 00:03:58.813
+quit. While food
+
+00:03:58.813 --> 00:04:01.893
+is equal to the letter
+
+00:04:01.893 --> 00:04:05.052
+Q, continue this while loop. However,
+
+00:04:05.052 --> 00:04:07.213
+I'm going to make one change. We
+
+00:04:07.213 --> 00:04:09.612
+want to exit the while loop when
+
+00:04:09.612 --> 00:04:12.333
+they press Q. So you could say
+
+00:04:12.333 --> 00:04:15.773
+while not food equals Q.
+
+00:04:15.773 --> 00:04:17.693
+So within this while loop, let's print
+
+00:04:17.693 --> 00:04:19.612
+the food that they stated that they
+
+00:04:19.612 --> 00:04:23.333
+like. I'll use an F string. You
+
+00:04:23.333 --> 00:04:26.413
+like your variable food.
+
+00:04:26.413 --> 00:04:27.933
+Then we will prompt the user to
+
+00:04:27.933 --> 00:04:30.253
+enter in another food that they like.
+
+00:04:30.253 --> 00:04:33.253
+Enter another food you like. Q to
+
+00:04:33.253 --> 00:04:35.612
+quit. Then once we escape the while
+
+00:04:35.612 --> 00:04:38.853
+loop, we will print just
+
+00:04:38.853 --> 00:04:40.973
+buy. Okay. Okay. Enter a food you
+
+00:04:40.973 --> 00:04:43.773
+like. Q to quit. I like pizza.
+
+00:04:43.773 --> 00:04:47.213
+You like pizza. I like sushi.
+
+00:04:47.213 --> 00:04:50.253
+You like sushi. I like ramen. You
+
+00:04:50.253 --> 00:04:52.493
+like ramen. Okay, this program is kind
+
+00:04:52.493 --> 00:04:53.693
+of lame. So, I'm going to press
+
+00:04:53.693 --> 00:04:55.773
+Q to quit. And we escape the
+
+00:04:55.773 --> 00:04:58.733
+wild loop. We have printed by. So,
+
+00:04:58.733 --> 00:05:01.293
+you could do something while something is
+
+00:05:01.293 --> 00:05:03.373
+not true by using the not logical
+
+00:05:03.373 --> 00:05:06.413
+operator. All right, last example. Example four.
+
+00:05:06.413 --> 00:05:09.612
+We will use the or logical operator.
+
+00:05:09.612 --> 00:05:10.893
+We'll ask a user to type in
+
+00:05:10.893 --> 00:05:14.172
+a number between 1 and 10.
+
+00:05:14.172 --> 00:05:17.253
+Let's say num equals
+
+00:05:17.253 --> 00:05:21.253
+input enter a number
+
+00:05:21.253 --> 00:05:24.612
+between 1 through
+
+00:05:24.612 --> 00:05:27.213
+10. Then I will type cast the
+
+00:05:27.213 --> 00:05:32.213
+input as an integer.
+
+00:05:32.213 --> 00:05:35.373
+While our number is less
+
+00:05:35.373 --> 00:05:38.893
+than one or our number
+
+00:05:38.893 --> 00:05:41.773
+is greater than 10, let's reprompt the
+
+00:05:41.773 --> 00:05:44.773
+user. Let's print using an
+
+00:05:44.773 --> 00:05:48.493
+fstring our variable num
+
+00:05:48.493 --> 00:05:51.532
+is not valid. Then we
+
+00:05:51.532 --> 00:05:54.572
+will reprompt the user. Enter
+
+00:05:54.572 --> 00:05:57.773
+a number between 1 and 10.
+
+00:05:57.773 --> 00:05:59.773
+Once we escape the while loop, then
+
+00:05:59.773 --> 00:06:02.213
+we will print our number using an
+
+00:06:02.213 --> 00:06:05.532
+fring. Your number is
+
+00:06:05.532 --> 00:06:08.813
+our variable num. Enter
+
+00:06:08.813 --> 00:06:12.572
+a number between 1 through 10. 0.
+
+00:06:12.572 --> 00:06:16.013
+Zero is not valid. Negative 1
+
+00:06:16.013 --> 00:06:19.132
+100. Nope. Uh five.
+
+00:06:19.132 --> 00:06:22.253
+Your number is five. That's an example
+
+00:06:22.253 --> 00:06:24.013
+of how you can add logical operators
+
+00:06:24.013 --> 00:06:26.813
+to wild loops. while this condition is
+
+00:06:26.813 --> 00:06:30.172
+true or this condition is true, execute
+
+00:06:30.172 --> 00:06:32.493
+this code forever. All right, everybody. So,
+
+00:06:32.493 --> 00:06:34.493
+those are while loops. A while loop
+
+00:06:34.493 --> 00:06:37.933
+will execute some code while some condition
+
+00:06:37.933 --> 00:06:40.893
+remains true. It's fairly useful for verifying
+
+00:06:40.893 --> 00:06:42.973
+user input. If a user types in
+
+00:06:42.973 --> 00:06:44.652
+some input that is not valid, you
+
+00:06:44.652 --> 00:06:46.733
+can reprompt them. And there's many other
+
+00:06:46.733 --> 00:06:48.493
+uses that we'll discuss in the future.
+
+00:06:48.493 --> 00:06:52.612
+But yeah, those are while loops in
+
+00:06:52.612 --> 00:06:53.667
+Python. Why hello everybody. In today's video,
+

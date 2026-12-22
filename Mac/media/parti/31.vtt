@@ -1,0 +1,407 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.727
+Python. Hey everybody, today I'm going to
+
+00:00:01.727 --> 00:00:05.006
+explain default arguments. Default arguments
+
+00:00:05.006 --> 00:00:08.207
+are a default value for certain parameters.
+
+00:00:08.207 --> 00:00:10.447
+The default is used when that argument
+
+00:00:10.447 --> 00:00:12.766
+is omitted when you invoke a function.
+
+00:00:12.766 --> 00:00:15.087
+In the last topic, we discussed positional
+
+00:00:15.087 --> 00:00:17.886
+arguments. Today, we will be examining default
+
+00:00:17.886 --> 00:00:20.766
+arguments. Then in future topics, we'll examine
+
+00:00:20.766 --> 00:00:23.806
+keyword and arbitrary arguments. Let's begin.
+
+00:00:23.806 --> 00:00:27.287
+Let's define a function to calculate net
+
+00:00:27.287 --> 00:00:30.287
+price. There will be three parameters.
+
+00:00:30.287 --> 00:00:33.487
+An original list price,
+
+00:00:33.487 --> 00:00:36.287
+a discount if there is one, and
+
+00:00:36.287 --> 00:00:39.727
+sales tax.
+
+00:00:39.727 --> 00:00:42.367
+We will return a net price. And
+
+00:00:42.367 --> 00:00:46.886
+here's the formula. List price
+
+00:00:46.886 --> 00:00:49.886
+times 1 minus
+
+00:00:49.886 --> 00:00:53.207
+our discount percentage
+
+00:00:53.207 --> 00:00:56.727
+times 1 + our sales
+
+00:00:56.727 --> 00:00:59.806
+tax. Maybe I'm buying a PlayStation
+
+00:00:59.806 --> 00:01:03.006
+5 for $500. I will pass in
+
+00:01:03.006 --> 00:01:05.647
+500 for the list price. Well, I
+
+00:01:05.647 --> 00:01:08.367
+can't actually execute this function without also
+
+00:01:08.367 --> 00:01:10.846
+passing in an argument for discount and
+
+00:01:10.846 --> 00:01:13.647
+tax. Perhaps the discount is zero and
+
+00:01:13.647 --> 00:01:16.886
+the sales tax is 5%.
+
+00:01:16.886 --> 00:01:19.407
+0.05. Well, this would work. And I
+
+00:01:19.407 --> 00:01:20.687
+should probably put this within a print
+
+00:01:20.687 --> 00:01:24.046
+statement so you can see it.
+
+00:01:24.046 --> 00:01:27.247
+There we are. My total is $525.
+
+00:01:27.247 --> 00:01:29.966
+The list price of $500, no discount,
+
+00:01:29.966 --> 00:01:33.247
+and 5% sales tax. Now suppose that
+
+00:01:33.247 --> 00:01:35.567
+maybe 90% of the time when we're
+
+00:01:35.567 --> 00:01:37.806
+executing this function, most of the time
+
+00:01:37.806 --> 00:01:40.207
+discount is zero and our sales tax
+
+00:01:40.207 --> 00:01:42.367
+is almost always the same. What we
+
+00:01:42.367 --> 00:01:44.207
+could do to make this function a
+
+00:01:44.207 --> 00:01:46.367
+little more flexible is to set these
+
+00:01:46.367 --> 00:01:48.926
+two parameters to have a default value.
+
+00:01:48.926 --> 00:01:51.247
+In place of sending in three arguments,
+
+00:01:51.247 --> 00:01:53.327
+we can pass in one. Then set
+
+00:01:53.327 --> 00:01:55.167
+our discount and our tax to have
+
+00:01:55.167 --> 00:01:57.727
+a default value. So I will set
+
+00:01:57.727 --> 00:02:00.766
+discount to be zero and tax to
+
+00:02:00.766 --> 00:02:04.046
+be 0.05 meaning 5%.
+
+00:02:04.046 --> 00:02:06.367
+So this function would work. Our total
+
+00:02:06.367 --> 00:02:09.567
+is 525 and that's assuming that our
+
+00:02:09.567 --> 00:02:12.167
+discount is zero and our tax is
+
+00:02:12.167 --> 00:02:14.687
+5%. The nice thing about using default
+
+00:02:14.687 --> 00:02:16.846
+arguments is that let's say that somebody
+
+00:02:16.846 --> 00:02:19.087
+has a discount. Well, this function would
+
+00:02:19.087 --> 00:02:22.766
+also accept up to two additional arguments.
+
+00:02:22.766 --> 00:02:26.806
+So, let's print our net
+
+00:02:26.806 --> 00:02:29.806
+price 500 and our customer
+
+00:02:29.806 --> 00:02:32.287
+has a coupon for 10% off. I'll
+
+00:02:32.287 --> 00:02:35.846
+add a second argument of
+
+00:02:35.846 --> 00:02:38.607
+0.1. If we're passing in an argument
+
+00:02:38.607 --> 00:02:40.766
+for our discount, we'll use whatever is
+
+00:02:40.766 --> 00:02:43.087
+passed in rather than the default. Our
+
+00:02:43.087 --> 00:02:46.926
+total now is $472.50.
+
+00:02:46.926 --> 00:02:49.966
+Or maybe this time they are
+
+00:02:49.966 --> 00:02:51.966
+not paying sales tax. I will set
+
+00:02:51.966 --> 00:02:55.006
+the sales tax to be zero. Now
+
+00:02:55.006 --> 00:02:58.207
+the customer's total is $450. So that's
+
+00:02:58.207 --> 00:02:59.647
+kind of the nice thing about default
+
+00:02:59.647 --> 00:03:02.447
+arguments. It makes your functions more flexible
+
+00:03:02.447 --> 00:03:03.806
+and it can reduce the number of
+
+00:03:03.806 --> 00:03:06.127
+arguments, especially if the arguments that you're
+
+00:03:06.127 --> 00:03:08.287
+passing in tend to be consistent. Most
+
+00:03:08.287 --> 00:03:09.647
+of the time people don't have a
+
+00:03:09.647 --> 00:03:12.447
+discount and almost everybody is paying 5%
+
+00:03:12.447 --> 00:03:14.607
+sales tax. Why pass in arguments we
+
+00:03:14.607 --> 00:03:17.487
+don't have to? Let's cover an exercise.
+
+00:03:17.487 --> 00:03:20.527
+We'll create a count up timer. We
+
+00:03:20.527 --> 00:03:23.167
+will import the time module. We will
+
+00:03:23.167 --> 00:03:27.087
+define this function. Define count.
+
+00:03:27.087 --> 00:03:30.447
+There will be two arguments start
+
+00:03:30.447 --> 00:03:34.046
+and end.
+
+00:03:34.046 --> 00:03:39.046
+For X in range,
+
+00:03:39.046 --> 00:03:42.367
+start comma end.
+
+00:03:42.367 --> 00:03:44.926
+Within the range function, the second argument
+
+00:03:44.926 --> 00:03:47.087
+is exclusive. So I'm going to add
+
+00:03:47.087 --> 00:03:50.046
+one to the end of our time.
+
+00:03:50.046 --> 00:03:53.247
+Then I will print x.
+
+00:03:53.247 --> 00:03:54.687
+To make this thread that's running the
+
+00:03:54.687 --> 00:03:56.806
+program sleep, you can access the time
+
+00:03:56.806 --> 00:03:59.806
+modules sleep method. Pass in one
+
+00:03:59.806 --> 00:04:02.687
+for 1 second. Then outside of the
+
+00:04:02.687 --> 00:04:06.327
+for loop, let's print the word
+
+00:04:06.327 --> 00:04:09.006
+done. To invoke this function, I need
+
+00:04:09.006 --> 00:04:11.727
+to pass in two arguments, a start
+
+00:04:11.727 --> 00:04:14.046
+time and an end time. I'll set
+
+00:04:14.046 --> 00:04:15.886
+the start time to be zero. the
+
+00:04:15.886 --> 00:04:19.087
+end time to be 10. 10 seconds.
+
+00:04:19.087 --> 00:04:20.766
+So, we start at zero, then we
+
+00:04:20.766 --> 00:04:23.647
+will increment by one every second. I'll
+
+00:04:23.647 --> 00:04:25.006
+speed up the video. I think you
+
+00:04:25.006 --> 00:04:29.607
+get the idea, but we'll stop at
+
+00:04:29.607 --> 00:04:32.127
+10. Let's assume that most of the
+
+00:04:32.127 --> 00:04:33.727
+time a user would like to begin
+
+00:04:33.727 --> 00:04:36.127
+at zero. Well, we don't necessarily need
+
+00:04:36.127 --> 00:04:38.127
+to pass that in as an argument.
+
+00:04:38.127 --> 00:04:39.727
+Let's set our start parameter to have
+
+00:04:39.727 --> 00:04:43.327
+a default value of zero.
+
+00:04:43.327 --> 00:04:44.886
+We only need to pass in one
+
+00:04:44.886 --> 00:04:47.727
+argument. But we do have a problem.
+
+00:04:47.727 --> 00:04:50.886
+Non-default arguments should follow default
+
+00:04:50.886 --> 00:04:53.766
+arguments. So if you use any default
+
+00:04:53.766 --> 00:04:55.806
+arguments, you'll want to be sure that
+
+00:04:55.806 --> 00:04:58.846
+they're after any positional arguments. So
+
+00:04:58.846 --> 00:05:02.327
+let's reverse these. And that should
+
+00:05:02.327 --> 00:05:04.447
+work. So now when I run this
+
+00:05:04.447 --> 00:05:06.766
+program, it's assuming we'd like to start
+
+00:05:06.766 --> 00:05:09.806
+at zero, but we'll need to pass
+
+00:05:09.806 --> 00:05:11.727
+in an ending amount of seconds. When
+
+00:05:11.727 --> 00:05:14.846
+do we want to stop? That
+
+00:05:14.846 --> 00:05:16.926
+works the same, but now we do
+
+00:05:16.926 --> 00:05:18.607
+have the option of starting at a
+
+00:05:18.607 --> 00:05:21.846
+different number. This time let's end at
+
+00:05:21.846 --> 00:05:25.687
+30, but we will begin at
+
+00:05:25.687 --> 00:05:28.766
+15. We're beginning at 15. Then
+
+00:05:28.766 --> 00:05:31.006
+we will count to 30. I'll speed
+
+00:05:31.006 --> 00:05:35.607
+up the
+
+00:05:35.607 --> 00:05:38.287
+video. There we are. All right, everybody.
+
+00:05:38.287 --> 00:05:41.327
+So in conclusion, default arguments they are
+
+00:05:41.327 --> 00:05:44.687
+default values for certain parameters. The default
+
+00:05:44.687 --> 00:05:47.006
+value is used when an argument is
+
+00:05:47.006 --> 00:05:49.006
+omitted. They can make your functions more
+
+00:05:49.006 --> 00:05:51.247
+flexible and reduce the number of arguments
+
+00:05:51.247 --> 00:05:53.087
+you have to pass in especially if
+
+00:05:53.087 --> 00:05:55.087
+those arguments are consistent most of the
+
+00:05:55.087 --> 00:05:57.327
+time. So those are default arguments and
+
+00:05:57.327 --> 00:05:59.167
+in the next topic we will discuss
+
+00:05:59.167 --> 00:06:01.806
+keyword arguments and well yeah those are
+
+00:06:01.806 --> 00:06:06.117
+default arguments in Python.
+

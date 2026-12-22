@@ -1,0 +1,299 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.363
+today's topic, I'm going to show you
+
+00:00:00.363 --> 00:00:02.043
+how we can generate some random numbers
+
+00:00:02.043 --> 00:00:03.802
+in Python. Then at the end of
+
+00:00:03.802 --> 00:00:05.563
+this video, as an exercise, we're going
+
+00:00:05.563 --> 00:00:08.123
+to create a number guessing program. Let's
+
+00:00:08.123 --> 00:00:10.762
+begin. We will be importing the random
+
+00:00:10.762 --> 00:00:13.882
+module. Type import random.
+
+00:00:13.882 --> 00:00:15.882
+The random module gives us access to
+
+00:00:15.882 --> 00:00:18.123
+a lot of useful methods involving random
+
+00:00:18.123 --> 00:00:21.163
+numbers. For a comprehensive list, you can
+
+00:00:21.163 --> 00:00:23.483
+use the help function. pass in the
+
+00:00:23.483 --> 00:00:25.962
+random module and then we would want
+
+00:00:25.962 --> 00:00:29.363
+to print
+
+00:00:29.363 --> 00:00:31.603
+this. Here's what we all have access
+
+00:00:31.603 --> 00:00:34.643
+to. We have a shuffle method, set
+
+00:00:34.643 --> 00:00:37.722
+state, seed, sample,
+
+00:00:37.722 --> 00:00:40.722
+random range, random, random int, random
+
+00:00:40.722 --> 00:00:42.922
+bytes, and there's a ton of others,
+
+00:00:42.922 --> 00:00:44.203
+but we'll discuss a few of the
+
+00:00:44.203 --> 00:00:46.683
+more useful methods for beginners. For a
+
+00:00:46.683 --> 00:00:49.403
+random whole integer, maybe you're rolling a
+
+00:00:49.403 --> 00:00:51.802
+six-sided dice. You would type the name
+
+00:00:51.802 --> 00:00:54.043
+of the random module dot then a
+
+00:00:54.043 --> 00:00:56.842
+method. For a random whole integer, type
+
+00:00:56.842 --> 00:01:00.443
+rand int add a set of parenthesis.
+
+00:01:00.443 --> 00:01:02.203
+Within the set of parenthesis, you will
+
+00:01:02.203 --> 00:01:04.523
+list a range. If I'm rolling a
+
+00:01:04.523 --> 00:01:06.922
+six-sided dice, I would like the numbers
+
+00:01:06.922 --> 00:01:09.962
+1 through 6, 1, 6.
+
+00:01:09.962 --> 00:01:11.962
+Then I will assign what is returned
+
+00:01:11.962 --> 00:01:15.003
+to maybe a variable. print
+
+00:01:15.003 --> 00:01:18.563
+whatever my number
+
+00:01:18.563 --> 00:01:22.123
+is. My random number is a four,
+
+00:01:22.123 --> 00:01:25.243
+three, one, four. All right. I
+
+00:01:25.243 --> 00:01:26.363
+tend to play a lot of Dungeons
+
+00:01:26.363 --> 00:01:29.563
+and Dragons. We use polyhedral dice
+
+00:01:29.563 --> 00:01:31.323
+that have more or less than six
+
+00:01:31.323 --> 00:01:34.283
+sides. There is a 20sided dice. For
+
+00:01:34.283 --> 00:01:36.523
+a random number between 1 and 20,
+
+00:01:36.523 --> 00:01:38.203
+I would set the range to be
+
+00:01:38.203 --> 00:01:41.603
+1, 20. Here I rolled a
+
+00:01:41.603 --> 00:01:44.523
+16 and a seven and an eight.
+
+00:01:44.523 --> 00:01:46.603
+Within the rand int method, you can
+
+00:01:46.603 --> 00:01:48.363
+place variables as well as long as
+
+00:01:48.363 --> 00:01:50.922
+they contain numbers. I will create a
+
+00:01:50.922 --> 00:01:53.083
+variable named low. I'll set that equal
+
+00:01:53.083 --> 00:01:56.443
+to one. And a variable named
+
+00:01:56.443 --> 00:01:58.403
+high. I will set that to be
+
+00:01:58.403 --> 00:02:01.003
+100. I will replace the numbers with
+
+00:02:01.003 --> 00:02:04.523
+my variables that behave as numbers.
+
+00:02:04.523 --> 00:02:06.603
+Give me a random integer between my
+
+00:02:06.603 --> 00:02:09.483
+low variable and high variable. So between
+
+00:02:09.483 --> 00:02:11.722
+1 and 100 in this example, I
+
+00:02:11.722 --> 00:02:15.323
+have rolled a 75. Now in 88,
+
+00:02:15.323 --> 00:02:17.243
+if you need a random floatingoint number,
+
+00:02:17.243 --> 00:02:20.962
+you can use the random method.
+
+00:02:20.962 --> 00:02:24.243
+Random.random. Then let's assign this to a
+
+00:02:24.243 --> 00:02:27.403
+variable. Number equals the random method
+
+00:02:27.403 --> 00:02:30.283
+of the random module. That would return
+
+00:02:30.283 --> 00:02:32.842
+a random floatingoint number between 0 and
+
+00:02:32.842 --> 00:02:36.123
+1. You can pick a random
+
+00:02:36.123 --> 00:02:38.523
+choice from a sequence. In the future,
+
+00:02:38.523 --> 00:02:39.722
+we're going to create a game of
+
+00:02:39.722 --> 00:02:42.683
+rock paper scissors. Let's say we have
+
+00:02:42.683 --> 00:02:47.603
+a tpple of options. Options
+
+00:02:47.603 --> 00:02:52.403
+equals rock
+
+00:02:52.403 --> 00:02:55.483
+paper scissors. We
+
+00:02:55.483 --> 00:02:58.123
+are accessing the random module. Dot. Then
+
+00:02:58.123 --> 00:03:01.323
+use the choice method. Place your sequence
+
+00:03:01.323 --> 00:03:04.043
+within the choice method. give me a
+
+00:03:04.043 --> 00:03:07.163
+random choice from options.
+
+00:03:07.163 --> 00:03:09.243
+I will store this within a variable.
+
+00:03:09.243 --> 00:03:12.363
+Let's say option equals random
+
+00:03:12.363 --> 00:03:15.403
+choice from my options. Then I will
+
+00:03:15.403 --> 00:03:18.443
+print the option. Our computer has
+
+00:03:18.443 --> 00:03:21.762
+generated scissors, paper,
+
+00:03:21.762 --> 00:03:24.363
+rock. So the choice method is a
+
+00:03:24.363 --> 00:03:26.523
+great use for games if you ever
+
+00:03:26.523 --> 00:03:29.443
+need a random element. Now there's also
+
+00:03:29.443 --> 00:03:31.643
+shuffle. This time maybe we have a
+
+00:03:31.643 --> 00:03:34.762
+deck of cards. cards equals I guess
+
+00:03:34.762 --> 00:03:45.683
+I'll use a list this
+
+00:03:45.683 --> 00:03:47.802
+time. I have a list of cards
+
+00:03:47.802 --> 00:03:49.643
+that you would normally find within a
+
+00:03:49.643 --> 00:03:51.882
+deck of playing cards. Well, besides the
+
+00:03:51.882 --> 00:03:55.123
+suit 2 through 10, Jack, Queen, King,
+
+00:03:55.123 --> 00:03:57.643
+Ace. Using the shuffle method, I can
+
+00:03:57.643 --> 00:04:00.842
+shuffle this sequence. Access the random
+
+00:04:00.842 --> 00:04:04.043
+module. Shuffle. Pass in
+
+00:04:04.043 --> 00:04:07.802
+your sequence. In my case, it's cards.
+
+00:04:07.802 --> 00:04:10.842
+Then I will print cards. Yeah,
+
+00:04:10.842 --> 00:04:13.003
+look at that. My cards are now
+
+00:04:13.003 --> 00:04:15.083
+shuffled. In the future, we'll be creating
+
+00:04:15.083 --> 00:04:17.722
+a game of blackjack. The shuffle method
+
+00:04:17.722 --> 00:04:19.323
+will be used then to shuffle our
+
+00:04:19.323 --> 00:04:21.483
+deck of cards. Those are a few
+
+00:04:21.483 --> 00:04:24.123
+methods found within the random module. For
+
+00:04:24.123 --> 00:04:26.043
+some practice, let's create a number guessing
+
+00:04:26.043 --> 00:04:29.767
+game as an exercise.
+

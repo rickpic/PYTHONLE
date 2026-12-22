@@ -1,0 +1,545 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.745
+how we can write a substitution cipher
+
+00:00:00.745 --> 00:00:03.707
+encryption program. Basically speaking, what we're going
+
+00:00:03.707 --> 00:00:04.907
+to do is that we have a
+
+00:00:04.907 --> 00:00:07.227
+message. To hide the message, we can
+
+00:00:07.227 --> 00:00:10.347
+encrypt it by replacing every instance of
+
+00:00:10.347 --> 00:00:13.547
+one character with another chosen at random
+
+00:00:13.547 --> 00:00:15.627
+using the same key. We can then
+
+00:00:15.627 --> 00:00:17.707
+decrypt the message. When I was at
+
+00:00:17.707 --> 00:00:19.947
+my university, I took an intro to
+
+00:00:19.947 --> 00:00:22.585
+cyber security course. I turned this program
+
+00:00:22.585 --> 00:00:24.425
+in as a final assignment, and I
+
+00:00:24.425 --> 00:00:25.707
+did get an A on it. I
+
+00:00:25.707 --> 00:00:27.387
+don't know, maybe it'll help you. At
+
+00:00:27.387 --> 00:00:29.867
+the very least, it's a good exercise.
+
+00:00:29.867 --> 00:00:31.787
+All right, let's get started, everybody. We
+
+00:00:31.787 --> 00:00:34.907
+will begin by importing the random module
+
+00:00:34.907 --> 00:00:38.107
+as well as the string module.
+
+00:00:38.107 --> 00:00:41.187
+Let's create a string of characters named
+
+00:00:41.187 --> 00:00:43.627
+chars. Whatever characters you would like to
+
+00:00:43.627 --> 00:00:46.187
+use for your encryption program, list them
+
+00:00:46.187 --> 00:00:48.347
+here as a string. However, this can
+
+00:00:48.347 --> 00:00:50.347
+be a lot to write. I think
+
+00:00:50.347 --> 00:00:52.745
+a better solution would be to import
+
+00:00:52.745 --> 00:00:55.467
+some constants from the string module. I'm
+
+00:00:55.467 --> 00:00:57.867
+going to include some punctuation. I will
+
+00:00:57.867 --> 00:01:01.505
+import the punctuation constant of the string
+
+00:01:01.505 --> 00:01:03.745
+module. How the heck do you spell
+
+00:01:03.745 --> 00:01:07.067
+punctuation? Okay, that's right. Plus,
+
+00:01:07.067 --> 00:01:10.347
+I will add some digits. String
+
+00:01:10.347 --> 00:01:14.187
+dot digits constant plus
+
+00:01:14.187 --> 00:01:17.347
+string
+
+00:01:17.347 --> 00:01:21.307
+dot asy letters.
+
+00:01:21.307 --> 00:01:22.665
+Let's take a look at our character
+
+00:01:22.665 --> 00:01:27.307
+so far.
+
+00:01:27.307 --> 00:01:30.745
+We have one long string of characters.
+
+00:01:30.745 --> 00:01:31.867
+What if I would like to include
+
+00:01:31.867 --> 00:01:34.665
+a space, a white space? Well, there
+
+00:01:34.665 --> 00:01:36.745
+is a constant for that, but that
+
+00:01:36.745 --> 00:01:39.867
+includes things like carriage return. That's
+
+00:01:39.867 --> 00:01:41.947
+going to warp our results. Let me
+
+00:01:41.947 --> 00:01:44.947
+show you just for a demonstration. String
+
+00:01:44.947 --> 00:01:48.107
+dot whitespace plus all the
+
+00:01:48.107 --> 00:01:51.147
+other stuff. We have a
+
+00:01:51.147 --> 00:01:53.627
+carriage return and some other characters. I
+
+00:01:53.627 --> 00:01:55.307
+would like to avoid that. So in
+
+00:01:55.307 --> 00:01:57.307
+place of importing the whites space constant
+
+00:01:57.307 --> 00:01:59.867
+from the string module, I'm going to
+
+00:01:59.867 --> 00:02:03.027
+add a space character. That's good
+
+00:02:03.027 --> 00:02:05.387
+enough. Here are all the characters I
+
+00:02:05.387 --> 00:02:07.467
+will be using this program. Feel free
+
+00:02:07.467 --> 00:02:09.627
+to add more or less. This is
+
+00:02:09.627 --> 00:02:12.665
+all one long string. I'm going
+
+00:02:12.665 --> 00:02:14.907
+to turn the string into a list
+
+00:02:14.907 --> 00:02:18.187
+where each character is an individual element.
+
+00:02:18.187 --> 00:02:20.107
+To do that, I'm going to take
+
+00:02:20.107 --> 00:02:23.227
+our string of chars, reassign
+
+00:02:23.227 --> 00:02:26.425
+it, then type cast my string
+
+00:02:26.425 --> 00:02:29.147
+of characters as a list. Then let's
+
+00:02:29.147 --> 00:02:32.227
+print it again. print
+
+00:02:32.227 --> 00:02:34.987
+chars. Instead of one long string, we
+
+00:02:34.987 --> 00:02:36.745
+have a list. A list of all
+
+00:02:36.745 --> 00:02:39.547
+the characters we'll need. I am then
+
+00:02:39.547 --> 00:02:41.227
+going to create a key, which we
+
+00:02:41.227 --> 00:02:44.267
+will shuffle eventually. Key. Then
+
+00:02:44.267 --> 00:02:45.547
+to create a copy of a list,
+
+00:02:45.547 --> 00:02:48.585
+you can type the original list
+
+00:02:48.585 --> 00:02:51.787
+dotcopy method.
+
+00:02:51.787 --> 00:02:54.787
+Then I will print my
+
+00:02:54.787 --> 00:02:57.067
+key. I'm going to place these lists
+
+00:02:57.067 --> 00:03:09.027
+within an F string.
+
+00:03:09.027 --> 00:03:13.107
+chars then
+
+00:03:13.107 --> 00:03:16.745
+key. Let's see what we have.
+
+00:03:16.745 --> 00:03:19.147
+We have two identical lists. One for
+
+00:03:19.147 --> 00:03:21.147
+the original characters and the other for
+
+00:03:21.147 --> 00:03:26.707
+the key. We're going to shuffle this
+
+00:03:26.707 --> 00:03:30.347
+key. random.shuffle shuffle
+
+00:03:30.347 --> 00:03:33.347
+pass in our list of
+
+00:03:33.347 --> 00:03:35.387
+key. Look at that. All of the
+
+00:03:35.387 --> 00:03:37.425
+characters are now shuffled in a random
+
+00:03:37.425 --> 00:03:39.707
+order. What we'll be doing when somebody
+
+00:03:39.707 --> 00:03:42.347
+types in some text to be encrypted,
+
+00:03:42.347 --> 00:03:44.907
+we will replace every instance of one
+
+00:03:44.907 --> 00:03:47.867
+character within that string. Let's say an
+
+00:03:47.867 --> 00:03:50.505
+O, then replace it with another one.
+
+00:03:50.505 --> 00:03:52.187
+Every time we run this program, this
+
+00:03:52.187 --> 00:03:54.425
+key will be reshuffled. Let's ask for
+
+00:03:54.425 --> 00:03:57.467
+some user input. This
+
+00:03:57.467 --> 00:03:58.907
+part of our program we will do
+
+00:03:58.907 --> 00:04:02.505
+some encryption.
+
+00:04:02.505 --> 00:04:05.787
+Plain text is the original message. Plain
+
+00:04:05.787 --> 00:04:09.745
+text equals we will accept some user
+
+00:04:09.745 --> 00:04:13.505
+input. Enter a message
+
+00:04:13.505 --> 00:04:16.825
+to encrypt.
+
+00:04:16.825 --> 00:04:19.467
+Cipher text is the name of the
+
+00:04:19.467 --> 00:04:23.825
+encrypted message. That will be an empty
+
+00:04:23.825 --> 00:04:26.347
+string. Okay. Let's say a user types
+
+00:04:26.347 --> 00:04:29.387
+in a message. Enter message to encrypt.
+
+00:04:29.387 --> 00:04:33.107
+I like pizza. It's a very important
+
+00:04:33.107 --> 00:04:36.027
+message. Every instance of a character within
+
+00:04:36.027 --> 00:04:38.267
+my plain text, I will refer to
+
+00:04:38.267 --> 00:04:40.505
+the key and replace that letter with
+
+00:04:40.505 --> 00:04:42.987
+a different one. For example, any Z's,
+
+00:04:42.987 --> 00:04:45.787
+I have two Z's in this program,
+
+00:04:45.787 --> 00:04:49.267
+will be replaced with, let's
+
+00:04:49.267 --> 00:04:52.267
+see, capital B. Every time we
+
+00:04:52.267 --> 00:04:53.787
+run this program though, it's going to
+
+00:04:53.787 --> 00:04:55.467
+shuffle the key. So, it's not going
+
+00:04:55.467 --> 00:04:57.547
+to be consistent. What we're going to
+
+00:04:57.547 --> 00:04:59.787
+be doing is iterating over every letter
+
+00:04:59.787 --> 00:05:03.467
+in our plain text. For every letter
+
+00:05:03.467 --> 00:05:07.585
+in plain text, strings are
+
+00:05:07.585 --> 00:05:10.825
+iterable. Find the index of every letter
+
+00:05:10.825 --> 00:05:13.387
+from our plain text within our list
+
+00:05:13.387 --> 00:05:17.665
+of characters. Let's assign a variable index.
+
+00:05:17.665 --> 00:05:20.665
+index equals take our
+
+00:05:20.665 --> 00:05:24.505
+list of chars, use the index method.
+
+00:05:24.505 --> 00:05:26.665
+We are looking for that letter, whatever
+
+00:05:26.665 --> 00:05:30.067
+letter we're currently on, then return an
+
+00:05:30.067 --> 00:05:33.307
+index, then refer to our key, get
+
+00:05:33.307 --> 00:05:36.267
+whatever letter is at that same index.
+
+00:05:36.267 --> 00:05:37.867
+So, we will append that to our
+
+00:05:37.867 --> 00:05:40.665
+cipher text. It's currently an empty string.
+
+00:05:40.665 --> 00:05:43.987
+cyper text plus
+
+00:05:43.987 --> 00:05:47.547
+equals our key at
+
+00:05:47.547 --> 00:05:50.947
+the given
+
+00:05:50.947 --> 00:05:53.467
+index. Our cipher text should be the
+
+00:05:53.467 --> 00:05:56.907
+encrypted message. Now let's print it out.
+
+00:05:56.907 --> 00:06:00.347
+Print I'll use an fstring
+
+00:06:00.347 --> 00:06:03.547
+original message. Let's print
+
+00:06:03.547 --> 00:06:07.387
+our plain text.
+
+00:06:07.387 --> 00:06:14.387
+Then our encrypted
+
+00:06:14.387 --> 00:06:18.547
+message. Print our cipher text
+
+00:06:18.547 --> 00:06:22.107
+string. Let's take a look so far.
+
+00:06:22.107 --> 00:06:26.707
+Enter a message to encrypt. I like
+
+00:06:26.707 --> 00:06:29.947
+pizza. Then here's the new encrypted message.
+
+00:06:29.947 --> 00:06:31.707
+Every instance of a character within my
+
+00:06:31.707 --> 00:06:34.425
+plain text was replaced with another. So,
+
+00:06:34.425 --> 00:06:37.067
+for example, any Z's were replaced with
+
+00:06:37.067 --> 00:06:38.987
+E. I have two E's within this
+
+00:06:38.987 --> 00:06:40.907
+encrypted message. If I were to run
+
+00:06:40.907 --> 00:06:42.787
+this program again, it would likely be
+
+00:06:42.787 --> 00:06:46.425
+different. I like pizza.
+
+00:06:46.425 --> 00:06:49.307
+And here's my new encrypted message. My
+
+00:06:49.307 --> 00:06:52.267
+Z's were replaced with semicolons this time.
+
+00:06:52.267 --> 00:06:54.425
+For every ladder in our plain text,
+
+00:06:54.425 --> 00:06:56.745
+get the index of each letter. Then
+
+00:06:56.745 --> 00:06:58.505
+refer to the key. Add the new
+
+00:06:58.505 --> 00:07:01.387
+character to our encrypted message. It's probably
+
+00:07:01.387 --> 00:07:02.907
+best for us not to display the
+
+00:07:02.907 --> 00:07:06.387
+characters and the key. So, let's hide
+
+00:07:06.387 --> 00:07:08.745
+those. We will be reusing this key
+
+00:07:08.745 --> 00:07:11.947
+for decryption. Now, to decrypt the message,
+
+00:07:11.947 --> 00:07:15.147
+let's copy this section of code.
+
+00:07:15.147 --> 00:07:18.627
+Paste it. We are now
+
+00:07:18.627 --> 00:07:21.267
+decryptting. We will ask for some cipher
+
+00:07:21.267 --> 00:07:25.387
+text. Then reset our plain text.
+
+00:07:25.387 --> 00:07:28.987
+For every letter in our cipher text,
+
+00:07:28.987 --> 00:07:32.707
+refer to our
+
+00:07:32.707 --> 00:07:37.267
+key, append a character to our plain
+
+00:07:37.267 --> 00:07:40.347
+text within our list chars at
+
+00:07:40.347 --> 00:07:43.387
+a given index. We will display
+
+00:07:43.387 --> 00:07:46.505
+our encrypted message followed by the
+
+00:07:46.505 --> 00:07:49.547
+original message. Let's try it one last
+
+00:07:49.547 --> 00:07:52.627
+time. Enter a message to
+
+00:07:52.627 --> 00:07:56.867
+encrypt. I like
+
+00:07:56.867 --> 00:07:59.787
+tacos. Here's my original message. Then the
+
+00:07:59.787 --> 00:08:02.745
+encrypted message. If I were to decrypt
+
+00:08:02.745 --> 00:08:05.307
+the encrypted message, it should give me
+
+00:08:05.307 --> 00:08:07.947
+my original message. I will type in
+
+00:08:07.947 --> 00:08:11.147
+these characters exactly.
+
+00:08:11.147 --> 00:08:13.867
+Hit enter. And here is my message
+
+00:08:13.867 --> 00:08:16.907
+decrypted. I like tacos.
+
+00:08:16.907 --> 00:08:18.665
+All right, everybody. So, that is a
+
+00:08:18.665 --> 00:08:22.027
+substitution cipher encryption program for beginners.
+
+00:08:22.027 --> 00:08:23.627
+When I was at university, I did
+
+00:08:23.627 --> 00:08:25.307
+turn this program in for a final
+
+00:08:25.307 --> 00:08:27.547
+assignment for a cyber security class. And
+
+00:08:27.547 --> 00:08:28.665
+I did get an A on it,
+
+00:08:28.665 --> 00:08:30.665
+so maybe it'll help you. And well,
+
+00:08:30.665 --> 00:08:33.067
+yeah, that's an encryption program for beginners
+
+00:08:33.067 --> 00:08:36.533
+in Python.
+

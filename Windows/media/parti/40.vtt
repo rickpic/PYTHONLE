@@ -1,0 +1,611 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.285
+and scope resolution in Python.
+
+00:00:00.285 --> 00:00:02.127
+Hey everybody. So today I got to
+
+00:00:02.127 --> 00:00:04.767
+talk about this if statement. If dunder
+
+00:00:04.767 --> 00:00:07.247
+name is equal to a string of
+
+00:00:07.247 --> 00:00:09.167
+dunder main. When you see this if
+
+00:00:09.167 --> 00:00:11.727
+statement, it's usually followed by a call
+
+00:00:11.727 --> 00:00:14.285
+to a function named main or something
+
+00:00:14.285 --> 00:00:16.525
+similar. A majority of the driving code
+
+00:00:16.525 --> 00:00:18.847
+behind a program is usually found within
+
+00:00:18.847 --> 00:00:20.687
+some sort of main method. When you
+
+00:00:20.687 --> 00:00:23.407
+see this if statement, basically speaking, it
+
+00:00:23.407 --> 00:00:26.047
+means that this script can be imported
+
+00:00:26.047 --> 00:00:28.525
+or it can run standalone. Functions and
+
+00:00:28.525 --> 00:00:30.767
+classes in this module can be reused
+
+00:00:30.767 --> 00:00:33.087
+in other programs without the main block
+
+00:00:33.087 --> 00:00:35.007
+of code running. Sometimes you would like
+
+00:00:35.007 --> 00:00:37.567
+the functionality of a program without executing
+
+00:00:37.567 --> 00:00:39.247
+the main body of code. A good
+
+00:00:39.247 --> 00:00:41.487
+example could be a library. In a
+
+00:00:41.487 --> 00:00:43.567
+Python library, we would like to import
+
+00:00:43.567 --> 00:00:45.727
+some of the useful functions such as
+
+00:00:45.727 --> 00:00:47.567
+the math module. But if we were
+
+00:00:47.567 --> 00:00:49.807
+to run that library directly instead of
+
+00:00:49.807 --> 00:00:52.285
+importing it, we could instead display a
+
+00:00:52.285 --> 00:00:54.365
+help page. But if we're importing that
+
+00:00:54.365 --> 00:00:56.767
+library, we don't necessarily want to display
+
+00:00:56.767 --> 00:00:58.607
+that help page only if we're running
+
+00:00:58.607 --> 00:01:01.007
+it directly. In many Python scripts, you'll
+
+00:01:01.007 --> 00:01:03.167
+see the statement of if done name
+
+00:01:03.167 --> 00:01:05.007
+is equal to main. If we're not
+
+00:01:05.007 --> 00:01:07.807
+running this program directly, don't do it.
+
+00:01:07.807 --> 00:01:09.407
+In this example, we're going to delete
+
+00:01:09.407 --> 00:01:11.647
+our main Python script. Be sure to
+
+00:01:11.647 --> 00:01:12.847
+recreate it at the end of this
+
+00:01:12.847 --> 00:01:14.647
+topic in case I forget to mention
+
+00:01:14.647 --> 00:01:17.407
+that. We will create two new scripts.
+
+00:01:17.407 --> 00:01:21.327
+Go to file, new, Python file,
+
+00:01:21.327 --> 00:01:25.087
+script one. file
+
+00:01:25.087 --> 00:01:29.927
+new Python file script
+
+00:01:29.927 --> 00:01:32.127
+2. We have to add new run
+
+00:01:32.127 --> 00:01:35.567
+configurations for script one and script two.
+
+00:01:35.567 --> 00:01:36.687
+So if you go to the top,
+
+00:01:36.687 --> 00:01:39.887
+go to run, edit configurations. We
+
+00:01:39.887 --> 00:01:43.047
+will add a new run configuration. Select
+
+00:01:43.047 --> 00:01:45.807
+Python. Select a new script path to
+
+00:01:45.807 --> 00:01:49.567
+script one. Okay. Apply.
+
+00:01:49.567 --> 00:01:50.687
+Again, we have to do this with
+
+00:01:50.687 --> 00:01:54.407
+script two. Add
+
+00:01:54.407 --> 00:01:57.407
+Python. Select a script path of script
+
+00:01:57.407 --> 00:02:00.887
+2. Okay. Apply. Then
+
+00:02:00.887 --> 00:02:03.967
+okay. Using this drop-own menu, we can
+
+00:02:03.967 --> 00:02:06.525
+select which run configuration we would like.
+
+00:02:06.525 --> 00:02:07.807
+Would we like to run our main
+
+00:02:07.807 --> 00:02:10.927
+Python file, but we have deleted it.
+
+00:02:10.927 --> 00:02:13.007
+Do we want to run script one
+
+00:02:13.007 --> 00:02:15.167
+or script two? For the time being,
+
+00:02:15.167 --> 00:02:18.285
+we'll select script one. Within script
+
+00:02:18.285 --> 00:02:21.407
+one, if I was to print, then
+
+00:02:21.407 --> 00:02:25.247
+call the dur function dur meaning directory.
+
+00:02:25.247 --> 00:02:28.047
+Python has all of these built-in attributes.
+
+00:02:28.047 --> 00:02:30.847
+If you're not familiar with object-oriented programming,
+
+00:02:30.847 --> 00:02:32.525
+for now, think of an attribute as
+
+00:02:32.525 --> 00:02:35.727
+a variable. Dunder name is a special
+
+00:02:35.727 --> 00:02:38.927
+type of variable. Dunder meaning double underscore.
+
+00:02:38.927 --> 00:02:41.087
+If I was to print what's contained
+
+00:02:41.087 --> 00:02:44.205
+within dunder name, we would
+
+00:02:44.205 --> 00:02:47.487
+receive a string of dunder main.
+
+00:02:47.487 --> 00:02:48.767
+That's why in a script you may
+
+00:02:48.767 --> 00:02:52.687
+see the statement if dunder name
+
+00:02:52.687 --> 00:02:56.807
+is equal to a string of dunder
+
+00:02:56.807 --> 00:02:59.407
+main. If so, then you usually call
+
+00:02:59.407 --> 00:03:01.687
+a function named main to start your
+
+00:03:01.687 --> 00:03:04.767
+program. I'm going to undo that. So
+
+00:03:04.767 --> 00:03:08.127
+let's import script two.
+
+00:03:08.127 --> 00:03:11.127
+From script two,
+
+00:03:11.127 --> 00:03:14.807
+import everything. Asterisk means
+
+00:03:14.807 --> 00:03:18.767
+everything. Within script two, I will print
+
+00:03:18.767 --> 00:03:22.487
+dunder name. And we'll see what's within
+
+00:03:22.487 --> 00:03:27.167
+it. Again, I'm running script one.
+
+00:03:27.167 --> 00:03:30.285
+Within script 2, dunder name is equal
+
+00:03:30.285 --> 00:03:32.525
+to a string of script 2, the
+
+00:03:32.525 --> 00:03:35.407
+name of the Python script. However, within
+
+00:03:35.407 --> 00:03:38.525
+script one, dunder name is equal
+
+00:03:38.525 --> 00:03:41.087
+to a string of dunder main. This
+
+00:03:41.087 --> 00:03:43.727
+means I am running script one directly.
+
+00:03:43.727 --> 00:03:46.525
+Let's delete this import. Then go to
+
+00:03:46.525 --> 00:03:50.205
+script 2. Import script one. From
+
+00:03:50.205 --> 00:03:53.327
+script one, import asterisk
+
+00:03:53.327 --> 00:03:55.567
+meaning all. We're now going to change
+
+00:03:55.567 --> 00:03:57.887
+our run configuration from script one to
+
+00:03:57.887 --> 00:04:00.727
+script two. We are running script two
+
+00:04:00.727 --> 00:04:03.727
+directly. Now dunder name within script
+
+00:04:03.727 --> 00:04:05.407
+one is the name of the Python
+
+00:04:05.407 --> 00:04:08.767
+script script one. Dunder
+
+00:04:08.767 --> 00:04:12.647
+name within script 2 is now dunder
+
+00:04:12.647 --> 00:04:15.567
+main. So by adding this if statement
+
+00:04:15.567 --> 00:04:19.007
+of dunder name is equal
+
+00:04:19.007 --> 00:04:22.047
+to dunder main we
+
+00:04:22.047 --> 00:04:23.887
+can check to see which file is
+
+00:04:23.887 --> 00:04:27.167
+being run directly. If dunder name equals
+
+00:04:27.167 --> 00:04:29.327
+dunder main we will call a function
+
+00:04:29.327 --> 00:04:31.887
+of main to contain the main body
+
+00:04:31.887 --> 00:04:33.647
+of our program. But we need to
+
+00:04:33.647 --> 00:04:37.365
+define this function define
+
+00:04:37.365 --> 00:04:40.205
+main. Our main function will contain the
+
+00:04:40.205 --> 00:04:42.767
+majority of our Python code. anything that's
+
+00:04:42.767 --> 00:04:48.087
+not already within a function. So let's
+
+00:04:48.087 --> 00:04:51.687
+print this is script
+
+00:04:51.687 --> 00:04:55.567
+one. Then we'll define another function
+
+00:04:55.567 --> 00:04:58.927
+of favorite food.
+
+00:04:58.927 --> 00:05:02.127
+We will have one parameter of food.
+
+00:05:02.127 --> 00:05:04.927
+Let's print the following message. I'll use
+
+00:05:04.927 --> 00:05:08.127
+an fstring. Your
+
+00:05:08.127 --> 00:05:11.567
+favorite food is add a placeholder.
+
+00:05:11.567 --> 00:05:14.767
+add our parameter of food. Within
+
+00:05:14.767 --> 00:05:16.927
+our main function, let's call the favorite
+
+00:05:16.927 --> 00:05:19.967
+food function. Pass in your favorite food
+
+00:05:19.967 --> 00:05:23.327
+as a string. I'll type in pizza.
+
+00:05:23.327 --> 00:05:26.567
+Then let's print the word
+
+00:05:26.567 --> 00:05:29.847
+goodbye. We're going to run script
+
+00:05:29.847 --> 00:05:33.365
+one. Run it. Here's the
+
+00:05:33.365 --> 00:05:35.967
+result. From the top down, all of
+
+00:05:35.967 --> 00:05:38.205
+our code is within functions. We skip
+
+00:05:38.205 --> 00:05:39.647
+over it because we're not calling it
+
+00:05:39.647 --> 00:05:41.327
+quite yet. The first thing we do
+
+00:05:41.327 --> 00:05:43.127
+in this program is check this if
+
+00:05:43.127 --> 00:05:45.887
+statement. If dunder name is equal to
+
+00:05:45.887 --> 00:05:48.687
+dunder main. Are we running this program
+
+00:05:48.687 --> 00:05:51.007
+directly? Which we are. We're running script
+
+00:05:51.007 --> 00:05:53.487
+one. If so, call the main method
+
+00:05:53.487 --> 00:05:56.205
+to start the program. We print this
+
+00:05:56.205 --> 00:05:57.967
+is script one. Your favorite food is
+
+00:05:57.967 --> 00:06:00.525
+pizza. Goodbye. Now I'm going to go
+
+00:06:00.525 --> 00:06:03.767
+to script two. Delete our print
+
+00:06:03.767 --> 00:06:07.167
+statement. Change the run configuration to script
+
+00:06:07.167 --> 00:06:10.047
+two and run it. Nothing should happen.
+
+00:06:10.047 --> 00:06:12.445
+That's good. Now, if we were missing
+
+00:06:12.445 --> 00:06:14.525
+this if statement of if dunder name
+
+00:06:14.525 --> 00:06:17.167
+is equal to main, then we delete
+
+00:06:17.167 --> 00:06:20.767
+our main function. Here's what would happen.
+
+00:06:20.767 --> 00:06:23.247
+We're importing script one, but we're running
+
+00:06:23.247 --> 00:06:26.285
+script two. This is script one.
+
+00:06:26.285 --> 00:06:29.247
+Your favorite food is pizza. Goodbye. I
+
+00:06:29.247 --> 00:06:31.007
+don't want this code to execute. We're
+
+00:06:31.007 --> 00:06:33.087
+not running it directly. That's why we
+
+00:06:33.087 --> 00:06:36.205
+have that if statement. If under
+
+00:06:36.205 --> 00:06:38.285
+name is equal to main. I only
+
+00:06:38.285 --> 00:06:39.887
+want to run this code if we're
+
+00:06:39.887 --> 00:06:43.007
+running it directly. So what
+
+00:06:43.007 --> 00:06:44.767
+we'll do within script 2 now is
+
+00:06:44.767 --> 00:06:48.647
+define a function of
+
+00:06:48.647 --> 00:06:51.967
+favorite drink. There's one parameter
+
+00:06:51.967 --> 00:06:55.487
+of drink. I will print
+
+00:06:55.487 --> 00:06:58.887
+use an fring your
+
+00:06:58.887 --> 00:07:02.525
+favorite drink is I'll add a placeholder.
+
+00:07:02.525 --> 00:07:05.167
+We'll add our parameter of drink. Let's
+
+00:07:05.167 --> 00:07:08.285
+print the message. This
+
+00:07:08.285 --> 00:07:12.127
+is script two.
+
+00:07:12.127 --> 00:07:14.927
+We will call from script one the
+
+00:07:14.927 --> 00:07:18.647
+favorite food function. Pass in your favorite
+
+00:07:18.647 --> 00:07:22.127
+food. This time I'll say sushi.
+
+00:07:22.127 --> 00:07:25.247
+Let's call our favorite drink function.
+
+00:07:25.247 --> 00:07:29.525
+Favorite drink. I'll pass in
+
+00:07:29.525 --> 00:07:34.607
+coffee. Then we will print goodbye.
+
+00:07:34.607 --> 00:07:37.647
+Okay, we are running script two.
+
+00:07:37.647 --> 00:07:39.487
+This is script two. Your favorite food
+
+00:07:39.487 --> 00:07:42.407
+is sushi. Your favorite drink is coffee.
+
+00:07:42.407 --> 00:07:45.487
+Goodbye. We're running script 2, but we're
+
+00:07:45.487 --> 00:07:48.445
+importing the functionality of the favorite food
+
+00:07:48.445 --> 00:07:51.647
+function from script one. Sometimes from another
+
+00:07:51.647 --> 00:07:54.127
+Python script, you want to borrow something,
+
+00:07:54.127 --> 00:07:55.247
+but you don't want to run the
+
+00:07:55.247 --> 00:07:57.247
+main body of code directly. I just
+
+00:07:57.247 --> 00:07:58.767
+want to borrow this function from script
+
+00:07:58.767 --> 00:08:01.887
+one, and that's it. Script
+
+00:08:01.887 --> 00:08:03.327
+2 can be run as a standalone
+
+00:08:03.327 --> 00:08:05.487
+program, but I can't import it without
+
+00:08:05.487 --> 00:08:07.407
+this body of code running. I can
+
+00:08:07.407 --> 00:08:11.167
+add that if statement. If dunder name
+
+00:08:11.167 --> 00:08:14.567
+is equal to a string of dunder
+
+00:08:14.567 --> 00:08:17.887
+main. If we're running this program directly,
+
+00:08:17.887 --> 00:08:20.365
+execute this code. So let's call a
+
+00:08:20.365 --> 00:08:23.487
+function of main.
+
+00:08:23.487 --> 00:08:26.525
+Define main. Then place
+
+00:08:26.525 --> 00:08:30.365
+our main body of code within it.
+
+00:08:30.365 --> 00:08:31.967
+If I run script 2, we have
+
+00:08:31.967 --> 00:08:34.847
+the same message. So by adding this
+
+00:08:34.847 --> 00:08:36.687
+if statement of if name is equal
+
+00:08:36.687 --> 00:08:39.247
+to main. This script can be run
+
+00:08:39.247 --> 00:08:41.247
+as a standalone program or it can
+
+00:08:41.247 --> 00:08:43.807
+be imported. A more practical example of
+
+00:08:43.807 --> 00:08:45.967
+this could be a Python library. You
+
+00:08:45.967 --> 00:08:48.767
+can import the library for functionality. But
+
+00:08:48.767 --> 00:08:51.167
+if you run the library directly, you
+
+00:08:51.167 --> 00:08:53.887
+could instead display a help page. It
+
+00:08:53.887 --> 00:08:55.727
+is good practice to include if dunder
+
+00:08:55.727 --> 00:08:58.205
+name equals dunder main. It makes your
+
+00:08:58.205 --> 00:09:01.327
+code more modular, helps with readability,
+
+00:09:01.327 --> 00:09:04.807
+leaves no global variables, and avoid unintended
+
+00:09:04.807 --> 00:09:07.487
+execution. And well everybody, that is the
+
+00:09:07.487 --> 00:09:10.127
+purpose of if dunder name equals dunder
+
+00:09:10.127 --> 00:09:13.087
+main in Python. Hey, what's going on
+
+00:09:13.087 --> 00:09:14.000
+everybody? So in this video, we're going
+

@@ -1,0 +1,869 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.953
+is basic file detection using Python.
+
+00:00:02.953 --> 00:00:04.793
+Hey, what's going on everybody? In today's
+
+00:00:04.793 --> 00:00:05.911
+video, I'm going to show you how
+
+00:00:05.911 --> 00:00:08.071
+we can write and output files using
+
+00:00:08.071 --> 00:00:11.193
+Python. We'll cover plain text, JSON, and
+
+00:00:11.193 --> 00:00:13.433
+CSV files, but we'll start with plain
+
+00:00:13.433 --> 00:00:15.991
+text because it's the easiest. Suppose we
+
+00:00:15.991 --> 00:00:17.193
+have some data that we would like
+
+00:00:17.193 --> 00:00:20.231
+to output. I'll create a variable of
+
+00:00:20.231 --> 00:00:23.113
+text data. Think of a food you
+
+00:00:23.113 --> 00:00:26.831
+like. I will output I like
+
+00:00:26.831 --> 00:00:30.071
+pizza. For convenience, we'll create a variable,
+
+00:00:30.071 --> 00:00:32.473
+a file path. This can be a
+
+00:00:32.473 --> 00:00:34.553
+relative file path or an absolute file
+
+00:00:34.553 --> 00:00:37.273
+path. Within this file path, we'll need
+
+00:00:37.273 --> 00:00:39.513
+a name for this file. I will
+
+00:00:39.513 --> 00:00:41.673
+name this output. Then include the file
+
+00:00:41.673 --> 00:00:44.713
+extension. This will be a .txt file,
+
+00:00:44.713 --> 00:00:47.673
+a plain text file. This is a
+
+00:00:47.673 --> 00:00:49.831
+relative file path. When I generate this
+
+00:00:49.831 --> 00:00:51.433
+file, it will be within the same
+
+00:00:51.433 --> 00:00:55.033
+project folder as my main Python file.
+
+00:00:55.033 --> 00:00:57.473
+To create a file, we'll write the
+
+00:00:57.473 --> 00:01:00.751
+following with open
+
+00:01:00.751 --> 00:01:04.713
+function pass in our file path
+
+00:01:04.713 --> 00:01:07.433
+and a character of W to write
+
+00:01:07.433 --> 00:01:10.633
+as file. And for now, I'll
+
+00:01:10.633 --> 00:01:12.873
+write pass. There's a few things going
+
+00:01:12.873 --> 00:01:16.071
+on here. Width is a statement. It's
+
+00:01:16.071 --> 00:01:18.071
+used to wrap a block of code
+
+00:01:18.071 --> 00:01:20.553
+to execute. If we open a file,
+
+00:01:20.553 --> 00:01:22.873
+the width statement will also close that
+
+00:01:22.873 --> 00:01:24.473
+file when we're done with it. So,
+
+00:01:24.473 --> 00:01:26.713
+we don't need to manually close files.
+
+00:01:26.713 --> 00:01:28.311
+When you open a file, it is
+
+00:01:28.311 --> 00:01:30.311
+good practice to close it because if
+
+00:01:30.311 --> 00:01:32.231
+you don't, you may run into unexpected
+
+00:01:32.231 --> 00:01:34.391
+behavior. The width statement takes care of
+
+00:01:34.391 --> 00:01:37.113
+that for you. The open function will
+
+00:01:37.113 --> 00:01:40.311
+return a file object. The first parameter
+
+00:01:40.311 --> 00:01:42.633
+is the file path. The second parameter
+
+00:01:42.633 --> 00:01:45.513
+is the mode. W is write. X
+
+00:01:45.513 --> 00:01:47.831
+will also write if this file doesn't
+
+00:01:47.831 --> 00:01:50.553
+exist. If it already does exist, we'll
+
+00:01:50.553 --> 00:01:53.033
+receive an error. A is for append
+
+00:01:53.033 --> 00:01:55.033
+to append a file and R is
+
+00:01:55.033 --> 00:01:56.713
+to read, but we'll take care of
+
+00:01:56.713 --> 00:01:58.953
+reading in the next video. So, we
+
+00:01:58.953 --> 00:02:00.633
+will stick with W to write a
+
+00:02:00.633 --> 00:02:03.273
+file. The open function returns a file
+
+00:02:03.273 --> 00:02:06.513
+object. The first argument is the
+
+00:02:06.513 --> 00:02:10.151
+file. The second argument is the mode.
+
+00:02:10.151 --> 00:02:11.673
+You can set these to be keyword
+
+00:02:11.673 --> 00:02:14.593
+arguments if it's easier for you to
+
+00:02:14.593 --> 00:02:17.193
+read. When the open function returns a
+
+00:02:17.193 --> 00:02:19.273
+file object for us, we're using the
+
+00:02:19.273 --> 00:02:21.751
+as keyword to give it a name
+
+00:02:21.751 --> 00:02:23.991
+as file. It's kind of like we're
+
+00:02:23.991 --> 00:02:27.151
+instantiating a file object. File equals
+
+00:02:27.151 --> 00:02:29.433
+file. File is the name of the
+
+00:02:29.433 --> 00:02:32.231
+file object. To write to this file,
+
+00:02:32.231 --> 00:02:34.713
+we're going to take our file object,
+
+00:02:34.713 --> 00:02:37.673
+use the built-in write method, then pass
+
+00:02:37.673 --> 00:02:40.713
+in our text data. Then when
+
+00:02:40.713 --> 00:02:42.231
+this is done, I'm going to print
+
+00:02:42.231 --> 00:02:45.433
+a confirmation message. I'll use an
+
+00:02:45.433 --> 00:02:48.911
+fring. Let's say text
+
+00:02:48.911 --> 00:02:52.193
+file. I'll add our file
+
+00:02:52.193 --> 00:02:55.473
+path. Place it within single
+
+00:02:55.473 --> 00:02:58.873
+quotes was created.
+
+00:02:58.873 --> 00:03:02.513
+Let's see what happens. text file
+
+00:03:02.513 --> 00:03:05.673
+output.txt was created.
+
+00:03:05.673 --> 00:03:09.231
+And here's that file. I like
+
+00:03:09.231 --> 00:03:11.911
+pizza. We also have the capability of
+
+00:03:11.911 --> 00:03:14.553
+setting an absolute file path. Let's say
+
+00:03:14.553 --> 00:03:15.831
+I would like to output this file
+
+00:03:15.831 --> 00:03:17.911
+to my desktop. I would just need
+
+00:03:17.911 --> 00:03:20.231
+that location. Let me just get the
+
+00:03:20.231 --> 00:03:21.831
+location from one of these folders by
+
+00:03:21.831 --> 00:03:24.873
+going to properties. I will copy
+
+00:03:24.873 --> 00:03:27.593
+this location. This is the location to
+
+00:03:27.593 --> 00:03:30.231
+my desktop. But for you, it's probably
+
+00:03:30.231 --> 00:03:32.553
+going to be different. Then I will
+
+00:03:32.553 --> 00:03:35.991
+paste the absolute file path. A backslash
+
+00:03:35.991 --> 00:03:38.553
+is an escape sequence within a string.
+
+00:03:38.553 --> 00:03:41.713
+We either could use double
+
+00:03:41.713 --> 00:03:46.593
+backslashes or a forward
+
+00:03:46.593 --> 00:03:48.793
+slash. Now, let's see if this outputs
+
+00:03:48.793 --> 00:03:52.353
+to my desktop. Text
+
+00:03:52.353 --> 00:03:55.831
+file. Here's the file path was created.
+
+00:03:55.831 --> 00:03:59.033
+And here's that file. It's
+
+00:03:59.033 --> 00:04:02.273
+a plain text file and it
+
+00:04:02.273 --> 00:04:05.873
+says I like
+
+00:04:05.873 --> 00:04:08.231
+pizza. So when working with the file
+
+00:04:08.231 --> 00:04:10.071
+path, it can be a relative file
+
+00:04:10.071 --> 00:04:12.953
+path or an absolute file path. All
+
+00:04:12.953 --> 00:04:15.673
+right. Now for our text data. There
+
+00:04:15.673 --> 00:04:18.231
+are different modes as well. W is
+
+00:04:18.231 --> 00:04:21.113
+for write. If we use X, we'll
+
+00:04:21.113 --> 00:04:22.953
+write a file if that file doesn't
+
+00:04:22.953 --> 00:04:25.673
+already exist. In this case, it does.
+
+00:04:25.673 --> 00:04:27.513
+On my desktop, we already have a
+
+00:04:27.513 --> 00:04:29.273
+file named output and it's a plain
+
+00:04:29.273 --> 00:04:32.873
+text file. So when I run this
+
+00:04:32.873 --> 00:04:34.873
+with the mode of X, we get
+
+00:04:34.873 --> 00:04:38.593
+a file exists error. That file already
+
+00:04:38.593 --> 00:04:41.513
+exists. We could catch this exception so
+
+00:04:41.513 --> 00:04:44.071
+that our program isn't interrupted. I will
+
+00:04:44.071 --> 00:04:47.391
+copy the name of this
+
+00:04:47.391 --> 00:04:49.751
+error. I will place my code within
+
+00:04:49.751 --> 00:04:52.151
+a try block. We will try this
+
+00:04:52.151 --> 00:04:56.273
+code and catch any exceptions.
+
+00:04:56.273 --> 00:04:59.273
+except file exists error.
+
+00:04:59.273 --> 00:05:02.391
+If this file already exists, let's take
+
+00:05:02.391 --> 00:05:05.353
+a different course of action. Let's print
+
+00:05:05.353 --> 00:05:09.873
+that file already
+
+00:05:09.873 --> 00:05:12.071
+exists. So now when I run this
+
+00:05:12.071 --> 00:05:15.193
+again, our program isn't interrupted. We
+
+00:05:15.193 --> 00:05:19.593
+receive this message. That file already exists.
+
+00:05:19.593 --> 00:05:24.273
+If I were to delete that file,
+
+00:05:24.273 --> 00:05:27.911
+bye-bye. Then run this again.
+
+00:05:27.911 --> 00:05:29.911
+Well, we create a new file. Text
+
+00:05:29.911 --> 00:05:33.751
+file that absolute file path was created.
+
+00:05:33.751 --> 00:05:36.473
+And here it is again. Now for
+
+00:05:36.473 --> 00:05:38.713
+the mode, there's also a a to
+
+00:05:38.713 --> 00:05:41.513
+append. Any new data will be appended
+
+00:05:41.513 --> 00:05:45.433
+to that file.
+
+00:05:45.433 --> 00:05:47.991
+We get I like pizza. I like
+
+00:05:47.991 --> 00:05:50.713
+pizza. When appending data, if you would
+
+00:05:50.713 --> 00:05:52.231
+like that data on a new line,
+
+00:05:52.231 --> 00:05:55.033
+we can add a new line character.
+
+00:05:55.033 --> 00:05:58.911
+W will overwrite a
+
+00:05:58.911 --> 00:06:02.553
+file. So, we're back to the original.
+
+00:06:02.553 --> 00:06:05.433
+When appending, either before or after we
+
+00:06:05.433 --> 00:06:07.433
+write our text data, we could add
+
+00:06:07.433 --> 00:06:10.311
+a new line character. Let's say let's
+
+00:06:10.311 --> 00:06:13.673
+do that before. New line plus
+
+00:06:13.673 --> 00:06:17.513
+our text data. Here's the output.
+
+00:06:17.513 --> 00:06:20.553
+Again, we're appending, not writing.
+
+00:06:20.553 --> 00:06:23.353
+I like pizza. I like pizza. Our
+
+00:06:23.353 --> 00:06:25.513
+second sentence is on a new line.
+
+00:06:25.513 --> 00:06:29.353
+Let's run this a couple times.
+
+00:06:29.353 --> 00:06:33.473
+We should have several lines
+
+00:06:33.473 --> 00:06:36.311
+now. Let's work with a collection. Let's
+
+00:06:36.311 --> 00:06:39.911
+say we have a list of employees.
+
+00:06:39.911 --> 00:06:41.633
+We'll pick some employees at the Krusty
+
+00:06:41.633 --> 00:06:44.553
+Krab. So, we have Eugene. I guess
+
+00:06:44.553 --> 00:06:46.391
+he's technically the manager. I don't know
+
+00:06:46.391 --> 00:06:50.513
+if that counts as an employee.
+
+00:06:50.513 --> 00:06:53.713
+Squidward, Spongebob, and
+
+00:06:53.713 --> 00:06:56.151
+Patrick. Patrick worked at the Krusty Krab
+
+00:06:56.151 --> 00:06:59.193
+in one episode. He counts.
+
+00:06:59.193 --> 00:07:00.311
+Then we'll have to be sure we're
+
+00:07:00.311 --> 00:07:03.353
+writing our employees. This is what's
+
+00:07:03.353 --> 00:07:06.391
+going to happen. We have a type
+
+00:07:06.391 --> 00:07:09.433
+error. Write argument must be a string,
+
+00:07:09.433 --> 00:07:11.991
+not a list. In order for us
+
+00:07:11.991 --> 00:07:14.231
+to write each item within a list,
+
+00:07:14.231 --> 00:07:15.991
+we'll need to iterate over it using
+
+00:07:15.991 --> 00:07:17.751
+some sort of loop. We can't write
+
+00:07:17.751 --> 00:07:21.593
+a list or any other collection directly.
+
+00:07:21.593 --> 00:07:25.713
+Here's what we'll change. For every
+
+00:07:25.713 --> 00:07:30.513
+employee in our collection of
+
+00:07:30.513 --> 00:07:33.593
+employees, we're iterating over something that is
+
+00:07:33.593 --> 00:07:36.713
+iterable. We will access our
+
+00:07:36.713 --> 00:07:39.911
+file object. Use the write method.
+
+00:07:39.911 --> 00:07:43.231
+Then write each
+
+00:07:43.231 --> 00:07:46.911
+employee. Here's the
+
+00:07:46.911 --> 00:07:49.911
+result. We get one long string of
+
+00:07:49.911 --> 00:07:53.113
+each item in this list. If
+
+00:07:53.113 --> 00:07:56.311
+you prefer, after writing each employee, we
+
+00:07:56.311 --> 00:08:02.353
+could add a new line character
+
+00:08:02.353 --> 00:08:05.513
+after. And here's the output.
+
+00:08:05.513 --> 00:08:07.353
+We get each item in our list
+
+00:08:07.353 --> 00:08:10.151
+on a new line. Or rather than
+
+00:08:10.151 --> 00:08:11.991
+a new line character, we could use
+
+00:08:11.991 --> 00:08:15.113
+a space. This would output
+
+00:08:15.113 --> 00:08:18.953
+all the employees but space them out.
+
+00:08:18.953 --> 00:08:21.273
+Now we'll be outputting a JSON file.
+
+00:08:21.273 --> 00:08:23.433
+In summary, a JSON file is made
+
+00:08:23.433 --> 00:08:26.793
+of key value pairs. For our data,
+
+00:08:26.793 --> 00:08:29.513
+let's say we have a dictionary of
+
+00:08:29.513 --> 00:08:32.553
+employee. A dictionary is made
+
+00:08:32.553 --> 00:08:34.793
+of key value pairs. We'll have a
+
+00:08:34.793 --> 00:08:38.273
+name of
+
+00:08:38.273 --> 00:08:41.273
+Spongebob. Spongebob's age
+
+00:08:41.273 --> 00:08:44.873
+will be 30.
+
+00:08:44.873 --> 00:08:48.071
+His job, his position is that he
+
+00:08:48.071 --> 00:08:51.193
+is a cook. So
+
+00:08:51.193 --> 00:08:52.391
+this is the data I would like
+
+00:08:52.391 --> 00:08:54.311
+to output. I'll keep the file path
+
+00:08:54.311 --> 00:08:56.953
+the same. We'll change the file extension
+
+00:08:56.953 --> 00:08:59.991
+to JSON. We
+
+00:08:59.991 --> 00:09:01.433
+will need the help of the JSON
+
+00:09:01.433 --> 00:09:04.391
+module. Let's be sure to import that.
+
+00:09:04.391 --> 00:09:07.673
+import JSON. Within our width
+
+00:09:07.673 --> 00:09:10.231
+block, we'll make the following change. We're
+
+00:09:10.231 --> 00:09:13.353
+going to access our JSON module.
+
+00:09:13.353 --> 00:09:16.473
+Use the dump method. The dump method
+
+00:09:16.473 --> 00:09:18.873
+will convert our dictionary to a JSON
+
+00:09:18.873 --> 00:09:21.513
+string to output it. So we have
+
+00:09:21.513 --> 00:09:25.231
+to pass in our JSON data of
+
+00:09:25.231 --> 00:09:28.593
+employee our file as the second
+
+00:09:28.593 --> 00:09:31.593
+argument. Then for a confirmation message let's
+
+00:09:31.593 --> 00:09:34.713
+print JSON file was created.
+
+00:09:34.713 --> 00:09:37.911
+Here's the result. JSON file at
+
+00:09:37.911 --> 00:09:41.071
+this location was
+
+00:09:41.071 --> 00:09:43.831
+created. And here's my JSON file. I'll
+
+00:09:43.831 --> 00:09:45.991
+go to properties. We'll confirm it is
+
+00:09:45.991 --> 00:09:48.873
+a JSON file. It is. And I'll
+
+00:09:48.873 --> 00:09:52.713
+open it. Here's the result.
+
+00:09:52.713 --> 00:09:54.713
+Now, you could add indentation after each
+
+00:09:54.713 --> 00:09:58.391
+key value pair. Here's how.
+
+00:09:58.391 --> 00:10:01.433
+After our second argument, our file,
+
+00:10:01.433 --> 00:10:03.513
+we can pass in a keyword argument
+
+00:10:03.513 --> 00:10:06.793
+of indent. For each key value pair,
+
+00:10:06.793 --> 00:10:08.473
+by how many spaces do we want
+
+00:10:08.473 --> 00:10:11.713
+to indent each? Let's say
+
+00:10:11.713 --> 00:10:15.113
+four. And let's take a look.
+
+00:10:15.113 --> 00:10:18.071
+I think that's more readable. We're indenting
+
+00:10:18.071 --> 00:10:21.433
+each key value pair by four spaces.
+
+00:10:21.433 --> 00:10:23.433
+So that is a JSON file. It's
+
+00:10:23.433 --> 00:10:27.193
+a collection of key value pairs.
+
+00:10:27.193 --> 00:10:29.273
+A dictionary or anything that uses key
+
+00:10:29.273 --> 00:10:31.673
+value pairs is a great candidate to
+
+00:10:31.673 --> 00:10:34.873
+be output to a JSON file.
+
+00:10:34.873 --> 00:10:36.071
+All right. Now we're going to work
+
+00:10:36.071 --> 00:10:39.911
+with CSV files. CSV means commaepparated
+
+00:10:39.911 --> 00:10:42.553
+values. CSV files are pretty common with
+
+00:10:42.553 --> 00:10:44.473
+a spreadsheet of data like an Excel
+
+00:10:44.473 --> 00:10:46.873
+spreadsheet. We will create a 2D data
+
+00:10:46.873 --> 00:10:50.473
+structure of employees.
+
+00:10:50.473 --> 00:10:53.633
+This will be a list of
+
+00:10:53.633 --> 00:11:02.113
+lists. Let's add
+
+00:11:02.113 --> 00:11:04.071
+four. We'll need the help of the
+
+00:11:04.071 --> 00:11:07.953
+CSV module. Import
+
+00:11:07.953 --> 00:11:10.713
+CSV. Think of our 2D data structure
+
+00:11:10.713 --> 00:11:13.353
+as a table of rows and columns.
+
+00:11:13.353 --> 00:11:15.593
+So for the first row I will
+
+00:11:15.593 --> 00:11:19.231
+add name,
+
+00:11:19.231 --> 00:11:22.433
+age, comm,
+
+00:11:22.433 --> 00:11:25.193
+job. The second row will have a
+
+00:11:25.193 --> 00:11:28.953
+name of Spongebob age 30,
+
+00:11:28.953 --> 00:11:32.231
+job cook. For the next row, we'll
+
+00:11:32.231 --> 00:11:35.593
+have Patrick.
+
+00:11:35.593 --> 00:11:39.353
+Patrick will be 37.
+
+00:11:39.353 --> 00:11:41.831
+What is Patrick's job? I don't know.
+
+00:11:41.831 --> 00:11:45.593
+He's unemployed.
+
+00:11:45.593 --> 00:11:48.793
+Then we'll have Sandy. Sandy
+
+00:11:48.793 --> 00:11:52.231
+will be 27.
+
+00:11:52.231 --> 00:11:55.311
+Sandy is a
+
+00:11:55.311 --> 00:11:58.071
+scientist. Okay. Now with our file path,
+
+00:11:58.071 --> 00:11:59.673
+the file extension is going to be
+
+00:11:59.673 --> 00:12:03.353
+a CSV file, commaepparated values.
+
+00:12:03.353 --> 00:12:05.831
+Within the context of our width block,
+
+00:12:05.831 --> 00:12:08.793
+we're going to create a writer object
+
+00:12:08.793 --> 00:12:12.391
+to write to a file. writer equals
+
+00:12:12.391 --> 00:12:15.673
+access the CSV module. Use the writer
+
+00:12:15.673 --> 00:12:18.473
+method of that module. Then pass in
+
+00:12:18.473 --> 00:12:21.593
+our file. Writer is
+
+00:12:21.593 --> 00:12:24.231
+an object. It provides methods for writing
+
+00:12:24.231 --> 00:12:27.353
+data to a CSV file. And then
+
+00:12:27.353 --> 00:12:29.911
+we'll print a confirmation message of CSV
+
+00:12:29.911 --> 00:12:35.151
+file was created. Here's the output.
+
+00:12:35.151 --> 00:12:37.911
+Currently we have a CSV file. I'll
+
+00:12:37.911 --> 00:12:42.151
+go to properties to confirm it.
+
+00:12:42.151 --> 00:12:44.473
+Well, we have no output. We have
+
+00:12:44.473 --> 00:12:46.391
+to iterate over all the rows in
+
+00:12:46.391 --> 00:12:49.513
+our 2D collection. We'll write the
+
+00:12:49.513 --> 00:12:53.353
+following. For every row in
+
+00:12:53.353 --> 00:12:56.513
+our data of
+
+00:12:56.513 --> 00:13:00.071
+employees, we'll take our writer object,
+
+00:13:00.071 --> 00:13:03.353
+use the write row method, and
+
+00:13:03.353 --> 00:13:05.873
+pass in that row that we're iterating
+
+00:13:05.873 --> 00:13:12.071
+over. Now, let's take a look.
+
+00:13:12.071 --> 00:13:15.193
+That's better. However, the writer method gives
+
+00:13:15.193 --> 00:13:18.873
+us a new line after each row.
+
+00:13:18.873 --> 00:13:20.391
+So, if we would like to prevent
+
+00:13:20.391 --> 00:13:23.751
+that, when we open this file,
+
+00:13:23.751 --> 00:13:25.991
+I will set the keyword argument of
+
+00:13:25.991 --> 00:13:29.113
+new line equal to
+
+00:13:29.113 --> 00:13:32.793
+no characters, an empty string.
+
+00:13:32.793 --> 00:13:35.911
+Let's take a look again.
+
+00:13:35.911 --> 00:13:38.231
+Yeah, that's much better. So this is
+
+00:13:38.231 --> 00:13:43.071
+a CSV file. It's made of commaepparated
+
+00:13:43.071 --> 00:13:45.273
+values. All right everybody. So that is
+
+00:13:45.273 --> 00:13:48.673
+an introduction to writing files using
+
+00:13:48.673 --> 00:13:51.273
+Python. What's going on everybody? Today I'm
+
+00:13:51.273 --> 00:13:52.067
+going to show you how we can
+

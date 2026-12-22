@@ -1,0 +1,401 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.302
+Python. Hey everybody. So I guess in
+
+00:00:01.302 --> 00:00:03.063
+today's topic, I'm going to be explaining
+
+00:00:03.063 --> 00:00:04.903
+nested loops. It looks like so a
+
+00:00:04.903 --> 00:00:06.983
+nested loop, think of it as a
+
+00:00:06.983 --> 00:00:09.382
+loop found within the code of another
+
+00:00:09.382 --> 00:00:11.462
+loop. You have a loop, right? Any
+
+00:00:11.462 --> 00:00:13.943
+code within that loop is indented underneath
+
+00:00:13.943 --> 00:00:15.863
+that loop. Well, you could have a
+
+00:00:15.863 --> 00:00:18.582
+looping structure found within the code of
+
+00:00:18.582 --> 00:00:20.823
+another looping structure. The loop on the
+
+00:00:20.823 --> 00:00:23.223
+outside is the outer loop. The internal
+
+00:00:23.223 --> 00:00:25.063
+loop within the outer loop is known
+
+00:00:25.063 --> 00:00:27.302
+as the inner loop. Where you'll encounter
+
+00:00:27.302 --> 00:00:30.263
+nested loops, it's really situational. You could
+
+00:00:30.263 --> 00:00:31.702
+have a while loop inside of a
+
+00:00:31.702 --> 00:00:33.063
+while loop, a for loop inside of
+
+00:00:33.063 --> 00:00:34.502
+a for loop, a for loop inside
+
+00:00:34.502 --> 00:00:35.542
+of a while loop, a while loop
+
+00:00:35.542 --> 00:00:37.622
+inside of a for loop, etc. So,
+
+00:00:37.622 --> 00:00:40.582
+here's a demonstration. Let's begin by displaying
+
+00:00:40.582 --> 00:00:42.582
+the numbers 1 through 9, but we'll
+
+00:00:42.582 --> 00:00:45.622
+use a loop for x. X is
+
+00:00:45.622 --> 00:00:48.943
+our counter in range
+
+00:00:48.943 --> 00:00:52.023
+1, 10. Remember that the second number
+
+00:00:52.023 --> 00:00:55.863
+in this case 10, that's exclusive.
+
+00:00:55.863 --> 00:00:59.103
+Then I will print our counter
+
+00:00:59.103 --> 00:01:01.943
+X. This program will print the numbers
+
+00:01:01.943 --> 00:01:04.342
+one through nine. Now we have an
+
+00:01:04.342 --> 00:01:06.103
+exercise at the end of this topic.
+
+00:01:06.103 --> 00:01:08.422
+I should probably explain this feature. So
+
+00:01:08.422 --> 00:01:10.502
+with a print statement, we end each
+
+00:01:10.502 --> 00:01:13.063
+print statement with a new line character.
+
+00:01:13.063 --> 00:01:14.823
+If I need all of these numbers
+
+00:01:14.823 --> 00:01:16.662
+on the same line, at the end
+
+00:01:16.662 --> 00:01:18.542
+of my print statement, I can add
+
+00:01:18.542 --> 00:01:21.783
+comma end equals an empty
+
+00:01:21.783 --> 00:01:24.823
+string. Normally with a print statement,
+
+00:01:24.823 --> 00:01:26.983
+each ends with a new line character,
+
+00:01:26.983 --> 00:01:28.342
+but we can set that to be
+
+00:01:28.342 --> 00:01:31.063
+something else. So when I run this
+
+00:01:31.063 --> 00:01:33.223
+again, all of these numbers are on
+
+00:01:33.223 --> 00:01:34.983
+the same line. Or you could add
+
+00:01:34.983 --> 00:01:38.302
+a different symbol like dash or a
+
+00:01:38.302 --> 00:01:40.743
+space. Each of these characters is now
+
+00:01:40.743 --> 00:01:43.223
+separated with a space. But let's stick
+
+00:01:43.223 --> 00:01:46.422
+with an empty string. Okay, so we
+
+00:01:46.422 --> 00:01:47.943
+have used a loop to count the
+
+00:01:47.943 --> 00:01:50.183
+numbers 1 through nine. What if I
+
+00:01:50.183 --> 00:01:53.063
+would like to repeat this three times?
+
+00:01:53.063 --> 00:01:56.582
+Well, I could create another loop for
+
+00:01:56.582 --> 00:01:59.622
+x in range. You could
+
+00:01:59.622 --> 00:02:01.943
+say 1, 4, or you could just
+
+00:02:01.943 --> 00:02:05.063
+say three. Either way, whatever code
+
+00:02:05.063 --> 00:02:07.302
+is within this loop will be executed
+
+00:02:07.302 --> 00:02:10.783
+three times. Let's cut our original for
+
+00:02:10.783 --> 00:02:13.542
+loop, then place it within the code
+
+00:02:13.542 --> 00:02:16.342
+of our new loop. Our outer loop
+
+00:02:16.342 --> 00:02:19.542
+will have this code repeat entirely three
+
+00:02:19.542 --> 00:02:21.703
+separate times. Uh but we do have
+
+00:02:21.703 --> 00:02:23.063
+one thing we need to pay attention
+
+00:02:23.063 --> 00:02:25.783
+to. We have two counters with the
+
+00:02:25.783 --> 00:02:27.382
+same name. You'll want to be sure
+
+00:02:27.382 --> 00:02:30.342
+that they're different. Let's rename the counter
+
+00:02:30.342 --> 00:02:32.263
+of the inner loop to be y
+
+00:02:32.263 --> 00:02:34.103
+instead of x. And be sure to
+
+00:02:34.103 --> 00:02:37.223
+change that here as well.
+
+00:02:37.223 --> 00:02:38.823
+Now when I run this code, we're
+
+00:02:38.823 --> 00:02:42.342
+completing let's see 27 iterations.
+
+00:02:42.342 --> 00:02:44.263
+To exit this for loop, we need
+
+00:02:44.263 --> 00:02:46.263
+to count the numbers 1 through nine.
+
+00:02:46.263 --> 00:02:48.503
+Once we do so, that is one
+
+00:02:48.503 --> 00:02:50.823
+iteration of the outer loop. But our
+
+00:02:50.823 --> 00:02:52.503
+outer loop is saying, "Hey, we still
+
+00:02:52.503 --> 00:02:54.903
+need three total iterations." Now, if you
+
+00:02:54.903 --> 00:02:56.983
+would like these on separate lines, let's
+
+00:02:56.983 --> 00:02:58.823
+make this look a little different. Let's
+
+00:02:58.823 --> 00:03:00.903
+add each iteration of the outer loop
+
+00:03:00.903 --> 00:03:03.943
+onto a new line. So, within
+
+00:03:03.943 --> 00:03:06.342
+the outer loop, but not within the
+
+00:03:06.342 --> 00:03:08.823
+inner loop, I'm going to create just
+
+00:03:08.823 --> 00:03:10.663
+a blank print statement. This will just
+
+00:03:10.663 --> 00:03:13.422
+print a new line. Let's try this
+
+00:03:13.422 --> 00:03:15.703
+again. With the inner loop, we count
+
+00:03:15.703 --> 00:03:17.863
+the numbers 1 through nine. After we
+
+00:03:17.863 --> 00:03:19.863
+exit the for loop, we will print
+
+00:03:19.863 --> 00:03:22.743
+a new line. Then repeat this all
+
+00:03:22.743 --> 00:03:24.903
+over again until our outer loop is
+
+00:03:24.903 --> 00:03:27.543
+satisfied. So that's basically a nested loop.
+
+00:03:27.543 --> 00:03:29.302
+It's just a loop that's inside of
+
+00:03:29.302 --> 00:03:31.703
+another looping structure. So let's create a
+
+00:03:31.703 --> 00:03:34.263
+project. We're going to print a rectangle
+
+00:03:34.263 --> 00:03:36.023
+made of some symbol that we set.
+
+00:03:36.023 --> 00:03:37.543
+We'll have the user type in how
+
+00:03:37.543 --> 00:03:39.863
+many rows and columns this rectangle will
+
+00:03:39.863 --> 00:03:41.543
+have. We'll reuse this code that we
+
+00:03:41.543 --> 00:03:44.023
+have already written. So this time let's
+
+00:03:44.023 --> 00:03:49.263
+accept some user input. Rows equals
+
+00:03:49.263 --> 00:03:52.943
+input. Enter the number of
+
+00:03:52.943 --> 00:03:55.302
+rows. Then we should type cast this
+
+00:03:55.302 --> 00:03:58.422
+input as an integer. Let's copy
+
+00:03:58.422 --> 00:04:01.783
+this line. Paste it. Change
+
+00:04:01.783 --> 00:04:03.863
+rows to columns. For the second line,
+
+00:04:03.863 --> 00:04:08.143
+enter the number of
+
+00:04:08.143 --> 00:04:11.543
+columns. Then let's create a symbol. Symbol
+
+00:04:11.543 --> 00:04:14.983
+equals input.
+
+00:04:14.983 --> 00:04:18.943
+Enter a symbol to
+
+00:04:18.943 --> 00:04:21.783
+use. We already have this rectangle structure,
+
+00:04:21.783 --> 00:04:23.943
+right? Think of it as the outer
+
+00:04:23.943 --> 00:04:26.103
+loop is in charge of the rows.
+
+00:04:26.103 --> 00:04:28.663
+Let's change in range three to in
+
+00:04:28.663 --> 00:04:31.943
+range rows. The inner
+
+00:04:31.943 --> 00:04:33.663
+loop will be in charge of the
+
+00:04:33.663 --> 00:04:38.302
+columns. For y in range
+
+00:04:38.302 --> 00:04:41.462
+columns, we will print our symbol
+
+00:04:41.462 --> 00:04:43.943
+whatever the user chooses. So let's try
+
+00:04:43.943 --> 00:04:46.823
+this again. Enter the number of rows.
+
+00:04:46.823 --> 00:04:50.302
+How about four rows, 10
+
+00:04:50.302 --> 00:04:53.783
+columns? I'll use a dollar sign.
+
+00:04:53.783 --> 00:04:58.543
+So here's our rectangle. We have four
+
+00:04:58.543 --> 00:05:01.703
+rows, then 10 columns. 1 2
+
+00:05:01.703 --> 00:05:04.503
+3 4 5 6 7 8 9
+
+00:05:04.503 --> 00:05:07.703
+10. Let's try it one more time.
+
+00:05:07.703 --> 00:05:10.823
+Three rows, five columns, and
+
+00:05:10.823 --> 00:05:14.302
+I'll use an asterisk. Yep, three
+
+00:05:14.302 --> 00:05:17.462
+rows, five columns. So,
+
+00:05:17.462 --> 00:05:19.623
+yeah, that's a nested loop. Really, it's
+
+00:05:19.623 --> 00:05:21.382
+just a loop that's inside of another
+
+00:05:21.382 --> 00:05:23.462
+loop. The type of loop really doesn't
+
+00:05:23.462 --> 00:05:25.863
+matter as well as what's within each
+
+00:05:25.863 --> 00:05:27.703
+loop. It's just a situation where you
+
+00:05:27.703 --> 00:05:29.302
+have a loop inside of another loop.
+
+00:05:29.302 --> 00:05:33.263
+And yeah, those are nested loops in
+
+00:05:33.263 --> 00:05:34.200
+Python. Well, hello everybody. Today I will
+

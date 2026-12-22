@@ -1,0 +1,527 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.923
+formatting. Hey everybody, in this topic I'm
+
+00:00:01.923 --> 00:00:04.002
+going to explain if statements. An if
+
+00:00:04.002 --> 00:00:06.643
+statement is used to do some code
+
+00:00:06.643 --> 00:00:09.522
+only if some condition we set is
+
+00:00:09.522 --> 00:00:11.923
+true. Else we could do something else.
+
+00:00:11.923 --> 00:00:14.323
+It's a basic form of decision-m. If
+
+00:00:14.323 --> 00:00:16.242
+it's true, we do something. If it's
+
+00:00:16.242 --> 00:00:18.242
+not true, we don't do it. Let's
+
+00:00:18.242 --> 00:00:20.883
+ask a user for their age. Age
+
+00:00:20.883 --> 00:00:24.403
+equals input. Enter
+
+00:00:24.403 --> 00:00:26.963
+your age. I will type cast the
+
+00:00:26.963 --> 00:00:30.042
+input as an
+
+00:00:30.042 --> 00:00:32.563
+integer. Depending on what the user's age
+
+00:00:32.563 --> 00:00:33.923
+is, we can do one of a
+
+00:00:33.923 --> 00:00:36.323
+few things. Let's pretend that the user
+
+00:00:36.323 --> 00:00:37.363
+would like to sign up for a
+
+00:00:37.363 --> 00:00:38.963
+credit card, but in order to do
+
+00:00:38.963 --> 00:00:40.883
+so, their age needs to be greater
+
+00:00:40.883 --> 00:00:43.042
+than or equal to 18. Well, we
+
+00:00:43.042 --> 00:00:44.723
+can check that. To use an if
+
+00:00:44.723 --> 00:00:48.483
+statement, type if, then some condition.
+
+00:00:48.483 --> 00:00:50.483
+What would we like to check? Let's
+
+00:00:50.483 --> 00:00:52.883
+check to see if the user's age
+
+00:00:52.883 --> 00:00:56.163
+is greater than or equal to 18.
+
+00:00:56.163 --> 00:00:58.963
+Then add a colon, then hit enter.
+
+00:00:58.963 --> 00:01:01.203
+Any code underneath the if statement should
+
+00:01:01.203 --> 00:01:03.203
+be indented. Make sure to pay attention
+
+00:01:03.203 --> 00:01:05.923
+to that because that's easy to miss.
+
+00:01:05.923 --> 00:01:07.683
+If the user's age is greater than
+
+00:01:07.683 --> 00:01:10.963
+or equal to 18, let's print you
+
+00:01:10.963 --> 00:01:14.123
+are now signed
+
+00:01:14.123 --> 00:01:16.083
+up. If I were to run this
+
+00:01:16.083 --> 00:01:18.403
+code, I'll type in my age. I'll
+
+00:01:18.403 --> 00:01:21.522
+type 21. Hit enter. This statement
+
+00:01:21.522 --> 00:01:24.242
+is true. Therefore, we will execute any
+
+00:01:24.242 --> 00:01:26.403
+code found within the if statement. You
+
+00:01:26.403 --> 00:01:28.403
+are now signed up. What if this
+
+00:01:28.403 --> 00:01:31.603
+condition was not true? Let's say
+
+00:01:31.603 --> 00:01:35.522
+my age is 13. Well, nothing happens.
+
+00:01:35.522 --> 00:01:37.923
+If the condition we check is instead
+
+00:01:37.923 --> 00:01:40.963
+false, we skip over this code. If
+
+00:01:40.963 --> 00:01:42.403
+you need to take a different course
+
+00:01:42.403 --> 00:01:45.403
+of action, you could add an else
+
+00:01:45.403 --> 00:01:49.203
+statement. If this is true, do this.
+
+00:01:49.203 --> 00:01:52.563
+Else, we can do something else.
+
+00:01:52.563 --> 00:01:55.603
+Let's print a different message. You
+
+00:01:55.603 --> 00:01:58.963
+must be 18 plus to
+
+00:01:58.963 --> 00:02:02.163
+sign up. I'll type in
+
+00:02:02.163 --> 00:02:03.923
+my age again. I'll say that I'm
+
+00:02:03.923 --> 00:02:06.883
+13. Hit enter. You must be 18
+
+00:02:06.883 --> 00:02:09.203
+plus to sign up. That's basically an
+
+00:02:09.203 --> 00:02:12.403
+if statement. Do some code only
+
+00:02:12.403 --> 00:02:15.282
+if some condition is true. Else you
+
+00:02:15.282 --> 00:02:17.522
+can do something else entirely. It's a
+
+00:02:17.522 --> 00:02:20.483
+basic form of decisionm. The else statement
+
+00:02:20.483 --> 00:02:22.483
+is kind of like a last resort.
+
+00:02:22.483 --> 00:02:24.563
+We can check more than one condition
+
+00:02:24.563 --> 00:02:26.963
+before reaching the else statement. We can
+
+00:02:26.963 --> 00:02:30.002
+add an else if statement which we
+
+00:02:30.002 --> 00:02:32.163
+just shortened to e l i if
+
+00:02:32.163 --> 00:02:35.363
+meaning else if. else if let's
+
+00:02:35.363 --> 00:02:39.963
+check if age is less than
+
+00:02:39.963 --> 00:02:43.723
+zero then we'll print a different message
+
+00:02:43.723 --> 00:02:48.363
+you haven't been born
+
+00:02:48.363 --> 00:02:51.443
+yet. Now if I run this code
+
+00:02:51.443 --> 00:02:53.363
+I'll say that my age is negative
+
+00:02:53.363 --> 00:02:56.563
+one. This condition is false. We
+
+00:02:56.563 --> 00:03:00.323
+skip this code. This condition is true.
+
+00:03:00.323 --> 00:03:03.203
+Therefore, we will execute this code and
+
+00:03:03.203 --> 00:03:05.683
+we skip the else statement. You haven't
+
+00:03:05.683 --> 00:03:08.323
+been born yet. Let's add another else
+
+00:03:08.323 --> 00:03:10.163
+if statement. You can add as many
+
+00:03:10.163 --> 00:03:12.403
+else if statements as you want. Let's
+
+00:03:12.403 --> 00:03:14.163
+check to see if somebody's age is
+
+00:03:14.163 --> 00:03:17.282
+greater than or equal to 100. We'll
+
+00:03:17.282 --> 00:03:20.363
+print a different message. Let's
+
+00:03:20.363 --> 00:03:23.363
+print you are too old
+
+00:03:23.363 --> 00:03:26.483
+to sign up. If
+
+00:03:26.483 --> 00:03:28.323
+I were to say my age is
+
+00:03:28.323 --> 00:03:31.603
+111 years old,
+
+00:03:31.603 --> 00:03:33.282
+well, it states you are now signed
+
+00:03:33.282 --> 00:03:35.203
+up. The reason that we didn't reach
+
+00:03:35.203 --> 00:03:37.363
+this part of our else if statement.
+
+00:03:37.363 --> 00:03:40.282
+That's because this condition is still technically
+
+00:03:40.282 --> 00:03:42.403
+true. You do need to pay attention
+
+00:03:42.403 --> 00:03:44.083
+to your order of if and else
+
+00:03:44.083 --> 00:03:46.083
+if statements. If I want to be
+
+00:03:46.083 --> 00:03:48.802
+sure that nobody over 100 is signing
+
+00:03:48.802 --> 00:03:51.042
+up, I should probably move this to
+
+00:03:51.042 --> 00:03:54.563
+the beginning.
+
+00:03:54.563 --> 00:03:56.643
+If age is greater than or equal
+
+00:03:56.643 --> 00:03:59.843
+to 100, then else if age
+
+00:03:59.843 --> 00:04:01.603
+is greater than or equal to 18,
+
+00:04:01.603 --> 00:04:05.042
+we'll do something else.
+
+00:04:05.042 --> 00:04:07.123
+Enter your age. I am 111 years
+
+00:04:07.123 --> 00:04:09.363
+old. You are too old to sign
+
+00:04:09.363 --> 00:04:11.843
+up. So those are if statements. If
+
+00:04:11.843 --> 00:04:14.643
+some condition is true, do something. else
+
+00:04:14.643 --> 00:04:17.522
+if you can check something else. If
+
+00:04:17.522 --> 00:04:19.683
+no above conditions are true, you could
+
+00:04:19.683 --> 00:04:21.683
+do something else entirely. It's kind of
+
+00:04:21.683 --> 00:04:24.723
+like the default. Here's another example. We'll
+
+00:04:24.723 --> 00:04:26.002
+ask a user if they would like
+
+00:04:26.002 --> 00:04:31.482
+some food. Response equals
+
+00:04:31.482 --> 00:04:35.643
+input. Would you like
+
+00:04:35.643 --> 00:04:38.963
+food? We'll have the user type in
+
+00:04:38.963 --> 00:04:45.762
+Y for yes or N for no.
+
+00:04:45.762 --> 00:04:48.802
+If our response now
+
+00:04:48.802 --> 00:04:50.242
+to check to see if two values
+
+00:04:50.242 --> 00:04:53.323
+are equal, you would use double
+
+00:04:53.323 --> 00:04:57.643
+equals. If the response is equal to
+
+00:04:57.643 --> 00:05:01.083
+y, then we will
+
+00:05:01.083 --> 00:05:04.802
+print have some food.
+
+00:05:04.802 --> 00:05:07.163
+The doubles equal sign is the comparison
+
+00:05:07.163 --> 00:05:09.522
+operator. It will check to see if
+
+00:05:09.522 --> 00:05:12.083
+two values are equal. You don't want
+
+00:05:12.083 --> 00:05:14.963
+one equals because that's the assignment operator.
+
+00:05:14.963 --> 00:05:16.963
+Python in this case thinks we're attempting
+
+00:05:16.963 --> 00:05:20.242
+to assign the character y to response.
+
+00:05:20.242 --> 00:05:24.923
+So for comparisons use double
+
+00:05:24.923 --> 00:05:29.002
+equals else we can
+
+00:05:29.002 --> 00:05:32.923
+print no food for
+
+00:05:32.923 --> 00:05:35.522
+you. So would you like food? I'll
+
+00:05:35.522 --> 00:05:39.443
+type y. Have some food.
+
+00:05:39.443 --> 00:05:42.482
+Let's try it again. I'll type no
+
+00:05:42.482 --> 00:05:46.403
+and for no. No food for you.
+
+00:05:46.403 --> 00:05:48.242
+Here's a third example. We'll have a
+
+00:05:48.242 --> 00:05:51.963
+user type in their name. Name equals
+
+00:05:51.963 --> 00:05:56.282
+input. Enter your
+
+00:05:56.282 --> 00:05:59.363
+name. If our name
+
+00:05:59.363 --> 00:06:02.403
+is equal to an empty string, that
+
+00:06:02.403 --> 00:06:04.883
+means they didn't type in anything. So,
+
+00:06:04.883 --> 00:06:08.083
+let's yell at the user. You
+
+00:06:08.083 --> 00:06:14.282
+did not type in your
+
+00:06:14.282 --> 00:06:17.603
+name. Else we will print
+
+00:06:17.603 --> 00:06:20.963
+using an fstring hello
+
+00:06:20.963 --> 00:06:24.002
+whatever the name is.
+
+00:06:24.002 --> 00:06:25.443
+Enter your name. I'm just going to
+
+00:06:25.443 --> 00:06:27.603
+hit enter. You did not type in
+
+00:06:27.603 --> 00:06:30.403
+your name. Let's run this again. I'll
+
+00:06:30.403 --> 00:06:33.203
+type in my name. And we have
+
+00:06:33.203 --> 00:06:37.083
+executed the else statement this time. Hello
+
+00:06:37.083 --> 00:06:39.363
+bro. So one important thing that you
+
+00:06:39.363 --> 00:06:42.002
+should know is the use of booleans
+
+00:06:42.002 --> 00:06:44.563
+with if statements. Suppose we have some
+
+00:06:44.563 --> 00:06:47.603
+boolean variable named for sale.
+
+00:06:47.603 --> 00:06:49.762
+I'll set this to be true. Now
+
+00:06:49.762 --> 00:06:51.762
+using an if statement you can just
+
+00:06:51.762 --> 00:06:53.762
+use the boolean variable in place of
+
+00:06:53.762 --> 00:06:56.802
+a condition because a condition would evaluate
+
+00:06:56.802 --> 00:07:00.242
+to be true or false.
+
+00:07:00.242 --> 00:07:03.603
+We could just say if for sale
+
+00:07:03.603 --> 00:07:06.762
+if that's true then let's
+
+00:07:06.762 --> 00:07:12.443
+print this item is for
+
+00:07:12.443 --> 00:07:16.522
+sale. Else we will
+
+00:07:16.522 --> 00:07:20.083
+print. This item is not
+
+00:07:20.083 --> 00:07:23.042
+for sale. For sale is set to
+
+00:07:23.042 --> 00:07:27.123
+be true. This item is for sale.
+
+00:07:27.123 --> 00:07:30.323
+If this variable were false, well then
+
+00:07:30.323 --> 00:07:33.282
+the item is not for sale. Let's
+
+00:07:33.282 --> 00:07:37.963
+try a different variable. How about online?
+
+00:07:37.963 --> 00:07:41.363
+If online,
+
+00:07:41.363 --> 00:07:44.762
+the user is online.
+
+00:07:44.762 --> 00:07:49.163
+Else the user is
+
+00:07:49.163 --> 00:07:52.843
+offline. So the user is
+
+00:07:52.843 --> 00:07:56.482
+offline. I'll change the boolean to true.
+
+00:07:56.482 --> 00:07:59.603
+the user is online. So with if
+
+00:07:59.603 --> 00:08:01.843
+statements, you can either write a condition
+
+00:08:01.843 --> 00:08:04.323
+or you could use a boolean. All
+
+00:08:04.323 --> 00:08:06.883
+right, everybody. So those are if statements.
+
+00:08:06.883 --> 00:08:09.762
+Do some code only if some condition
+
+00:08:09.762 --> 00:08:12.163
+is true. Else you can do something
+
+00:08:12.163 --> 00:08:15.522
+else. It's a basic form of decision-m
+
+00:08:15.522 --> 00:08:19.163
+and those are if statements in
+
+00:08:19.163 --> 00:08:20.083
+Python. Hey everybody, this is a remake
+

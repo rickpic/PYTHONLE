@@ -1,0 +1,1586 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.291
+in Python.
+
+00:00:00.291 --> 00:00:02.693
+What's up everybody? So, in today's video,
+
+00:00:02.693 --> 00:00:03.813
+we're going to create a game of
+
+00:00:03.813 --> 00:00:06.373
+Hangman using Python. I thought that this
+
+00:00:06.373 --> 00:00:07.813
+would be a good mini project for
+
+00:00:07.813 --> 00:00:09.733
+us. While learning to code, it is
+
+00:00:09.733 --> 00:00:11.733
+important to create small projects as you
+
+00:00:11.733 --> 00:00:13.253
+go along. Here's one that we can
+
+00:00:13.253 --> 00:00:15.653
+make together. When creating a project, I
+
+00:00:15.653 --> 00:00:17.573
+like to declare the various variables and
+
+00:00:17.573 --> 00:00:19.733
+data structures I'll need first, followed by
+
+00:00:19.733 --> 00:00:22.453
+the functions I'll need for this game.
+
+00:00:22.453 --> 00:00:25.733
+We will need a set of words.
+
+00:00:25.733 --> 00:00:27.173
+One of these words is going to
+
+00:00:27.173 --> 00:00:29.733
+be chosen at random. So, let's create
+
+00:00:29.733 --> 00:00:33.291
+a few words. I'll add some fruit.
+
+00:00:33.291 --> 00:00:38.173
+Apple, orange,
+
+00:00:38.173 --> 00:00:42.131
+banana, coconut, and one more
+
+00:00:42.131 --> 00:00:45.253
+pineapple. Using the random
+
+00:00:45.253 --> 00:00:48.891
+module, let's import that. Import
+
+00:00:48.891 --> 00:00:51.971
+random. Using the random module, we will
+
+00:00:51.971 --> 00:00:55.573
+pick one of these words at random.
+
+00:00:55.573 --> 00:00:56.853
+We won't be able to see what
+
+00:00:56.853 --> 00:00:58.453
+it is, but we can guess what
+
+00:00:58.453 --> 00:01:00.291
+the word is one letter at a
+
+00:01:00.291 --> 00:01:03.173
+time. Once we reach six incorrect guesses,
+
+00:01:03.173 --> 00:01:05.971
+we lose the game. Before each guess,
+
+00:01:05.971 --> 00:01:08.773
+we will display some ASI art, which
+
+00:01:08.773 --> 00:01:11.891
+I will name as hangman art.
+
+00:01:11.891 --> 00:01:14.291
+This will be a dictionary. A dictionary
+
+00:01:14.291 --> 00:01:16.891
+where each key value pair contains a
+
+00:01:16.891 --> 00:01:21.453
+tuple. So this is a
+
+00:01:21.453 --> 00:01:25.333
+dictionary of we'll have a key
+
+00:01:25.333 --> 00:01:27.453
+which will be a number and a
+
+00:01:27.453 --> 00:01:29.813
+tpple. The key is going to represent
+
+00:01:29.813 --> 00:01:32.453
+the incorrect number of guesses. So we'll
+
+00:01:32.453 --> 00:01:34.773
+start at zero. We will display a
+
+00:01:34.773 --> 00:01:37.733
+tpple which will contain some asy art.
+
+00:01:37.733 --> 00:01:41.173
+Then let me just copy this.
+
+00:01:41.173 --> 00:01:43.813
+For one incorrect guess, we'll display some
+
+00:01:43.813 --> 00:01:47.093
+different ASI art.
+
+00:01:47.093 --> 00:01:48.211
+I'll just put each on a new
+
+00:01:48.211 --> 00:01:52.493
+line for
+
+00:01:52.493 --> 00:01:54.453
+readability. So, we're going to go all
+
+00:01:54.453 --> 00:01:57.413
+the way up to six. Once we
+
+00:01:57.413 --> 00:02:04.013
+hit six incorrect guesses, we lose the
+
+00:02:04.013 --> 00:02:07.093
+game. Each key corresponds to the number
+
+00:02:07.093 --> 00:02:10.211
+of incorrect guesses. Once we reach six,
+
+00:02:10.211 --> 00:02:12.693
+we lose the game. Each tpple that
+
+00:02:12.693 --> 00:02:15.493
+corresponds to the incorrect number of guesses,
+
+00:02:15.493 --> 00:02:17.891
+we will display a certain image. If
+
+00:02:17.891 --> 00:02:18.853
+you would like, feel free to look
+
+00:02:18.853 --> 00:02:20.373
+in the description of this video if
+
+00:02:20.373 --> 00:02:21.733
+you would like to copy this to
+
+00:02:21.733 --> 00:02:23.971
+save you some time. Each tpple will
+
+00:02:23.971 --> 00:02:27.933
+consist of three rows, three
+
+00:02:27.933 --> 00:02:31.173
+strings. For no incorrect guesses, where incorrect
+
+00:02:31.173 --> 00:02:34.533
+guess is a zero, we will display
+
+00:02:34.533 --> 00:02:38.853
+nothing. We can't see our hangman person.
+
+00:02:38.853 --> 00:02:41.173
+For one incorrect guess, we will display
+
+00:02:41.173 --> 00:02:44.453
+their head. For two incorrect
+
+00:02:44.453 --> 00:02:46.773
+guesses, we will display their head and
+
+00:02:46.773 --> 00:02:48.613
+the main torso of their body, which
+
+00:02:48.613 --> 00:02:52.291
+will represent with a vertical bar.
+
+00:02:52.291 --> 00:02:55.573
+Let me copy this one.
+
+00:02:55.573 --> 00:02:58.051
+For three incorrect guesses, we will display
+
+00:02:58.051 --> 00:03:01.413
+their left arm represented with the forward
+
+00:03:01.413 --> 00:03:04.453
+slash. with four incorrect
+
+00:03:04.453 --> 00:03:07.891
+guesses, we will display their right arm.
+
+00:03:07.891 --> 00:03:09.891
+However, if you use a backslash, that's
+
+00:03:09.891 --> 00:03:12.131
+an escape sequence within a string. You
+
+00:03:12.131 --> 00:03:15.253
+have to use double backslashes to literally
+
+00:03:15.253 --> 00:03:18.373
+print a backslash. So, with
+
+00:03:18.373 --> 00:03:20.933
+five incorrect guesses, we will display their
+
+00:03:20.933 --> 00:03:23.933
+left leg of the
+
+00:03:23.933 --> 00:03:26.613
+person. Then, once we reach six incorrect
+
+00:03:26.613 --> 00:03:29.333
+guesses, we display the full person. That's
+
+00:03:29.333 --> 00:03:30.933
+when we lose the game. when we
+
+00:03:30.933 --> 00:03:33.653
+see the entire person. That's some asy
+
+00:03:33.653 --> 00:03:36.291
+art that we can use. So, let's
+
+00:03:36.291 --> 00:03:37.653
+test it just to be sure that
+
+00:03:37.653 --> 00:03:40.853
+everything is working fine. I
+
+00:03:40.853 --> 00:03:44.173
+will print my hangman
+
+00:03:44.173 --> 00:03:47.333
+art at the key of zero to
+
+00:03:47.333 --> 00:03:50.853
+represent no incorrect guesses.
+
+00:03:50.853 --> 00:03:52.693
+Okay. So when we display this person,
+
+00:03:52.693 --> 00:03:53.813
+we're going to have to use some
+
+00:03:53.813 --> 00:03:56.933
+sort of loop for every let's
+
+00:03:56.933 --> 00:04:00.413
+say line in hangman
+
+00:04:00.413 --> 00:04:03.493
+art at index of zero
+
+00:04:03.493 --> 00:04:07.131
+for zero incorrect guesses. I will
+
+00:04:07.131 --> 00:04:11.051
+print each
+
+00:04:11.051 --> 00:04:13.813
+line with no incorrect guesses. We don't
+
+00:04:13.813 --> 00:04:16.933
+display anything. That's correct.
+
+00:04:16.933 --> 00:04:18.533
+We can't see the person and that's
+
+00:04:18.533 --> 00:04:21.653
+okay. So with
+
+00:04:21.653 --> 00:04:24.773
+one incorrect guess display the dictionary
+
+00:04:24.773 --> 00:04:27.653
+where the key is one that displays
+
+00:04:27.653 --> 00:04:31.051
+the person's
+
+00:04:31.051 --> 00:04:33.813
+head. Two two would be the main
+
+00:04:33.813 --> 00:04:37.131
+torso of their body.
+
+00:04:37.131 --> 00:04:40.493
+Three, their left arm.
+
+00:04:40.493 --> 00:04:44.453
+Four, their right arm. Five,
+
+00:04:44.453 --> 00:04:47.733
+their left leg. And six, their
+
+00:04:47.733 --> 00:04:50.533
+right leg. Once we see the entire
+
+00:04:50.533 --> 00:04:53.733
+person, we lose the game. So, we
+
+00:04:53.733 --> 00:04:55.333
+can delete these two lines of code.
+
+00:04:55.333 --> 00:04:57.013
+We no longer need them. We know
+
+00:04:57.013 --> 00:04:59.891
+that our dictionary is working. I'm going
+
+00:04:59.891 --> 00:05:01.813
+to zoom out a little bit. Following
+
+00:05:01.813 --> 00:05:04.211
+our dictionary, we'll declare the various functions
+
+00:05:04.211 --> 00:05:06.453
+we'll need throughout this program. We will
+
+00:05:06.453 --> 00:05:10.131
+define a function to display
+
+00:05:10.131 --> 00:05:13.533
+man, our hangman. There will be one
+
+00:05:13.533 --> 00:05:17.051
+parameter wrong
+
+00:05:17.051 --> 00:05:19.173
+guesses. And then for the time being
+
+00:05:19.173 --> 00:05:21.013
+I'll write pass. We'll fill in this
+
+00:05:21.013 --> 00:05:24.773
+function later. When we display our man,
+
+00:05:24.773 --> 00:05:25.891
+we need to know the number of
+
+00:05:25.891 --> 00:05:30.971
+incorrect guesses to display the right
+
+00:05:30.971 --> 00:05:34.291
+image. We have a display man function
+
+00:05:34.291 --> 00:05:37.333
+and a display
+
+00:05:37.333 --> 00:05:40.933
+hint function.
+
+00:05:40.933 --> 00:05:44.013
+We will have a string of
+
+00:05:44.013 --> 00:05:47.493
+hint. Then I'll write pass for now.
+
+00:05:47.493 --> 00:05:49.013
+Our hint is going to be a
+
+00:05:49.013 --> 00:05:52.131
+list, a list of underscore characters.
+
+00:05:52.131 --> 00:05:54.291
+For each letter that we guess, right,
+
+00:05:54.291 --> 00:05:56.291
+we'll flip one of those underscores to
+
+00:05:56.291 --> 00:05:57.971
+be a letter if that letter is
+
+00:05:57.971 --> 00:06:01.453
+correct. I'll create a function of
+
+00:06:01.453 --> 00:06:04.693
+display answer. Within
+
+00:06:04.693 --> 00:06:06.693
+this function, we will display the correct
+
+00:06:06.693 --> 00:06:09.093
+answer either when we lose the game
+
+00:06:09.093 --> 00:06:11.493
+or win the game. And I will
+
+00:06:11.493 --> 00:06:14.211
+write pass. We will create a function
+
+00:06:14.211 --> 00:06:16.853
+of main to contain the main body
+
+00:06:16.853 --> 00:06:19.971
+of code of our program. Again, I'll
+
+00:06:19.971 --> 00:06:23.093
+write pass for now. I'll
+
+00:06:23.093 --> 00:06:26.573
+add the following if statement. If dunder
+
+00:06:26.573 --> 00:06:29.813
+name is equal to a string
+
+00:06:29.813 --> 00:06:32.773
+of dunder main. If we are running
+
+00:06:32.773 --> 00:06:34.533
+this file directly, I would like to
+
+00:06:34.533 --> 00:06:36.813
+call the main function to start the
+
+00:06:36.813 --> 00:06:40.051
+program. All right, let me zoom out.
+
+00:06:40.051 --> 00:06:41.813
+This will be the main skeletal structure
+
+00:06:41.813 --> 00:06:45.253
+of our program. Import the random module.
+
+00:06:45.253 --> 00:06:47.093
+We have our set of words. We'll
+
+00:06:47.093 --> 00:06:48.933
+be importing more from a separate file
+
+00:06:48.933 --> 00:06:50.613
+near the end of this video. We
+
+00:06:50.613 --> 00:06:52.373
+have a dictionary where the key is
+
+00:06:52.373 --> 00:06:54.131
+a number to represent the number of
+
+00:06:54.131 --> 00:06:57.173
+incorrect guesses. And a tpple to display
+
+00:06:57.173 --> 00:06:59.971
+some asy art. We have four functions.
+
+00:06:59.971 --> 00:07:02.373
+Display our man, display the hint, display
+
+00:07:02.373 --> 00:07:04.853
+the answer, and the main function to
+
+00:07:04.853 --> 00:07:06.933
+contain the main body of code. All
+
+00:07:06.933 --> 00:07:10.453
+right, let's work within our main function.
+
+00:07:10.453 --> 00:07:12.693
+Within our main function, we will create
+
+00:07:12.693 --> 00:07:15.253
+a variable of answer. What is the
+
+00:07:15.253 --> 00:07:17.253
+correct answer that we have to guess?
+
+00:07:17.253 --> 00:07:19.891
+I will access the random module, call
+
+00:07:19.891 --> 00:07:22.933
+the method of choice, then pass
+
+00:07:22.933 --> 00:07:25.653
+in our set of words. One of
+
+00:07:25.653 --> 00:07:29.253
+these words will be chosen at random.
+
+00:07:29.253 --> 00:07:32.211
+Let's test that. I will print our
+
+00:07:32.211 --> 00:07:35.413
+answer just temporarily. We
+
+00:07:35.413 --> 00:07:39.453
+should get a random word. Apple. Apple.
+
+00:07:39.453 --> 00:07:42.051
+Pineapple. Apple. I guess it really likes
+
+00:07:42.051 --> 00:07:43.813
+apple for some reason. There we go.
+
+00:07:43.813 --> 00:07:45.573
+We have orange. We are choosing a
+
+00:07:45.573 --> 00:07:48.693
+word at random. We no
+
+00:07:48.693 --> 00:07:50.853
+longer need this print statement. Looks like
+
+00:07:50.853 --> 00:07:53.653
+everything is working fine. Now we'll display
+
+00:07:53.653 --> 00:07:56.933
+our hint. Our hint is
+
+00:07:56.933 --> 00:07:58.933
+going to be a list of underscore
+
+00:07:58.933 --> 00:08:02.173
+characters. I need the number of underscore
+
+00:08:02.173 --> 00:08:05.253
+characters to equal the number of characters
+
+00:08:05.253 --> 00:08:07.653
+in one of these words that is
+
+00:08:07.653 --> 00:08:10.773
+chosen at random. So I
+
+00:08:10.773 --> 00:08:13.971
+could multiply my list by
+
+00:08:13.971 --> 00:08:16.773
+the length using the length function of
+
+00:08:16.773 --> 00:08:20.971
+my answer. So let's print our
+
+00:08:20.971 --> 00:08:24.573
+hint to see what we're working
+
+00:08:24.573 --> 00:08:27.653
+with. With my selected word, we
+
+00:08:27.653 --> 00:08:30.533
+have how many underscores? 1 2 3
+
+00:08:30.533 --> 00:08:33.493
+4 5 6 7. Okay, we have
+
+00:08:33.493 --> 00:08:36.653
+a different word. 1 2 3 4
+
+00:08:36.653 --> 00:08:40.373
+5. That is probably apple.
+
+00:08:40.373 --> 00:08:42.613
+It has five characters. All right, so
+
+00:08:42.613 --> 00:08:44.933
+that's our hint. It's a list of
+
+00:08:44.933 --> 00:08:47.891
+underscore characters. When we guess a letter,
+
+00:08:47.891 --> 00:08:49.653
+if it's correct, we'll fill in one
+
+00:08:49.653 --> 00:08:52.891
+of the underscores with that correct
+
+00:08:52.891 --> 00:08:54.853
+character. We need to keep track of
+
+00:08:54.853 --> 00:08:57.333
+the number of wrong guesses. We'll create
+
+00:08:57.333 --> 00:09:00.211
+a variable of wrong guesses. Set that
+
+00:09:00.211 --> 00:09:01.653
+equal to be zero. When we start
+
+00:09:01.653 --> 00:09:03.891
+the game, we're going to keep track
+
+00:09:03.891 --> 00:09:05.573
+of all of the incorrect guesses that
+
+00:09:05.573 --> 00:09:08.211
+we've made. We will create a set
+
+00:09:08.211 --> 00:09:12.051
+of guested letters.
+
+00:09:12.051 --> 00:09:13.971
+For an empty set, we'll call the
+
+00:09:13.971 --> 00:09:16.693
+set function. Normally in Python, you can't
+
+00:09:16.693 --> 00:09:18.051
+create an empty set with just a
+
+00:09:18.051 --> 00:09:19.653
+set of parenthesis. We have to use
+
+00:09:19.653 --> 00:09:22.131
+the set function. Then I will create
+
+00:09:22.131 --> 00:09:26.051
+a boolean variable of is running.
+
+00:09:26.051 --> 00:09:28.373
+Set that to be true. While our
+
+00:09:28.373 --> 00:09:31.093
+game is running, continue playing. Once we
+
+00:09:31.093 --> 00:09:33.173
+lose or win the game, we will
+
+00:09:33.173 --> 00:09:35.253
+switch this to be false to exit
+
+00:09:35.253 --> 00:09:37.573
+the game. We will keep this as
+
+00:09:37.573 --> 00:09:40.291
+true when we initially run this program.
+
+00:09:40.291 --> 00:09:42.211
+After we declare the variables we'll need
+
+00:09:42.211 --> 00:09:45.093
+within the main function, we'll create a
+
+00:09:45.093 --> 00:09:48.131
+loop, a while loop. While
+
+00:09:48.131 --> 00:09:50.453
+is running, we don't need to say
+
+00:09:50.453 --> 00:09:53.093
+while is running is equal to true.
+
+00:09:53.093 --> 00:09:54.933
+We don't necessarily need to create that
+
+00:09:54.933 --> 00:09:57.413
+comparison. We can just say while is
+
+00:09:57.413 --> 00:09:59.971
+running while this is true continue doing
+
+00:09:59.971 --> 00:10:02.613
+some code. So what would we like
+
+00:10:02.613 --> 00:10:05.653
+to do? Let's call the function of
+
+00:10:05.653 --> 00:10:07.891
+display man. But we have to pass
+
+00:10:07.891 --> 00:10:11.613
+in the wrong number of
+
+00:10:11.613 --> 00:10:15.013
+guesses. Call our function of display man.
+
+00:10:15.013 --> 00:10:17.813
+Pass in our variable of wrong guesses.
+
+00:10:17.813 --> 00:10:19.813
+When we begin the game, we would
+
+00:10:19.813 --> 00:10:22.533
+like to display one of these images.
+
+00:10:22.533 --> 00:10:24.933
+Then we will display our hint. Then
+
+00:10:24.933 --> 00:10:28.971
+we'll call the function to display our
+
+00:10:28.971 --> 00:10:31.971
+hint. Pass in our hint. That was
+
+00:10:31.971 --> 00:10:34.853
+the list of underscore characters to represent
+
+00:10:34.853 --> 00:10:37.253
+the answer we have to guess. We
+
+00:10:37.253 --> 00:10:39.573
+will create a variable of guess and
+
+00:10:39.573 --> 00:10:42.773
+accept some user input. We'll
+
+00:10:42.773 --> 00:10:47.333
+prompt the user to enter a letter.
+
+00:10:47.333 --> 00:10:48.853
+Just in case a user types in
+
+00:10:48.853 --> 00:10:52.131
+a character that's uppercase, let's
+
+00:10:52.131 --> 00:10:54.653
+add the lower method to make it
+
+00:10:54.653 --> 00:10:57.413
+lowerase. So, let's fill in our display
+
+00:10:57.413 --> 00:11:00.051
+man function. There's not a lot to
+
+00:11:00.051 --> 00:11:03.493
+write here. When we call this function,
+
+00:11:03.493 --> 00:11:04.853
+we need to display one of these
+
+00:11:04.853 --> 00:11:07.253
+images based on the wrong number of
+
+00:11:07.253 --> 00:11:11.173
+guesses, one of these keys.
+
+00:11:11.173 --> 00:11:14.051
+Within the display man function, we'll create
+
+00:11:14.051 --> 00:11:17.291
+a for loop for every line
+
+00:11:17.291 --> 00:11:22.173
+in my hangman art this
+
+00:11:22.173 --> 00:11:25.211
+dictionary at the key of wrong
+
+00:11:25.211 --> 00:11:27.971
+guesses. This will be a number 0
+
+00:11:27.971 --> 00:11:31.013
+through six. Depending on what
+
+00:11:31.013 --> 00:11:35.051
+this number is, I will print each
+
+00:11:35.051 --> 00:11:38.051
+line. Print each line
+
+00:11:38.051 --> 00:11:41.013
+of that tpple. Let's see what we're
+
+00:11:41.013 --> 00:11:44.933
+working with. We'll do a test run.
+
+00:11:44.933 --> 00:11:47.413
+So, we are displaying no person. We
+
+00:11:47.413 --> 00:11:49.971
+can't see them. For testing purposes, I'm
+
+00:11:49.971 --> 00:11:51.653
+going to change wrong guesses to be
+
+00:11:51.653 --> 00:11:54.891
+one, we're displaying their head.
+
+00:11:54.891 --> 00:11:58.733
+Two, displays their body.
+
+00:11:58.733 --> 00:12:02.653
+Three displays left arm.
+
+00:12:02.653 --> 00:12:06.413
+Four is their right arm.
+
+00:12:06.413 --> 00:12:10.733
+Five their left leg. and
+
+00:12:10.733 --> 00:12:13.573
+six is their full body. That's when
+
+00:12:13.573 --> 00:12:16.373
+we lose. Now, you don't necessarily need
+
+00:12:16.373 --> 00:12:18.693
+to do this, but I'll add some
+
+00:12:18.693 --> 00:12:22.051
+text decoration before and after.
+
+00:12:22.051 --> 00:12:24.051
+I'll add just a bunch of asterisks
+
+00:12:24.051 --> 00:12:27.773
+before and
+
+00:12:27.773 --> 00:12:30.291
+after. I think that looks better, but
+
+00:12:30.291 --> 00:12:32.131
+you do you. Let's be sure to
+
+00:12:32.131 --> 00:12:35.253
+set wrong guesses back to zero. After
+
+00:12:35.253 --> 00:12:37.413
+we display our hangman, we have to
+
+00:12:37.413 --> 00:12:39.813
+display the hint. what's the clue we're
+
+00:12:39.813 --> 00:12:41.971
+trying to solve. So we will call
+
+00:12:41.971 --> 00:12:44.533
+our display hint function and pass in
+
+00:12:44.533 --> 00:12:47.733
+our list of hint. So
+
+00:12:47.733 --> 00:12:49.733
+within the display hint function, let me
+
+00:12:49.733 --> 00:12:53.173
+zoom out. I will print the following.
+
+00:12:53.173 --> 00:12:55.413
+Between each character within our hint, each
+
+00:12:55.413 --> 00:13:00.173
+underscore, we will display a space
+
+00:13:00.173 --> 00:13:03.971
+character. Strings have a built-in join method.
+
+00:13:03.971 --> 00:13:06.093
+We'll call that then pass in our
+
+00:13:06.093 --> 00:13:09.733
+hint. For each character within our hint,
+
+00:13:09.733 --> 00:13:12.853
+join it by an empty space. So
+
+00:13:12.853 --> 00:13:16.613
+now when we do a test run,
+
+00:13:16.613 --> 00:13:18.613
+we are displaying an underscore to represent
+
+00:13:18.613 --> 00:13:21.891
+each character. Each is separated
+
+00:13:21.891 --> 00:13:25.093
+with the space. While we're here, we'll
+
+00:13:25.093 --> 00:13:27.333
+fill in the display answer function. We
+
+00:13:27.333 --> 00:13:28.613
+just have to copy this line of
+
+00:13:28.613 --> 00:13:31.653
+code from display hint. Replace hint with
+
+00:13:31.653 --> 00:13:33.493
+answer. And that's all we need for
+
+00:13:33.493 --> 00:13:35.813
+the display answer function. So let me
+
+00:13:35.813 --> 00:13:38.453
+test that real quick. After displaying our
+
+00:13:38.453 --> 00:13:42.131
+hint temporarily, I will display our answer
+
+00:13:42.131 --> 00:13:45.653
+just to be sure that it's working.
+
+00:13:45.653 --> 00:13:48.773
+Yep, there's our hint. And there's our
+
+00:13:48.773 --> 00:13:51.253
+answer that we have to guess. Okay,
+
+00:13:51.253 --> 00:13:53.013
+let's delete this line of code. We
+
+00:13:53.013 --> 00:13:55.653
+don't want to display the answer. I
+
+00:13:55.653 --> 00:13:57.971
+was just testing it. So the user
+
+00:13:57.971 --> 00:13:58.933
+is going to be able to type
+
+00:13:58.933 --> 00:14:01.573
+in a letter to guess such as
+
+00:14:01.573 --> 00:14:04.291
+a for example. Once we guess a
+
+00:14:04.291 --> 00:14:06.773
+letter, if that letter is found within
+
+00:14:06.773 --> 00:14:08.533
+the hint, if it's one of these
+
+00:14:08.533 --> 00:14:11.413
+characters, we need to switch that underscore
+
+00:14:11.413 --> 00:14:13.813
+to be one of those characters. So
+
+00:14:13.813 --> 00:14:16.613
+we'll write the following if statement. If
+
+00:14:16.613 --> 00:14:20.453
+our guess is in
+
+00:14:20.453 --> 00:14:23.733
+our answer, in is a membership
+
+00:14:23.733 --> 00:14:26.533
+operator. If this letter is found within
+
+00:14:26.533 --> 00:14:28.693
+our string of answer, we're going to
+
+00:14:28.693 --> 00:14:30.291
+create a loop. We will create a
+
+00:14:30.291 --> 00:14:32.853
+loop that will iterate once for each
+
+00:14:32.853 --> 00:14:35.573
+character within the answer. But we don't
+
+00:14:35.573 --> 00:14:37.413
+know the length of the answer because
+
+00:14:37.413 --> 00:14:39.813
+Python will choose it at random. So
+
+00:14:39.813 --> 00:14:43.013
+let's say for every index, we
+
+00:14:43.013 --> 00:14:46.291
+can shorten this to i. for I
+
+00:14:46.291 --> 00:14:49.653
+in range the length
+
+00:14:49.653 --> 00:14:52.891
+of my
+
+00:14:52.891 --> 00:14:55.971
+answer. Let's say the word is apple.
+
+00:14:55.971 --> 00:14:57.653
+The length of the word apple has
+
+00:14:57.653 --> 00:15:00.773
+five characters. This would return five
+
+00:15:00.773 --> 00:15:03.253
+for i in range five. Then we
+
+00:15:03.253 --> 00:15:06.211
+will iterate five times. We'll iterate this
+
+00:15:06.211 --> 00:15:08.693
+loop once for the number of characters
+
+00:15:08.693 --> 00:15:11.933
+within my answer. We'll check during each
+
+00:15:11.933 --> 00:15:15.093
+iteration if our answer
+
+00:15:15.093 --> 00:15:17.971
+at index of I during the first
+
+00:15:17.971 --> 00:15:20.291
+iteration that will be zero then the
+
+00:15:20.291 --> 00:15:22.453
+second iteration it will be 1 then
+
+00:15:22.453 --> 00:15:25.253
+two so on and so forth strings
+
+00:15:25.253 --> 00:15:27.813
+are iterable if our answer at index
+
+00:15:27.813 --> 00:15:30.533
+of i is equal to our guess
+
+00:15:30.533 --> 00:15:32.933
+if there's a match if we guess
+
+00:15:32.933 --> 00:15:35.653
+the correct letter then we're going to
+
+00:15:35.653 --> 00:15:39.653
+take our hint
+
+00:15:39.653 --> 00:15:42.853
+at that given index of I and
+
+00:15:42.853 --> 00:15:45.971
+set that equal to be our guess.
+
+00:15:45.971 --> 00:15:47.653
+Looks like this if statement is outside
+
+00:15:47.653 --> 00:15:49.093
+of the while loop. I'm just going
+
+00:15:49.093 --> 00:15:52.093
+to indent it by one somewhere within
+
+00:15:52.093 --> 00:15:55.373
+it. Okay, let's do a test
+
+00:15:55.373 --> 00:15:58.971
+run. I'm going to guess the letter
+
+00:15:58.971 --> 00:16:02.211
+A. Yes, we have one A. Let's
+
+00:16:02.211 --> 00:16:06.653
+do something that's probably not in here.
+
+00:16:06.653 --> 00:16:09.413
+Q. Okay. So, there were no matches.
+
+00:16:09.413 --> 00:16:12.211
+We don't end up doing anything. So,
+
+00:16:12.211 --> 00:16:15.413
+what is this word? Probably this
+
+00:16:15.413 --> 00:16:18.453
+should be the word orange. So, let's
+
+00:16:18.453 --> 00:16:21.933
+guess O
+
+00:16:21.933 --> 00:16:26.013
+R N E
+
+00:16:26.013 --> 00:16:28.413
+G. All right, we know that it
+
+00:16:28.413 --> 00:16:30.773
+works. What if somebody types in some
+
+00:16:30.773 --> 00:16:33.733
+input that's not valid? Before checking if
+
+00:16:33.733 --> 00:16:35.653
+that guess is correct, we'll do some
+
+00:16:35.653 --> 00:16:38.533
+input validation. What if the user types
+
+00:16:38.533 --> 00:16:41.533
+in a whole word like
+
+00:16:41.533 --> 00:16:43.733
+pizza? We want the user to only
+
+00:16:43.733 --> 00:16:47.131
+guess a single character, not many
+
+00:16:47.131 --> 00:16:50.533
+characters. We'll add the following line.
+
+00:16:50.533 --> 00:16:53.253
+If the length of our guess that
+
+00:16:53.253 --> 00:16:57.373
+we type in does not equal
+
+00:16:57.373 --> 00:16:59.813
+one, then I will print the following
+
+00:16:59.813 --> 00:17:03.733
+message. Let's say
+
+00:17:03.733 --> 00:17:07.173
+invalid input.
+
+00:17:07.173 --> 00:17:09.253
+Then we will use the keyword of
+
+00:17:09.253 --> 00:17:14.733
+continue to skip this loop.
+
+00:17:14.733 --> 00:17:17.253
+Continue. Okay. Enter a letter. I will
+
+00:17:17.253 --> 00:17:20.051
+type the word pizza. We get this
+
+00:17:20.051 --> 00:17:22.693
+message of invalid input. We skip that
+
+00:17:22.693 --> 00:17:26.131
+loop's current iteration. I will guess A.
+
+00:17:26.131 --> 00:17:28.933
+There are two A's. I will type
+
+00:17:28.933 --> 00:17:32.051
+banana. And again we get invalid input.
+
+00:17:32.051 --> 00:17:33.333
+We have to guess one letter at
+
+00:17:33.333 --> 00:17:35.813
+a time. What if somebody types in
+
+00:17:35.813 --> 00:17:38.533
+a number like one? We would like
+
+00:17:38.533 --> 00:17:42.013
+to prevent
+
+00:17:42.013 --> 00:17:45.413
+that. So within this if statement
+
+00:17:45.413 --> 00:17:47.971
+I would like to execute this code
+
+00:17:47.971 --> 00:17:50.613
+if our guess is not an alphabetical
+
+00:17:50.613 --> 00:17:53.971
+character. I can add the following
+
+00:17:53.971 --> 00:17:57.653
+or not. Take our guess
+
+00:17:57.653 --> 00:18:01.373
+dot use the is alpha
+
+00:18:01.373 --> 00:18:04.653
+method. If our guess is an alphabetical
+
+00:18:04.653 --> 00:18:07.653
+character, this returns true. If
+
+00:18:07.653 --> 00:18:10.853
+it's not an alphabetical character, it's false.
+
+00:18:10.853 --> 00:18:13.253
+So we are checking if this is
+
+00:18:13.253 --> 00:18:16.493
+not an alphabetical character, we execute this
+
+00:18:16.493 --> 00:18:18.853
+code. Let's try this again. I will
+
+00:18:18.853 --> 00:18:22.813
+type in one invalid
+
+00:18:22.813 --> 00:18:26.373
+input 42069
+
+00:18:26.373 --> 00:18:29.413
+invalid input. Let's say we guessed
+
+00:18:29.413 --> 00:18:31.733
+the letter A. What if we type
+
+00:18:31.733 --> 00:18:33.891
+in a letter we have already guessed?
+
+00:18:33.891 --> 00:18:36.773
+I will guess A again. If they
+
+00:18:36.773 --> 00:18:38.533
+already guessed a letter, I don't want
+
+00:18:38.533 --> 00:18:40.373
+that to count. We'll skip the current
+
+00:18:40.373 --> 00:18:43.573
+loop iteration. I'll add another
+
+00:18:43.573 --> 00:18:47.093
+if statement. If
+
+00:18:47.093 --> 00:18:50.253
+our guess is
+
+00:18:50.253 --> 00:18:54.413
+in our set of guess
+
+00:18:54.413 --> 00:18:58.013
+letters, then I will print the
+
+00:18:58.013 --> 00:19:01.891
+following. I'll use an F string.
+
+00:19:01.891 --> 00:19:05.853
+Our guess is
+
+00:19:05.853 --> 00:19:08.891
+already
+
+00:19:08.891 --> 00:19:12.131
+guessed. Oh, one thing I'm forgetting.
+
+00:19:12.131 --> 00:19:13.971
+Once we check that our guess is
+
+00:19:13.971 --> 00:19:16.291
+not within our guess characters, we'll take
+
+00:19:16.291 --> 00:19:19.971
+our guess letters. This is a set,
+
+00:19:19.971 --> 00:19:23.013
+add the guess. We're
+
+00:19:23.013 --> 00:19:24.773
+keeping track of the letters we have
+
+00:19:24.773 --> 00:19:27.891
+already guessed.
+
+00:19:27.891 --> 00:19:30.373
+So I will type let's guess A.
+
+00:19:30.373 --> 00:19:32.051
+We have one A. If I were
+
+00:19:32.051 --> 00:19:34.533
+to guess A again, we get that
+
+00:19:34.533 --> 00:19:37.971
+message of A is already guessed.
+
+00:19:37.971 --> 00:19:41.173
+And then be sure to add continue
+
+00:19:41.173 --> 00:19:44.773
+to skip the current loop iteration.
+
+00:19:44.773 --> 00:19:46.131
+All right. Now going down to this
+
+00:19:46.131 --> 00:19:49.211
+if statement. If guess is in our
+
+00:19:49.211 --> 00:19:51.853
+answer. If we guess a character that's
+
+00:19:51.853 --> 00:19:55.173
+incorrect, we will take our variable
+
+00:19:55.173 --> 00:19:58.853
+of wrong guesses incremented by one.
+
+00:19:58.853 --> 00:20:02.211
+Wrong guesses plus equals 1.
+
+00:20:02.211 --> 00:20:05.253
+Let's do a test run. I
+
+00:20:05.253 --> 00:20:09.013
+will guess A. There is an A.
+
+00:20:09.013 --> 00:20:11.971
+What about Q? There is no Q.
+
+00:20:11.971 --> 00:20:13.971
+We display our dictionary where the key
+
+00:20:13.971 --> 00:20:17.811
+is one. We display that ASKI art.
+
+00:20:17.811 --> 00:20:19.811
+R. Is there an R? Yes, there
+
+00:20:19.811 --> 00:20:25.773
+is an R. This is probably
+
+00:20:25.773 --> 00:20:27.653
+orange. I would like to be sure
+
+00:20:27.653 --> 00:20:30.051
+we display the entire person. I will
+
+00:20:30.051 --> 00:20:36.131
+guess some wrong characters.
+
+00:20:36.131 --> 00:20:38.613
+We know that that works. Now, we
+
+00:20:38.613 --> 00:20:40.211
+need a win condition if we guess
+
+00:20:40.211 --> 00:20:41.971
+all of the correct characters and display
+
+00:20:41.971 --> 00:20:44.653
+the entire word. We'll work on that
+
+00:20:44.653 --> 00:20:48.733
+next. If there are no underscore
+
+00:20:48.733 --> 00:20:52.253
+characters not in our
+
+00:20:52.253 --> 00:20:54.933
+hint, this will be true if there
+
+00:20:54.933 --> 00:20:58.933
+are no underscore characters in our hint.
+
+00:20:58.933 --> 00:21:01.933
+if underscores not in
+
+00:21:01.933 --> 00:21:04.413
+hint. We'll call our function of display
+
+00:21:04.413 --> 00:21:08.891
+man. Pass in the wrong number of
+
+00:21:08.891 --> 00:21:12.253
+guesses. Call the function of
+
+00:21:12.253 --> 00:21:15.253
+display answer. Pass in
+
+00:21:15.253 --> 00:21:18.853
+our answer.
+
+00:21:18.853 --> 00:21:22.051
+We will print the text of
+
+00:21:22.051 --> 00:21:25.573
+you win. Then set our boolean variable
+
+00:21:25.573 --> 00:21:29.453
+of is running equal to be
+
+00:21:29.453 --> 00:21:32.613
+false. Let's win this time.
+
+00:21:32.613 --> 00:21:33.811
+I already know that this word is
+
+00:21:33.811 --> 00:21:37.131
+probably
+
+00:21:37.131 --> 00:21:44.971
+pineapple. Let's guess something
+
+00:21:44.971 --> 00:21:47.733
+incorrect. There we go. We have two
+
+00:21:47.733 --> 00:21:50.131
+wrong guesses, but we have correctly guessed
+
+00:21:50.131 --> 00:21:53.093
+the word pineapple. You win. and we
+
+00:21:53.093 --> 00:21:56.211
+exit the program. What if we lose?
+
+00:21:56.211 --> 00:21:59.013
+I'll add the following if statement. Else
+
+00:21:59.013 --> 00:22:02.573
+if our variable of wrong
+
+00:22:02.573 --> 00:22:05.971
+guesses is greater than or equal.
+
+00:22:05.971 --> 00:22:08.453
+So the length of our hangman art
+
+00:22:08.453 --> 00:22:11.811
+is a total of seven.
+
+00:22:11.811 --> 00:22:15.533
+There's seven total
+
+00:22:15.533 --> 00:22:18.533
+keys. But once we hit six,
+
+00:22:18.533 --> 00:22:21.653
+we lose the game with
+
+00:22:21.653 --> 00:22:25.173
+this else if statement. If the length
+
+00:22:25.173 --> 00:22:28.291
+of our hangman art,
+
+00:22:28.291 --> 00:22:29.891
+the length of our hangman art is
+
+00:22:29.891 --> 00:22:31.971
+going to be seven. So we are
+
+00:22:31.971 --> 00:22:34.291
+going to subtract one for six for
+
+00:22:34.291 --> 00:22:37.333
+a total of six. Once our
+
+00:22:37.333 --> 00:22:39.891
+wrong guesses is greater than or equal
+
+00:22:39.891 --> 00:22:41.891
+to six, that means we lose the
+
+00:22:41.891 --> 00:22:44.653
+game. We will call the display man
+
+00:22:44.653 --> 00:22:48.013
+function. Pass in the wrong number of
+
+00:22:48.013 --> 00:22:50.773
+guesses. Display what the correct answer should
+
+00:22:50.773 --> 00:22:54.173
+have been. Display answer. Pass in our
+
+00:22:54.173 --> 00:22:57.453
+answer. We will
+
+00:22:57.453 --> 00:23:01.413
+print you lose.
+
+00:23:01.413 --> 00:23:03.733
+Then take our boolean variable of is
+
+00:23:03.733 --> 00:23:09.211
+running. Set that to be
+
+00:23:09.211 --> 00:23:17.653
+false. I'll guess incorrect letters.
+
+00:23:17.653 --> 00:23:19.573
+There the word was coconut. We have
+
+00:23:19.573 --> 00:23:21.853
+six incorrect guesses. We display the entire
+
+00:23:21.853 --> 00:23:24.933
+hangman. The correct answer was coconut.
+
+00:23:24.933 --> 00:23:27.573
+You lose. If you would like to
+
+00:23:27.573 --> 00:23:29.971
+import a larger variety of words, we
+
+00:23:29.971 --> 00:23:31.891
+could create a separate Python file for
+
+00:23:31.891 --> 00:23:34.131
+that. So within our project folder, we
+
+00:23:34.131 --> 00:23:37.253
+will create a new Python file.
+
+00:23:37.253 --> 00:23:40.733
+I will name this Python file
+
+00:23:40.733 --> 00:23:44.891
+words list. This will be a Python
+
+00:23:44.891 --> 00:23:48.533
+file. Let's take our set of words.
+
+00:23:48.533 --> 00:23:51.653
+Cut it. I'll add a note
+
+00:23:51.653 --> 00:23:54.971
+that these are words for
+
+00:23:54.971 --> 00:23:58.373
+hangman game.
+
+00:23:58.373 --> 00:24:01.013
+Words will be a set. I recommend
+
+00:24:01.013 --> 00:24:03.413
+looking online for a very large set
+
+00:24:03.413 --> 00:24:05.013
+of words that we can use. Then
+
+00:24:05.013 --> 00:24:07.093
+just copy and paste them within here.
+
+00:24:07.093 --> 00:24:09.413
+While browsing online, I found an extensive
+
+00:24:09.413 --> 00:24:12.533
+list of animals that I can use.
+
+00:24:12.533 --> 00:24:14.211
+So here are all the possible words
+
+00:24:14.211 --> 00:24:17.413
+for my game. So from
+
+00:24:17.413 --> 00:24:19.413
+my main Python file, I have to
+
+00:24:19.413 --> 00:24:24.013
+import this module of words
+
+00:24:24.013 --> 00:24:28.333
+list. From the module of words
+
+00:24:28.333 --> 00:24:31.811
+list, import words.
+
+00:24:31.811 --> 00:24:33.013
+And now I have a greater variety
+
+00:24:33.013 --> 00:24:35.013
+of words I can use. Let's run
+
+00:24:35.013 --> 00:24:37.811
+this one last time. This word has
+
+00:24:37.811 --> 00:24:40.933
+four letters. I'll guess the vowels. There's
+
+00:24:40.933 --> 00:24:44.333
+an A. No. E.
+
+00:24:44.333 --> 00:24:47.453
+I O. There is an
+
+00:24:47.453 --> 00:24:51.853
+O. Is it goat?
+
+00:24:51.853 --> 00:24:55.211
+Nope. T
+
+00:24:55.211 --> 00:24:58.291
+R bore. All right.
+
+00:24:58.291 --> 00:25:01.013
+The word was boar. You win. All
+
+00:25:01.013 --> 00:25:02.533
+right everybody. So that is a game
+
+00:25:02.533 --> 00:25:04.567
+of hangman that we can create using
+

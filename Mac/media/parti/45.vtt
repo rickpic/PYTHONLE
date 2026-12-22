@@ -1,0 +1,791 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.725
+of hangman that we can create using
+
+00:00:00.725 --> 00:00:03.405
+Python. Hey everybody. So we have finally
+
+00:00:03.405 --> 00:00:07.007
+made it to Python objectoriented programming.
+
+00:00:07.007 --> 00:00:09.167
+This is a very important topic. In
+
+00:00:09.167 --> 00:00:11.967
+Python, an object is a bundle of
+
+00:00:11.967 --> 00:00:15.087
+related attributes and methods. Attributes
+
+00:00:15.087 --> 00:00:17.645
+are similar to variables to describe what
+
+00:00:17.645 --> 00:00:19.645
+the object has. So look around you
+
+00:00:19.645 --> 00:00:21.887
+right now. You are surrounded by different
+
+00:00:21.887 --> 00:00:24.367
+real world objects. Next to me, I
+
+00:00:24.367 --> 00:00:26.607
+have a phone, a cup, and a
+
+00:00:26.607 --> 00:00:29.007
+book. Each of these objects can have
+
+00:00:29.007 --> 00:00:32.287
+different attributes to represent it. For example,
+
+00:00:32.287 --> 00:00:33.887
+an attribute of the phone next to
+
+00:00:33.887 --> 00:00:36.207
+me could be version number. I could
+
+00:00:36.207 --> 00:00:38.287
+set that to be 13. Is on
+
+00:00:38.287 --> 00:00:40.127
+could be another attribute. Is the phone
+
+00:00:40.127 --> 00:00:41.645
+powered on or not? That could be
+
+00:00:41.645 --> 00:00:44.767
+true or false. Or even a price.
+
+00:00:44.767 --> 00:00:46.447
+I have a cup next to me.
+
+00:00:46.447 --> 00:00:48.527
+What liquid is within the cup? In
+
+00:00:48.527 --> 00:00:50.687
+this case, coffee. What's the temperature of
+
+00:00:50.687 --> 00:00:53.007
+the cup? Is the cup empty? Is
+
+00:00:53.007 --> 00:00:55.725
+empty? Or even a book. What's the
+
+00:00:55.725 --> 00:00:57.325
+title of the book? That could be
+
+00:00:57.325 --> 00:00:59.485
+a string. How many pages does the
+
+00:00:59.485 --> 00:01:02.207
+book have? Pages could be another attribute.
+
+00:01:02.207 --> 00:01:05.087
+Now, objects also have the capability to
+
+00:01:05.087 --> 00:01:07.887
+do things. They have methods, which are
+
+00:01:07.887 --> 00:01:11.167
+functions that belong to an object. People
+
+00:01:11.167 --> 00:01:13.325
+mix up functions and methods all the
+
+00:01:13.325 --> 00:01:16.047
+time. They're technically different. Even when teaching,
+
+00:01:16.047 --> 00:01:17.645
+I tend to make that mistake, calling
+
+00:01:17.645 --> 00:01:19.167
+a method a function, and a function
+
+00:01:19.167 --> 00:01:21.167
+a method. Usually, people know what you're
+
+00:01:21.167 --> 00:01:23.405
+referring to, though. A method is a
+
+00:01:23.405 --> 00:01:26.127
+function that belongs within an object. What
+
+00:01:26.127 --> 00:01:29.245
+are some actions these objects can perform?
+
+00:01:29.245 --> 00:01:31.167
+With a phone, you can make a
+
+00:01:31.167 --> 00:01:33.725
+call or receive a call. Turn the
+
+00:01:33.725 --> 00:01:35.887
+phone on or turn the phone off.
+
+00:01:35.887 --> 00:01:37.887
+Those could all be functions. With a
+
+00:01:37.887 --> 00:01:40.127
+cup, you could fill the cup, drink
+
+00:01:40.127 --> 00:01:42.287
+from the cup, or empty the cup.
+
+00:01:42.287 --> 00:01:43.887
+With a book, you can open the
+
+00:01:43.887 --> 00:01:46.367
+book, read the book, and close the
+
+00:01:46.367 --> 00:01:49.485
+book. An object is a bundle
+
+00:01:49.485 --> 00:01:52.687
+of related attributes and methods. They can
+
+00:01:52.687 --> 00:01:55.725
+represent real world items. To create
+
+00:01:55.725 --> 00:01:58.367
+many objects, we'll need to utilize a
+
+00:01:58.367 --> 00:02:00.767
+class. A class is a type of
+
+00:02:00.767 --> 00:02:03.807
+blueprint used to design the structure
+
+00:02:03.807 --> 00:02:05.807
+and layout of an object. We need
+
+00:02:05.807 --> 00:02:08.527
+to design what our objects have, their
+
+00:02:08.527 --> 00:02:11.207
+attributes, and what they can do, their
+
+00:02:11.207 --> 00:02:13.887
+methods. We will create a class of
+
+00:02:13.887 --> 00:02:17.527
+car. We will create some car objects.
+
+00:02:17.527 --> 00:02:21.087
+Class car.
+
+00:02:21.087 --> 00:02:23.087
+To construct a car object, we need
+
+00:02:23.087 --> 00:02:25.405
+a special type of method called a
+
+00:02:25.405 --> 00:02:28.447
+constructor. It works similarly to a function.
+
+00:02:28.447 --> 00:02:31.645
+We will define a function
+
+00:02:31.645 --> 00:02:34.687
+of double underscore init
+
+00:02:34.687 --> 00:02:37.725
+meaning initialize double underscore again
+
+00:02:37.725 --> 00:02:39.087
+and then follow this with a set
+
+00:02:39.087 --> 00:02:42.367
+of parenthesis. This is our constructor method.
+
+00:02:42.367 --> 00:02:43.887
+We need this method in order to
+
+00:02:43.887 --> 00:02:46.927
+construct objects. It's a dunder method.
+
+00:02:46.927 --> 00:02:50.127
+Dunder meaning double underscore. That's a future
+
+00:02:50.127 --> 00:02:51.725
+topic. I don't want you to be
+
+00:02:51.725 --> 00:02:54.127
+overloaded with information right now. All you
+
+00:02:54.127 --> 00:02:55.485
+need to know is that we need
+
+00:02:55.485 --> 00:02:58.287
+this method in order to create objects.
+
+00:02:58.287 --> 00:03:01.167
+This method behaves similar to a function.
+
+00:03:01.167 --> 00:03:03.245
+We need to set up the parameters.
+
+00:03:03.245 --> 00:03:05.967
+Self is already provided to us. Self
+
+00:03:05.967 --> 00:03:09.087
+means this object we're creating right now.
+
+00:03:09.087 --> 00:03:11.325
+This car. So what are some attributes
+
+00:03:11.325 --> 00:03:14.405
+that a car should have? A
+
+00:03:14.405 --> 00:03:17.087
+model, that could be a string like
+
+00:03:17.087 --> 00:03:20.287
+a BMW, a year,
+
+00:03:20.287 --> 00:03:23.287
+that could be a number, a
+
+00:03:23.287 --> 00:03:26.927
+color. Let's add a boolean of for
+
+00:03:26.927 --> 00:03:29.325
+sale. Is the car for sale or
+
+00:03:29.325 --> 00:03:32.447
+not? That's true or false. To
+
+00:03:32.447 --> 00:03:35.087
+assign these attributes, we're going to access
+
+00:03:35.087 --> 00:03:38.127
+self. self dot the name
+
+00:03:38.127 --> 00:03:41.447
+of the attribute self domodel
+
+00:03:41.447 --> 00:03:44.847
+equals the model we receive
+
+00:03:44.847 --> 00:03:47.485
+these are parameters when we receive the
+
+00:03:47.485 --> 00:03:49.245
+name of a model we will assign
+
+00:03:49.245 --> 00:03:52.127
+it to this object let's do this
+
+00:03:52.127 --> 00:03:55.245
+with year self doyear
+
+00:03:55.245 --> 00:03:58.287
+equals year self doc
+
+00:03:58.287 --> 00:04:01.287
+color equals color
+
+00:04:01.287 --> 00:04:04.927
+self for sale equals
+
+00:04:04.927 --> 00:04:07.565
+for sale. This is an example of
+
+00:04:07.565 --> 00:04:09.405
+a few attributes that a car might
+
+00:04:09.405 --> 00:04:12.447
+have. A model, year, color, and
+
+00:04:12.447 --> 00:04:14.367
+if it's for sale or not, represented
+
+00:04:14.367 --> 00:04:16.607
+by a boolean. Now, to construct a
+
+00:04:16.607 --> 00:04:18.687
+car object, we need a unique name
+
+00:04:18.687 --> 00:04:21.287
+for this car. Let's just say car
+
+00:04:21.287 --> 00:04:24.687
+1. Car 1 equals
+
+00:04:24.687 --> 00:04:27.087
+take the name of the class. Add
+
+00:04:27.087 --> 00:04:29.767
+a set of parenthesis to invoke the
+
+00:04:29.767 --> 00:04:32.047
+constructor. We're going to do this almost
+
+00:04:32.047 --> 00:04:34.767
+exactly like a function. We have parameter
+
+00:04:34.767 --> 00:04:36.447
+set up. We need to send a
+
+00:04:36.447 --> 00:04:39.725
+matching number of arguments. Self is provided
+
+00:04:39.725 --> 00:04:42.047
+to us behind the scenes automatically. We
+
+00:04:42.047 --> 00:04:44.847
+need a model, year, color, and if
+
+00:04:44.847 --> 00:04:47.007
+it's for sale or not. So, pick
+
+00:04:47.007 --> 00:04:49.167
+a car of your choosing. I'll pick
+
+00:04:49.167 --> 00:04:52.047
+my favorite car. The model will be
+
+00:04:52.047 --> 00:04:54.447
+a Mustang. For the year, I'll go
+
+00:04:54.447 --> 00:04:57.485
+with the recent year of 2024.
+
+00:04:57.485 --> 00:05:00.607
+A color, I'll pick red. Is the
+
+00:05:00.607 --> 00:05:03.007
+car for sale? I like this car.
+
+00:05:03.007 --> 00:05:04.607
+So, no, I will set that to
+
+00:05:04.607 --> 00:05:08.207
+be false. Make sure false is capitalized.
+
+00:05:08.207 --> 00:05:10.607
+Let's see what happens if I attempt
+
+00:05:10.607 --> 00:05:15.127
+to print our car object of car
+
+00:05:15.127 --> 00:05:18.047
+1. What we're given is the memory
+
+00:05:18.047 --> 00:05:20.807
+address of this car object where it's
+
+00:05:20.807 --> 00:05:23.087
+located. But I would like one of
+
+00:05:23.087 --> 00:05:26.927
+the attributes located at this memory address.
+
+00:05:26.927 --> 00:05:29.325
+Instead of printing the object itself, we're
+
+00:05:29.325 --> 00:05:31.245
+going to access one of the attributes
+
+00:05:31.245 --> 00:05:33.645
+found within this car, we will follow
+
+00:05:33.645 --> 00:05:35.607
+the name of the car with a
+
+00:05:35.607 --> 00:05:38.687
+dot. This dot, it's known as the
+
+00:05:38.687 --> 00:05:41.807
+attribute access operator. I would like
+
+00:05:41.807 --> 00:05:45.245
+the model of car 1.
+
+00:05:45.245 --> 00:05:48.527
+That would give me Mustang. Let's access
+
+00:05:48.527 --> 00:05:50.447
+the year. Take the name of the
+
+00:05:50.447 --> 00:05:53.447
+car, car 1 dot the
+
+00:05:53.447 --> 00:05:56.607
+year 2024, followed by
+
+00:05:56.607 --> 00:06:01.047
+the color car 1 dot
+
+00:06:01.047 --> 00:06:04.687
+color red
+
+00:06:04.687 --> 00:06:07.325
+car 1 is it for sale. We'll
+
+00:06:07.325 --> 00:06:10.967
+print that. That is
+
+00:06:10.967 --> 00:06:14.367
+false. Now let's create a second car.
+
+00:06:14.367 --> 00:06:16.287
+We're going to reuse this class to
+
+00:06:16.287 --> 00:06:18.367
+create a second car. We will create
+
+00:06:18.367 --> 00:06:21.405
+car 2 equals car.
+
+00:06:21.405 --> 00:06:24.967
+We'll pass in some different arguments. A
+
+00:06:24.967 --> 00:06:28.367
+Corvette. The year will be 2025.
+
+00:06:28.367 --> 00:06:30.847
+The color will be blue. Is this
+
+00:06:30.847 --> 00:06:33.767
+car for sale? Let's say that is
+
+00:06:33.767 --> 00:06:37.485
+true. Instead of accessing car 1's attributes,
+
+00:06:37.485 --> 00:06:41.007
+let's access car 2's attributes.
+
+00:06:41.007 --> 00:06:43.807
+That would give us a Corvette. The
+
+00:06:43.807 --> 00:06:46.687
+year is 2025. The color is blue
+
+00:06:46.687 --> 00:06:49.725
+for sale is set to true or
+
+00:06:49.725 --> 00:06:52.767
+even a third car. Car 3
+
+00:06:52.767 --> 00:06:55.967
+equals a new car. We will pass
+
+00:06:55.967 --> 00:06:59.645
+in a string of charger.
+
+00:06:59.645 --> 00:07:02.767
+The year 2026 the color will
+
+00:07:02.767 --> 00:07:05.807
+be yellow. Is this car for sale?
+
+00:07:05.807 --> 00:07:08.127
+Let's say that is true as well.
+
+00:07:08.127 --> 00:07:14.847
+Then I will print car 3's attributes.
+
+00:07:14.847 --> 00:07:16.725
+The model is Charger. The year is
+
+00:07:16.725 --> 00:07:19.725
+2026. The color is yellow. For sale
+
+00:07:19.725 --> 00:07:23.007
+is set to true. With classes, they
+
+00:07:23.007 --> 00:07:24.447
+can take up a lot of space.
+
+00:07:24.447 --> 00:07:27.325
+For better organization, you can place them
+
+00:07:27.325 --> 00:07:29.807
+within a new Python file. So, let's
+
+00:07:29.807 --> 00:07:33.325
+cut our class.
+
+00:07:33.325 --> 00:07:35.087
+And we will create a new Python
+
+00:07:35.087 --> 00:07:38.167
+file within our project folder. File,
+
+00:07:38.167 --> 00:07:41.167
+new, Python file. The name of
+
+00:07:41.167 --> 00:07:43.007
+this Python file is going to be
+
+00:07:43.007 --> 00:07:46.565
+all lowercase
+
+00:07:46.565 --> 00:07:49.725
+car. Then we will paste the
+
+00:07:49.725 --> 00:07:52.927
+class that we cut originally. Class
+
+00:07:52.927 --> 00:07:56.447
+car which has a capital C.
+
+00:07:56.447 --> 00:07:58.527
+So from our main Python file, we're
+
+00:07:58.527 --> 00:08:00.687
+going to import our car file, our
+
+00:08:00.687 --> 00:08:03.725
+car module. From the name of
+
+00:08:03.725 --> 00:08:06.687
+the module, car, import the name of
+
+00:08:06.687 --> 00:08:09.167
+the class, car. Then when I run
+
+00:08:09.167 --> 00:08:12.207
+this program, nothing should change. We should
+
+00:08:12.207 --> 00:08:13.807
+still have access to all of our
+
+00:08:13.807 --> 00:08:17.325
+car objects.
+
+00:08:17.325 --> 00:08:19.087
+You could either keep your classes within
+
+00:08:19.087 --> 00:08:21.405
+your main Python file or import them
+
+00:08:21.405 --> 00:08:23.405
+if you would like to organize things.
+
+00:08:23.405 --> 00:08:26.927
+Let's talk about methods. Methods are actions
+
+00:08:26.927 --> 00:08:29.725
+that are objects can perform within our
+
+00:08:29.725 --> 00:08:32.687
+class. We will define a method of
+
+00:08:32.687 --> 00:08:35.325
+drive. self is going to be provided
+
+00:08:35.325 --> 00:08:37.967
+to us when we invoke the drive
+
+00:08:37.967 --> 00:08:41.167
+function. Let's print you
+
+00:08:41.167 --> 00:08:44.207
+drive the car. What other things
+
+00:08:44.207 --> 00:08:48.405
+can cars do? Let's
+
+00:08:48.405 --> 00:08:51.847
+stop. We will
+
+00:08:51.847 --> 00:08:57.607
+print you stop the
+
+00:08:57.607 --> 00:09:01.167
+car. Let's take car one access
+
+00:09:01.167 --> 00:09:04.527
+the drive method.
+
+00:09:04.527 --> 00:09:07.167
+You drive the car. Car 2 also
+
+00:09:07.167 --> 00:09:09.245
+has a drive method. You drive the
+
+00:09:09.245 --> 00:09:11.887
+car. Same thing with car 3. You
+
+00:09:11.887 --> 00:09:15.927
+drive the car. Let's access the stop
+
+00:09:15.927 --> 00:09:20.405
+method. Car one.
+
+00:09:20.405 --> 00:09:23.447
+Stop. Car
+
+00:09:23.447 --> 00:09:27.167
+2. And car 3.top.
+
+00:09:27.167 --> 00:09:30.087
+These methods are identical for each car
+
+00:09:30.087 --> 00:09:33.725
+object. Instead of printing the word car,
+
+00:09:33.725 --> 00:09:36.447
+let's insert the model of the car,
+
+00:09:36.447 --> 00:09:39.847
+I will convert these print statements to
+
+00:09:39.847 --> 00:09:42.367
+fstrings. Instead of the word car, let's
+
+00:09:42.367 --> 00:09:45.807
+add a placeholder. Let's add self
+
+00:09:45.807 --> 00:09:48.927
+dot model. Self is
+
+00:09:48.927 --> 00:09:51.287
+referring to the object we're currently working
+
+00:09:51.287 --> 00:09:54.927
+with. Use the attribute access operator
+
+00:09:54.927 --> 00:09:57.325
+followed by the name of the attribute.
+
+00:09:57.325 --> 00:09:59.325
+Let's also do this with the stop
+
+00:09:59.325 --> 00:10:05.207
+method. self
+
+00:10:05.207 --> 00:10:08.207
+do. Let's take car one. Use
+
+00:10:08.207 --> 00:10:11.565
+the drive method. You drive the Mustang.
+
+00:10:11.565 --> 00:10:16.087
+car one
+
+00:10:16.087 --> 00:10:18.527
+stop. You drive the Mustang. You stop
+
+00:10:18.527 --> 00:10:21.527
+the Mustang. Let's do this with car
+
+00:10:21.527 --> 00:10:23.967
+two. You drive the Corvette. You stop
+
+00:10:23.967 --> 00:10:27.047
+the Corvette. Car
+
+00:10:27.047 --> 00:10:29.645
+three, you drive the Charger. You stop
+
+00:10:29.645 --> 00:10:32.687
+the charger. Now within our F
+
+00:10:32.687 --> 00:10:35.725
+strings, let's also insert Let's
+
+00:10:35.725 --> 00:10:38.725
+insert the color. I'll add a
+
+00:10:38.725 --> 00:10:42.207
+placeholder. self dot color.
+
+00:10:42.207 --> 00:10:45.447
+Do this with stop as well.
+
+00:10:45.447 --> 00:10:49.527
+self dot
+
+00:10:49.527 --> 00:10:52.127
+color. You drive the yellow Charger, you
+
+00:10:52.127 --> 00:10:56.047
+stop the yellow Charger. Car one,
+
+00:10:56.047 --> 00:10:57.645
+you drive the red Mustang, you stop
+
+00:10:57.645 --> 00:11:00.847
+the red Mustang. Car two,
+
+00:11:00.847 --> 00:11:02.527
+you drive the blue Corvette, you stop
+
+00:11:02.527 --> 00:11:06.007
+the blue Corvette. Let's add one last
+
+00:11:06.007 --> 00:11:09.167
+method. Let's create a method to describe
+
+00:11:09.167 --> 00:11:11.565
+our car. We'll print the details of
+
+00:11:11.565 --> 00:11:14.767
+the car. Let's print I'll
+
+00:11:14.767 --> 00:11:17.807
+use an fring. Add three
+
+00:11:17.807 --> 00:11:21.927
+placeholders. Let's print
+
+00:11:21.927 --> 00:11:25.007
+self dotyear
+
+00:11:25.007 --> 00:11:28.287
+followed by self dot color
+
+00:11:28.287 --> 00:11:31.847
+then self do
+
+00:11:31.847 --> 00:11:34.927
+model. We'll take car 1 use
+
+00:11:34.927 --> 00:11:38.527
+the describe method that we created.
+
+00:11:38.527 --> 00:11:41.725
+Describe car 1. Car 1 is
+
+00:11:41.725 --> 00:11:45.087
+a 2024 red Mustang. Describe
+
+00:11:45.087 --> 00:11:48.687
+car 2. Car 2 is a 2025
+
+00:11:48.687 --> 00:11:52.007
+blue Corvette. Car 3 is a
+
+00:11:52.007 --> 00:11:55.405
+2026 yellow Charger. All right, everybody.
+
+00:11:55.405 --> 00:11:57.967
+So, those are objects in Python. An
+
+00:11:57.967 --> 00:12:01.887
+object is a bundle of related attributes.
+
+00:12:01.887 --> 00:12:05.325
+Attributes are variables that an object has
+
+00:12:05.325 --> 00:12:08.687
+and methods. Methods are functions
+
+00:12:08.687 --> 00:12:11.245
+that belong to an object. They define
+
+00:12:11.245 --> 00:12:13.725
+what this object can do. And well
+
+00:12:13.725 --> 00:12:16.607
+everybody that is a summary of object-oriented
+
+00:12:16.607 --> 00:12:19.725
+programming using Python. Hey everybody
+
+00:12:19.725 --> 00:12:19.850
+today I got to talk about class
+

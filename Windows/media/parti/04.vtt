@@ -1,0 +1,344 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.363
+Mad Libs game. And that is how
+
+00:00:00.363 --> 00:00:03.682
+to accept user input in
+
+00:00:03.682 --> 00:00:06.042
+Python. All right, everybody. In this video,
+
+00:00:06.042 --> 00:00:07.162
+we're going to create a game of
+
+00:00:07.162 --> 00:00:09.323
+Mad Libs. Not because we have to,
+
+00:00:09.323 --> 00:00:11.003
+but because I want to. It would
+
+00:00:11.003 --> 00:00:12.603
+be a good exercise for us, just
+
+00:00:12.603 --> 00:00:14.603
+so we're more comfortable with accepting user
+
+00:00:14.603 --> 00:00:16.523
+input. If you're not familiar with Mad
+
+00:00:16.523 --> 00:00:18.682
+Libs, Mad Libs is a word game
+
+00:00:18.682 --> 00:00:20.922
+where you create a story by filling
+
+00:00:20.922 --> 00:00:23.802
+in the blanks with random words. So,
+
+00:00:23.802 --> 00:00:26.203
+we're going to create a story template.
+
+00:00:26.203 --> 00:00:27.562
+The story is going to be missing
+
+00:00:27.562 --> 00:00:29.723
+some components. We will fill in those
+
+00:00:29.723 --> 00:00:31.963
+components with random words that we type
+
+00:00:31.963 --> 00:00:34.323
+in. Here's a story that I've written
+
+00:00:34.323 --> 00:00:37.363
+myself. Print. Use an F
+
+00:00:37.363 --> 00:00:40.363
+string. Today, I went
+
+00:00:40.363 --> 00:00:43.723
+to a insert a placeholder
+
+00:00:43.723 --> 00:00:47.162
+zoo. For our placeholder,
+
+00:00:47.162 --> 00:00:49.883
+we'll insert an adjective. We'll insert a
+
+00:00:49.883 --> 00:00:53.643
+variable named adjective. Adjective.
+
+00:00:53.643 --> 00:00:55.402
+Adjective one. You're going to get an
+
+00:00:55.402 --> 00:00:58.363
+English lesson today, too. An adjective is
+
+00:00:58.363 --> 00:01:01.083
+a description of something. So, for our
+
+00:01:01.083 --> 00:01:04.883
+zoo, adjective one could be
+
+00:01:04.883 --> 00:01:08.843
+expensive, large, dirty.
+
+00:01:08.843 --> 00:01:11.802
+An adjective describe something. We'll fill this
+
+00:01:11.802 --> 00:01:14.922
+in when we accept user input.
+
+00:01:14.922 --> 00:01:17.003
+For our second print statement, let's print
+
+00:01:17.003 --> 00:01:21.763
+the following. In an
+
+00:01:21.763 --> 00:01:25.603
+exhibit, I saw a
+
+00:01:25.603 --> 00:01:28.883
+placeholder. We'll include a noun. Noun
+
+00:01:28.883 --> 00:01:31.883
+one. A noun is a person, place,
+
+00:01:31.883 --> 00:01:35.722
+or thing in English. Maybe a gorilla.
+
+00:01:35.722 --> 00:01:39.562
+A gorilla named Harambe, for example.
+
+00:01:39.562 --> 00:01:42.603
+Print. Use an F string. Let's
+
+00:01:42.603 --> 00:01:45.403
+say our noun one whatever this is
+
+00:01:45.403 --> 00:01:48.962
+we can reuse variables
+
+00:01:48.962 --> 00:01:52.603
+was we will create a second adjective
+
+00:01:52.603 --> 00:01:55.603
+adjective 2 we will be
+
+00:01:55.603 --> 00:01:58.762
+describing whatever noun one is this
+
+00:01:58.762 --> 00:02:01.883
+person place or thing and
+
+00:02:01.883 --> 00:02:05.403
+we will insert a verb verb one
+
+00:02:05.403 --> 00:02:08.042
+a verb is an action such as
+
+00:02:08.042 --> 00:02:11.282
+running or eating. Then for our last
+
+00:02:11.282 --> 00:02:14.603
+statement, let's print I
+
+00:02:14.603 --> 00:02:17.722
+was add a placeholder. We'll create
+
+00:02:17.722 --> 00:02:21.163
+adjective three. Adjective
+
+00:02:21.163 --> 00:02:23.883
+3 will describe us. Now we're going
+
+00:02:23.883 --> 00:02:26.043
+to fill in these variables by accepting
+
+00:02:26.043 --> 00:02:28.443
+user input. We're going to fill in
+
+00:02:28.443 --> 00:02:31.563
+adjective one. We'll accept user
+
+00:02:31.563 --> 00:02:34.763
+input using the input function.
+
+00:02:34.763 --> 00:02:38.443
+Enter an adjective.
+
+00:02:38.443 --> 00:02:39.962
+I'm going to add a reminder that
+
+00:02:39.962 --> 00:02:46.323
+an adjective is a description of
+
+00:02:46.323 --> 00:02:49.883
+something. Then we need noun one.
+
+00:02:49.883 --> 00:02:53.242
+Noun one equals input.
+
+00:02:53.242 --> 00:02:56.283
+Enter a noun. A noun is
+
+00:02:56.283 --> 00:03:00.242
+a person, place, or
+
+00:03:00.242 --> 00:03:03.242
+thing. Then we have adjective two. I'll
+
+00:03:03.242 --> 00:03:06.523
+just copy adjective one. Paste it. Change
+
+00:03:06.523 --> 00:03:09.563
+one to two. Then a
+
+00:03:09.563 --> 00:03:12.962
+verb. Verb one equals
+
+00:03:12.962 --> 00:03:16.123
+input. Enter a verb.
+
+00:03:16.123 --> 00:03:17.643
+I want verb one to be in
+
+00:03:17.643 --> 00:03:21.482
+current tense. I'll ask the user to
+
+00:03:21.482 --> 00:03:24.643
+end the verb with ing. Enter a
+
+00:03:24.643 --> 00:03:28.323
+verb ending with
+
+00:03:28.323 --> 00:03:31.323
+ing. Then it's current tense.
+
+00:03:31.323 --> 00:03:33.163
+our person, place, or thing of noun
+
+00:03:33.163 --> 00:03:36.363
+one is currently doing something such
+
+00:03:36.363 --> 00:03:39.563
+as eating. And then adjective three.
+
+00:03:39.563 --> 00:03:41.603
+And I'll just copy one of these
+
+00:03:41.603 --> 00:03:45.002
+adjectives. Adjective 3 equals input.
+
+00:03:45.002 --> 00:03:47.563
+Enter an adjective. Okay. And then we
+
+00:03:47.563 --> 00:03:49.962
+are ready to run this. Enter an
+
+00:03:49.962 --> 00:03:53.403
+adjective. An adjective describes something.
+
+00:03:53.403 --> 00:03:57.163
+I will say suspicious
+
+00:03:57.163 --> 00:03:59.962
+or some kids like to say sussy
+
+00:03:59.962 --> 00:04:02.203
+or sus even. I've also heard of
+
+00:04:02.203 --> 00:04:05.722
+kids nowadays using the word skipy.
+
+00:04:05.722 --> 00:04:07.083
+Feel free to type in whatever you
+
+00:04:07.083 --> 00:04:09.323
+would like. It is your story after
+
+00:04:09.323 --> 00:04:12.883
+all. I'm going to say
+
+00:04:12.883 --> 00:04:15.403
+suspicious. Enter a noun, a person, place,
+
+00:04:15.403 --> 00:04:17.722
+or thing. I like to poke fun
+
+00:04:17.722 --> 00:04:19.803
+at Mark Zuckerberg. So, I'm going to
+
+00:04:19.803 --> 00:04:24.242
+say my person is Mark
+
+00:04:24.242 --> 00:04:27.443
+Zuckerberg. Enter an adjective. That is a
+
+00:04:27.443 --> 00:04:30.683
+description. Angry.
+
+00:04:30.683 --> 00:04:33.323
+Enter a verb ending with ing. So,
+
+00:04:33.323 --> 00:04:37.683
+it's current tense. Uh,
+
+00:04:37.683 --> 00:04:41.123
+screeching. Enter an adjective.
+
+00:04:41.123 --> 00:04:44.363
+Happy. Here's my story. Today
+
+00:04:44.363 --> 00:04:47.083
+I went to a suspicious zoo in
+
+00:04:47.083 --> 00:04:50.242
+an exhibit. I saw a Mark
+
+00:04:50.242 --> 00:04:53.563
+Zuckerberg. Mark Zuckerberg was angry
+
+00:04:53.563 --> 00:04:56.923
+and screeching. I was happy.
+
+00:04:56.923 --> 00:04:58.843
+That's our game of Mad Libs. It's
+
+00:04:58.843 --> 00:05:00.363
+a word game where you create a
+
+00:05:00.363 --> 00:05:02.683
+story by filling in the blanks with
+
+00:05:02.683 --> 00:05:05.403
+random words. Also, post the output of
+
+00:05:05.403 --> 00:05:06.923
+your Mad Libs game in the comment
+
+00:05:06.923 --> 00:05:08.923
+section down below because I really want
+
+00:05:08.923 --> 00:05:10.363
+to read them. I want to see
+
+00:05:10.363 --> 00:05:12.123
+what you guys came up with. And
+
+00:05:12.123 --> 00:05:14.123
+well everybody, that is a Mad Libs
+
+00:05:14.123 --> 00:05:17.962
+game using Python.
+
+00:05:17.962 --> 00:05:19.962
+Hey everybody, in this video I'm going
+
+00:05:19.962 --> 00:05:21.403
+to show you all of the different
+
+00:05:21.403 --> 00:05:21.983
+math that we'll need throughout the rest
+

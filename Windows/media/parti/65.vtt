@@ -1,0 +1,3761 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.260
+is in the comment section down below.
+
+00:00:00.260 --> 00:00:02.176
+All right, everybody. In today's video, we're
+
+00:00:02.176 --> 00:00:03.980
+going to get started working with the
+
+00:00:03.980 --> 00:00:06.980
+PIQT5 graphical user interface, also known
+
+00:00:06.980 --> 00:00:09.780
+as a GUI GUI. In this topic,
+
+00:00:09.780 --> 00:00:12.020
+we'll be creating a basic window. So,
+
+00:00:12.020 --> 00:00:14.100
+let's get started. All right. The first
+
+00:00:14.100 --> 00:00:15.860
+step is that using pip, we're going
+
+00:00:15.860 --> 00:00:18.656
+to install the PIQT5 package. Open up
+
+00:00:18.656 --> 00:00:21.220
+a terminal. Both PyCharm and VS Code
+
+00:00:21.220 --> 00:00:23.260
+have a built-in terminal that you can
+
+00:00:23.260 --> 00:00:25.700
+use. We're going to use pip, that
+
+00:00:25.700 --> 00:00:29.020
+is Python's package manager. pip
+
+00:00:29.020 --> 00:00:32.380
+install PIQT5.
+
+00:00:32.380 --> 00:00:34.656
+Enter. And this might just take a
+
+00:00:34.656 --> 00:00:38.176
+second. Once your download has finished,
+
+00:00:38.176 --> 00:00:39.780
+you should have a package within your
+
+00:00:39.780 --> 00:00:43.220
+site packages folder named piqt5.
+
+00:00:43.220 --> 00:00:44.496
+We can work with it as long
+
+00:00:44.496 --> 00:00:47.620
+as we import it. First, we are
+
+00:00:47.620 --> 00:00:50.816
+going to import the module of CIS.
+
+00:00:50.816 --> 00:00:54.020
+CIS meaning system. This module provides access
+
+00:00:54.020 --> 00:00:56.176
+to variables used and maintained by the
+
+00:00:56.176 --> 00:00:59.700
+Python interpreter. Then from the package
+
+00:00:59.700 --> 00:01:02.900
+of pi QT5, do pay attention
+
+00:01:02.900 --> 00:01:05.620
+to the capitalization. It's easy to mess
+
+00:01:05.620 --> 00:01:07.940
+that up. Use dot to access the
+
+00:01:07.940 --> 00:01:11.336
+module of QT
+
+00:01:11.336 --> 00:01:13.860
+widgets. Widgets are the building blocks of
+
+00:01:13.860 --> 00:01:17.140
+a PIQT5 application. They begin with Q.
+
+00:01:17.140 --> 00:01:19.220
+That helps distinguish them from widgets from
+
+00:01:19.220 --> 00:01:22.656
+other libraries. They typically begin with Q.
+
+00:01:22.656 --> 00:01:25.900
+From this module, import the following
+
+00:01:25.900 --> 00:01:29.496
+widgets. Q
+
+00:01:29.496 --> 00:01:33.220
+application and Q main
+
+00:01:33.220 --> 00:01:36.260
+window. Here's some boilerplate
+
+00:01:36.260 --> 00:01:37.460
+code that we have to write in
+
+00:01:37.460 --> 00:01:38.980
+order to get this application up and
+
+00:01:38.980 --> 00:01:41.620
+running. First, we will create a class
+
+00:01:41.620 --> 00:01:44.656
+of main window which will
+
+00:01:44.656 --> 00:01:47.740
+inherit from the class of Q main
+
+00:01:47.740 --> 00:01:50.260
+window by inheriting from the parent of
+
+00:01:50.260 --> 00:01:52.420
+Q main window. We can customize our
+
+00:01:52.420 --> 00:01:54.740
+own windows to display to the user.
+
+00:01:54.740 --> 00:01:57.260
+We will need a constructor. Let's define
+
+00:01:57.260 --> 00:02:00.496
+that. Define innit.
+
+00:02:00.496 --> 00:02:02.580
+There will be no arguments currently besides
+
+00:02:02.580 --> 00:02:04.176
+self. And in case we have to
+
+00:02:04.176 --> 00:02:06.176
+pass any arguments to the parent of
+
+00:02:06.176 --> 00:02:08.460
+Q main window, we will access the
+
+00:02:08.460 --> 00:02:11.620
+superass that's the parent and
+
+00:02:11.620 --> 00:02:14.816
+call the parents constructor. But currently
+
+00:02:14.816 --> 00:02:17.260
+we don't have any arguments to pass
+
+00:02:17.260 --> 00:02:20.540
+in. We will return to this class
+
+00:02:20.540 --> 00:02:24.176
+momentarily. Let's define a function of main.
+
+00:02:24.176 --> 00:02:26.020
+When we begin this program, we will
+
+00:02:26.020 --> 00:02:28.020
+call the function of main to begin
+
+00:02:28.020 --> 00:02:32.336
+the application. For now, I'll write pass.
+
+00:02:32.336 --> 00:02:34.580
+If we are running this file directly,
+
+00:02:34.580 --> 00:02:37.620
+let's add the following if statement. If
+
+00:02:37.620 --> 00:02:40.980
+dunder name is equal to a string
+
+00:02:40.980 --> 00:02:43.380
+of dunder main. If we are running
+
+00:02:43.380 --> 00:02:46.260
+this file directly, call the main function
+
+00:02:46.260 --> 00:02:49.300
+in order for us to begin. If
+
+00:02:49.300 --> 00:02:51.300
+that's true, we will call the function
+
+00:02:51.300 --> 00:02:54.020
+of main. Within the main function, we
+
+00:02:54.020 --> 00:02:57.940
+will create an app object. app equals
+
+00:02:57.940 --> 00:03:00.540
+we will call the constructor for Q
+
+00:03:00.540 --> 00:03:03.620
+application that class but there's one
+
+00:03:03.620 --> 00:03:05.700
+argument that we have to pass in
+
+00:03:05.700 --> 00:03:08.940
+we will access our module of
+
+00:03:08.940 --> 00:03:12.220
+cis argv meaning
+
+00:03:12.220 --> 00:03:15.540
+arguments so by passing in this argument
+
+00:03:15.540 --> 00:03:18.020
+this allows piqt to process any command
+
+00:03:18.020 --> 00:03:20.260
+line arguments intended for it that's if
+
+00:03:20.260 --> 00:03:22.496
+we use command prompt or terminal we
+
+00:03:22.496 --> 00:03:24.020
+won't be doing that in this series
+
+00:03:24.020 --> 00:03:25.620
+but you may someday in the future
+
+00:03:25.620 --> 00:03:26.900
+it would be a good idea for
+
+00:03:26.900 --> 00:03:29.540
+us to futureproof our code. Otherwise, you
+
+00:03:29.540 --> 00:03:31.336
+may see people pass in an empty
+
+00:03:31.336 --> 00:03:33.700
+list. So, we now have an app
+
+00:03:33.700 --> 00:03:36.060
+object. Next, we will create a window
+
+00:03:36.060 --> 00:03:39.380
+object. Window equals
+
+00:03:39.380 --> 00:03:41.380
+call the constructor for our class of
+
+00:03:41.380 --> 00:03:43.780
+main window. Currently, we don't have any
+
+00:03:43.780 --> 00:03:45.780
+arguments to pass in. We have an
+
+00:03:45.780 --> 00:03:48.176
+app object and a window object by
+
+00:03:48.176 --> 00:03:50.980
+calling their respective constructors. Now if I
+
+00:03:50.980 --> 00:03:53.460
+run this program currently, our window is
+
+00:03:53.460 --> 00:03:56.260
+not going to show. The default behavior
+
+00:03:56.260 --> 00:03:59.300
+for a window is to hide it.
+
+00:03:59.300 --> 00:04:01.540
+In order to show our window, we
+
+00:04:01.540 --> 00:04:04.260
+will access our window. Call the show
+
+00:04:04.260 --> 00:04:07.300
+method to show it. It's only
+
+00:04:07.300 --> 00:04:09.060
+going to appear for a brief second
+
+00:04:09.060 --> 00:04:12.100
+when I run this script. I don't
+
+00:04:12.100 --> 00:04:13.620
+know if you saw it, but it
+
+00:04:13.620 --> 00:04:16.496
+pops up for a brief second. We
+
+00:04:16.496 --> 00:04:18.420
+need to ensure that the window stays
+
+00:04:18.420 --> 00:04:20.420
+until we interact with it or close
+
+00:04:20.420 --> 00:04:23.300
+it. After we show our window, we
+
+00:04:23.300 --> 00:04:26.980
+will access our module of CIS
+
+00:04:26.980 --> 00:04:30.020
+call the exit method. The exit method
+
+00:04:30.020 --> 00:04:32.740
+ensures a clean exit of our program.
+
+00:04:32.740 --> 00:04:35.060
+Within our exit method, we will pass
+
+00:04:35.060 --> 00:04:38.580
+in as an argument our app object.
+
+00:04:38.580 --> 00:04:40.740
+Our app object has a built-in method
+
+00:04:40.740 --> 00:04:44.336
+of exec.
+
+00:04:44.336 --> 00:04:45.780
+And this is a method so we
+
+00:04:45.780 --> 00:04:47.860
+can call it. This is the execute
+
+00:04:47.860 --> 00:04:50.980
+method. There is an underscore character after
+
+00:04:50.980 --> 00:04:54.176
+exec for execute that distinguishes it from
+
+00:04:54.176 --> 00:04:56.336
+the execute method. There is a separate
+
+00:04:56.336 --> 00:04:58.336
+version of this execute function that ends
+
+00:04:58.336 --> 00:05:01.620
+with an underscore. Our apps execute method.
+
+00:05:01.620 --> 00:05:03.540
+It waits around for user input and
+
+00:05:03.540 --> 00:05:06.020
+handles events such as if we click
+
+00:05:06.020 --> 00:05:09.060
+buttons, press keys, or close the window.
+
+00:05:09.060 --> 00:05:10.980
+Now that we're calling this method, when
+
+00:05:10.980 --> 00:05:13.300
+we run our program, this window should
+
+00:05:13.300 --> 00:05:16.300
+stay in place. We can maximize
+
+00:05:16.300 --> 00:05:19.300
+it, minimize it, or
+
+00:05:19.300 --> 00:05:22.740
+close it. That's all the boilerplate
+
+00:05:22.740 --> 00:05:24.176
+code that we need for a basic
+
+00:05:24.176 --> 00:05:27.220
+window. Let's customize it. Within
+
+00:05:27.220 --> 00:05:29.620
+our constructor for our main window, what
+
+00:05:29.620 --> 00:05:31.780
+would we like to add? Let's set
+
+00:05:31.780 --> 00:05:34.816
+the title for our window.
+
+00:05:34.816 --> 00:05:38.176
+self dot set window
+
+00:05:38.176 --> 00:05:41.060
+title method. We will pass in a
+
+00:05:41.060 --> 00:05:43.580
+string. Think of a title for your
+
+00:05:43.580 --> 00:05:47.656
+program. My cool first
+
+00:05:47.656 --> 00:05:51.540
+GUI guey.
+
+00:05:51.540 --> 00:05:53.220
+And now we have a new title.
+
+00:05:53.220 --> 00:05:56.620
+My cool first guey graphical user
+
+00:05:56.620 --> 00:05:59.620
+interface. When this window appears, we
+
+00:05:59.620 --> 00:06:01.380
+can set the geometry of where the
+
+00:06:01.380 --> 00:06:03.380
+window appears and the size of the
+
+00:06:03.380 --> 00:06:07.300
+window. access self dot
+
+00:06:07.300 --> 00:06:10.780
+set geometry
+
+00:06:10.780 --> 00:06:13.940
+method. There's four arguments.
+
+00:06:13.940 --> 00:06:15.540
+X and Y for the X and
+
+00:06:15.540 --> 00:06:18.176
+Y coordinates, a width of the window,
+
+00:06:18.176 --> 00:06:20.496
+and a height of the window. If
+
+00:06:20.496 --> 00:06:22.020
+I were to set X and Y
+
+00:06:22.020 --> 00:06:24.580
+to be both zero, this window will
+
+00:06:24.580 --> 00:06:26.100
+appear in the top left corner of
+
+00:06:26.100 --> 00:06:28.260
+my screen. I'll also need a width
+
+00:06:28.260 --> 00:06:31.900
+and a height. Let's say, I don't
+
+00:06:31.900 --> 00:06:35.300
+know, 500 for each.
+
+00:06:35.300 --> 00:06:37.460
+So now my window is now a
+
+00:06:37.460 --> 00:06:39.620
+square. The width and the height are
+
+00:06:39.620 --> 00:06:41.860
+both the same. They're both 500. The
+
+00:06:41.860 --> 00:06:44.100
+width is 500 pixels. The height is
+
+00:06:44.100 --> 00:06:47.300
+500 pixels. With the first two arguments,
+
+00:06:47.300 --> 00:06:49.140
+we set the initial placement of our
+
+00:06:49.140 --> 00:06:50.816
+window to be where x is 0
+
+00:06:50.816 --> 00:06:53.300
+and y is zero. That corresponds to
+
+00:06:53.300 --> 00:06:55.940
+the top left corner. If I set
+
+00:06:55.940 --> 00:06:59.140
+the first argument to be 100, well
+
+00:06:59.140 --> 00:07:01.140
+then the window is going to move
+
+00:07:01.140 --> 00:07:04.020
+to the right by 100 pixels. There
+
+00:07:04.020 --> 00:07:05.700
+are ways to center your window in
+
+00:07:05.700 --> 00:07:07.620
+the very center of your screen, but
+
+00:07:07.620 --> 00:07:09.140
+that's a little too advanced for us
+
+00:07:09.140 --> 00:07:11.220
+right now. For the time being, I'll
+
+00:07:11.220 --> 00:07:13.220
+pick something roughly near the middle of
+
+00:07:13.220 --> 00:07:16.980
+my screen. 700 pixels on the xaxis
+
+00:07:16.980 --> 00:07:20.176
+and 300 on the y-axis. It
+
+00:07:20.176 --> 00:07:22.020
+should appear roughly in the middle, but
+
+00:07:22.020 --> 00:07:23.860
+feel free to adjust these values based
+
+00:07:23.860 --> 00:07:26.260
+on the size of your screen. We'll
+
+00:07:26.260 --> 00:07:29.060
+discuss layouts in the future. Now, if
+
+00:07:29.060 --> 00:07:31.140
+you would like a window icon, we
+
+00:07:31.140 --> 00:07:33.060
+can change that. You will need an
+
+00:07:33.060 --> 00:07:35.620
+image to work with. So, within my
+
+00:07:35.620 --> 00:07:38.740
+project folder, I have a
+
+00:07:38.740 --> 00:07:41.220
+profile picture for my YouTube channel. I'll
+
+00:07:41.220 --> 00:07:43.300
+set that to be the icon. Find
+
+00:07:43.300 --> 00:07:45.220
+an image that you like, then add
+
+00:07:45.220 --> 00:07:48.100
+it to your project folder. In order
+
+00:07:48.100 --> 00:07:49.860
+to work with icons, we'll need to
+
+00:07:49.860 --> 00:07:53.900
+make the following import. From
+
+00:07:53.900 --> 00:07:56.900
+piqt5, that's the package. Access
+
+00:07:56.900 --> 00:08:00.460
+the module of qt
+
+00:08:00.460 --> 00:08:03.940
+gui. import the following
+
+00:08:03.940 --> 00:08:08.060
+Q icon. Now we can work with
+
+00:08:08.060 --> 00:08:10.900
+icons. After we set the geometry for
+
+00:08:10.900 --> 00:08:14.260
+our window, access this object
+
+00:08:14.260 --> 00:08:17.060
+of self, this main window, call the
+
+00:08:17.060 --> 00:08:21.100
+method of set window
+
+00:08:21.100 --> 00:08:23.860
+icon. Within this method, we will call
+
+00:08:23.860 --> 00:08:27.700
+the constructor of Q icon.
+
+00:08:27.700 --> 00:08:29.700
+We'll pass in either a relative file
+
+00:08:29.700 --> 00:08:32.740
+path or an absolute file path. My
+
+00:08:32.740 --> 00:08:34.580
+main Python file is right next to
+
+00:08:34.580 --> 00:08:37.620
+my profile picture, that image. I only
+
+00:08:37.620 --> 00:08:40.336
+need the file name within a string.
+
+00:08:40.336 --> 00:08:42.100
+So the name of my image, it's
+
+00:08:42.100 --> 00:08:43.380
+going to be different for you depending
+
+00:08:43.380 --> 00:08:44.540
+on what the name of your image
+
+00:08:44.540 --> 00:08:49.496
+is. My image is named
+
+00:08:49.496 --> 00:08:53.420
+profile_pic and this image is a JPEG
+
+00:08:53.420 --> 00:08:56.816
+jpg. Then when I run this program,
+
+00:08:56.816 --> 00:08:58.980
+I'm using my image as an icon
+
+00:08:58.980 --> 00:09:02.020
+for this window. All right, everybody.
+
+00:09:02.020 --> 00:09:03.380
+That is how to create a window
+
+00:09:03.380 --> 00:09:06.176
+using PIQT5. And in the next topic,
+
+00:09:06.176 --> 00:09:09.300
+we will be creating some labels. What's
+
+00:09:09.300 --> 00:09:11.380
+up everybody? In today's topic, we're going
+
+00:09:11.380 --> 00:09:14.496
+to create some labels using PIQT5.
+
+00:09:14.496 --> 00:09:18.540
+We will import the widget of Q
+
+00:09:18.540 --> 00:09:21.300
+label. This label class is used to
+
+00:09:21.300 --> 00:09:23.620
+create label widgets that can display text
+
+00:09:23.620 --> 00:09:26.740
+or images. Within the constructor of our
+
+00:09:26.740 --> 00:09:28.816
+main window, this is where we'll create
+
+00:09:28.816 --> 00:09:31.700
+a label. We will declare a label
+
+00:09:31.700 --> 00:09:35.460
+object. label equals call the constructor
+
+00:09:35.460 --> 00:09:38.580
+for Q label. For the text
+
+00:09:38.580 --> 00:09:40.740
+of the label, we'll pass in a
+
+00:09:40.740 --> 00:09:43.860
+string. That's the first argument. Let's say
+
+00:09:43.860 --> 00:09:47.300
+the word hello. For the second argument,
+
+00:09:47.300 --> 00:09:50.260
+we will pass in self. Self refers
+
+00:09:50.260 --> 00:09:52.740
+to this window object that we're calling
+
+00:09:52.740 --> 00:09:55.860
+and instantiating. All right, let's do a
+
+00:09:55.860 --> 00:09:59.060
+test run. Here is my
+
+00:09:59.060 --> 00:10:00.900
+label. Although you can barely see it,
+
+00:10:00.900 --> 00:10:02.900
+the font is really small, but it
+
+00:10:02.900 --> 00:10:06.020
+does say hello. Let's set the
+
+00:10:06.020 --> 00:10:09.380
+font. We'll need another import
+
+00:10:09.380 --> 00:10:12.620
+from pi
+
+00:10:12.620 --> 00:10:17.740
+qt5 dot qt
+
+00:10:17.740 --> 00:10:21.656
+gui import q
+
+00:10:21.656 --> 00:10:24.656
+font. By importing the qfont class,
+
+00:10:24.656 --> 00:10:27.700
+we can begin working with fonts. We're
+
+00:10:27.700 --> 00:10:29.860
+going to take our label call the
+
+00:10:29.860 --> 00:10:33.060
+set font method.
+
+00:10:33.060 --> 00:10:35.140
+Within this method, we will call the
+
+00:10:35.140 --> 00:10:38.176
+constructor of Q font.
+
+00:10:38.176 --> 00:10:40.260
+Pick a font that you would like.
+
+00:10:40.260 --> 00:10:42.900
+I will pick Ariel, but feel free
+
+00:10:42.900 --> 00:10:45.540
+to choose really any font. Then the
+
+00:10:45.540 --> 00:10:48.100
+second argument is a font size. I'll
+
+00:10:48.100 --> 00:10:52.220
+pick 30. Let's do another test
+
+00:10:52.220 --> 00:10:55.220
+run. That's much better.
+
+00:10:55.220 --> 00:10:57.300
+Let's increase this to 40 for the
+
+00:10:57.300 --> 00:11:00.336
+font size. Now I'm going
+
+00:11:00.336 --> 00:11:02.980
+to set the geometry of this label
+
+00:11:02.980 --> 00:11:05.060
+such as the positioning and the width
+
+00:11:05.060 --> 00:11:08.420
+and the height.
+
+00:11:08.420 --> 00:11:11.816
+Let's take our label. Use the
+
+00:11:11.816 --> 00:11:14.816
+set geometry method. We
+
+00:11:14.816 --> 00:11:17.540
+will pass in X and Y coordinates.
+
+00:11:17.540 --> 00:11:20.900
+0 corresponds to the top left corner.
+
+00:11:20.900 --> 00:11:22.336
+For the width, let's set the width
+
+00:11:22.336 --> 00:11:24.176
+to be 500 and the height to
+
+00:11:24.176 --> 00:11:27.260
+be 100. That's
+
+00:11:27.260 --> 00:11:30.780
+better. I'll cover more advanced alignments
+
+00:11:30.780 --> 00:11:34.100
+momentarily. Let's add a stylesheet.
+
+00:11:34.100 --> 00:11:36.656
+PIQT does have styles that are very
+
+00:11:36.656 --> 00:11:38.740
+similar to CSS. If you would like
+
+00:11:38.740 --> 00:11:40.336
+to learn more about CSS, I do
+
+00:11:40.336 --> 00:11:42.100
+have a full course on that topic.
+
+00:11:42.100 --> 00:11:45.540
+We will add some CSS like properties
+
+00:11:45.540 --> 00:11:48.420
+by accessing our label object. call the
+
+00:11:48.420 --> 00:11:53.020
+method of set style
+
+00:11:53.020 --> 00:11:56.020
+sheet. Within this method, we will pass
+
+00:11:56.020 --> 00:11:59.140
+in some CSS like properties such as
+
+00:11:59.140 --> 00:12:02.380
+a color. For the color, let's say
+
+00:12:02.380 --> 00:12:05.540
+blue. These CSS like properties should
+
+00:12:05.540 --> 00:12:08.580
+end with a semicolon. And now the
+
+00:12:08.580 --> 00:12:11.300
+font color is blue. You could also
+
+00:12:11.300 --> 00:12:15.220
+use RGB values or hexodimal values.
+
+00:12:15.220 --> 00:12:16.816
+You could always look up a color
+
+00:12:16.816 --> 00:12:20.060
+picker and pick a very specific
+
+00:12:20.060 --> 00:12:23.260
+color. Let's pick something
+
+00:12:23.260 --> 00:12:26.420
+green. We can either use RGB values
+
+00:12:26.420 --> 00:12:29.540
+or hexodimal values. So I will copy
+
+00:12:29.540 --> 00:12:32.900
+this value.
+
+00:12:32.900 --> 00:12:36.100
+So I will paste that hexodimal value.
+
+00:12:36.100 --> 00:12:37.940
+And now we have a very specific
+
+00:12:37.940 --> 00:12:40.980
+shade of green. But I
+
+00:12:40.980 --> 00:12:44.580
+think I'll go with something dark.
+
+00:12:44.580 --> 00:12:47.656
+such as
+
+00:12:47.656 --> 00:12:50.100
+that. So this color is going to
+
+00:12:50.100 --> 00:12:53.140
+be a dark gray color. We could
+
+00:12:53.140 --> 00:12:54.816
+set a background color. This will be
+
+00:12:54.816 --> 00:12:59.260
+a new
+
+00:12:59.260 --> 00:13:02.700
+string. Background dash
+
+00:13:02.700 --> 00:13:05.496
+color. And I will pick a new
+
+00:13:05.496 --> 00:13:12.900
+color. I will pick something blue.
+
+00:13:12.900 --> 00:13:17.900
+That's a decent
+
+00:13:17.900 --> 00:13:20.740
+color. We have a blue background with
+
+00:13:20.740 --> 00:13:23.780
+dark gray text. We can set the
+
+00:13:23.780 --> 00:13:26.980
+font to be bold. Font weight
+
+00:13:26.980 --> 00:13:30.220
+will be
+
+00:13:30.220 --> 00:13:33.260
+bold. So the font is now
+
+00:13:33.260 --> 00:13:36.816
+bold. The font style can be italic.
+
+00:13:36.816 --> 00:13:41.176
+font style
+
+00:13:41.176 --> 00:13:44.176
+italic. So our font is italic
+
+00:13:44.176 --> 00:13:47.580
+and we can underline
+
+00:13:47.580 --> 00:13:53.020
+text decoration
+
+00:13:53.020 --> 00:13:55.460
+underline. The text on our label is
+
+00:13:55.460 --> 00:13:58.780
+now underlined. Let's work on positioning
+
+00:13:58.780 --> 00:14:02.020
+next. Currently my text is left justified
+
+00:14:02.020 --> 00:14:05.140
+and set to the center vertically. To
+
+00:14:05.140 --> 00:14:08.300
+work with alignments, we need this import
+
+00:14:08.300 --> 00:14:11.580
+from
+
+00:14:11.580 --> 00:14:15.260
+piqt5 QT
+
+00:14:15.260 --> 00:14:19.140
+core import QT.
+
+00:14:19.140 --> 00:14:22.780
+The class of QT is used for
+
+00:14:22.780 --> 00:14:25.140
+alignments. To center the text of our
+
+00:14:25.140 --> 00:14:27.700
+label at the top vertically, we will
+
+00:14:27.700 --> 00:14:30.740
+take our label use the set
+
+00:14:30.740 --> 00:14:33.780
+alignment method. Then pass in
+
+00:14:33.780 --> 00:14:37.460
+a flag access the class of Qot
+
+00:14:37.460 --> 00:14:41.580
+access the flag of align
+
+00:14:41.580 --> 00:14:44.900
+top. This will align our text vertically
+
+00:14:44.900 --> 00:14:49.380
+to the top.
+
+00:14:49.380 --> 00:14:52.100
+So then our text is aligned vertically
+
+00:14:52.100 --> 00:14:55.140
+to the top rather than the center.
+
+00:14:55.140 --> 00:14:58.656
+For the bottom,
+
+00:14:58.656 --> 00:15:03.900
+we will use the flag of align
+
+00:15:03.900 --> 00:15:08.380
+bottom. We will align vertically on the
+
+00:15:08.380 --> 00:15:11.260
+bottom. The text is now on the
+
+00:15:11.260 --> 00:15:14.460
+bottom. to align vertically in the
+
+00:15:14.460 --> 00:15:19.816
+center. Align V
+
+00:15:19.816 --> 00:15:23.420
+center. This will be vertically
+
+00:15:23.420 --> 00:15:26.740
+center which it was originally.
+
+00:15:26.740 --> 00:15:28.816
+Now for horizontal alignment we can add
+
+00:15:28.816 --> 00:15:31.940
+the following. Okay. To
+
+00:15:31.940 --> 00:15:34.176
+align right we will pass in a
+
+00:15:34.176 --> 00:15:40.540
+flag of align right.
+
+00:15:40.540 --> 00:15:43.980
+horizontally align
+
+00:15:43.980 --> 00:15:46.176
+right. The text is now all the
+
+00:15:46.176 --> 00:15:49.336
+way to the
+
+00:15:49.336 --> 00:15:52.380
+right for the center.
+
+00:15:52.380 --> 00:15:55.580
+Align H. H for
+
+00:15:55.580 --> 00:15:59.260
+horizontal.
+
+00:15:59.260 --> 00:16:02.100
+Center. The text is now horizontally aligned
+
+00:16:02.100 --> 00:16:05.496
+in the
+
+00:16:05.496 --> 00:16:11.336
+center. for the
+
+00:16:11.336 --> 00:16:17.580
+left. Align
+
+00:16:17.580 --> 00:16:19.860
+left. The text will be aligned to
+
+00:16:19.860 --> 00:16:23.300
+the left. We could combine both horizontal
+
+00:16:23.300 --> 00:16:26.816
+and vertical positioning.
+
+00:16:26.816 --> 00:16:29.860
+Here's how. Take our label,
+
+00:16:29.860 --> 00:16:33.940
+call the set alignment method.
+
+00:16:33.940 --> 00:16:36.816
+We will align horizontally in the center.
+
+00:16:36.816 --> 00:16:39.860
+Follow this with the or bitwise operator
+
+00:16:39.860 --> 00:16:42.176
+which is a vertical bar. This allows
+
+00:16:42.176 --> 00:16:44.656
+us to combine flags. We will align
+
+00:16:44.656 --> 00:16:47.780
+horizontally in the center. Then vertically let's
+
+00:16:47.780 --> 00:16:51.060
+align to the top.
+
+00:16:51.060 --> 00:16:54.260
+So our text should be aligned horizontally.
+
+00:16:54.260 --> 00:16:56.496
+We're aligned in the center. And vertically
+
+00:16:56.496 --> 00:16:59.780
+we're aligned to the top.
+
+00:16:59.780 --> 00:17:04.300
+align bottom
+
+00:17:04.300 --> 00:17:07.300
+vertically. Horizontally, we are in the center.
+
+00:17:07.300 --> 00:17:10.176
+Vertically, we're aligned on the bottom. Then
+
+00:17:10.176 --> 00:17:18.460
+for the very center of our
+
+00:17:18.460 --> 00:17:21.656
+label, align horizontal
+
+00:17:21.656 --> 00:17:26.060
+center and align vertical
+
+00:17:26.060 --> 00:17:30.540
+center.
+
+00:17:30.540 --> 00:17:32.656
+Our text will now be in the
+
+00:17:32.656 --> 00:17:35.620
+very middle of our label, both horizontally
+
+00:17:35.620 --> 00:17:38.580
+and vertically. Now, there is a shortcut
+
+00:17:38.580 --> 00:17:40.420
+for the very center. We don't need
+
+00:17:40.420 --> 00:17:43.860
+both of these flags.
+
+00:17:43.860 --> 00:17:48.380
+The shortcut is the following. Set
+
+00:17:48.380 --> 00:17:52.100
+alignment align center.
+
+00:17:52.100 --> 00:17:54.496
+that will align the text both horizontally
+
+00:17:54.496 --> 00:17:58.140
+and vertically. So that is center and
+
+00:17:58.140 --> 00:18:00.420
+center. All right everybody, so that is
+
+00:18:00.420 --> 00:18:04.336
+an introduction to labels in PIQT5.
+
+00:18:04.336 --> 00:18:06.336
+What is going on everybody? In today's
+
+00:18:06.336 --> 00:18:07.380
+video, I'm going to show you how
+
+00:18:07.380 --> 00:18:10.336
+we can add images to PIQT5. You
+
+00:18:10.336 --> 00:18:12.260
+will need an image to work with
+
+00:18:12.260 --> 00:18:14.020
+me. I'll be using my profile picture
+
+00:18:14.020 --> 00:18:15.780
+for my YouTube channel. Feel free to
+
+00:18:15.780 --> 00:18:16.900
+take a moment to find a picture
+
+00:18:16.900 --> 00:18:19.140
+of your own, maybe a profile picture
+
+00:18:19.140 --> 00:18:21.420
+of yourself. We will need the following
+
+00:18:21.420 --> 00:18:24.740
+imports. Q label.
+
+00:18:24.740 --> 00:18:26.900
+The most common and straightforward approach to
+
+00:18:26.900 --> 00:18:28.816
+displaying an image is to add an
+
+00:18:28.816 --> 00:18:30.656
+image to a label in order to
+
+00:18:30.656 --> 00:18:32.900
+display it. Then we will need this
+
+00:18:32.900 --> 00:18:36.816
+other import from piqt5.
+
+00:18:36.816 --> 00:18:39.900
+That's the package. Then the module of
+
+00:18:39.900 --> 00:18:43.140
+qt gui import the
+
+00:18:43.140 --> 00:18:46.900
+class of qpix map.
+
+00:18:46.900 --> 00:18:49.300
+The class of qpix map it's used
+
+00:18:49.300 --> 00:18:52.020
+for handling images and provides functionality for
+
+00:18:52.020 --> 00:18:55.060
+loading, manipulating and displaying images. We will
+
+00:18:55.060 --> 00:18:58.260
+load our image to a qixmap object.
+
+00:18:58.260 --> 00:19:00.580
+Then add this qpix mapap object to
+
+00:19:00.580 --> 00:19:02.900
+a label in order to display it
+
+00:19:02.900 --> 00:19:05.860
+within our constructor of our main window.
+
+00:19:05.860 --> 00:19:09.700
+We will create a label. Label equals
+
+00:19:09.700 --> 00:19:12.900
+call the Q label constructor. Then pass
+
+00:19:12.900 --> 00:19:16.020
+in self. self refers to the window
+
+00:19:16.020 --> 00:19:18.336
+object. Our window will be the parent
+
+00:19:18.336 --> 00:19:20.656
+widget. Our label widget is one of
+
+00:19:20.656 --> 00:19:22.980
+its children. Once we have our label,
+
+00:19:22.980 --> 00:19:25.620
+we'll set the geometry of the label.
+
+00:19:25.620 --> 00:19:28.980
+Label set geometry method.
+
+00:19:28.980 --> 00:19:30.496
+We have to pass in x and
+
+00:19:30.496 --> 00:19:33.140
+y coordinates as well as a width
+
+00:19:33.140 --> 00:19:35.940
+and height of the label. For the
+
+00:19:35.940 --> 00:19:39.060
+coordinates, let's say zero for each. The
+
+00:19:39.060 --> 00:19:40.740
+label will appear in the top left
+
+00:19:40.740 --> 00:19:44.020
+corner. For the width, 250 is good.
+
+00:19:44.020 --> 00:19:47.380
+and the height 250 as well.
+
+00:19:47.380 --> 00:19:49.700
+Here's my window. The label is going
+
+00:19:49.700 --> 00:19:51.220
+to appear in the top left corner.
+
+00:19:51.220 --> 00:19:54.020
+However, there's nothing added to the label.
+
+00:19:54.020 --> 00:19:55.940
+That's where the widget of qpix map
+
+00:19:55.940 --> 00:19:59.220
+comes in. We will create a pix
+
+00:19:59.220 --> 00:20:03.060
+map object equals call the constructor
+
+00:20:03.060 --> 00:20:05.700
+of q pix mapap. We have to
+
+00:20:05.700 --> 00:20:07.780
+pass in a string that represents a
+
+00:20:07.780 --> 00:20:09.940
+relative file path or an absolute file
+
+00:20:09.940 --> 00:20:12.656
+path to our image. My image is
+
+00:20:12.656 --> 00:20:14.656
+right next to my main Python file.
+
+00:20:14.656 --> 00:20:16.740
+I just need the file name. The
+
+00:20:16.740 --> 00:20:20.100
+name of my image is profile_pic
+
+00:20:20.100 --> 00:20:23.140
+and this is a JPEG. When I
+
+00:20:23.140 --> 00:20:26.020
+run this, we don't see our image.
+
+00:20:26.020 --> 00:20:27.940
+We have to add the pixmap object
+
+00:20:27.940 --> 00:20:29.780
+to the label. We have to set
+
+00:20:29.780 --> 00:20:33.700
+it. Here's how. Take our label,
+
+00:20:33.700 --> 00:20:37.060
+use the set pixmap method,
+
+00:20:37.060 --> 00:20:40.420
+and pass in our pix map object.
+
+00:20:40.420 --> 00:20:42.580
+And now we can see the image.
+
+00:20:42.580 --> 00:20:45.140
+However, the image doesn't scale according to
+
+00:20:45.140 --> 00:20:47.780
+the size of the label. To enable
+
+00:20:47.780 --> 00:20:49.816
+that, we have to call the following
+
+00:20:49.816 --> 00:20:52.940
+method. Take our label, call the
+
+00:20:52.940 --> 00:20:56.020
+set scaled contents
+
+00:20:56.020 --> 00:20:59.060
+method, then pass in true.
+
+00:20:59.060 --> 00:21:01.060
+Our image will now scale to the
+
+00:21:01.060 --> 00:21:04.176
+size of the label. If we were
+
+00:21:04.176 --> 00:21:05.700
+to change the size of the label,
+
+00:21:05.700 --> 00:21:09.020
+let's say it's 100
+
+00:21:09.020 --> 00:21:12.496
+pixels, it will scale down even further.
+
+00:21:12.496 --> 00:21:15.816
+Or I could even increase it to
+
+00:21:15.816 --> 00:21:18.176
+500. So now the image takes up
+
+00:21:18.176 --> 00:21:20.140
+the entire width and height of the
+
+00:21:20.140 --> 00:21:25.260
+window. Let's set that back to
+
+00:21:25.260 --> 00:21:27.380
+250. There's a few tricks that we
+
+00:21:27.380 --> 00:21:29.780
+can do with positioning of the image.
+
+00:21:29.780 --> 00:21:31.940
+We've set our label with an image.
+
+00:21:31.940 --> 00:21:33.460
+We can move the label within the
+
+00:21:33.460 --> 00:21:36.020
+confines of the window. Currently, it's set
+
+00:21:36.020 --> 00:21:38.260
+in the top left corner, but here's
+
+00:21:38.260 --> 00:21:39.220
+a few tricks that we can do
+
+00:21:39.220 --> 00:21:42.260
+with positioning. With our label,
+
+00:21:42.260 --> 00:21:46.140
+we will set the geometry
+
+00:21:46.140 --> 00:21:48.656
+again. So, the top left corner is
+
+00:21:48.656 --> 00:21:51.860
+0 0 for the coordinates.
+
+00:21:51.860 --> 00:21:53.940
+We could pass in 250 and 250
+
+00:21:53.940 --> 00:21:56.100
+again for the width and the height.
+
+00:21:56.100 --> 00:21:57.740
+But if we were to change that
+
+00:21:57.740 --> 00:22:01.460
+here when we initially create this label,
+
+00:22:01.460 --> 00:22:03.060
+we would have to manually change that
+
+00:22:03.060 --> 00:22:05.220
+here as well. I think it would
+
+00:22:05.220 --> 00:22:06.260
+be better if we were to get
+
+00:22:06.260 --> 00:22:07.620
+the current width and height of the
+
+00:22:07.620 --> 00:22:10.420
+label. Take our label, call the width
+
+00:22:10.420 --> 00:22:12.656
+method to get the width. Same thing
+
+00:22:12.656 --> 00:22:15.700
+applies with the height. Label
+
+00:22:15.700 --> 00:22:18.816
+height method. And that
+
+00:22:18.816 --> 00:22:21.620
+should work fine. Let's say we would
+
+00:22:21.620 --> 00:22:23.300
+like to take our image and move
+
+00:22:23.300 --> 00:22:24.336
+it to the right side of our
+
+00:22:24.336 --> 00:22:27.380
+window. Here's how. With
+
+00:22:27.380 --> 00:22:31.220
+the x-coordinate, we're going to access self.
+
+00:22:31.220 --> 00:22:35.260
+That means our window called the width
+
+00:22:35.260 --> 00:22:38.176
+method. Here's what we have currently. We
+
+00:22:38.176 --> 00:22:41.140
+can't see the label. It was placed
+
+00:22:41.140 --> 00:22:44.656
+outside of the confines of the window.
+
+00:22:44.656 --> 00:22:49.656
+Let's subtract our label's width.
+
+00:22:49.656 --> 00:22:51.860
+Label.width. I'll put each of these arguments
+
+00:22:51.860 --> 00:22:53.220
+on a new line just to help
+
+00:22:53.220 --> 00:22:57.140
+with readability.
+
+00:22:57.140 --> 00:22:59.540
+So now our image is right justified
+
+00:22:59.540 --> 00:23:02.580
+within our window. For the bottom
+
+00:23:02.580 --> 00:23:06.220
+right corner, we will take the second
+
+00:23:06.220 --> 00:23:09.540
+argument access self.height.
+
+00:23:09.540 --> 00:23:11.220
+That's the height of the window that
+
+00:23:11.220 --> 00:23:16.940
+we're instantiating minus our labels
+
+00:23:16.940 --> 00:23:19.140
+height. And now our image is in
+
+00:23:19.140 --> 00:23:22.176
+the bottom right corner. For the
+
+00:23:22.176 --> 00:23:24.100
+bottom left corner, we will set X
+
+00:23:24.100 --> 00:23:27.100
+to be
+
+00:23:27.100 --> 00:23:30.336
+zero. Now, here's the tricky part.
+
+00:23:30.336 --> 00:23:31.860
+To have our image placed in the
+
+00:23:31.860 --> 00:23:34.496
+center of our window, we will take
+
+00:23:34.496 --> 00:23:37.060
+the width of the window minus the
+
+00:23:37.060 --> 00:23:39.940
+width of the label divided by two.
+
+00:23:39.940 --> 00:23:42.496
+For integer division, we'll be using double
+
+00:23:42.496 --> 00:23:45.220
+forward slashes. We need our pixels to
+
+00:23:45.220 --> 00:23:47.140
+be whole integers, so we're going to
+
+00:23:47.140 --> 00:23:49.220
+be using integer division and not standard
+
+00:23:49.220 --> 00:23:52.100
+division. We will round to the nearest
+
+00:23:52.100 --> 00:23:54.656
+whole pixel. Then we will do this
+
+00:23:54.656 --> 00:23:58.220
+with the height as
+
+00:23:58.220 --> 00:24:00.816
+well. And now our image should be
+
+00:24:00.816 --> 00:24:04.100
+in the middle of our window.
+
+00:24:04.100 --> 00:24:05.460
+All right everybody. And that is how
+
+00:24:05.460 --> 00:24:08.540
+to add an image to your PIQT5
+
+00:24:08.540 --> 00:24:11.300
+application. Well, hello again friends. Today I
+
+00:24:11.300 --> 00:24:14.176
+got to explain layouts in PIQT5. We'll
+
+00:24:14.176 --> 00:24:17.300
+discuss vertical, horizontal, and grid layouts.
+
+00:24:17.300 --> 00:24:19.380
+But we'll need the following imports. We
+
+00:24:19.380 --> 00:24:22.540
+will be importing Q
+
+00:24:22.540 --> 00:24:26.176
+label Q widget.
+
+00:24:26.176 --> 00:24:27.540
+I'm going to put these imports on
+
+00:24:27.540 --> 00:24:28.900
+a new line just because we have
+
+00:24:28.900 --> 00:24:32.100
+a lot. Q V
+
+00:24:32.100 --> 00:24:36.140
+for vertical box
+
+00:24:36.140 --> 00:24:38.780
+layout. And I'm just going to copy
+
+00:24:38.780 --> 00:24:42.100
+this. Q H for horizontal
+
+00:24:42.100 --> 00:24:45.176
+box layout and
+
+00:24:45.176 --> 00:24:48.260
+Q grid layout.
+
+00:24:48.260 --> 00:24:49.380
+Let's be sure that we have all
+
+00:24:49.380 --> 00:24:52.496
+these imports. These classes deal
+
+00:24:52.496 --> 00:24:55.620
+with layout managers. They aren't widgets. We'll
+
+00:24:55.620 --> 00:24:57.060
+be writing a majority of the code
+
+00:24:57.060 --> 00:24:59.460
+within our main window class. However, it
+
+00:24:59.460 --> 00:25:02.100
+can get disorganized really quick. What will
+
+00:25:02.100 --> 00:25:03.780
+help keep things organized is if we
+
+00:25:03.780 --> 00:25:06.100
+declare a separate function within the main
+
+00:25:06.100 --> 00:25:09.140
+window class. This is a common practice
+
+00:25:09.140 --> 00:25:11.540
+that you'll see within PIQT5. There will
+
+00:25:11.540 --> 00:25:14.580
+be a function for init for initialize
+
+00:25:14.580 --> 00:25:17.700
+UI for user interface. no other
+
+00:25:17.700 --> 00:25:20.260
+arguments besides self. And for now, I'll
+
+00:25:20.260 --> 00:25:23.380
+write pass. When we construct a window
+
+00:25:23.380 --> 00:25:27.060
+object, we will call self dot
+
+00:25:27.060 --> 00:25:30.780
+init UI to initialize the user
+
+00:25:30.780 --> 00:25:33.140
+interface. So, anything that deals with the
+
+00:25:33.140 --> 00:25:35.300
+user interface, we're going to be writing
+
+00:25:35.300 --> 00:25:37.140
+within this function to help keep our
+
+00:25:37.140 --> 00:25:40.100
+code clean and organized. Normally, we can't
+
+00:25:40.100 --> 00:25:41.860
+add a layout manager to a main
+
+00:25:41.860 --> 00:25:45.060
+window object. Main window widgets have a
+
+00:25:45.060 --> 00:25:48.176
+specific design and layout structure that's normally
+
+00:25:48.176 --> 00:25:51.140
+incompatible with layout managers. What we would
+
+00:25:51.140 --> 00:25:53.260
+need to do is create a generic
+
+00:25:53.260 --> 00:25:55.940
+widget, add a layout manager to that
+
+00:25:55.940 --> 00:25:58.176
+widget, then add that widget to the
+
+00:25:58.176 --> 00:26:00.020
+main window in order to display the
+
+00:26:00.020 --> 00:26:02.740
+layout. Within our method to initialize our
+
+00:26:02.740 --> 00:26:05.220
+user interface, we are going to create
+
+00:26:05.220 --> 00:26:08.300
+what is called a central
+
+00:26:08.300 --> 00:26:12.900
+widget called the constructor for Q widget.
+
+00:26:12.900 --> 00:26:15.780
+This is a generic widget. Then we
+
+00:26:15.780 --> 00:26:19.100
+will take self. Self is our
+
+00:26:19.100 --> 00:26:22.780
+window. Call the set
+
+00:26:22.780 --> 00:26:26.020
+central widget method. Then
+
+00:26:26.020 --> 00:26:29.060
+pass in our central widget.
+
+00:26:29.060 --> 00:26:31.620
+When working with layout managers, we will
+
+00:26:31.620 --> 00:26:33.700
+add that layout manager to the central
+
+00:26:33.700 --> 00:26:36.656
+widget. The central widget is then added
+
+00:26:36.656 --> 00:26:39.860
+to the main window. So
+
+00:26:39.860 --> 00:26:42.260
+currently this is what we're working with.
+
+00:26:42.260 --> 00:26:44.420
+We will need some widgets to organize
+
+00:26:44.420 --> 00:26:47.460
+because right now it's empty. Let's
+
+00:26:47.460 --> 00:26:50.816
+create a few labels. Let's say label
+
+00:26:50.816 --> 00:26:54.740
+1 equals Q label.
+
+00:26:54.740 --> 00:26:57.620
+I'll pass in some text. Number one.
+
+00:26:57.620 --> 00:27:00.656
+Okay. Let's create four additional labels 1
+
+00:27:00.656 --> 00:27:03.220
+through 5. I'll just do some copying
+
+00:27:03.220 --> 00:27:09.620
+and pasting.
+
+00:27:09.620 --> 00:27:12.900
+All of our labels are overlapping.
+
+00:27:12.900 --> 00:27:15.780
+Let's add some colors. Let's take label
+
+00:27:15.780 --> 00:27:20.380
+one, use the set stylesheet
+
+00:27:20.380 --> 00:27:23.460
+method, then pass in a background color
+
+00:27:23.460 --> 00:27:26.816
+as a CSS property. Background
+
+00:27:26.816 --> 00:27:30.300
+dash color will be
+
+00:27:30.300 --> 00:27:33.940
+red. Let's copy this line of code.
+
+00:27:33.940 --> 00:27:37.220
+paste it four additional times. For labels
+
+00:27:37.220 --> 00:27:40.300
+1 through
+
+00:27:40.300 --> 00:27:42.860
+5, we'll have a label that is
+
+00:27:42.860 --> 00:27:48.060
+yellow, another that is green,
+
+00:27:48.060 --> 00:27:52.620
+blue, then
+
+00:27:52.620 --> 00:27:55.460
+purple. Here are the labels. They're all
+
+00:27:55.460 --> 00:27:57.620
+overlapping one another. That's why we can
+
+00:27:57.620 --> 00:28:00.420
+only see five. This is where a
+
+00:28:00.420 --> 00:28:03.220
+layout manager comes in. We'll start with
+
+00:28:03.220 --> 00:28:05.700
+the vertical layout. We will create a
+
+00:28:05.700 --> 00:28:09.496
+vertical layout manager which we will name
+
+00:28:09.496 --> 00:28:12.496
+vbox vbox equals
+
+00:28:12.496 --> 00:28:15.496
+call the constructor for
+
+00:28:15.496 --> 00:28:18.580
+QV box layout.
+
+00:28:18.580 --> 00:28:21.620
+We are calling the constructor. We will
+
+00:28:21.620 --> 00:28:24.940
+take our layout manager, call the
+
+00:28:24.940 --> 00:28:27.940
+add widget method, then pass
+
+00:28:27.940 --> 00:28:30.980
+in a widget such as label one
+
+00:28:30.980 --> 00:28:34.020
+near the top here. We'll do this
+
+00:28:34.020 --> 00:28:36.020
+with the other labels. We'll do some
+
+00:28:36.020 --> 00:28:39.460
+copying and pasting. Add label 2,
+
+00:28:39.460 --> 00:28:43.060
+3, 4, and five.
+
+00:28:43.060 --> 00:28:47.540
+There's one last step.
+
+00:28:47.540 --> 00:28:50.260
+We will take our central widget which
+
+00:28:50.260 --> 00:28:51.540
+we have declared at the top of
+
+00:28:51.540 --> 00:28:55.620
+this function. Call the set
+
+00:28:55.620 --> 00:28:58.656
+layout method. We are setting the
+
+00:28:58.656 --> 00:29:01.780
+layout of our central widget with the
+
+00:29:01.780 --> 00:29:05.220
+layout manager of Vbox vertical box.
+
+00:29:05.220 --> 00:29:07.860
+Here's the new layout. All of our
+
+00:29:07.860 --> 00:29:10.860
+labels, all of our widgets are arranged
+
+00:29:10.860 --> 00:29:14.020
+vertically. For horizontal, we will use
+
+00:29:14.020 --> 00:29:17.780
+QH box layout. For horizontal,
+
+00:29:17.780 --> 00:29:23.260
+replace any instance of Vbox with
+
+00:29:23.260 --> 00:29:26.020
+Hbox. For the set layout method, pass
+
+00:29:26.020 --> 00:29:29.060
+in Hbox. This
+
+00:29:29.060 --> 00:29:32.176
+allows for a horizontal layout. Then
+
+00:29:32.176 --> 00:29:35.816
+we have grid. Q grid
+
+00:29:35.816 --> 00:29:43.420
+layout. Replace Hbox with
+
+00:29:43.420 --> 00:29:45.300
+grid. So what we have to do
+
+00:29:45.300 --> 00:29:48.260
+with grids after adding a widget we
+
+00:29:48.260 --> 00:29:50.176
+have to specify a row and column
+
+00:29:50.176 --> 00:29:53.060
+with separate arguments. The row and column
+
+00:29:53.060 --> 00:29:55.780
+both begin with zero. So row one
+
+00:29:55.780 --> 00:29:58.780
+column 1 would be row 0 column
+
+00:29:58.780 --> 00:30:01.780
+0. For label two let's
+
+00:30:01.780 --> 00:30:05.220
+say row 0 column 1.
+
+00:30:05.220 --> 00:30:08.580
+Label three will be row 1 column
+
+00:30:08.580 --> 00:30:11.940
+0. Four will be
+
+00:30:11.940 --> 00:30:15.540
+row one, column 1. Then five,
+
+00:30:15.540 --> 00:30:18.260
+row one, column 2. So here's the
+
+00:30:18.260 --> 00:30:21.460
+current layout. We have labels
+
+00:30:21.460 --> 00:30:24.176
+1 and two, both within row zero.
+
+00:30:24.176 --> 00:30:26.020
+Labels 3, 4, and 5 are both
+
+00:30:26.020 --> 00:30:28.816
+within the second row. Let's say label
+
+00:30:28.816 --> 00:30:32.100
+5 is row 2, column 2.
+
+00:30:32.100 --> 00:30:34.740
+That would result with something like this.
+
+00:30:34.740 --> 00:30:37.220
+We have label five, which is purple,
+
+00:30:37.220 --> 00:30:40.260
+in row two, column 2. So it
+
+00:30:40.260 --> 00:30:41.460
+depends on how you want to arrange
+
+00:30:41.460 --> 00:30:43.620
+your widgets. All right everybody. So that
+
+00:30:43.620 --> 00:30:47.496
+is an introduction to layout managers in
+
+00:30:47.496 --> 00:30:49.460
+PIQT5. Today I'm going to show you
+
+00:30:49.460 --> 00:30:51.380
+how we can create push button widgets
+
+00:30:51.380 --> 00:30:53.860
+in PIQT5. To begin we will need
+
+00:30:53.860 --> 00:30:57.580
+the following imports. Q push
+
+00:30:57.580 --> 00:31:00.496
+button as well as Q label for
+
+00:31:00.496 --> 00:31:03.620
+this demonstration. During the previous topic
+
+00:31:03.620 --> 00:31:06.420
+on layout managers, within our constructor for
+
+00:31:06.420 --> 00:31:08.656
+our main window, we defined a method
+
+00:31:08.656 --> 00:31:12.100
+of initialize UI for user interface.
+
+00:31:12.100 --> 00:31:13.540
+Let's be sure that we're calling that
+
+00:31:13.540 --> 00:31:16.100
+method within our constructor. Within this method
+
+00:31:16.100 --> 00:31:17.860
+is where we'll be handling managing the
+
+00:31:17.860 --> 00:31:20.336
+user interface. To create a button, we
+
+00:31:20.336 --> 00:31:23.220
+will call the push button constructor. Normally,
+
+00:31:23.220 --> 00:31:24.980
+when creating widgets, we would want to
+
+00:31:24.980 --> 00:31:27.620
+prefix that widget with self, then follow
+
+00:31:27.620 --> 00:31:29.700
+the name of the widget, for example,
+
+00:31:29.700 --> 00:31:32.656
+button. However, I'm going to demonstrate what
+
+00:31:32.656 --> 00:31:34.816
+happens when we don't do that because
+
+00:31:34.816 --> 00:31:38.020
+without self, we're declaring a local variable.
+
+00:31:38.020 --> 00:31:39.060
+We'll get back to that in just
+
+00:31:39.060 --> 00:31:41.460
+a moment. Let's create a local button
+
+00:31:41.460 --> 00:31:45.260
+object by calling the Q push button
+
+00:31:45.260 --> 00:31:47.860
+constructor. We can pass in some text
+
+00:31:47.860 --> 00:31:50.900
+such as click me.
+
+00:31:50.900 --> 00:31:52.740
+We will add this to our window
+
+00:31:52.740 --> 00:31:56.420
+self. Self refers to our window object.
+
+00:31:56.420 --> 00:31:58.620
+Let's set the geometry of the button.
+
+00:31:58.620 --> 00:32:01.900
+button set
+
+00:32:01.900 --> 00:32:04.336
+geometry. We could use a layout manager,
+
+00:32:04.336 --> 00:32:05.460
+but I do want to keep this
+
+00:32:05.460 --> 00:32:07.940
+lesson as simple as possible. So, let's
+
+00:32:07.940 --> 00:32:11.220
+pick some coordinates. I've picked the following.
+
+00:32:11.220 --> 00:32:13.140
+For the X and Y coordinates, 150
+
+00:32:13.140 --> 00:32:16.020
+and 200. For the width, 200, and
+
+00:32:16.020 --> 00:32:19.780
+the height, 100. Here's our button. Currently,
+
+00:32:19.780 --> 00:32:21.540
+the font is a little small, so
+
+00:32:21.540 --> 00:32:24.900
+I'm going to set the stylesheet.
+
+00:32:24.900 --> 00:32:29.140
+Set style sheet.
+
+00:32:29.140 --> 00:32:31.220
+I'll just increase the font size. We
+
+00:32:31.220 --> 00:32:33.300
+could use Q font, but that might
+
+00:32:33.300 --> 00:32:36.420
+be overkill for this demonstration. Let's just
+
+00:32:36.420 --> 00:32:39.816
+say the font size will be 30
+
+00:32:39.816 --> 00:32:42.816
+pixels. Now we can read it.
+
+00:32:42.816 --> 00:32:45.060
+So we have our button. We're going
+
+00:32:45.060 --> 00:32:46.900
+to be connecting our button to a
+
+00:32:46.900 --> 00:32:48.816
+function, but we need to define that
+
+00:32:48.816 --> 00:32:50.816
+function. We'll do so within our main
+
+00:32:50.816 --> 00:32:53.860
+window class. So we will define
+
+00:32:53.860 --> 00:32:57.540
+a function of on click.
+
+00:32:57.540 --> 00:33:00.496
+There are no parameters besides self. When
+
+00:33:00.496 --> 00:33:02.176
+we click on the button, what would
+
+00:33:02.176 --> 00:33:05.060
+we like to do? Let's print a
+
+00:33:05.060 --> 00:33:08.656
+test message. Let's say button
+
+00:33:08.656 --> 00:33:12.540
+clicked. And that's
+
+00:33:12.540 --> 00:33:15.656
+it. When we click this button, nothing
+
+00:33:15.656 --> 00:33:17.940
+happens. We have to set up a
+
+00:33:17.940 --> 00:33:20.580
+signal and slot for the button. Here's
+
+00:33:20.580 --> 00:33:24.420
+how. We will take our button
+
+00:33:24.420 --> 00:33:27.620
+dot list a signal. A signal is
+
+00:33:27.620 --> 00:33:30.580
+emitted when a widget is interacted with.
+
+00:33:30.580 --> 00:33:32.020
+We have to list the type of
+
+00:33:32.020 --> 00:33:34.656
+signal. So the signal we're looking for
+
+00:33:34.656 --> 00:33:37.780
+is clicked. When we click this
+
+00:33:37.780 --> 00:33:40.860
+button, we will perform a slot an
+
+00:33:40.860 --> 00:33:43.300
+action. We will take the signal of
+
+00:33:43.300 --> 00:33:46.420
+clicked connect it to a slot. Connect
+
+00:33:46.420 --> 00:33:49.700
+is a method. The slot will be
+
+00:33:49.700 --> 00:33:52.496
+self dot the name of the method
+
+00:33:52.496 --> 00:33:55.620
+on click. When
+
+00:33:55.620 --> 00:33:58.020
+we press this button, we perform this
+
+00:33:58.020 --> 00:34:01.336
+slot this method of on
+
+00:34:01.336 --> 00:34:04.420
+click. Each time I press the button,
+
+00:34:04.420 --> 00:34:07.460
+we perform that action. Not only
+
+00:34:07.460 --> 00:34:08.980
+should we print a message for this
+
+00:34:08.980 --> 00:34:12.540
+demonstration, let's set the text of the
+
+00:34:12.540 --> 00:34:15.860
+button. So, we have button
+
+00:34:15.860 --> 00:34:19.140
+set text. Let's change the
+
+00:34:19.140 --> 00:34:22.300
+text to
+
+00:34:22.300 --> 00:34:25.140
+clicked. So, this actually isn't going to
+
+00:34:25.140 --> 00:34:28.176
+work because we're not prefixing self. Let
+
+00:34:28.176 --> 00:34:32.020
+me demonstrate what happens.
+
+00:34:32.020 --> 00:34:34.336
+We print button clicked. But then we
+
+00:34:34.336 --> 00:34:36.100
+have a problem. We have an exit
+
+00:34:36.100 --> 00:34:39.220
+code. Our program was interrupted.
+
+00:34:39.220 --> 00:34:42.260
+Button is considered local to our initializer
+
+00:34:42.260 --> 00:34:45.140
+method. Our on click function doesn't recognize
+
+00:34:45.140 --> 00:34:47.380
+what our button is. That's why we're
+
+00:34:47.380 --> 00:34:50.020
+going to prefix our button with self.
+
+00:34:50.020 --> 00:34:51.460
+So it belongs to the class of
+
+00:34:51.460 --> 00:34:54.176
+main window and not this method. Any
+
+00:34:54.176 --> 00:34:56.420
+instance of button we're going to prefix
+
+00:34:56.420 --> 00:34:59.656
+with
+
+00:34:59.656 --> 00:35:02.816
+self. And now this should work. The
+
+00:35:02.816 --> 00:35:04.020
+text on my button is going to
+
+00:35:04.020 --> 00:35:09.780
+change when I click it. Clicked.
+
+00:35:09.780 --> 00:35:11.540
+You don't have to do this, but
+
+00:35:11.540 --> 00:35:14.176
+with my personal coding style, whenever I
+
+00:35:14.176 --> 00:35:15.940
+create a variable or an object within
+
+00:35:15.940 --> 00:35:17.700
+a class, I like to do so
+
+00:35:17.700 --> 00:35:20.336
+within the constructor. Even PyCharm is giving
+
+00:35:20.336 --> 00:35:23.860
+me a warning.
+
+00:35:23.860 --> 00:35:26.020
+When we declare this button, I'm going
+
+00:35:26.020 --> 00:35:29.540
+to move it to the constructor.
+
+00:35:29.540 --> 00:35:32.940
+And let me just rearrange
+
+00:35:32.940 --> 00:35:35.940
+everything. self dotbutton equals
+
+00:35:35.940 --> 00:35:38.816
+a Q push button widget within my
+
+00:35:38.816 --> 00:35:41.060
+initializer method. That's when I like to
+
+00:35:41.060 --> 00:35:44.020
+rearrange everything and style it. We can
+
+00:35:44.020 --> 00:35:45.980
+also disable buttons when we click on
+
+00:35:45.980 --> 00:35:50.140
+them. To do that, we will take
+
+00:35:50.140 --> 00:35:53.620
+self.button, call the set disabled
+
+00:35:53.620 --> 00:35:56.740
+method, then pass in true.
+
+00:35:56.740 --> 00:35:58.980
+When I click the button, it will
+
+00:35:58.980 --> 00:36:00.980
+be disabled. I can no longer click
+
+00:36:00.980 --> 00:36:04.020
+on it. For the last
+
+00:36:04.020 --> 00:36:06.020
+part of this demonstration, when we click
+
+00:36:06.020 --> 00:36:08.740
+on our button, let's change the text
+
+00:36:08.740 --> 00:36:12.176
+of a label. Let's declare
+
+00:36:12.176 --> 00:36:15.700
+self label within our constructor equals
+
+00:36:15.700 --> 00:36:18.740
+a Q label. The text
+
+00:36:18.740 --> 00:36:21.780
+of the label will be hello. We
+
+00:36:21.780 --> 00:36:24.260
+will add this label to self the
+
+00:36:24.260 --> 00:36:26.176
+window. When we set up the user
+
+00:36:26.176 --> 00:36:29.420
+interface, let's set the geometry of the
+
+00:36:29.420 --> 00:36:33.020
+label self.l lab
+
+00:36:33.020 --> 00:36:36.100
+set geometry. We could
+
+00:36:36.100 --> 00:36:37.780
+use a layout manager, but just to
+
+00:36:37.780 --> 00:36:39.460
+keep things simple, I'm going to set
+
+00:36:39.460 --> 00:36:42.496
+some coordinates. 150 for X,
+
+00:36:42.496 --> 00:36:44.900
+300 for Y. The width will be
+
+00:36:44.900 --> 00:36:48.496
+200, and the height 100.
+
+00:36:48.496 --> 00:36:53.020
+Let's change the font size.
+
+00:36:53.020 --> 00:36:56.780
+self.label set style
+
+00:36:56.780 --> 00:36:59.060
+sheet. I will set the font size
+
+00:36:59.060 --> 00:37:03.620
+to be 30.
+
+00:37:03.620 --> 00:37:07.460
+Maybe 50 better.
+
+00:37:07.460 --> 00:37:10.816
+All right. Within our on click function,
+
+00:37:10.816 --> 00:37:14.140
+let's instead take
+
+00:37:14.140 --> 00:37:17.460
+self.label set text method.
+
+00:37:17.460 --> 00:37:19.496
+Then pass in some new text to
+
+00:37:19.496 --> 00:37:22.496
+display. We're saying hello.
+
+00:37:22.496 --> 00:37:24.260
+But when we click the button, let's
+
+00:37:24.260 --> 00:37:27.620
+say goodbye. So
+
+00:37:27.620 --> 00:37:29.860
+now when I click the button we
+
+00:37:29.860 --> 00:37:31.700
+will change the text on a separate
+
+00:37:31.700 --> 00:37:34.940
+widget my label which now says
+
+00:37:34.940 --> 00:37:38.020
+goodbye. So with buttons you need a
+
+00:37:38.020 --> 00:37:40.980
+signal that's connected to a slot. The
+
+00:37:40.980 --> 00:37:43.300
+signal is an event. The slot is
+
+00:37:43.300 --> 00:37:44.980
+an action that this widget is going
+
+00:37:44.980 --> 00:37:48.020
+to take when this signal occurs.
+
+00:37:48.020 --> 00:37:50.020
+And well everybody that is an introduction
+
+00:37:50.020 --> 00:37:53.220
+to push buttons in piqt5.
+
+00:37:53.220 --> 00:37:55.220
+Hey y so today I got to
+
+00:37:55.220 --> 00:37:58.336
+explain a checkboxes in piqt5.
+
+00:37:58.336 --> 00:38:00.260
+To work with checkboxes we will need
+
+00:38:00.260 --> 00:38:02.656
+the following import from the module of
+
+00:38:02.656 --> 00:38:06.020
+widgets from piqt5. import
+
+00:38:06.020 --> 00:38:09.540
+q checkbox
+
+00:38:09.540 --> 00:38:12.020
+to work with different states. We will
+
+00:38:12.020 --> 00:38:17.580
+also need the following import from
+
+00:38:17.580 --> 00:38:22.420
+piqt5qt core importqt.
+
+00:38:22.420 --> 00:38:25.380
+this module of QT core it contains
+
+00:38:25.380 --> 00:38:28.860
+non-geuey classes relevant to piqt5
+
+00:38:28.860 --> 00:38:30.900
+applications so be sure that you get
+
+00:38:30.900 --> 00:38:32.740
+this import as well to create a
+
+00:38:32.740 --> 00:38:35.300
+checkbox I will create this within the
+
+00:38:35.300 --> 00:38:38.020
+constructor of my main window we will
+
+00:38:38.020 --> 00:38:40.336
+create a checkbox with self the name
+
+00:38:40.336 --> 00:38:42.940
+of the checkbox which I will name
+
+00:38:42.940 --> 00:38:45.940
+checkbox equals call
+
+00:38:45.940 --> 00:38:49.300
+the constructor of the Q checkbox class
+
+00:38:49.300 --> 00:38:51.140
+the first argument is going to be
+
+00:38:51.140 --> 00:38:53.540
+the text of the checkbox. What do
+
+00:38:53.540 --> 00:38:56.176
+you want the checkbox to say? Let's
+
+00:38:56.176 --> 00:39:00.060
+ask, do you like
+
+00:39:00.060 --> 00:39:02.900
+food? The second argument is the parent
+
+00:39:02.900 --> 00:39:04.940
+widget where we will be adding this
+
+00:39:04.940 --> 00:39:08.100
+checkbox. Let's say self. Self will
+
+00:39:08.100 --> 00:39:10.420
+apply to this window. We could use
+
+00:39:10.420 --> 00:39:11.860
+a layout manager, but I want to
+
+00:39:11.860 --> 00:39:14.100
+keep this lesson as simple as possible.
+
+00:39:14.100 --> 00:39:16.176
+We're just going to focus on checkboxes
+
+00:39:16.176 --> 00:39:19.220
+and their functionality. So, we should have
+
+00:39:19.220 --> 00:39:22.020
+a checkbox. However, we can barely see
+
+00:39:22.020 --> 00:39:24.740
+it. The font is really small. I
+
+00:39:24.740 --> 00:39:27.496
+have a method to initialize the user
+
+00:39:27.496 --> 00:39:30.336
+interface. That's where we'll set the stylesheet
+
+00:39:30.336 --> 00:39:33.460
+and the geometry of our checkbox. Let's
+
+00:39:33.460 --> 00:39:36.420
+set the stylesheet. self dot the name
+
+00:39:36.420 --> 00:39:39.540
+of the checkbox. Checkbox
+
+00:39:39.540 --> 00:39:43.020
+dot set style sheet
+
+00:39:43.020 --> 00:39:45.380
+method. Then we can pass in some
+
+00:39:45.380 --> 00:39:48.780
+CSS like properties. Let's set the font
+
+00:39:48.780 --> 00:39:52.780
+size to be 30
+
+00:39:52.780 --> 00:39:56.060
+pixels. And I will pick a font
+
+00:39:56.060 --> 00:40:01.580
+family. Font family
+
+00:40:01.580 --> 00:40:04.260
+Ariel. Oh, and we should change the
+
+00:40:04.260 --> 00:40:07.580
+geometry of the label. It's getting cut
+
+00:40:07.580 --> 00:40:11.100
+off. self dot the name of the
+
+00:40:11.100 --> 00:40:14.580
+checkbox, which is checkbox.
+
+00:40:14.580 --> 00:40:17.700
+Let's set the geometry.
+
+00:40:17.700 --> 00:40:19.460
+Pass in some X and Y coordinates
+
+00:40:19.460 --> 00:40:21.940
+for the placement as well as a
+
+00:40:21.940 --> 00:40:24.420
+width and a height. I will pick
+
+00:40:24.420 --> 00:40:27.860
+500 and 100.
+
+00:40:27.860 --> 00:40:29.220
+Maybe I'll move it a little more
+
+00:40:29.220 --> 00:40:32.656
+to the right by 10 pixels.
+
+00:40:32.656 --> 00:40:35.620
+That's pretty good. Our checkbox has an
+
+00:40:35.620 --> 00:40:38.656
+initial state. It's normally unchecked.
+
+00:40:38.656 --> 00:40:41.220
+That's the default behavior, but we could
+
+00:40:41.220 --> 00:40:42.656
+set that to be checked with the
+
+00:40:42.656 --> 00:40:45.860
+following method when the window loads. Let's
+
+00:40:45.860 --> 00:40:49.620
+take our checkbox self.checkbox,
+
+00:40:49.620 --> 00:40:52.740
+call the set checked method,
+
+00:40:52.740 --> 00:40:55.620
+then pass in true. So then when
+
+00:40:55.620 --> 00:40:59.100
+the window loads, the checkbox is already
+
+00:40:59.100 --> 00:41:03.060
+checked. But let's keep that as false.
+
+00:41:03.060 --> 00:41:05.620
+Now this checkbox, it doesn't do anything
+
+00:41:05.620 --> 00:41:09.260
+when I check it. Let's add some
+
+00:41:09.260 --> 00:41:12.496
+functionality. We'll take our checkbox, connect
+
+00:41:12.496 --> 00:41:15.620
+a signal to a slot.
+
+00:41:15.620 --> 00:41:17.380
+The slot can be a function or
+
+00:41:17.380 --> 00:41:20.260
+a method. Let's define a method within
+
+00:41:20.260 --> 00:41:23.260
+our main window class. Let's name this
+
+00:41:23.260 --> 00:41:27.140
+method checkbox changed.
+
+00:41:27.140 --> 00:41:29.300
+We will call this method when the
+
+00:41:29.300 --> 00:41:32.100
+state of our checkbox changes. There is
+
+00:41:32.100 --> 00:41:35.700
+one parameter beside self a state.
+
+00:41:35.700 --> 00:41:37.620
+Now the state parameter is going to
+
+00:41:37.620 --> 00:41:39.700
+be provided to us when we interact
+
+00:41:39.700 --> 00:41:41.940
+with our checkbox. When we check the
+
+00:41:41.940 --> 00:41:44.940
+checkbox, let's print something like a test
+
+00:41:44.940 --> 00:41:48.380
+message. You like
+
+00:41:48.380 --> 00:41:51.460
+food. We have to connect a signal
+
+00:41:51.460 --> 00:41:54.260
+of state changed to a slot of
+
+00:41:54.260 --> 00:41:57.460
+checkbox changed. We will take self
+
+00:41:57.460 --> 00:41:59.940
+dot the name of the checkbox which
+
+00:41:59.940 --> 00:42:03.260
+is checkbox. The signal will be
+
+00:42:03.260 --> 00:42:06.336
+state changed. To connect
+
+00:42:06.336 --> 00:42:08.336
+a slot to a signal, we use
+
+00:42:08.336 --> 00:42:11.220
+the connect method. Then pass in a
+
+00:42:11.220 --> 00:42:14.020
+function or method name. So we are
+
+00:42:14.020 --> 00:42:17.300
+working with methods. This method belongs
+
+00:42:17.300 --> 00:42:20.100
+to the window class. We'll prefix the
+
+00:42:20.100 --> 00:42:24.940
+method name with self. self.checkbox
+
+00:42:24.940 --> 00:42:27.620
+changed. So when I run this program,
+
+00:42:27.620 --> 00:42:29.940
+when I check the checkbox, we execute
+
+00:42:29.940 --> 00:42:33.060
+this method. You like food. Now when
+
+00:42:33.060 --> 00:42:35.380
+I uncheck it, I instead would like
+
+00:42:35.380 --> 00:42:38.460
+to display you do not like
+
+00:42:38.460 --> 00:42:40.900
+food. So that's where our state is
+
+00:42:40.900 --> 00:42:43.140
+going to come in. I'm going to
+
+00:42:43.140 --> 00:42:45.060
+print our state just to see what
+
+00:42:45.060 --> 00:42:48.100
+it is. Our state is going to
+
+00:42:48.100 --> 00:42:52.020
+be a value.
+
+00:42:52.020 --> 00:42:54.260
+When we check the check box, our
+
+00:42:54.260 --> 00:42:57.140
+state has a value of two. When
+
+00:42:57.140 --> 00:42:59.220
+we uncheck it, it has a value
+
+00:42:59.220 --> 00:43:02.420
+of zero. Zero means unchecked. two means
+
+00:43:02.420 --> 00:43:05.780
+checked. There's also one for partially checked,
+
+00:43:05.780 --> 00:43:07.300
+but that's not going to be relevant
+
+00:43:07.300 --> 00:43:11.060
+to this topic. So, zero or two.
+
+00:43:11.060 --> 00:43:12.656
+We could add an if statement such
+
+00:43:12.656 --> 00:43:16.496
+as if state is equal to two,
+
+00:43:16.496 --> 00:43:19.300
+then print you like food. However, that's
+
+00:43:19.300 --> 00:43:22.100
+not really readable. Other developers looking over
+
+00:43:22.100 --> 00:43:23.940
+your code aren't going to understand what
+
+00:43:23.940 --> 00:43:26.176
+two is by looking at it. Instead,
+
+00:43:26.176 --> 00:43:28.176
+let's use the following. We will access
+
+00:43:28.176 --> 00:43:31.220
+the class of QT.
+
+00:43:31.220 --> 00:43:35.420
+There's a built-in constant of
+
+00:43:35.420 --> 00:43:38.260
+checked. This also equals to, but it's
+
+00:43:38.260 --> 00:43:41.460
+more readable. It's a constant. So,
+
+00:43:41.460 --> 00:43:44.740
+if state is equal to QT checked,
+
+00:43:44.740 --> 00:43:47.780
+print you like food. I will check
+
+00:43:47.780 --> 00:43:50.900
+the checkbox. You like food. When I
+
+00:43:50.900 --> 00:43:54.100
+uncheck it, nothing happens. Let's
+
+00:43:54.100 --> 00:43:58.060
+add an else statement. else. Let's
+
+00:43:58.060 --> 00:44:01.140
+print you do not
+
+00:44:01.140 --> 00:44:04.260
+like food. So then when
+
+00:44:04.260 --> 00:44:06.496
+I check the check box, we print
+
+00:44:06.496 --> 00:44:09.220
+you like food. When I uncheck it,
+
+00:44:09.220 --> 00:44:12.420
+we print you do not like food.
+
+00:44:12.420 --> 00:44:14.176
+You like food. You do not like
+
+00:44:14.176 --> 00:44:16.176
+food. You like food. You do not
+
+00:44:16.176 --> 00:44:19.140
+like food. All right, everybody. So that
+
+00:44:19.140 --> 00:44:22.700
+is an introduction to checkboxes in
+
+00:44:22.700 --> 00:44:25.060
+PIQT5. All right, let's do this thing.
+
+00:44:25.060 --> 00:44:26.580
+Today I got to talk about radio
+
+00:44:26.580 --> 00:44:29.620
+buttons in PIQT5. To work with radio
+
+00:44:29.620 --> 00:44:31.940
+buttons, we will need the following imports.
+
+00:44:31.940 --> 00:44:34.580
+From the module of QT widgets, we
+
+00:44:34.580 --> 00:44:38.336
+will need the class of Q radio
+
+00:44:38.336 --> 00:44:41.940
+button as well as Q button
+
+00:44:41.940 --> 00:44:45.620
+group. To group together different buttons,
+
+00:44:45.620 --> 00:44:48.260
+let's create three radio buttons within the
+
+00:44:48.260 --> 00:44:50.816
+constructor of my main window. We will
+
+00:44:50.816 --> 00:44:53.620
+construct three radio buttons. For the first
+
+00:44:53.620 --> 00:44:55.980
+radio button, this will be named radio
+
+00:44:55.980 --> 00:44:58.900
+one. We will call the constructor of
+
+00:44:58.900 --> 00:45:01.940
+the class Q radio button. Then we
+
+00:45:01.940 --> 00:45:04.020
+can pass in some text. What is
+
+00:45:04.020 --> 00:45:06.260
+the radio button going to say? Let's
+
+00:45:06.260 --> 00:45:09.140
+say that we're working with payment options.
+
+00:45:09.140 --> 00:45:11.860
+Let's say visa for the first option.
+
+00:45:11.860 --> 00:45:13.860
+Then for the second argument, I will
+
+00:45:13.860 --> 00:45:16.176
+pass in self. We will add this
+
+00:45:16.176 --> 00:45:18.740
+radio button directly to our window. That
+
+00:45:18.740 --> 00:45:21.300
+would be self. Let's create two more
+
+00:45:21.300 --> 00:45:24.420
+additional radio buttons. Radio 2 and
+
+00:45:24.420 --> 00:45:27.060
+radio 3. The text of radio button
+
+00:45:27.060 --> 00:45:30.100
+two will be masterard and
+
+00:45:30.100 --> 00:45:32.900
+three will be a gift card. We
+
+00:45:32.900 --> 00:45:36.336
+are selecting different payment options.
+
+00:45:36.336 --> 00:45:37.940
+We need to set the geometry of
+
+00:45:37.940 --> 00:45:39.940
+these radio buttons because we're not using
+
+00:45:39.940 --> 00:45:42.816
+a layout manager. I have a method
+
+00:45:42.816 --> 00:45:45.780
+to initialize my user interface. This is
+
+00:45:45.780 --> 00:45:47.380
+where I will set the geometry of
+
+00:45:47.380 --> 00:45:50.460
+my radio buttons. So let's say
+
+00:45:50.460 --> 00:45:53.700
+self.radio 1. We will call the set
+
+00:45:53.700 --> 00:45:57.540
+geometry method. Pass in some coordinates.
+
+00:45:57.540 --> 00:45:59.460
+0 0 is good. That applies to
+
+00:45:59.460 --> 00:46:01.460
+the top left corner of my window.
+
+00:46:01.460 --> 00:46:04.260
+For the width 300, and the height
+
+00:46:04.260 --> 00:46:06.900
+50 is good. Let's do this with
+
+00:46:06.900 --> 00:46:10.420
+radio buttons two and three. Radio 2,
+
+00:46:10.420 --> 00:46:12.816
+radio 3. We'll just move each radio
+
+00:46:12.816 --> 00:46:15.060
+button down on the y-axis by 50
+
+00:46:15.060 --> 00:46:19.020
+pixels each. So 50, then 100.
+
+00:46:19.020 --> 00:46:22.260
+Here are the three radio buttons. However,
+
+00:46:22.260 --> 00:46:23.860
+the font is kind of small. We
+
+00:46:23.860 --> 00:46:26.260
+can barely see it. So, let's apply
+
+00:46:26.260 --> 00:46:28.980
+a stylesheet. Here's a trick that we
+
+00:46:28.980 --> 00:46:31.460
+can do with stylesheets. We can apply
+
+00:46:31.460 --> 00:46:34.740
+multiple CSS like properties to an entire
+
+00:46:34.740 --> 00:46:36.816
+group of widgets. Rather than having to
+
+00:46:36.816 --> 00:46:39.620
+type them and apply them individually, we
+
+00:46:39.620 --> 00:46:42.740
+will select our window of self.
+
+00:46:42.740 --> 00:46:45.460
+set the stylesheet of our window with
+
+00:46:45.460 --> 00:46:48.900
+the set stylesheet method.
+
+00:46:48.900 --> 00:46:51.140
+We will add a selector. The selector
+
+00:46:51.140 --> 00:46:52.100
+is going to be the name of
+
+00:46:52.100 --> 00:46:55.060
+the widget. Q radio button in this
+
+00:46:55.060 --> 00:46:59.900
+case. Then add a set of curly
+
+00:46:59.900 --> 00:47:03.300
+braces. We can apply CSS like properties
+
+00:47:03.300 --> 00:47:05.496
+to an entire group of widgets this
+
+00:47:05.496 --> 00:47:08.656
+way. So let's set the font size
+
+00:47:08.656 --> 00:47:11.140
+of all radio buttons to be 40
+
+00:47:11.140 --> 00:47:15.420
+pixels.
+
+00:47:15.420 --> 00:47:19.220
+better. Let's set the font family
+
+00:47:19.220 --> 00:47:22.336
+to be aerial. Then I
+
+00:47:22.336 --> 00:47:23.700
+will add a little bit of padding
+
+00:47:23.700 --> 00:47:27.460
+around each radio button. Padding
+
+00:47:27.460 --> 00:47:31.220
+10 pixels.
+
+00:47:31.220 --> 00:47:34.260
+That's pretty good. So with radio buttons,
+
+00:47:34.260 --> 00:47:36.420
+we can only select one from any
+
+00:47:36.420 --> 00:47:38.816
+one radio button group. If I was
+
+00:47:38.816 --> 00:47:40.740
+making a payment, I can't pay with
+
+00:47:40.740 --> 00:47:42.740
+a Visa and a Mastercard at the
+
+00:47:42.740 --> 00:47:44.860
+same time. I can only select one
+
+00:47:44.860 --> 00:47:47.700
+option. That's the point of radio buttons.
+
+00:47:47.700 --> 00:47:50.260
+We're limited to just one option. With
+
+00:47:50.260 --> 00:47:53.380
+the default behavior of PIQT5, all
+
+00:47:53.380 --> 00:47:56.420
+radio buttons, unless explicitly stated,
+
+00:47:56.420 --> 00:47:58.740
+are all part of the same group.
+
+00:47:58.740 --> 00:48:01.220
+To demonstrate that, let's create two additional
+
+00:48:01.220 --> 00:48:04.336
+radio buttons. Radio 4 and radio
+
+00:48:04.336 --> 00:48:06.980
+5. Radio button four will be for
+
+00:48:06.980 --> 00:48:09.060
+a payment method rather than a payment
+
+00:48:09.060 --> 00:48:11.380
+type. For example, we could say we're
+
+00:48:11.380 --> 00:48:14.900
+paying in store.
+
+00:48:14.900 --> 00:48:17.656
+Radio button five will be we're paying
+
+00:48:17.656 --> 00:48:20.496
+online. Radio buttons 1 through 3 will
+
+00:48:20.496 --> 00:48:23.060
+be for the payment type. Radio buttons
+
+00:48:23.060 --> 00:48:24.420
+four and five will be for the
+
+00:48:24.420 --> 00:48:27.060
+payment method. We're either paying in store
+
+00:48:27.060 --> 00:48:30.020
+or we're ordering something online. We do
+
+00:48:30.020 --> 00:48:31.540
+need to set the geometry for these
+
+00:48:31.540 --> 00:48:34.580
+two radio buttons. I'll just copy these
+
+00:48:34.580 --> 00:48:37.940
+two lines. Add radio 4. Radio
+
+00:48:37.940 --> 00:48:40.580
+5. We'll set the y-coordinate of four
+
+00:48:40.580 --> 00:48:43.780
+to be 150 and five to
+
+00:48:43.780 --> 00:48:46.816
+be 200. All radio buttons will
+
+00:48:46.816 --> 00:48:48.656
+be within the same button group. If
+
+00:48:48.656 --> 00:48:50.900
+I was to select in store, we
+
+00:48:50.900 --> 00:48:53.140
+deselect one of these options. What I
+
+00:48:53.140 --> 00:48:54.980
+would like is one option from this
+
+00:48:54.980 --> 00:48:57.380
+first group and another option from this
+
+00:48:57.380 --> 00:48:59.860
+other group. These buttons are all in
+
+00:48:59.860 --> 00:49:01.860
+the same group. I can only select
+
+00:49:01.860 --> 00:49:03.540
+one. If I would like to pay
+
+00:49:03.540 --> 00:49:06.260
+with the visa in store and I
+
+00:49:06.260 --> 00:49:08.980
+click the in store radio button, we
+
+00:49:08.980 --> 00:49:12.100
+unselect the radio button for visa. I
+
+00:49:12.100 --> 00:49:14.220
+would like these radio buttons within different
+
+00:49:14.220 --> 00:49:16.740
+groups. We need to create two different
+
+00:49:16.740 --> 00:49:20.460
+groups and add them accordingly. Here's
+
+00:49:20.460 --> 00:49:23.580
+how. Within our constructor, we will access
+
+00:49:23.580 --> 00:49:26.580
+self. Declare a button group.
+
+00:49:26.580 --> 00:49:29.100
+Let's name it button group one for
+
+00:49:29.100 --> 00:49:32.176
+simplicity. Equals call the
+
+00:49:32.176 --> 00:49:35.220
+constructor of the class Q button group.
+
+00:49:35.220 --> 00:49:37.380
+Then pass in self to set the
+
+00:49:37.380 --> 00:49:40.420
+parent widget to be the window. Then
+
+00:49:40.420 --> 00:49:44.620
+we will create button group
+
+00:49:44.620 --> 00:49:47.700
+two. We're going to access self.
+
+00:49:47.700 --> 00:49:51.100
+Select the radio button group.
+
+00:49:51.100 --> 00:49:54.176
+Button group one.
+
+00:49:54.176 --> 00:49:57.300
+Call the add button method. Then
+
+00:49:57.300 --> 00:50:00.620
+pass in a radio button
+
+00:50:00.620 --> 00:50:03.780
+self.radio one. Then we'll
+
+00:50:03.780 --> 00:50:07.656
+add radio 2 and radio
+
+00:50:07.656 --> 00:50:11.100
+3. We'll select button group two this
+
+00:50:11.100 --> 00:50:14.420
+time. Button group two.
+
+00:50:14.420 --> 00:50:19.420
+Add radio button four and radio button
+
+00:50:19.420 --> 00:50:22.100
+five. The first three radio buttons are
+
+00:50:22.100 --> 00:50:24.260
+within the same group. Radio buttons four
+
+00:50:24.260 --> 00:50:26.496
+and five are within a different group.
+
+00:50:26.496 --> 00:50:28.496
+We can only select one radio button
+
+00:50:28.496 --> 00:50:31.540
+from any one radio button group.
+
+00:50:31.540 --> 00:50:33.060
+Maybe I would like to pay with
+
+00:50:33.060 --> 00:50:35.940
+a Visa card in store or a
+
+00:50:35.940 --> 00:50:39.060
+master card online or a gift card
+
+00:50:39.060 --> 00:50:42.100
+in store. These radio buttons are within
+
+00:50:42.100 --> 00:50:44.656
+different button groups. We're limited to one
+
+00:50:44.656 --> 00:50:47.860
+selection in any one radio button group.
+
+00:50:47.860 --> 00:50:49.860
+When we select these radio buttons, they
+
+00:50:49.860 --> 00:50:51.860
+don't quite do anything. For each radio
+
+00:50:51.860 --> 00:50:53.940
+button, we have to connect a signal
+
+00:50:53.940 --> 00:50:57.220
+to a slot. Here's how.
+
+00:50:57.220 --> 00:51:00.300
+Let's define a method of
+
+00:51:00.300 --> 00:51:03.940
+radio button changed.
+
+00:51:03.940 --> 00:51:07.460
+There will be no parameters besides self
+
+00:51:07.460 --> 00:51:09.940
+temporarily. I'll write pass. We'll fill this
+
+00:51:09.940 --> 00:51:13.060
+in in a moment. We will
+
+00:51:13.060 --> 00:51:15.140
+take each radio button. Let's start with
+
+00:51:15.140 --> 00:51:18.336
+radio one. Radio one.
+
+00:51:18.336 --> 00:51:21.300
+The signal will be toggled. When this
+
+00:51:21.300 --> 00:51:24.656
+radio button is toggled, we will connect
+
+00:51:24.656 --> 00:51:27.220
+a slot. We will pass in a
+
+00:51:27.220 --> 00:51:30.300
+function or a method
+
+00:51:30.300 --> 00:51:33.620
+self radio button changed.
+
+00:51:33.620 --> 00:51:34.900
+Then we will do this with the
+
+00:51:34.900 --> 00:51:38.100
+other radio buttons 1
+
+00:51:38.100 --> 00:51:42.060
+through
+
+00:51:42.060 --> 00:51:46.420
+5. Let's print a test message.
+
+00:51:46.420 --> 00:51:49.540
+You selected something just
+
+00:51:49.540 --> 00:51:53.300
+to be sure that everything is working.
+
+00:51:53.300 --> 00:51:56.336
+You selected something. Okay, we know
+
+00:51:56.336 --> 00:51:59.816
+that that works
+
+00:51:59.816 --> 00:52:01.940
+currently. What we're going to need to
+
+00:52:01.940 --> 00:52:04.900
+do is get the sender widget which
+
+00:52:04.900 --> 00:52:08.816
+radio button sent the signal of toggled.
+
+00:52:08.816 --> 00:52:12.336
+I will create a local radio button
+
+00:52:12.336 --> 00:52:15.220
+to store that radio button whichever one
+
+00:52:15.220 --> 00:52:17.780
+emitted the signal. We can determine that
+
+00:52:17.780 --> 00:52:21.140
+with selfender method.
+
+00:52:21.140 --> 00:52:22.900
+The sender method is going to return
+
+00:52:22.900 --> 00:52:25.940
+the widget that sent the signal. So
+
+00:52:25.940 --> 00:52:28.496
+if we select radio button one, our
+
+00:52:28.496 --> 00:52:31.140
+radio button will be radio button one.
+
+00:52:31.140 --> 00:52:33.140
+If it was five, then it's five
+
+00:52:33.140 --> 00:52:36.336
+in this case. Then we'll determine
+
+00:52:36.336 --> 00:52:39.220
+if our radio button is checked. Take
+
+00:52:39.220 --> 00:52:42.260
+our radio button. Use the is
+
+00:52:42.260 --> 00:52:45.620
+checked method. This will return a boolean
+
+00:52:45.620 --> 00:52:48.580
+true or false. If it's checked, if
+
+00:52:48.580 --> 00:52:51.656
+this returns true, then let's print the
+
+00:52:51.656 --> 00:52:54.656
+following. I'll use an fring.
+
+00:52:54.656 --> 00:52:56.100
+We will get the text of the
+
+00:52:56.100 --> 00:52:59.700
+radio button. radio button.
+
+00:52:59.700 --> 00:53:01.700
+Call the text method to return the
+
+00:53:01.700 --> 00:53:05.980
+text of the radio button. is
+
+00:53:05.980 --> 00:53:08.580
+selected. All right, then let's see if
+
+00:53:08.580 --> 00:53:11.700
+this works. Let's select
+
+00:53:11.700 --> 00:53:14.740
+Visa. Visa is selected, Mastercard
+
+00:53:14.740 --> 00:53:17.940
+is selected, gift card is selected, in
+
+00:53:17.940 --> 00:53:21.336
+store is selected, and online is
+
+00:53:21.336 --> 00:53:24.336
+selected. That's how to determine which radio
+
+00:53:24.336 --> 00:53:27.060
+button was selected, which one is the
+
+00:53:27.060 --> 00:53:30.336
+sender, which one sent the signal.
+
+00:53:30.336 --> 00:53:31.860
+All right, everybody. So that is an
+
+00:53:31.860 --> 00:53:35.336
+introduction to radio buttons in
+
+00:53:35.336 --> 00:53:38.336
+PIQT5. Why hello everybody. Today I got
+
+00:53:38.336 --> 00:53:41.860
+to explain lineedit widgets in PIQT5.
+
+00:53:41.860 --> 00:53:44.260
+Also known as text boxes in pretty
+
+00:53:44.260 --> 00:53:46.420
+much anything ever made ever. Why are
+
+00:53:46.420 --> 00:53:48.580
+they called lineedit widgets? I really don't
+
+00:53:48.580 --> 00:53:51.380
+know. Let's begin. From the module of
+
+00:53:51.380 --> 00:53:54.100
+QT widgets, we will import the following
+
+00:53:54.100 --> 00:53:57.336
+class of Q
+
+00:53:57.336 --> 00:54:00.020
+lineedit to create a text box. I
+
+00:54:00.020 --> 00:54:03.060
+mean a line edit widget. We are
+
+00:54:03.060 --> 00:54:06.176
+accessing our window of self. We will
+
+00:54:06.176 --> 00:54:10.700
+call this line ededit widget
+
+00:54:10.700 --> 00:54:13.700
+lineedit equals call the constructor
+
+00:54:13.700 --> 00:54:16.900
+of the class q lineedit.
+
+00:54:16.900 --> 00:54:19.540
+Then we will pass in self to
+
+00:54:19.540 --> 00:54:23.176
+add this lineedit widget to the
+
+00:54:23.176 --> 00:54:26.020
+window. Let's set the geometry but we
+
+00:54:26.020 --> 00:54:27.220
+do have a text box in which
+
+00:54:27.220 --> 00:54:30.816
+we can type in stuff.
+
+00:54:30.816 --> 00:54:32.740
+I have a method to initialize the
+
+00:54:32.740 --> 00:54:36.260
+user interface. Within this method,
+
+00:54:36.260 --> 00:54:39.380
+I will access self dot the line
+
+00:54:39.380 --> 00:54:43.980
+edit widget and set the
+
+00:54:43.980 --> 00:54:46.420
+geometry. Let's set it in the top
+
+00:54:46.420 --> 00:54:48.580
+left corner where X is 10, Y
+
+00:54:48.580 --> 00:54:51.460
+is 10. Set a width, 200 is
+
+00:54:51.460 --> 00:54:55.220
+good, and a height 40.
+
+00:54:55.220 --> 00:54:57.780
+That's not too bad. Now the text
+
+00:54:57.780 --> 00:55:01.060
+is really small. We can change that
+
+00:55:01.060 --> 00:55:04.260
+by applying a stylesheet. Access our
+
+00:55:04.260 --> 00:55:07.816
+window with self. Access our line edit
+
+00:55:07.816 --> 00:55:13.496
+widget. Then call the set stylesheet
+
+00:55:13.496 --> 00:55:16.176
+method. We can pass in some CSS
+
+00:55:16.176 --> 00:55:19.336
+like properties including a font
+
+00:55:19.336 --> 00:55:24.980
+size. Let's pick 25 pixels.
+
+00:55:24.980 --> 00:55:26.980
+And here's my new text box. We
+
+00:55:26.980 --> 00:55:29.700
+can read the text. Now, let's also
+
+00:55:29.700 --> 00:55:33.496
+change the font family.
+
+00:55:33.496 --> 00:55:37.740
+Font family, I will pick
+
+00:55:37.740 --> 00:55:40.656
+Ariel. This text box by itself, it
+
+00:55:40.656 --> 00:55:43.540
+really doesn't do anything. We need some
+
+00:55:43.540 --> 00:55:45.060
+way to get the text from the
+
+00:55:45.060 --> 00:55:47.940
+text box. Let's add a button. When
+
+00:55:47.940 --> 00:55:49.700
+we click on the button, we will
+
+00:55:49.700 --> 00:55:51.700
+get the text from the text box
+
+00:55:51.700 --> 00:55:53.460
+and do something with it because right
+
+00:55:53.460 --> 00:55:56.496
+now it doesn't do anything. We will
+
+00:55:56.496 --> 00:56:00.540
+need to import Q push
+
+00:56:00.540 --> 00:56:04.460
+button. Let's create one button
+
+00:56:04.460 --> 00:56:07.700
+self.button equals call the constructor
+
+00:56:07.700 --> 00:56:11.140
+of the class q push button.
+
+00:56:11.140 --> 00:56:12.816
+Let's say that this is a submit
+
+00:56:12.816 --> 00:56:15.300
+button. I will pass in a string
+
+00:56:15.300 --> 00:56:17.700
+of submit. And we are adding this
+
+00:56:17.700 --> 00:56:20.816
+button to our window. And
+
+00:56:20.816 --> 00:56:22.580
+we do need to set the geometry
+
+00:56:22.580 --> 00:56:24.900
+of the button. We're not using a
+
+00:56:24.900 --> 00:56:28.020
+layout manager right now. Access
+
+00:56:28.020 --> 00:56:31.060
+our window with self. Access our
+
+00:56:31.060 --> 00:56:33.380
+button that we have previously created in
+
+00:56:33.380 --> 00:56:36.740
+our constructor. Then call the set
+
+00:56:36.740 --> 00:56:40.020
+geometry method. We'll
+
+00:56:40.020 --> 00:56:42.980
+place our button where X is 210,
+
+00:56:42.980 --> 00:56:45.900
+Y is 10, the width will be
+
+00:56:45.900 --> 00:56:49.176
+100, and the height will be
+
+00:56:49.176 --> 00:56:52.176
+40. Not too bad. Let's change the
+
+00:56:52.176 --> 00:56:54.980
+font size of the button. I'll copy
+
+00:56:54.980 --> 00:56:57.656
+these two lines of code because I'm
+
+00:56:57.656 --> 00:57:00.496
+lazy. Instead of selecting our line edit
+
+00:57:00.496 --> 00:57:04.940
+widget, we will select our
+
+00:57:04.940 --> 00:57:07.940
+button. That's better. If I
+
+00:57:07.940 --> 00:57:09.700
+were to click on the button, it
+
+00:57:09.700 --> 00:57:12.420
+doesn't do anything. We'll set up the
+
+00:57:12.420 --> 00:57:14.816
+signal of clicked to connect to a
+
+00:57:14.816 --> 00:57:18.496
+method that will do something.
+
+00:57:18.496 --> 00:57:21.060
+Let's define a method of submit. We're
+
+00:57:21.060 --> 00:57:24.020
+submitting something. We're submitting the text within
+
+00:57:24.020 --> 00:57:26.580
+the text box. And for now, I'll
+
+00:57:26.580 --> 00:57:28.260
+write pass. We'll get back to this
+
+00:57:28.260 --> 00:57:31.220
+in a second. We're going to take
+
+00:57:31.220 --> 00:57:34.336
+our button self.button.
+
+00:57:34.336 --> 00:57:37.940
+We'll connect the signal of clicked
+
+00:57:37.940 --> 00:57:41.140
+clicked dot connect method we will connect
+
+00:57:41.140 --> 00:57:45.020
+the method of submit
+
+00:57:45.020 --> 00:57:47.140
+self.submit. So when we click on the
+
+00:57:47.140 --> 00:57:49.620
+button we will call this method. Let's
+
+00:57:49.620 --> 00:57:52.656
+print a test message.
+
+00:57:52.656 --> 00:57:56.220
+You clicked the
+
+00:57:56.220 --> 00:57:59.700
+button. Let's type in something.
+
+00:57:59.700 --> 00:58:02.336
+Press submit. And we get our test
+
+00:58:02.336 --> 00:58:05.940
+message. You clicked the button.
+
+00:58:05.940 --> 00:58:07.460
+Let's get the text from the text
+
+00:58:07.460 --> 00:58:11.380
+box, then do something with it.
+
+00:58:11.380 --> 00:58:14.816
+Let's create a local variable of text.
+
+00:58:14.816 --> 00:58:17.300
+Text equals. Now we have to get
+
+00:58:17.300 --> 00:58:20.580
+the text from our lineedit widget.
+
+00:58:20.580 --> 00:58:24.176
+self dot lineedit.
+
+00:58:24.176 --> 00:58:26.656
+That's the widget. To get the text,
+
+00:58:26.656 --> 00:58:28.740
+we can use the text method to
+
+00:58:28.740 --> 00:58:31.620
+return the text. Then let's print the
+
+00:58:31.620 --> 00:58:34.980
+text. I'll use an fstring.
+
+00:58:34.980 --> 00:58:38.336
+We'll say hello, add a placeholder,
+
+00:58:38.336 --> 00:58:42.460
+then display the text. So
+
+00:58:42.460 --> 00:58:45.220
+now after typing in something, why don't
+
+00:58:45.220 --> 00:58:47.380
+you type in your name, then press
+
+00:58:47.380 --> 00:58:51.580
+submit. We will display hello, your
+
+00:58:51.580 --> 00:58:54.860
+name. You could add some placeholder text,
+
+00:58:54.860 --> 00:58:57.860
+too. Let's do that here.
+
+00:58:57.860 --> 00:59:01.420
+Let's take self do.Eedit line edit
+
+00:59:01.420 --> 00:59:05.420
+widget set
+
+00:59:05.420 --> 00:59:08.980
+placeholder text
+
+00:59:08.980 --> 00:59:12.460
+and let's say enter your
+
+00:59:12.460 --> 00:59:15.220
+name. When I run this program, we
+
+00:59:15.220 --> 00:59:17.780
+have some placeholder text that says enter
+
+00:59:17.780 --> 00:59:19.940
+your name. This time I will type
+
+00:59:19.940 --> 00:59:24.300
+in Spongebob. Then press submit. Hello
+
+00:59:24.300 --> 00:59:26.900
+Spongebob. All right everybody. So those are
+
+00:59:26.900 --> 00:59:30.100
+lineedit widgets also commonly referred to as
+
+00:59:30.100 --> 00:59:32.980
+text boxes and well everybody those are
+
+00:59:32.980 --> 00:59:36.283
+lineedit widgets in piqt5.
+

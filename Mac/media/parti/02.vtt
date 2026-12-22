@@ -1,0 +1,335 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.043
+moving on to type casting. Typ casting
+
+00:00:00.043 --> 00:00:02.763
+is the process of converting a variable
+
+00:00:02.763 --> 00:00:05.642
+from one data type to another. We
+
+00:00:05.642 --> 00:00:07.883
+have various functions to convert a value
+
+00:00:07.883 --> 00:00:10.923
+or variable to a string, an integer,
+
+00:00:10.923 --> 00:00:13.962
+a float or a boolean. Let's create
+
+00:00:13.962 --> 00:00:17.003
+some variables. We will create a name
+
+00:00:17.003 --> 00:00:20.443
+variable. Type in your full name,
+
+00:00:20.443 --> 00:00:24.123
+an age, make up some age,
+
+00:00:24.123 --> 00:00:26.923
+a GPA for grade point average, let's
+
+00:00:26.923 --> 00:00:30.123
+say minus 3.2, and a
+
+00:00:30.123 --> 00:00:33.243
+boolean of is student. Are we
+
+00:00:33.243 --> 00:00:37.162
+currently a student? Let's say that's true.
+
+00:00:37.162 --> 00:00:38.923
+Now, you actually could get the data
+
+00:00:38.923 --> 00:00:41.003
+type of a variable or a value
+
+00:00:41.003 --> 00:00:43.962
+by using the type function. Then pass
+
+00:00:43.962 --> 00:00:46.923
+in a value or variable. However, when
+
+00:00:46.923 --> 00:00:49.962
+I run this, there's no output. So,
+
+00:00:49.962 --> 00:00:52.842
+I need a print statement. We will
+
+00:00:52.842 --> 00:00:55.523
+print what is returned by the type
+
+00:00:55.523 --> 00:00:58.123
+function. Get the type of our name
+
+00:00:58.123 --> 00:01:01.163
+variable, then print it.
+
+00:01:01.163 --> 00:01:04.483
+So our name variable is a string
+
+00:01:04.483 --> 00:01:07.722
+str. Our age variable
+
+00:01:07.722 --> 00:01:11.523
+is an integer and int
+
+00:01:11.523 --> 00:01:14.883
+GPA is a
+
+00:01:14.883 --> 00:01:17.922
+float is student is a
+
+00:01:17.922 --> 00:01:20.922
+boolean. Using these type cast functions we
+
+00:01:20.922 --> 00:01:22.763
+can convert from one data type to
+
+00:01:22.763 --> 00:01:25.963
+another. Here's how. Let's start with something
+
+00:01:25.963 --> 00:01:28.922
+simple. Let's convert our GPA to an
+
+00:01:28.922 --> 00:01:31.802
+integer. Currently, it's a float. I will
+
+00:01:31.802 --> 00:01:34.843
+reassign GPA. Use the
+
+00:01:34.843 --> 00:01:37.442
+int function to type cast to an
+
+00:01:37.442 --> 00:01:40.843
+integer. Then pass in my GPA.
+
+00:01:40.843 --> 00:01:44.163
+At the end, we will print our
+
+00:01:44.163 --> 00:01:47.163
+GPA. If we type cast 3.2
+
+00:01:47.163 --> 00:01:49.323
+to a whole integer, what would the
+
+00:01:49.323 --> 00:01:52.603
+result be? A whole integer of three.
+
+00:01:52.603 --> 00:01:55.963
+We truncate the decimal portion.
+
+00:01:55.963 --> 00:01:58.123
+Let's convert our age to a floatingoint
+
+00:01:58.123 --> 00:02:01.523
+number. We will reassign our variable of
+
+00:02:01.523 --> 00:02:04.723
+age. Use the type cast function a
+
+00:02:04.723 --> 00:02:08.442
+float. Then insert our age variable.
+
+00:02:08.442 --> 00:02:12.163
+Let's print our age
+
+00:02:12.163 --> 00:02:14.283
+variable. And it should be a floating
+
+00:02:14.283 --> 00:02:17.603
+point number
+
+00:02:17.603 --> 00:02:20.763
+25.0. Now we'll cover strings. Let's
+
+00:02:20.763 --> 00:02:22.523
+type cast our age to be a
+
+00:02:22.523 --> 00:02:26.043
+string. age equals
+
+00:02:26.043 --> 00:02:28.323
+call the type cast function of string
+
+00:02:28.323 --> 00:02:32.243
+str pass in our age
+
+00:02:32.243 --> 00:02:34.922
+variable. So the result is still going
+
+00:02:34.922 --> 00:02:38.603
+to appear the same 25.
+
+00:02:38.603 --> 00:02:41.963
+However, it's a string not an integer.
+
+00:02:41.963 --> 00:02:44.283
+And to prove that I will enclose
+
+00:02:44.283 --> 00:02:47.283
+my age variable with the type
+
+00:02:47.283 --> 00:02:50.043
+function. The type of variable age is
+
+00:02:50.043 --> 00:02:52.442
+a string. It would be the same
+
+00:02:52.442 --> 00:02:54.442
+as if we're taking this number and
+
+00:02:54.442 --> 00:02:58.283
+enclosing it within quotes.
+
+00:02:58.283 --> 00:03:00.442
+So this would make a difference because
+
+00:03:00.442 --> 00:03:02.043
+let's say that I add one to
+
+00:03:02.043 --> 00:03:05.603
+age. Age plus equals
+
+00:03:05.603 --> 00:03:07.802
+1. Well, we would get a type
+
+00:03:07.802 --> 00:03:11.003
+error. Can only concatenate strings, not
+
+00:03:11.003 --> 00:03:14.283
+integers to a string. However,
+
+00:03:14.283 --> 00:03:15.802
+if I were to add a string
+
+00:03:15.802 --> 00:03:17.562
+of one to the end, we would
+
+00:03:17.562 --> 00:03:20.203
+be using string concatenation. So let's say
+
+00:03:20.203 --> 00:03:22.363
+it's my birthday and I add 1
+
+00:03:22.363 --> 00:03:24.922
+to 25. Well, since we're working with
+
+00:03:24.922 --> 00:03:28.163
+strings now, the result would be
+
+00:03:28.163 --> 00:03:31.763
+251. I am 251 years
+
+00:03:31.763 --> 00:03:34.963
+old. So strings and numbers behave
+
+00:03:34.963 --> 00:03:37.483
+differently. With numbers, we can use them
+
+00:03:37.483 --> 00:03:40.603
+within arithmetic expressions. Strings, not
+
+00:03:40.603 --> 00:03:43.243
+so much. We will take our name
+
+00:03:43.243 --> 00:03:45.323
+variable and type cast it to a
+
+00:03:45.323 --> 00:03:48.442
+boolean.
+
+00:03:48.442 --> 00:03:51.562
+name equals call the typcast function
+
+00:03:51.562 --> 00:03:55.323
+of bool pass in our name variable.
+
+00:03:55.323 --> 00:03:57.802
+This has an interesting result. So I'm
+
+00:03:57.802 --> 00:04:00.603
+going to print name. Booleans are either
+
+00:04:00.603 --> 00:04:03.883
+true or false. If I type cast
+
+00:04:03.883 --> 00:04:07.003
+my string of text into a boolean
+
+00:04:07.003 --> 00:04:10.203
+that gives me true. Now it really
+
+00:04:10.203 --> 00:04:12.763
+doesn't matter what I write here. If
+
+00:04:12.763 --> 00:04:14.123
+I were to change my name to
+
+00:04:14.123 --> 00:04:16.442
+a single character such as B, this
+
+00:04:16.442 --> 00:04:19.323
+would still be true. If our string
+
+00:04:19.323 --> 00:04:21.883
+variable was empty, there were no characters
+
+00:04:21.883 --> 00:04:24.802
+within it, that would actually give us
+
+00:04:24.802 --> 00:04:27.083
+false. We could use this to check
+
+00:04:27.083 --> 00:04:28.523
+to see if somebody enters in their
+
+00:04:28.523 --> 00:04:30.682
+name or not. If somebody types in
+
+00:04:30.682 --> 00:04:32.363
+their name, then we type cast it
+
+00:04:32.363 --> 00:04:34.922
+to a boolean. If somebody skips entering
+
+00:04:34.922 --> 00:04:38.203
+in their name, that would return false.
+
+00:04:38.203 --> 00:04:40.283
+We could reprompt the user to enter
+
+00:04:40.283 --> 00:04:42.523
+in their name again. All right, everybody.
+
+00:04:42.523 --> 00:04:44.123
+So, that is type casting. It is
+
+00:04:44.123 --> 00:04:46.603
+the process of converting a variable from
+
+00:04:46.603 --> 00:04:49.483
+one data type to another. This is
+
+00:04:49.483 --> 00:04:52.682
+especially useful with handling user input because
+
+00:04:52.682 --> 00:04:55.403
+user input is always a string. There
+
+00:04:55.403 --> 00:04:56.603
+may be at times where we want
+
+00:04:56.603 --> 00:04:58.283
+to convert it to an integer, a
+
+00:04:58.283 --> 00:05:01.003
+float or a boolean. And well everybody
+
+00:05:01.003 --> 00:05:04.562
+that is type casting in
+
+00:05:04.562 --> 00:05:05.367
+Python. All right everybody, in this topic
+
