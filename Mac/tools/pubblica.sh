@@ -15,7 +15,7 @@ git pull -q --rebase --autostash 2>/dev/null || true
 rm -rf Mac Windows
 for OS in Mac Windows; do
   mkdir -p "$OS"
-  (cd "$SRC" && git ls-files -z | grep -zv -e '^Mac/' -e '^Windows/' -e '^README.md$' -e '^\.gitattributes$' -e '^\.gitignore$' \
+  (cd "$SRC" && git ls-files -z | grep -zv -e '^Mac/' -e '^Windows/' -e '^README.md$' -e '^avvia.sh$' -e '^\.gitattributes$' -e '^\.gitignore$' \
      | xargs -0 tar cf -) | tar xf - -C "$OS"
 done
 cp "$SRC/Mac/Apri PYTHONLE.command" Mac/ && chmod +x "Mac/Apri PYTHONLE.command"
