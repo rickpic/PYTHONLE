@@ -32,21 +32,17 @@ Dentro sono identiche: cambia solo il file di avvio. In alto in questa pagina pr
 
 I video pesano troppo per GitHub, quindi sono su Google Drive:
 
-**➜ [Scarica i video da Google Drive](LINK_DEL_DRIVE)**
+**➜ [Scarica i video del corso Python da Google Drive](https://drive.google.com/drive/folders/1hGF3biVJpQR9nilq7dpOyqq1qk0RugDQ?usp=share_link)**
 
-Dentro c'è una cartella `media`. Copia il suo contenuto nella cartella `media` della tua cartella (`Mac` o `Windows`), **unendo** le cartelle (non sostituirle: dentro ci sono già i sottotitoli). Alla fine devi avere:
+È la cartella `parti`: 70 video, uno per lezione (circa 2,2 GB), con i sottotitoli. Scaricala e mettine il contenuto nella cartella `media/parti` della tua cartella (`Mac` o `Windows`), **unendo** le cartelle (se ti chiede di sostituire i sottotitoli `.vtt`, va bene: sono uguali). Alla fine devi avere:
 
 ```
 PYTHONLE/
   media/
-    parti/00.mp4, 01.mp4, … 69.mp4   ← il corso Python, una lezione per file (circa 2,2 GB)
-    c/corso.mp4                       ← corso di C
-    cpp/corso.mp4                     ← corso di C++
-    html/corso.mp4                    ← corso di HTML e CSS
-    js/corso.mp4                      ← corso di JavaScript
+    parti/00.mp4, 01.mp4, … 69.mp4   ← il corso Python, una lezione per file
 ```
 
-Se ti interessa solo Python, basta la cartella `parti`. Senza video il sito funziona lo stesso: manca solo il Corso.
+Per ora sul Drive c'è solo il corso Python: i video di C, C++, HTML e JavaScript arriveranno più avanti. Senza video il sito funziona lo stesso: manca solo il Corso.
 
 ## 4. Aprire il sito
 
